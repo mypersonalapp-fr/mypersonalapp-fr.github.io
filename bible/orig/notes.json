@@ -6228,5 +6228,589 @@
       "tr": "charis",
       "note": "Faveur bienveillante, bénédiction finale."
     }
+  ],
+  "28:1:1": [
+    {
+      "fr": "parole",
+      "heb": "דְּבַר",
+      "tr": "devar",
+      "note": "Forme construite de davar, parole."
+    }
+  ],
+  "28:1:2": [
+    {
+      "fr": "écoutez",
+      "heb": "שִׁמְעוּ",
+      "tr": "shim'u",
+      "note": "Impératif pluriel de shama, écouter."
+    }
+  ],
+  "28:1:3": [
+    {
+      "fr": "racontez",
+      "heb": "סַפֵּרוּ",
+      "tr": "sapperu",
+      "note": "Impératif de safar, raconter."
+    }
+  ],
+  "28:1:4": [
+    {
+      "fr": "sauterelle",
+      "heb": "אַרְבֶּה",
+      "tr": "arbeh",
+      "note": "Nom courant de la sauterelle."
+    }
+  ],
+  "28:1:5": [
+    {
+      "fr": "réveillez-vous",
+      "heb": "הָקִיצוּ",
+      "tr": "haqitsu",
+      "note": "Impératif pluriel, se réveiller."
+    }
+  ],
+  "28:1:6": [
+    {
+      "fr": "nation",
+      "heb": "גּוֹי",
+      "tr": "goy",
+      "note": "Peuple ou nation ; ici image de l'envahisseur."
+    }
+  ],
+  "28:1:7": [
+    {
+      "fr": "vigne",
+      "heb": "גַּפְנִי",
+      "tr": "gafni",
+      "note": "Ma vigne, avec suffixe possessif."
+    }
+  ],
+  "28:1:8": [
+    {
+      "fr": "sac",
+      "heb": "שַׂק",
+      "tr": "saq",
+      "note": "Étoffe grossière associée au deuil."
+    }
+  ],
+  "28:1:9": [
+    {
+      "fr": "offrande",
+      "heb": "מִנְחָה",
+      "tr": "minchah",
+      "note": "Don ou offrande, ici céréalière."
+    }
+  ],
+  "28:1:10": [
+    {
+      "fr": "champ",
+      "heb": "שָׂדֶה",
+      "tr": "sadeh",
+      "note": "Champ ou campagne."
+    }
+  ],
+  "28:1:11": [
+    {
+      "fr": "moisson",
+      "heb": "קְצִיר",
+      "tr": "qetsir",
+      "note": "Récolte ou temps de moisson."
+    }
+  ],
+  "28:1:12": [
+    {
+      "fr": "joie",
+      "heb": "שָׂשׂוֹן",
+      "tr": "sason",
+      "note": "Joie ou allégresse."
+    }
+  ],
+  "28:1:13": [
+    {
+      "fr": "autel",
+      "heb": "מִזְבֵּחַ",
+      "tr": "mizbeach",
+      "note": "Lieu destiné aux sacrifices."
+    }
+  ],
+  "28:1:14": [
+    {
+      "fr": "jeûne",
+      "heb": "צוֹם",
+      "tr": "tsom",
+      "note": "Abstention alimentaire à portée religieuse."
+    }
+  ],
+  "28:1:15": [
+    {
+      "fr": "jour",
+      "heb": "יוֹם",
+      "tr": "yom",
+      "note": "Jour ; ici expression prophétique du jour divin."
+    }
+  ],
+  "28:1:16": [
+    {
+      "fr": "nourriture",
+      "heb": "אֹכֶל",
+      "tr": "okhel",
+      "note": "Nourriture ou aliment."
+    }
+  ],
+  "28:1:17": [
+    {
+      "fr": "blé",
+      "heb": "דָּגָן",
+      "tr": "dagan",
+      "note": "Céréales ou grain."
+    }
+  ],
+  "28:1:18": [
+    {
+      "fr": "bétail",
+      "heb": "בְּהֵמָה",
+      "tr": "behemah",
+      "note": "Animal domestique ou bétail."
+    }
+  ],
+  "28:1:19": [
+    {
+      "fr": "feu",
+      "heb": "אֵשׁ",
+      "tr": "esh",
+      "note": "Feu, ici agent de destruction."
+    }
+  ],
+  "28:1:20": [
+    {
+      "fr": "torrents",
+      "heb": "אֲפִיקֵי",
+      "tr": "afiqei",
+      "note": "Forme construite plurielle, lits de cours d'eau."
+    }
+  ],
+  "28:2:1": [
+    {
+      "fr": "trompette",
+      "heb": "שׁוֹפָר",
+      "tr": "shofar",
+      "note": "Cor utilisé notamment pour les signaux."
+    }
+  ],
+  "28:2:2": [
+    {
+      "fr": "ténèbres",
+      "heb": "חֹשֶׁךְ",
+      "tr": "choshekh",
+      "note": "Obscurité ou ténèbres."
+    }
+  ],
+  "28:2:3": [
+    {
+      "fr": "jardin",
+      "heb": "גַן",
+      "tr": "gan",
+      "note": "Jardin, ici associé à Éden."
+    }
+  ],
+  "28:2:4": [
+    {
+      "fr": "chevaux",
+      "heb": "סוּסִים",
+      "tr": "susim",
+      "note": "Pluriel de sus, cheval."
+    }
+  ],
+  "28:2:5": [
+    {
+      "fr": "chars",
+      "heb": "מַרְכָּבוֹת",
+      "tr": "markavot",
+      "note": "Pluriel de merkavah, char."
+    }
+  ],
+  "28:2:6": [
+    {
+      "fr": "peuples",
+      "heb": "עַמִּים",
+      "tr": "ammim",
+      "note": "Pluriel de am, peuple."
+    }
+  ],
+  "28:2:7": [
+    {
+      "fr": "guerriers",
+      "heb": "גִּבּוֹרִים",
+      "tr": "gibborim",
+      "note": "Hommes forts ou guerriers."
+    }
+  ],
+  "28:2:8": [
+    {
+      "fr": "chemin",
+      "heb": "מְסִלָּתוֹ",
+      "tr": "mesillato",
+      "note": "Sa voie ou son chemin."
+    }
+  ],
+  "28:2:9": [
+    {
+      "fr": "voleur",
+      "heb": "גַּנָּב",
+      "tr": "gannav",
+      "note": "Personne qui dérobe."
+    }
+  ],
+  "28:2:10": [
+    {
+      "fr": "soleil",
+      "heb": "שֶׁמֶשׁ",
+      "tr": "shemesh",
+      "note": "Soleil."
+    }
+  ],
+  "28:2:11": [
+    {
+      "fr": "voix",
+      "heb": "קוֹלוֹ",
+      "tr": "qolo",
+      "note": "Sa voix, avec suffixe possessif."
+    }
+  ],
+  "28:2:12": [
+    {
+      "fr": "revenez",
+      "heb": "שֻׁבוּ",
+      "tr": "shuvu",
+      "note": "Impératif pluriel de shuv, revenir."
+    }
+  ],
+  "28:2:13": [
+    {
+      "fr": "compatissant",
+      "heb": "רַחוּם",
+      "tr": "rachum",
+      "note": "Adjectif exprimant la compassion."
+    }
+  ],
+  "28:2:14": [
+    {
+      "fr": "bénédiction",
+      "heb": "בְּרָכָה",
+      "tr": "berakhah",
+      "note": "Bénédiction ou bienfait."
+    }
+  ],
+  "28:2:15": [
+    {
+      "fr": "assemblée",
+      "heb": "עֲצָרָה",
+      "tr": "atsarah",
+      "note": "Convocation solennelle."
+    }
+  ],
+  "28:2:16": [
+    {
+      "fr": "peuple",
+      "heb": "עָם",
+      "tr": "am",
+      "note": "Peuple ou communauté."
+    }
+  ],
+  "28:2:17": [
+    {
+      "fr": "épargne",
+      "heb": "חוּסָה",
+      "tr": "chusah",
+      "note": "Impératif de chus, avoir pitié ou épargner."
+    }
+  ],
+  "28:2:18": [
+    {
+      "fr": "eut pitié",
+      "heb": "וַיַּחְמֹל",
+      "tr": "vayachmol",
+      "note": "Forme narrative de chamal, épargner."
+    }
+  ],
+  "28:2:19": [
+    {
+      "fr": "huile",
+      "heb": "יִצְהָר",
+      "tr": "yitshar",
+      "note": "Huile fraîche, produit agricole."
+    }
+  ],
+  "28:2:20": [
+    {
+      "fr": "du nord",
+      "heb": "הַצְּפוֹנִי",
+      "tr": "hatsefoni",
+      "note": "Le septentrional, celui du nord."
+    }
+  ],
+  "28:2:21": [
+    {
+      "fr": "terre",
+      "heb": "אֲדָמָה",
+      "tr": "adamah",
+      "note": "Sol ou terre cultivable."
+    }
+  ],
+  "28:2:22": [
+    {
+      "fr": "fruit",
+      "heb": "פִּרְיוֹ",
+      "tr": "piryo",
+      "note": "Son fruit."
+    }
+  ],
+  "28:2:23": [
+    {
+      "fr": "pluie tardive",
+      "heb": "מַלְקוֹשׁ",
+      "tr": "malqosh",
+      "note": "Pluie de fin de saison agricole."
+    }
+  ],
+  "28:2:24": [
+    {
+      "fr": "aires",
+      "heb": "גֳּרָנוֹת",
+      "tr": "goranot",
+      "note": "Pluriel, aires de battage."
+    }
+  ],
+  "28:2:25": [
+    {
+      "fr": "je compenserai",
+      "heb": "וְשִׁלַּמְתִּי",
+      "tr": "veshillamti",
+      "note": "Forme de shalam au piel, rendre ou compenser."
+    }
+  ],
+  "28:2:26": [
+    {
+      "fr": "vous louerez",
+      "heb": "וְהִלַּלְתֶּם",
+      "tr": "vehillaltem",
+      "note": "Forme de halal, louer."
+    }
+  ],
+  "28:2:27": [
+    {
+      "fr": "au milieu",
+      "heb": "בְקֶרֶב",
+      "tr": "beqerev",
+      "note": "Au sein ou au milieu de."
+    }
+  ],
+  "28:2:28": [
+    {
+      "fr": "mon esprit",
+      "heb": "רוּחִי",
+      "tr": "ruchi",
+      "note": "Ruach avec suffixe de première personne, mon esprit."
+    }
+  ],
+  "28:2:29": [
+    {
+      "fr": "servantes",
+      "heb": "שְׁפָחוֹת",
+      "tr": "shefachot",
+      "note": "Pluriel de shifchah, servante ou esclave."
+    }
+  ],
+  "28:2:30": [
+    {
+      "fr": "prodiges",
+      "heb": "מוֹפְתִים",
+      "tr": "moftim",
+      "note": "Signes extraordinaires ou prodiges."
+    }
+  ],
+  "28:2:31": [
+    {
+      "fr": "lune",
+      "heb": "יָרֵחַ",
+      "tr": "yareach",
+      "note": "Lune."
+    }
+  ],
+  "28:2:32": [
+    {
+      "fr": "sera délivré",
+      "heb": "יִמָּלֵט",
+      "tr": "yimmalet",
+      "note": "Forme nifal de malat, échapper ou être délivré."
+    }
+  ],
+  "28:3:1": [
+    {
+      "fr": "Juda",
+      "heb": "יְהוּדָה",
+      "tr": "yehudah",
+      "note": "Nom de Juda, ici territoire et peuple."
+    }
+  ],
+  "28:3:2": [
+    {
+      "fr": "je jugerai",
+      "heb": "וְנִשְׁפַּטְתִּי",
+      "tr": "venishpatti",
+      "note": "Forme nifal de shafat, entrer en jugement."
+    }
+  ],
+  "28:3:3": [
+    {
+      "fr": "sort",
+      "heb": "גוֹרָל",
+      "tr": "goral",
+      "note": "Lot tiré au sort."
+    }
+  ],
+  "28:3:4": [
+    {
+      "fr": "rétribution",
+      "heb": "גְּמוּל",
+      "tr": "gemul",
+      "note": "Acte rendu en retour, rétribution."
+    }
+  ],
+  "28:3:5": [
+    {
+      "fr": "argent",
+      "heb": "כַּסְפִּי",
+      "tr": "kaspi",
+      "note": "Mon argent, avec suffixe possessif."
+    }
+  ],
+  "28:3:6": [
+    {
+      "fr": "Javan",
+      "heb": "הַיְּוָנִים",
+      "tr": "hayevanim",
+      "note": "Les Grecs, descendants associés à Javan."
+    }
+  ],
+  "28:3:7": [
+    {
+      "fr": "je réveille",
+      "heb": "מֵעִירָם",
+      "tr": "me'iram",
+      "note": "Participe causatif de ur avec suffixe, les faire se lever."
+    }
+  ],
+  "28:3:8": [
+    {
+      "fr": "Sabéens",
+      "heb": "שְׁבָאִים",
+      "tr": "sheva'im",
+      "note": "Habitants de Saba."
+    }
+  ],
+  "28:3:9": [
+    {
+      "fr": "guerre",
+      "heb": "מִלְחָמָה",
+      "tr": "milchamah",
+      "note": "Guerre ou combat."
+    }
+  ],
+  "28:3:10": [
+    {
+      "fr": "épées",
+      "heb": "חֲרָבוֹת",
+      "tr": "charavot",
+      "note": "Pluriel de cherev, épée."
+    }
+  ],
+  "28:3:11": [
+    {
+      "fr": "rassemblez-vous",
+      "heb": "וְנִקְבָּצוּ",
+      "tr": "veniqbatsu",
+      "note": "Forme nifal de qavats, se rassembler."
+    }
+  ],
+  "28:3:12": [
+    {
+      "fr": "juger",
+      "heb": "לִשְׁפֹּט",
+      "tr": "lishpot",
+      "note": "Infinitif de shafat, juger."
+    }
+  ],
+  "28:3:13": [
+    {
+      "fr": "faucille",
+      "heb": "מַגָּל",
+      "tr": "maggal",
+      "note": "Instrument de moisson."
+    }
+  ],
+  "28:3:14": [
+    {
+      "fr": "décision",
+      "heb": "חָרוּץ",
+      "tr": "charuts",
+      "note": "Terme pouvant évoquer un décret ou une décision tranchée."
+    }
+  ],
+  "28:3:15": [
+    {
+      "fr": "étoiles",
+      "heb": "כּוֹכָבִים",
+      "tr": "kokhavim",
+      "note": "Pluriel de kokhav, étoile."
+    }
+  ],
+  "28:3:16": [
+    {
+      "fr": "refuge",
+      "heb": "מַחֲסֶה",
+      "tr": "machaseh",
+      "note": "Abri ou refuge."
+    }
+  ],
+  "28:3:17": [
+    {
+      "fr": "sainte",
+      "heb": "קֹדֶשׁ",
+      "tr": "qodesh",
+      "note": "Sainteté ou réalité consacrée."
+    }
+  ],
+  "28:3:18": [
+    {
+      "fr": "source",
+      "heb": "מַעְיָן",
+      "tr": "ma'yan",
+      "note": "Source ou fontaine."
+    }
+  ],
+  "28:3:19": [
+    {
+      "fr": "innocent",
+      "heb": "נָקִיא",
+      "tr": "naqi",
+      "note": "Innocent, exempt de culpabilité."
+    }
+  ],
+  "28:3:20": [
+    {
+      "fr": "pour toujours",
+      "heb": "לְעוֹלָם",
+      "tr": "le'olam",
+      "note": "Expression de durée indéfinie ou perpétuelle."
+    }
+  ],
+  "28:3:21": [
+    {
+      "fr": "demeure",
+      "heb": "שֹׁכֵן",
+      "tr": "shokhen",
+      "note": "Participe de shakhan, habiter ou demeurer."
+    }
   ]
 }

@@ -8156,5 +8156,85 @@
       "tr": "charis",
       "note": "Faveur, grâce, bienfait gratuit."
     }
+  ],
+  "51:1:1": [
+    {
+      "fr": "grâce",
+      "heb": "χάρις",
+      "tr": "charis",
+      "note": "Faveur gratuite."
+    }
+  ],
+  "51:1:2": [
+    {
+      "fr": "remercier",
+      "heb": "εὐχαριστέω",
+      "tr": "eucharisteō",
+      "note": "Rendre grâce."
+    }
+  ],
+  "51:1:3": [
+    {
+      "fr": "persévérance",
+      "heb": "ὑπομονή",
+      "tr": "hypomonē",
+      "note": "Endurance, constance."
+    }
+  ],
+  "51:1:4": [
+    {
+      "fr": "élection",
+      "heb": "ἐκλογή",
+      "tr": "eklogē",
+      "note": "Choix, élection."
+    }
+  ],
+  "51:1:5": [
+    {
+      "fr": "conviction",
+      "heb": "πληροφορία",
+      "tr": "plērophoria",
+      "note": "Pleine assurance."
+    }
+  ],
+  "51:1:6": [
+    {
+      "fr": "imitateur",
+      "heb": "μιμητής",
+      "tr": "mimētēs",
+      "note": "Personne qui suit un exemple."
+    }
+  ],
+  "51:1:7": [
+    {
+      "fr": "modèle",
+      "heb": "τύπος",
+      "tr": "typos",
+      "note": "Empreinte, exemple."
+    }
+  ],
+  "51:1:8": [
+    {
+      "fr": "retentir",
+      "heb": "ἐξηχέω",
+      "tr": "exēcheō",
+      "note": "Faire résonner, retentir."
+    }
+  ],
+  "51:1:9": [
+    {
+      "fr": "se tourner",
+      "heb": "ἐπιστρέφω",
+      "tr": "epistrephō",
+      "note": "Se retourner, se convertir."
+    }
+  ],
+  "51:1:10": [
+    {
+      "fr": "attendre",
+      "heb": "ἀναμένω",
+      "tr": "anamenō",
+      "note": "Attendre avec constance."
+    }
   ]
 }

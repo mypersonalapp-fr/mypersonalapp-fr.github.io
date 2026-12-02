@@ -6988,5 +6988,189 @@
       "tr": "qatsir",
       "note": "Récolte, temps de moisson."
     }
+  ],
+  "7:2:1": [
+    {
+      "fr": "puissant",
+      "heb": "חַיִל",
+      "tr": "hayil",
+      "note": "Force, capacité, richesse selon le contexte."
+    }
+  ],
+  "7:2:2": [
+    {
+      "fr": "glaner",
+      "heb": "לָקַט",
+      "tr": "laqat",
+      "note": "Ramasser, recueillir."
+    }
+  ],
+  "7:2:3": [
+    {
+      "fr": "hasard",
+      "heb": "מִקְרֶה",
+      "tr": "miqreh",
+      "note": "Événement, circonstance fortuite."
+    }
+  ],
+  "7:2:4": [
+    {
+      "fr": "bénir",
+      "heb": "בָּרַךְ",
+      "tr": "barakh",
+      "note": "Bénir, souhaiter le bien."
+    }
+  ],
+  "7:2:5": [
+    {
+      "fr": "jeune femme",
+      "heb": "נַעֲרָה",
+      "tr": "na'arah",
+      "note": "Jeune femme."
+    }
+  ],
+  "7:2:6": [
+    {
+      "fr": "Moabite",
+      "heb": "מוֹאֲבִיָּה",
+      "tr": "mo'aviyyah",
+      "note": "Femme originaire de Moab."
+    }
+  ],
+  "7:2:7": [
+    {
+      "fr": "gerbes",
+      "heb": "עֳמָרִים",
+      "tr": "omarim",
+      "note": "Bottes de céréales coupées."
+    }
+  ],
+  "7:2:8": [
+    {
+      "fr": "rester attachée",
+      "heb": "דָּבַק",
+      "tr": "davaq",
+      "note": "Adhérer, rester auprès de quelqu'un."
+    }
+  ],
+  "7:2:9": [
+    {
+      "fr": "toucher",
+      "heb": "נָגַע",
+      "tr": "naga",
+      "note": "Toucher, atteindre."
+    }
+  ],
+  "7:2:10": [
+    {
+      "fr": "étrangère",
+      "heb": "נָכְרִיָּה",
+      "tr": "nokhriyyah",
+      "note": "Femme étrangère."
+    }
+  ],
+  "7:2:11": [
+    {
+      "fr": "pays natal",
+      "heb": "מוֹלֶדֶת",
+      "tr": "moledet",
+      "note": "Lieu de naissance, parenté d'origine."
+    }
+  ],
+  "7:2:12": [
+    {
+      "fr": "ailes",
+      "heb": "כָּנָף",
+      "tr": "kanaf",
+      "note": "Aile, bord d'un vêtement selon le contexte."
+    }
+  ],
+  "7:2:13": [
+    {
+      "fr": "consoler",
+      "heb": "נָחַם",
+      "tr": "naham",
+      "note": "Consoler dans la forme verbale employée ici."
+    }
+  ],
+  "7:2:14": [
+    {
+      "fr": "se rassasier",
+      "heb": "שָׂבַע",
+      "tr": "sava",
+      "note": "Être rassasié, satisfait."
+    }
+  ],
+  "7:2:15": [
+    {
+      "fr": "humilier",
+      "heb": "כָּלַם",
+      "tr": "kalam",
+      "note": "Faire honte, humilier."
+    }
+  ],
+  "7:2:16": [
+    {
+      "fr": "laisser",
+      "heb": "עָזַב",
+      "tr": "azav",
+      "note": "Laisser, abandonner."
+    }
+  ],
+  "7:2:17": [
+    {
+      "fr": "épha",
+      "heb": "אֵיפָה",
+      "tr": "efah",
+      "note": "Ancienne unité de capacité pour les matières sèches."
+    }
+  ],
+  "7:2:18": [
+    {
+      "fr": "reste",
+      "heb": "יָתַר",
+      "tr": "yatar",
+      "note": "Rester, être en surplus."
+    }
+  ],
+  "7:2:19": [
+    {
+      "fr": "reconnaître",
+      "heb": "נָכַר",
+      "tr": "nakhar",
+      "note": "Reconnaître, remarquer dans la forme employée ici."
+    }
+  ],
+  "7:2:20": [
+    {
+      "fr": "racheteur",
+      "heb": "גֹּאֵל",
+      "tr": "go'el",
+      "note": "Parent habilité à exercer un droit de rachat."
+    }
+  ],
+  "7:2:21": [
+    {
+      "fr": "moisson",
+      "heb": "קָצִיר",
+      "tr": "qatsir",
+      "note": "Récolte, saison de la récolte."
+    }
+  ],
+  "7:2:22": [
+    {
+      "fr": "rencontrer",
+      "heb": "פָּגַע",
+      "tr": "paga",
+      "note": "Rencontrer, atteindre; peut évoquer une rencontre hostile selon le contexte."
+    }
+  ],
+  "7:2:23": [
+    {
+      "fr": "blé",
+      "heb": "חִטָּה",
+      "tr": "hittah",
+      "note": "Blé, céréale."
+    }
   ]
 }

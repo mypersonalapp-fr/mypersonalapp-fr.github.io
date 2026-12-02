@@ -3484,5 +3484,1805 @@
       "tr": "makkatekha",
       "note": "Coup ou plaie, avec possessif ; sa gravité figure l'issue irréversible annoncée à l'empire."
     }
+  ],
+  "35:1:1": [
+    {
+      "fr": "Sophonie",
+      "heb": "צְפַנְיָה",
+      "tr": "Tsefanyah",
+      "note": "Nom signifiant que YHWH a caché ou protégé (2 Rois 22:1-2)."
+    }
+  ],
+  "35:1:2": [
+    {
+      "fr": "je détruirai",
+      "heb": "אָסֹף אָסֵף",
+      "tr": "asof asef",
+      "note": "La répétition du verbe asaf, enlever ou rassembler, souligne la certitude du jugement (Genèse 6:7)."
+    }
+  ],
+  "35:1:3": [
+    {
+      "fr": "objets de scandale",
+      "heb": "מַכְשֵׁלוֹת",
+      "tr": "makhshelot",
+      "note": "Obstacles ou causes de chute, associés ici aux méchants (Ézéchiel 14:3)."
+    }
+  ],
+  "35:1:4": [
+    {
+      "fr": "Baal",
+      "heb": "הַבַּעַל",
+      "tr": "habbaal",
+      "note": "Nom ou titre de la divinité cananéenne dont le culte est condamné (2 Rois 23:4-5)."
+    }
+  ],
+  "35:1:5": [
+    {
+      "fr": "se prosternent",
+      "heb": "הַמִּשְׁתַּחֲוִים",
+      "tr": "hamishtachavim",
+      "note": "Participe désignant ceux qui se prosternent en signe d’adoration (Deutéronome 4:19)."
+    }
+  ],
+  "35:1:6": [
+    {
+      "fr": "détournés",
+      "heb": "הַנְּסוֹגִים",
+      "tr": "hannesogim",
+      "note": "Ceux qui reculent ou se retirent de derrière Dieu (Jérémie 2:13)."
+    }
+  ],
+  "35:1:7": [
+    {
+      "fr": "silence",
+      "heb": "הַס",
+      "tr": "has",
+      "note": "Interjection imposant le silence devant la présence divine (Habacuc 2:20)."
+    }
+  ],
+  "35:1:8": [
+    {
+      "fr": "je châtierai",
+      "heb": "וּפָקַדְתִּי",
+      "tr": "ufaqadti",
+      "note": "Le verbe paqad signifie visiter ou intervenir; ici demander des comptes (Jérémie 11:22)."
+    }
+  ],
+  "35:1:9": [
+    {
+      "fr": "violence",
+      "heb": "חָמָס",
+      "tr": "chamas",
+      "note": "Violence et injustice, associées à la fraude (Michée 6:10-12)."
+    }
+  ],
+  "35:1:10": [
+    {
+      "fr": "cri",
+      "heb": "צְעָקָה",
+      "tr": "tseaqah",
+      "note": "Cri de détresse, non simple bruit (Exode 3:7)."
+    }
+  ],
+  "35:1:11": [
+    {
+      "fr": "Macthesch",
+      "heb": "הַמַּכְתֵּשׁ",
+      "tr": "hammakhtesh",
+      "note": "Le terme désigne un mortier ou un creux, probablement un quartier commercial (Sophonie 1:10-11)."
+    }
+  ],
+  "35:1:12": [
+    {
+      "fr": "leurs lies",
+      "heb": "שִׁמְרֵיהֶם",
+      "tr": "shimreihem",
+      "note": "Dépôt du vin, métaphore d’une existence installée et immobile (Jérémie 48:11)."
+    }
+  ],
+  "35:1:13": [
+    {
+      "fr": "désolation",
+      "heb": "לִשְׁמָמָה",
+      "tr": "lishmamah",
+      "note": "Pour devenir un lieu dévasté; les biens ne procureront plus leur bénéfice (Deutéronome 28:30)."
+    }
+  ],
+  "35:1:14": [
+    {
+      "fr": "proche",
+      "heb": "קָרוֹב",
+      "tr": "qarov",
+      "note": "Proximité temporelle, répétée pour souligner l’urgence (Joël 2:1)."
+    }
+  ],
+  "35:1:15": [
+    {
+      "fr": "fureur",
+      "heb": "עֶבְרָה",
+      "tr": "evrah",
+      "note": "Colère débordante, ici associée aux ténèbres et à la détresse (Amos 5:18-20)."
+    }
+  ],
+  "35:1:16": [
+    {
+      "fr": "trompette",
+      "heb": "שׁוֹפָר",
+      "tr": "shofar",
+      "note": "Corne servant à donner un signal, notamment militaire (Josué 6:5)."
+    }
+  ],
+  "35:1:17": [
+    {
+      "fr": "ils ont péché",
+      "heb": "חָטָאוּ",
+      "tr": "chata'u",
+      "note": "Verbe chata, commettre une faute; le texte précise contre qui (Deutéronome 28:28-29)."
+    }
+  ],
+  "35:1:18": [
+    {
+      "fr": "les délivrer",
+      "heb": "לְהַצִּילָם",
+      "tr": "lehatsilam",
+      "note": "Infinitif de natsal avec suffixe pluriel, les arracher au danger (Ézéchiel 7:19)."
+    }
+  ],
+  "35:2:1": [
+    {
+      "fr": "rassemblez-vous",
+      "heb": "הִתְקוֹשְׁשׁוּ",
+      "tr": "hitqosheshu",
+      "note": "Forme réfléchie de qashash, rassembler; appel collectif dont la formulation est difficile (Joël 2:15-16)."
+    }
+  ],
+  "35:2:2": [
+    {
+      "fr": "balle",
+      "heb": "מֹץ",
+      "tr": "mots",
+      "note": "Enveloppe légère du grain emportée par le vent (Psaume 1:4)."
+    }
+  ],
+  "35:2:3": [
+    {
+      "fr": "humilité",
+      "heb": "עֲנָוָה",
+      "tr": "anavah",
+      "note": "Douceur et humilité, associées ici à la justice et à la recherche de Dieu (Michée 6:8)."
+    }
+  ],
+  "35:2:4": [
+    {
+      "fr": "déracinée",
+      "heb": "תֵּעָקֵר",
+      "tr": "teaqer",
+      "note": "Forme passive de aq ar, arracher; jeu sonore avec Ekron (Amos 1:6-8)."
+    }
+  ],
+  "35:2:5": [
+    {
+      "fr": "territoire maritime",
+      "heb": "חֶבֶל הַיָּם",
+      "tr": "chevel hayam",
+      "note": "Chevel signifie portion ou région; ici le littoral philistin (Ézéchiel 25:15-17)."
+    }
+  ],
+  "35:2:6": [
+    {
+      "fr": "bergers",
+      "heb": "רֹעִים",
+      "tr": "roim",
+      "note": "Participe pluriel de raah, faire paître (Ésaïe 32:14)."
+    }
+  ],
+  "35:2:7": [
+    {
+      "fr": "reste",
+      "heb": "שְׁאֵרִית",
+      "tr": "sheerit",
+      "note": "Survivants d’un ensemble, ici la maison de Juda (Jérémie 29:14)."
+    }
+  ],
+  "35:2:8": [
+    {
+      "fr": "injure",
+      "heb": "חֶרְפַּת",
+      "tr": "cherpat",
+      "note": "Forme construite de cherpah, reproche humiliant (Ézéchiel 25:1-11)."
+    }
+  ],
+  "35:2:9": [
+    {
+      "fr": "sel",
+      "heb": "מֶלַח",
+      "tr": "melach",
+      "note": "Sel, image de stérilité dans ce contexte de désolation (Deutéronome 29:23)."
+    }
+  ],
+  "35:2:10": [
+    {
+      "fr": "leur orgueil",
+      "heb": "גְּאוֹנָם",
+      "tr": "geonam",
+      "note": "Fierté devenue arrogance par le mépris du peuple voisin (Proverbes 16:18)."
+    }
+  ],
+  "35:2:11": [
+    {
+      "fr": "redoutable",
+      "heb": "נוֹרָא",
+      "tr": "nora",
+      "note": "Participe de yare, inspirer la crainte; la puissance des faux dieux est contestée (Malachie 1:11)."
+    }
+  ],
+  "35:2:12": [
+    {
+      "fr": "Koushites",
+      "heb": "כּוּשִׁים",
+      "tr": "kushim",
+      "note": "Habitants de Koush, région antique au sud de l’Égypte (Ésaïe 18:1-7)."
+    }
+  ],
+  "35:2:13": [
+    {
+      "fr": "terre aride",
+      "heb": "צִיָּה",
+      "tr": "tsiyyah",
+      "note": "Sécheresse ou terre desséchée, opposée ici à la prospérité de Ninive (Nahum 1:8)."
+    }
+  ],
+  "35:2:14": [
+    {
+      "fr": "troupeaux",
+      "heb": "עֲדָרִים",
+      "tr": "adarim",
+      "note": "Groupes d’animaux, occupant les anciennes demeures; certaines espèces nommées restent incertaines (Ésaïe 13:21-22)."
+    }
+  ],
+  "35:2:15": [
+    {
+      "fr": "en sécurité",
+      "heb": "לָבֶטַח",
+      "tr": "lavetach",
+      "note": "Avec confiance ou assurance, ici présomptueuse (Ésaïe 47:8)."
+    }
+  ],
+  "35:3:1": [
+    {
+      "fr": "oppressante",
+      "heb": "הַיּוֹנָה",
+      "tr": "hayonah",
+      "note": "Participe féminin de yanah, opprimer; décrit la ville et non une colombe (Ézéchiel 22:7)."
+    }
+  ],
+  "35:3:2": [
+    {
+      "fr": "correction",
+      "heb": "מוּסָר",
+      "tr": "musar",
+      "note": "Discipline, instruction qui corrige (Proverbes 12:1)."
+    }
+  ],
+  "35:3:3": [
+    {
+      "fr": "loups du soir",
+      "heb": "זְאֵבֵי עֶרֶב",
+      "tr": "zeevei erev",
+      "note": "Image de prédateurs voraces appliquée aux juges (Habacuc 1:8)."
+    }
+  ],
+  "35:3:4": [
+    {
+      "fr": "ont profané",
+      "heb": "חִלְּלוּ",
+      "tr": "chillelu",
+      "note": "Forme intensive de chalal, traiter comme profane ce qui est saint (Ézéchiel 22:26)."
+    }
+  ],
+  "35:3:5": [
+    {
+      "fr": "juste",
+      "heb": "צַדִּיק",
+      "tr": "tsaddiq",
+      "note": "Droit et conforme à la justice, ici opposé à l’iniquité humaine (Deutéronome 32:4)."
+    }
+  ],
+  "35:3:6": [
+    {
+      "fr": "j’ai exterminé",
+      "heb": "הִכְרַתִּי",
+      "tr": "hikhratti",
+      "note": "Forme causative de karat, retrancher ou supprimer (Sophonie 2:13)."
+    }
+  ],
+  "35:3:7": [
+    {
+      "fr": "instruction",
+      "heb": "מוּסָר",
+      "tr": "musar",
+      "note": "Correction éducative que Dieu attend de la ville (Jérémie 7:28)."
+    }
+  ],
+  "35:3:8": [
+    {
+      "fr": "attendez-moi",
+      "heb": "חַכּוּ לִי",
+      "tr": "chakku li",
+      "note": "Impératif pluriel de chakah, attendre avec persévérance (Habacuc 2:3)."
+    }
+  ],
+  "35:3:9": [
+    {
+      "fr": "lèvres pures",
+      "heb": "שָׂפָה בְרוּרָה",
+      "tr": "safah verurah",
+      "note": "Littéralement une lèvre purifiée; langage rendu propre à invoquer Dieu (Psaume 51:17)."
+    }
+  ],
+  "35:3:10": [
+    {
+      "fr": "mon offrande",
+      "heb": "מִנְחָתִי",
+      "tr": "minchati",
+      "note": "Minchah, don ou offrande, avec suffixe « mon » (Ésaïe 66:20)."
+    }
+  ],
+  "35:3:11": [
+    {
+      "fr": "tu n’auras plus honte",
+      "heb": "לֹא תֵבוֹשִׁי",
+      "tr": "lo tevoshi",
+      "note": "Forme féminine de bosh, éprouver la honte (Ésaïe 54:4)."
+    }
+  ],
+  "35:3:12": [
+    {
+      "fr": "trouveront refuge",
+      "heb": "וְחָסוּ",
+      "tr": "vechasu",
+      "note": "Verbe chasah, chercher protection ou refuge (Psaume 34:9)."
+    }
+  ],
+  "35:3:13": [
+    {
+      "fr": "langue trompeuse",
+      "heb": "לְשׁוֹן תַּרְמִית",
+      "tr": "leshon tarmit",
+      "note": "Langue caractérisée par la tromperie, en contraste avec la vérité (Psaume 120:2)."
+    }
+  ],
+  "35:3:14": [
+    {
+      "fr": "pousse des cris de joie",
+      "heb": "רָנִּי",
+      "tr": "ranni",
+      "note": "Impératif féminin de ranan, chanter ou crier de joie (Ésaïe 54:1)."
+    }
+  ],
+  "35:3:15": [
+    {
+      "fr": "a détourné",
+      "heb": "הֵסִיר",
+      "tr": "hesir",
+      "note": "Forme causative de sur, enlever; ici les jugements qui pesaient sur Sion (Sophonie 3:11)."
+    }
+  ],
+  "35:3:16": [
+    {
+      "fr": "ne s’affaiblissent pas",
+      "heb": "אַל יִרְפּוּ",
+      "tr": "al yirpu",
+      "note": "Interdiction de relâcher ou laisser tomber les mains, image du découragement (Ésaïe 35:3-4)."
+    }
+  ],
+  "35:3:17": [
+    {
+      "fr": "héros qui sauve",
+      "heb": "גִּבּוֹר יוֹשִׁיעַ",
+      "tr": "gibbor yoshia",
+      "note": "Gibbor désigne un puissant; yoshia, il sauve. Le silence dans l’amour est une lecture du texte massorétique, avec variantes (Ésaïe 12:2)."
+    }
+  ],
+  "35:3:18": [
+    {
+      "fr": "fête solennelle",
+      "heb": "מִמּוֹעֵד",
+      "tr": "mimmoed",
+      "note": "Moed désigne un rendez-vous ou temps fixé, notamment cultuel; le verset présente une syntaxe difficile (Lamentations 1:4)."
+    }
+  ],
+  "35:3:19": [
+    {
+      "fr": "celle qui boite",
+      "heb": "הַצֹּלֵעָה",
+      "tr": "hatsoleah",
+      "note": "Participe féminin de tsala, boiter, image des personnes fragilisées (Michée 4:6-7)."
+    }
+  ],
+  "35:3:20": [
+    {
+      "fr": "vos captifs",
+      "heb": "שְׁבוּתֵיכֶם",
+      "tr": "shevuteikhem",
+      "note": "Expression du rétablissement de la captivité ou de la situation, associée au retour (Psaume 126:1)."
+    }
+  ],
+  "38:1:1": [
+    {
+      "fr": "oracle",
+      "heb": "מַשָּׂא",
+      "tr": "massa",
+      "note": "Charge prophétique solennelle, introduisant une parole confiée à Malachie. Références : Ésaïe 13:1."
+    }
+  ],
+  "38:1:2": [
+    {
+      "fr": "je vous ai aimés",
+      "heb": "אָהַבְתִּי",
+      "tr": "ahavti",
+      "note": "Amour affirmé par Dieu malgré les doutes du peuple; le choix de Jacob illustre sa fidélité. Références : Deutéronome 7:7-8."
+    }
+  ],
+  "38:1:3": [
+    {
+      "fr": "haine",
+      "heb": "שָׂנֵאתִי",
+      "tr": "saneti",
+      "note": "Contraste avec l’amour de Jacob, exprimant ici le rejet et le jugement d’Édom. Références : Abdias 1:10."
+    }
+  ],
+  "38:1:4": [
+    {
+      "fr": "je renverserai",
+      "heb": "אֶהֱרוֹס",
+      "tr": "eheros",
+      "note": "Démolir ce qui est construit; Dieu s’oppose au projet de reconstruction d’Édom. Références : Abdias 1:3-4."
+    }
+  ],
+  "38:1:5": [
+    {
+      "fr": "grand",
+      "heb": "יִגְדַּל",
+      "tr": "yigdal",
+      "note": "Être grand ou magnifié; la reconnaissance de Dieu dépasse les frontières. Références : Psaume 67:3-5."
+    }
+  ],
+  "38:1:6": [
+    {
+      "fr": "honneur",
+      "heb": "כְבוֹדִי",
+      "tr": "kevodi",
+      "note": "Mon honneur ou ma gloire; la relation filiale implique le respect. Références : Exode 20:12."
+    }
+  ],
+  "38:1:7": [
+    {
+      "fr": "impur",
+      "heb": "מְגֹאָל",
+      "tr": "megoal",
+      "note": "Souillé, profané; qualifie les aliments présentés sur l’autel. Références : Lévitique 22:20."
+    }
+  ],
+  "38:1:8": [
+    {
+      "fr": "gouverneur",
+      "heb": "פֶחָתֶךָ",
+      "tr": "pechatekha",
+      "note": "Ton gouverneur; la comparaison expose le double standard des offrants. Références : Deutéronome 15:21."
+    }
+  ],
+  "38:1:9": [
+    {
+      "fr": "avoir pitié",
+      "heb": "וִיחָנֵנוּ",
+      "tr": "vichonenu",
+      "note": "Qu’il nous accorde sa faveur; appel à la grâce confronté à la responsabilité des prêtres. Références : Ésaïe 1:15-17."
+    }
+  ],
+  "38:1:10": [
+    {
+      "fr": "en vain",
+      "heb": "חִנָּם",
+      "tr": "chinnam",
+      "note": "Sans raison ou inutilement; le rite perd son sens lorsqu’il est méprisant. Références : Amos 5:21-24."
+    }
+  ],
+  "38:1:11": [
+    {
+      "fr": "pure",
+      "heb": "טְהוֹרָה",
+      "tr": "tehorah",
+      "note": "Pure, non souillée; caractérise l’offrande contrastant avec celles des prêtres. Références : Psaume 113:3."
+    }
+  ],
+  "38:1:12": [
+    {
+      "fr": "vous profanez",
+      "heb": "מְחַלְּלִים",
+      "tr": "mechallelim",
+      "note": "Rendre profane ce qui est saint; attitude exprimée par le mépris de la table. Références : Lévitique 22:32."
+    }
+  ],
+  "38:1:13": [
+    {
+      "fr": "fatigue",
+      "heb": "מַתְּלָאָה",
+      "tr": "matelaah",
+      "note": "Lassitude, fardeau; traduit le dédain du service cultuel. Références : Ésaïe 43:22-24."
+    }
+  ],
+  "38:1:14": [
+    {
+      "fr": "trompeur",
+      "heb": "נוֹכֵל",
+      "tr": "nokhel",
+      "note": "Personne rusée qui trompe délibérément; ici elle substitue une victime défectueuse à celle promise. Références : Ecclésiaste 5:4-5."
+    }
+  ],
+  "38:2:1": [
+    {
+      "fr": "ordre",
+      "heb": "הַמִּצְוָה",
+      "tr": "hammitsvah",
+      "note": "Le commandement; avertissement adressé spécialement aux prêtres. Références : Lévitique 10:11."
+    }
+  ],
+  "38:2:2": [
+    {
+      "fr": "prendre à cœur",
+      "heb": "עַל לֵב",
+      "tr": "al lev",
+      "note": "Mettre sur le cœur, c’est-à-dire accorder une attention réelle et volontaire. Références : Deutéronome 28:15."
+    }
+  ],
+  "38:2:3": [
+    {
+      "fr": "excréments",
+      "heb": "פֶּרֶשׁ",
+      "tr": "peresh",
+      "note": "Déchets des victimes sacrificielles; image de souillure et d’humiliation des prêtres. Références : Exode 29:14."
+    }
+  ],
+  "38:2:4": [
+    {
+      "fr": "alliance",
+      "heb": "בְּרִיתִי",
+      "tr": "beriti",
+      "note": "Mon alliance, engagement relationnel établi par Dieu avec Lévi. Références : Nombres 25:12-13."
+    }
+  ],
+  "38:2:5": [
+    {
+      "fr": "paix",
+      "heb": "הַשָּׁלוֹם",
+      "tr": "hashalom",
+      "note": "La paix, intégrité et bien-être; associée ici à la vie et à la crainte de Dieu. Références : Nombres 25:12."
+    }
+  ],
+  "38:2:6": [
+    {
+      "fr": "loi de vérité",
+      "heb": "תּוֹרַת אֱמֶת",
+      "tr": "torat emet",
+      "note": "Instruction fiable, en accord avec la vérité; elle se manifeste dans la conduite. Références : Deutéronome 33:10."
+    }
+  ],
+  "38:2:7": [
+    {
+      "fr": "envoyé",
+      "heb": "מַלְאַךְ",
+      "tr": "malakh",
+      "note": "Messager, représentant chargé de transmettre une parole; ici un prêtre humain. Références : Osée 4:6."
+    }
+  ],
+  "38:2:8": [
+    {
+      "fr": "occasion de chute",
+      "heb": "הִכְשַׁלְתֶּם",
+      "tr": "hikhshaltem",
+      "note": "Vous avez fait trébucher; l’enseignement dévoyé entraîne d’autres personnes. Références : Ézéchiel 44:10-12."
+    }
+  ],
+  "38:2:9": [
+    {
+      "fr": "partialité",
+      "heb": "נֹשְׂאִים פָּנִים",
+      "tr": "noseim panim",
+      "note": "Littéralement relever les visages; expression désignant ici le favoritisme. Références : Lévitique 19:15."
+    }
+  ],
+  "38:2:10": [
+    {
+      "fr": "infidèles",
+      "heb": "נִבְגַּד",
+      "tr": "nivgad",
+      "note": "Agir avec perfidie ou trahir; la faute est relationnelle autant que cultuelle. Références : Éphésiens 4:25."
+    }
+  ],
+  "38:2:11": [
+    {
+      "fr": "dieu étranger",
+      "heb": "אֵל נֵכָר",
+      "tr": "el nekhar",
+      "note": "Divinité étrangère; l’expression situe le reproche dans le domaine de l’infidélité cultuelle. Références : Deutéronome 7:3-4."
+    }
+  ],
+  "38:2:12": [
+    {
+      "fr": "retranchera",
+      "heb": "יַכְרֵת",
+      "tr": "yakhret",
+      "note": "Couper, exclure; annonce une sanction contre celui qui persiste dans cette infidélité. Références : Lévitique 18:29."
+    }
+  ],
+  "38:2:13": [
+    {
+      "fr": "larmes",
+      "heb": "דִּמְעָה",
+      "tr": "dimah",
+      "note": "Larme, signe de douleur; les pleurs entourent l’autel sans garantir l’acceptation du culte. Références : Ésaïe 58:3-7."
+    }
+  ],
+  "38:2:14": [
+    {
+      "fr": "compagne",
+      "heb": "חֲבֶרְתְּךָ",
+      "tr": "chavertekha",
+      "note": "Ta compagne, partenaire liée par l’alliance; souligne la dignité de l’épouse. Références : Genèse 2:24."
+    }
+  ],
+  "38:2:15": [
+    {
+      "fr": "gardez-vous",
+      "heb": "וְנִשְׁמַרְתֶּם",
+      "tr": "venishmartem",
+      "note": "Veillez sur vous-mêmes; l’hébreu de la première partie est difficile et diversement traduit. Références : Proverbes 5:18."
+    }
+  ],
+  "38:2:16": [
+    {
+      "fr": "violence",
+      "heb": "חָמָס",
+      "tr": "chamas",
+      "note": "Violence, injustice; associée au vêtement de celui qui trahit. La syntaxe de la répudiation varie selon les traductions. Références : Psaume 11:5."
+    }
+  ],
+  "38:2:17": [
+    {
+      "fr": "justice",
+      "heb": "הַמִּשְׁפָּט",
+      "tr": "hammishpat",
+      "note": "Le jugement ou la justice; le peuple conteste la capacité de Dieu à distinguer bien et mal. Références : Psaume 73:3-17."
+    }
+  ],
+  "38:3:1": [
+    {
+      "fr": "mon messager",
+      "heb": "מַלְאָכִי",
+      "tr": "malakhi",
+      "note": "Mon envoyé; prépare la route avant la venue du Seigneur et du messager de l’alliance. Références : Ésaïe 40:3."
+    }
+  ],
+  "38:3:2": [
+    {
+      "fr": "fondeur",
+      "heb": "מְצָרֵף",
+      "tr": "metsaref",
+      "note": "Celui qui affine le métal en séparant les impuretés; image du jugement purificateur. Références : Zacharie 13:9."
+    }
+  ],
+  "38:3:3": [
+    {
+      "fr": "purifier",
+      "heb": "וְטִהַר",
+      "tr": "vetihar",
+      "note": "Il purifiera; le nettoyage des fils de Lévi rend possible une offrande juste. Références : Psaume 51:10."
+    }
+  ],
+  "38:3:4": [
+    {
+      "fr": "agréable",
+      "heb": "וְעָרְבָה",
+      "tr": "vearvah",
+      "note": "Devenir agréable ou plaisant; décrit l’offrande restaurée. Références : Psaume 51:19."
+    }
+  ],
+  "38:3:5": [
+    {
+      "fr": "oppression du salaire",
+      "heb": "עֹשְׁקֵי שְׂכַר שָׂכִיר",
+      "tr": "osheqei sekhar sakhir",
+      "note": "Ceux qui oppriment le salarié dans sa rémunération; la justice divine inclut le travail et les personnes vulnérables. Références : Deutéronome 24:14-15 ; Jacques 5:4."
+    }
+  ],
+  "38:3:6": [
+    {
+      "fr": "je ne change pas",
+      "heb": "לֹא שָׁנִיתִי",
+      "tr": "lo shaniti",
+      "note": "Je n’ai pas changé; la constance divine explique la préservation des fils de Jacob. Références : Lamentations 3:22-23."
+    }
+  ],
+  "38:3:7": [
+    {
+      "fr": "revenez",
+      "heb": "שׁוּבוּ",
+      "tr": "shouvou",
+      "note": "Retournez; indique un changement de direction vers Dieu, auquel répond son retour favorable. Références : Zacharie 1:3."
+    }
+  ],
+  "38:3:8": [
+    {
+      "fr": "dîme",
+      "heb": "הַמַּעֲשֵׂר",
+      "tr": "hammaaser",
+      "note": "Le dixième; distinct de la contribution appelée teroumah dans le même verset. Références : Lévitique 27:30 ; 2 Corinthiens 9:7."
+    }
+  ],
+  "38:3:9": [
+    {
+      "fr": "malédiction",
+      "heb": "בַּמְּאֵרָה",
+      "tr": "bammeerah",
+      "note": "Sous la malédiction; conséquence collective de la rupture de l’alliance. Références : Deutéronome 28:15-19."
+    }
+  ],
+  "38:3:10": [
+    {
+      "fr": "maison du trésor",
+      "heb": "בֵּית הָאוֹצָר",
+      "tr": "beit haotsar",
+      "note": "Lieu de stockage des ressources destinées au temple; les écluses évoquent notamment la pluie agricole. Références : Néhémie 10:38-39."
+    }
+  ],
+  "38:3:11": [
+    {
+      "fr": "dévorant",
+      "heb": "בָּאֹכֵל",
+      "tr": "baokhel",
+      "note": "Celui qui mange ou dévore; probablement un ravageur des cultures dans ce contexte. Références : Joël 2:25."
+    }
+  ],
+  "38:3:12": [
+    {
+      "fr": "délices",
+      "heb": "חֵפֶץ",
+      "tr": "chefets",
+      "note": "Plaisir, désir; la terre restaurée devient un lieu apprécié. Références : Ésaïe 62:4."
+    }
+  ],
+  "38:3:13": [
+    {
+      "fr": "rudes",
+      "heb": "חָזְקוּ",
+      "tr": "chazqou",
+      "note": "Être forts ou durs; décrit des paroles devenues hostiles à Dieu. Références : Nombres 14:27."
+    }
+  ],
+  "38:3:14": [
+    {
+      "fr": "gain",
+      "heb": "בֶּצַע",
+      "tr": "betsa",
+      "note": "Profit, bénéfice; traduit une conception intéressée du service divin. Références : Job 21:15."
+    }
+  ],
+  "38:3:15": [
+    {
+      "fr": "hautains",
+      "heb": "זֵדִים",
+      "tr": "zedim",
+      "note": "Présomptueux, arrogants; le peuple les déclare heureux parce qu’ils semblent impunis. Références : Psaume 37:1-2."
+    }
+  ],
+  "38:3:16": [
+    {
+      "fr": "livre de souvenir",
+      "heb": "סֵפֶר זִכָּרוֹן",
+      "tr": "sefer zikaron",
+      "note": "Registre de mémoire; image de la reconnaissance divine envers ceux qui le craignent. Références : Esther 6:1."
+    }
+  ],
+  "38:3:17": [
+    {
+      "fr": "trésor particulier",
+      "heb": "סְגֻלָּה",
+      "tr": "segullah",
+      "note": "Possession précieuse, bien réservé; exprime l’appartenance à Dieu. Références : Exode 19:5."
+    }
+  ],
+  "38:3:18": [
+    {
+      "fr": "juste",
+      "heb": "צַדִּיק",
+      "tr": "tsaddiq",
+      "note": "Personne droite ou juste, opposée ici au méchant; la différence sera rendue manifeste. Références : Psaume 1:6."
+    }
+  ],
+  "38:4:1": [
+    {
+      "fr": "chaume",
+      "heb": "קַשׁ",
+      "tr": "qash",
+      "note": "Paille sèche facilement consumée; image de la fragilité des arrogants face au jugement. Références : Ésaïe 5:24."
+    }
+  ],
+  "38:4:2": [
+    {
+      "fr": "soleil de justice",
+      "heb": "שֶׁמֶשׁ צְדָקָה",
+      "tr": "shemesh tsedaqah",
+      "note": "Soleil de justice, image de lumière et de restauration; ses ailes évoquent les rayons protecteurs. Références : Ésaïe 60:1-2 ; Luc 1:78-79."
+    }
+  ],
+  "38:4:3": [
+    {
+      "fr": "cendre",
+      "heb": "אֵפֶר",
+      "tr": "efer",
+      "note": "Résidu du feu; image de la défaite définitive des méchants. Références : Romains 12:19."
+    }
+  ],
+  "38:4:4": [
+    {
+      "fr": "souvenez-vous",
+      "heb": "זִכְרוּ",
+      "tr": "zikhrou",
+      "note": "Impératif de se souvenir, impliquant de garder activement l’instruction reçue. Références : Deutéronome 4:10-14."
+    }
+  ],
+  "38:4:5": [
+    {
+      "fr": "Élie",
+      "heb": "אֵלִיָּה",
+      "tr": "eliyyah",
+      "note": "Nom du prophète Élie; figure annoncée avant le grand jour de l’Éternel. Références : 1 Rois 18:36-39."
+    }
+  ],
+  "38:4:6": [
+    {
+      "fr": "ramènera",
+      "heb": "וְהֵשִׁיב",
+      "tr": "veheshiv",
+      "note": "Faire revenir, restaurer; le verbe concerne ici les cœurs des générations. Cherem désigne l’interdit consacré au jugement. Références : Luc 1:17 ; Éphésiens 6:4."
+    }
+  ],
+  "34:1:1": [
+    {
+      "fr": "Oracle",
+      "heb": "הַמַּשָּׂא",
+      "tr": "hammasa",
+      "note": "Charge prophétique, message solennel reçu en vision. Références : Ésaïe 13:1."
+    }
+  ],
+  "34:1:2": [
+    {
+      "fr": "Violence",
+      "heb": "חָמָס",
+      "tr": "chamas",
+      "note": "Violence et injustice qui motivent le cri du prophète. Références : Psaume 13:2-3."
+    }
+  ],
+  "34:1:3": [
+    {
+      "fr": "Iniquité",
+      "heb": "אָוֶן",
+      "tr": "aven",
+      "note": "Mal, injustice ou trouble; associé ici aux conflits sociaux. Références : Michée 2:1-2."
+    }
+  ],
+  "34:1:4": [
+    {
+      "fr": "Jugement inique",
+      "heb": "מִשְׁפָּט מְעֻקָּל",
+      "tr": "mishpat meuqqal",
+      "note": "Décision judiciaire déformée, détournée de sa rectitude. Références : Ésaïe 10:1-2."
+    }
+  ],
+  "34:1:5": [
+    {
+      "fr": "Œuvre",
+      "heb": "פֹעַל",
+      "tr": "poal",
+      "note": "Action accomplie; ici intervention divine inattendue. Références : Ésaïe 29:14."
+    }
+  ],
+  "34:1:6": [
+    {
+      "fr": "Chaldéens",
+      "heb": "הַכַּשְׂדִּים",
+      "tr": "hakasdim",
+      "note": "Nom des Chaldéens, associés à l'empire néo-babylonien. Références : Jérémie 25:8-9."
+    }
+  ],
+  "34:1:7": [
+    {
+      "fr": "Droit",
+      "heb": "מִשְׁפָּטוֹ",
+      "tr": "mishpato",
+      "note": "Son jugement ou sa règle; le conquérant fixe lui-même ses normes. Références : Daniel 4:30-32."
+    }
+  ],
+  "34:1:8": [
+    {
+      "fr": "Cavaliers",
+      "heb": "פָּרָשָׁיו",
+      "tr": "parashav",
+      "note": "Ses cavaliers; les comparaisons animales soulignent la rapidité et la voracité. Références : Jérémie 4:13."
+    }
+  ],
+  "34:1:9": [
+    {
+      "fr": "Captifs",
+      "heb": "שֶׁבִי",
+      "tr": "shevi",
+      "note": "Captivité ou ensemble de prisonniers; le sable évoque leur nombre. Références : Jérémie 52:28-30."
+    }
+  ],
+  "34:1:10": [
+    {
+      "fr": "Forteresse",
+      "heb": "מִבְצָר",
+      "tr": "mivtsar",
+      "note": "Place fortifiée, protection militaire dont l'ennemi se moque. Références : Nahum 3:12."
+    }
+  ],
+  "34:1:11": [
+    {
+      "fr": "Sa force",
+      "heb": "כֹחוֹ",
+      "tr": "kocho",
+      "note": "Sa puissance; le texte dénonce sa transformation en objet de confiance religieuse. Références : Daniel 5:20-23."
+    }
+  ],
+  "34:1:12": [
+    {
+      "fr": "Rocher",
+      "heb": "צוּר",
+      "tr": "tsour",
+      "note": "Rocher, image de stabilité et de protection divine. Références : Deutéronome 32:4."
+    }
+  ],
+  "34:1:13": [
+    {
+      "fr": "Perfides",
+      "heb": "בּוֹגְדִים",
+      "tr": "bogedim",
+      "note": "Personnes qui trahissent ou agissent avec déloyauté. Références : Jérémie 12:1."
+    }
+  ],
+  "34:1:14": [
+    {
+      "fr": "Maître",
+      "heb": "מֹשֵׁל",
+      "tr": "moshel",
+      "note": "Celui qui gouverne; l'absence de maître évoque une population sans protection. Références : Ézéchiel 34:5."
+    }
+  ],
+  "34:1:15": [
+    {
+      "fr": "Filet",
+      "heb": "בְחֶרְמוֹ",
+      "tr": "vechermo",
+      "note": "Dans son filet; image de la capture collective des peuples. Références : Amos 4:2."
+    }
+  ],
+  "34:1:16": [
+    {
+      "fr": "Sacrifier",
+      "heb": "יְזַבֵּחַ",
+      "tr": "yezabbeach",
+      "note": "Offrir un sacrifice; le filet devient métaphoriquement une idole. Références : Ésaïe 44:15-17."
+    }
+  ],
+  "34:1:17": [
+    {
+      "fr": "Sans pitié",
+      "heb": "לֹא יַחְמוֹל",
+      "tr": "lo yachmol",
+      "note": "Il n'épargnera pas; absence de compassion envers les victimes. Références : Psaume 10:12-15."
+    }
+  ],
+  "34:2:1": [
+    {
+      "fr": "Poste de garde",
+      "heb": "מִשְׁמַרְתִּי",
+      "tr": "mishmarti",
+      "note": "Mon poste de surveillance; image de vigilance et d'attente. Références : Psaume 130:5-6."
+    }
+  ],
+  "34:2:2": [
+    {
+      "fr": "Vision",
+      "heb": "חָזוֹן",
+      "tr": "chazon",
+      "note": "Révélation prophétique à consigner clairement. Références : Ésaïe 30:8."
+    }
+  ],
+  "34:2:3": [
+    {
+      "fr": "Temps fixé",
+      "heb": "לַמּוֹעֵד",
+      "tr": "lammoed",
+      "note": "Pour le moment déterminé; la vision possède une échéance divine. Références : Daniel 8:19."
+    }
+  ],
+  "34:2:4": [
+    {
+      "fr": "Foi",
+      "heb": "בֶּאֱמוּנָתוֹ",
+      "tr": "beemunato",
+      "note": "Par sa fidélité ou sa foi; confiance persévérante opposée à l'orgueil. Références : Hébreux 10:38."
+    }
+  ],
+  "34:2:5": [
+    {
+      "fr": "Insatiable",
+      "heb": "לֹא יִשְׂבָּע",
+      "tr": "lo yisba",
+      "note": "Il ne se rassasie pas; image d'une ambition sans limite. Références : Proverbes 27:20."
+    }
+  ],
+  "34:2:6": [
+    {
+      "fr": "Malheur",
+      "heb": "הוֹי",
+      "tr": "hoy",
+      "note": "Interjection de lamentation ou d'annonce de jugement. Références : Michée 2:2."
+    }
+  ],
+  "34:2:7": [
+    {
+      "fr": "Créanciers",
+      "heb": "נֹשְׁכֶיךָ",
+      "tr": "noshekhekha",
+      "note": "Ceux qui te mordent; jeu de sens possible avec les prêteurs à intérêt. Références : Proverbes 22:16."
+    }
+  ],
+  "34:2:8": [
+    {
+      "fr": "Piller",
+      "heb": "שַׁלּוֹתָ",
+      "tr": "shallota",
+      "note": "Tu as dépouillé; le verbe est repris pour annoncer un renversement. Références : Abdias 1:15."
+    }
+  ],
+  "34:2:9": [
+    {
+      "fr": "Gain inique",
+      "heb": "בֶּצַע רָע",
+      "tr": "betsa ra",
+      "note": "Profit mauvais, acquis de manière injuste. Références : Proverbes 15:27."
+    }
+  ],
+  "34:2:10": [
+    {
+      "fr": "Honte",
+      "heb": "בֹּשֶׁת",
+      "tr": "boshet",
+      "note": "Déshonneur; résultat inverse de la grandeur recherchée. Références : Proverbes 11:29."
+    }
+  ],
+  "34:2:11": [
+    {
+      "fr": "Criera",
+      "heb": "תִּזְעָק",
+      "tr": "tizaq",
+      "note": "Criera; personnification de la pierre qui témoigne contre l'injustice. Références : Jacques 5:4."
+    }
+  ],
+  "34:2:12": [
+    {
+      "fr": "Sang",
+      "heb": "בְּדָמִים",
+      "tr": "bedamim",
+      "note": "Par des effusions de sang; pluriel soulignant la violence meurtrière. Références : Michée 3:10."
+    }
+  ],
+  "34:2:13": [
+    {
+      "fr": "En vain",
+      "heb": "רִיק",
+      "tr": "riq",
+      "note": "Vide, vanité; travail dont le résultat disparaît. Références : Jérémie 51:58."
+    }
+  ],
+  "34:2:14": [
+    {
+      "fr": "Gloire",
+      "heb": "כְּבוֹד",
+      "tr": "kevod",
+      "note": "Gloire, majesté; la racine évoque le poids et l'importance. Références : Ésaïe 11:9."
+    }
+  ],
+  "34:2:15": [
+    {
+      "fr": "Enivrer",
+      "heb": "שַׁכֵּר",
+      "tr": "shakker",
+      "note": "Faire devenir ivre; ici moyen d'humilier et de déposséder l'autre. Références : Genèse 9:21-23."
+    }
+  ],
+  "34:2:16": [
+    {
+      "fr": "Coupe",
+      "heb": "כּוֹס",
+      "tr": "kos",
+      "note": "Coupe, symbole du jugement divin qui revient sur l'oppresseur. Références : Jérémie 25:15."
+    }
+  ],
+  "34:2:17": [
+    {
+      "fr": "Violence",
+      "heb": "חֲמַס",
+      "tr": "chamas",
+      "note": "Violence commise contre le Liban; le passage associe aussi les ravages des animaux. Références : Ésaïe 14:8."
+    }
+  ],
+  "34:2:18": [
+    {
+      "fr": "Idoles muettes",
+      "heb": "אֱלִילִים אִלְּמִים",
+      "tr": "elilim illemim",
+      "note": "Faux dieux incapables de parler; contraste avec le Dieu vivant. Références : Psaume 115:4-8."
+    }
+  ],
+  "34:2:19": [
+    {
+      "fr": "Souffle",
+      "heb": "רוּחַ",
+      "tr": "rouach",
+      "note": "Souffle, esprit ou vent; ici principe de vie absent de l'idole. Références : Jérémie 10:14."
+    }
+  ],
+  "34:2:20": [
+    {
+      "fr": "Silence",
+      "heb": "הַס",
+      "tr": "has",
+      "note": "Interjection ordonnant le silence révérencieux. Références : Sophonie 1:7."
+    }
+  ],
+  "34:3:1": [
+    {
+      "fr": "Prière",
+      "heb": "תְּפִלָּה",
+      "tr": "tefillah",
+      "note": "Prière; le terme shigyonot désigne probablement une indication musicale dont le sens exact est incertain. Références : Psaume 7:1."
+    }
+  ],
+  "34:3:2": [
+    {
+      "fr": "Compassion",
+      "heb": "רַחֵם",
+      "tr": "rachem",
+      "note": "Avoir compassion; le prophète demande la miséricorde au milieu du jugement. Références : Exode 34:6-7."
+    }
+  ],
+  "34:3:3": [
+    {
+      "fr": "Majesté",
+      "heb": "הוֹדוֹ",
+      "tr": "hodo",
+      "note": "Sa splendeur; Théman et Paran évoquent les manifestations divines du sud. Références : Deutéronome 33:2."
+    }
+  ],
+  "34:3:4": [
+    {
+      "fr": "Rayons",
+      "heb": "קַרְנַיִם",
+      "tr": "qarnayim",
+      "note": "Littéralement deux cornes; ici image de rayons lumineux émanant de la main divine. Références : Exode 34:29."
+    }
+  ],
+  "34:3:5": [
+    {
+      "fr": "Peste",
+      "heb": "דָּבֶר",
+      "tr": "dever",
+      "note": "Pestilence; distinct de davar, parole, malgré les mêmes consonnes. Références : Exode 9:3."
+    }
+  ],
+  "34:3:6": [
+    {
+      "fr": "Collines antiques",
+      "heb": "גִּבְעוֹת עוֹלָם",
+      "tr": "giveot olam",
+      "note": "Collines d'ancienneté immémoriale, image de stabilité créée. Références : Psaume 90:2."
+    }
+  ],
+  "34:3:7": [
+    {
+      "fr": "Madian",
+      "heb": "מִדְיָן",
+      "tr": "Midyan",
+      "note": "Nom d'un peuple du désert; l'identification précise de Koushan reste incertaine. Références : Juges 7:13-15."
+    }
+  ],
+  "34:3:8": [
+    {
+      "fr": "Salut",
+      "heb": "יְשׁוּעָה",
+      "tr": "yeshouah",
+      "note": "Délivrance ou victoire; les chars divins sont associés au secours de Dieu. Références : Exode 15:2."
+    }
+  ],
+  "34:3:9": [
+    {
+      "fr": "Arc",
+      "heb": "קַשְׁתֶּךָ",
+      "tr": "qashtekha",
+      "note": "Ton arc; image poétique du jugement divin. La proposition suivante est difficile à traduire. Références : Psaume 7:13-14."
+    }
+  ],
+  "34:3:10": [
+    {
+      "fr": "Abîme",
+      "heb": "תְּהוֹם",
+      "tr": "tehom",
+      "note": "Profondeur des eaux, personnifiée ici comme une voix et des mains levées. Références : Psaume 77:17-19."
+    }
+  ],
+  "34:3:11": [
+    {
+      "fr": "Soleil",
+      "heb": "שֶׁמֶשׁ",
+      "tr": "shemesh",
+      "note": "Soleil; associé à la lune qui s'immobilise devant l'éclat divin. Références : Josué 10:12-13."
+    }
+  ],
+  "34:3:12": [
+    {
+      "fr": "Tu écrases",
+      "heb": "תָּדוּשׁ",
+      "tr": "tadoush",
+      "note": "Tu foules ou bats le grain; métaphore du jugement des nations. Références : Ésaïe 63:3."
+    }
+  ],
+  "34:3:13": [
+    {
+      "fr": "Ton oint",
+      "heb": "מְשִׁיחֶךָ",
+      "tr": "meshichekha",
+      "note": "Ton oint; peut désigner le représentant consacré du peuple dans ce contexte. Références : Psaume 2:2."
+    }
+  ],
+  "34:3:14": [
+    {
+      "fr": "Malheureux",
+      "heb": "עָנִי",
+      "tr": "ani",
+      "note": "Pauvre, affligé, vulnérable; victime visée par les oppresseurs. Références : Psaume 10:8-10."
+    }
+  ],
+  "34:3:15": [
+    {
+      "fr": "Tu foules",
+      "heb": "דָּרַכְתָּ",
+      "tr": "darakhta",
+      "note": "Tu as marché ou foulé; image de maîtrise des eaux. Références : Exode 14:21-22."
+    }
+  ],
+  "34:3:16": [
+    {
+      "fr": "J'attends",
+      "heb": "אָנוּחַ",
+      "tr": "anouach",
+      "note": "Je me reposerai ou demeurerai tranquille; attente au milieu d'une frayeur physique. Références : Psaume 62:2."
+    }
+  ],
+  "34:3:17": [
+    {
+      "fr": "Récolte",
+      "heb": "יְבוּל",
+      "tr": "yevoul",
+      "note": "Produit agricole; l'énumération décrit l'effondrement des ressources de subsistance. Références : Joël 1:10-12."
+    }
+  ],
+  "34:3:18": [
+    {
+      "fr": "Je me réjouirai",
+      "heb": "אֶעְלוֹזָה",
+      "tr": "eelozah",
+      "note": "Expression volontaire de joie; le prophète choisit Dieu malgré les pertes. Références : Psaume 35:9."
+    }
+  ],
+  "34:3:19": [
+    {
+      "fr": "Ma force",
+      "heb": "חֵילִי",
+      "tr": "cheili",
+      "note": "Ma force, capacité ou vigueur; les pieds de biche illustrent la sûreté du pas. Références : Psaume 18:33-34."
+    }
+  ],
+  "60:1:1": [
+    {
+      "fr": "Foi de même prix",
+      "heb": "ἰσότιμον",
+      "tr": "isotimon",
+      "note": "De valeur égale : les destinataires partagent le privilège de la foi apostolique. Références : Romains 3:22."
+    }
+  ],
+  "60:1:2": [
+    {
+      "fr": "Connaissance",
+      "heb": "ἐπιγνώσει",
+      "tr": "epignōsei",
+      "note": "Connaissance ou reconnaissance approfondie, ici de Dieu et de Jésus. Références : Philippiens 3:10."
+    }
+  ],
+  "60:1:3": [
+    {
+      "fr": "Piété",
+      "heb": "εὐσέβειαν",
+      "tr": "eusebeian",
+      "note": "Attitude de respect envers Dieu qui se traduit dans la conduite. Références : 1 Timothée 4:8."
+    }
+  ],
+  "60:1:4": [
+    {
+      "fr": "Participants",
+      "heb": "κοινωνοὶ",
+      "tr": "koinōnoi",
+      "note": "Ceux qui ont part à quelque chose; ici à la nature divine, sans affirmation que les croyants deviennent Dieu. Références : Éphésiens 4:24."
+    }
+  ],
+  "60:1:5": [
+    {
+      "fr": "Joindre",
+      "heb": "ἐπιχορηγήσατε",
+      "tr": "epichorēgēsate",
+      "note": "Fournir, ajouter généreusement; impératif qui appelle un effort concret. Références : Galates 5:22."
+    }
+  ],
+  "60:1:6": [
+    {
+      "fr": "Maîtrise de soi",
+      "heb": "ἐγκράτειαν",
+      "tr": "egkrateian",
+      "note": "Capacité à gouverner ses désirs; elle accompagne l'endurance et la piété. Références : Galates 5:23."
+    }
+  ],
+  "60:1:7": [
+    {
+      "fr": "Amour fraternel",
+      "heb": "φιλαδελφίαν",
+      "tr": "philadelphian",
+      "note": "Affection entre frères et sœurs; distinguée ici de l'amour agapē, qui élargit l'exigence. Références : Romains 12:10."
+    }
+  ],
+  "60:1:8": [
+    {
+      "fr": "Stériles",
+      "heb": "ἀκάρπους",
+      "tr": "akarpous",
+      "note": "Sans fruit, sans résultat; opposé à une connaissance de Christ qui porte des effets. Références : Jean 15:5."
+    }
+  ],
+  "60:1:9": [
+    {
+      "fr": "Myope",
+      "heb": "μυωπάζων",
+      "tr": "muōpazōn",
+      "note": "Voir difficilement de loin, image d'une perception spirituelle limitée. Références : Apocalypse 3:17-18."
+    }
+  ],
+  "60:1:10": [
+    {
+      "fr": "Affermir",
+      "heb": "βεβαίαν",
+      "tr": "bebaian",
+      "note": "Ferme, stable, assuré; qualifie l'appel et l'élection à confirmer par la conduite. Références : 1 Thessaloniciens 1:4-6."
+    }
+  ],
+  "60:1:11": [
+    {
+      "fr": "Entrée",
+      "heb": "εἴσοδος",
+      "tr": "eisodos",
+      "note": "Accès, entrée; le royaume éternel est présenté comme un accueil généreusement accordé. Références : Matthieu 25:34."
+    }
+  ],
+  "60:1:12": [
+    {
+      "fr": "Rappeler",
+      "heb": "ὑπομιμνῄσκειν",
+      "tr": "hupomimnēskein",
+      "note": "Remettre en mémoire ce qui est déjà connu. Références : Philippiens 3:1."
+    }
+  ],
+  "60:1:13": [
+    {
+      "fr": "Tente",
+      "heb": "σκηνώματι",
+      "tr": "skēnōmati",
+      "note": "Habitation provisoire, métaphore du corps et de la vie présente. Références : 2 Corinthiens 5:1."
+    }
+  ],
+  "60:1:14": [
+    {
+      "fr": "Départ",
+      "heb": "ἀπόθεσις",
+      "tr": "apothesis",
+      "note": "Action de déposer ou d'enlever; ici la mort envisagée comme abandon de la tente. Références : Jean 21:18-19."
+    }
+  ],
+  "60:1:15": [
+    {
+      "fr": "Sortie",
+      "heb": "ἔξοδον",
+      "tr": "exodon",
+      "note": "Départ, sortie; euphémisme de la mort dans ce contexte. Références : Luc 9:31."
+    }
+  ],
+  "60:1:16": [
+    {
+      "fr": "Témoins oculaires",
+      "heb": "ἐπόπται",
+      "tr": "epoptai",
+      "note": "Observateurs directs; opposés ici aux récits fabriqués. Références : Matthieu 17:1-8."
+    }
+  ],
+  "60:1:17": [
+    {
+      "fr": "Bien-aimé",
+      "heb": "ἀγαπητός",
+      "tr": "agapētos",
+      "note": "Aimé, cher; qualifie le Fils dans la déclaration du Père. Références : Matthieu 17:5."
+    }
+  ],
+  "60:1:18": [
+    {
+      "fr": "Nous avons entendu",
+      "heb": "ἠκούσαμεν",
+      "tr": "ēkousamen",
+      "note": "Aoriste du verbe entendre, affirmant ici une expérience partagée. Références : Marc 9:7."
+    }
+  ],
+  "60:1:19": [
+    {
+      "fr": "Étoile du matin",
+      "heb": "φωσφόρος",
+      "tr": "phōsphoros",
+      "note": "Porteur de lumière, astre du matin; image de l'arrivée du jour. Références : Apocalypse 22:16."
+    }
+  ],
+  "60:1:20": [
+    {
+      "fr": "Interprétation",
+      "heb": "ἐπιλύσεως",
+      "tr": "epiluseōs",
+      "note": "Explication ou résolution; le verset suivant insiste sur l'origine divine de la prophétie. La portée exacte de l'expression est discutée. Références : 2 Pierre 1:21."
+    }
+  ],
+  "60:1:21": [
+    {
+      "fr": "Poussés",
+      "heb": "φερόμενοι",
+      "tr": "pheromenoi",
+      "note": "Portés, entraînés; participe passif décrivant l'action de l'Esprit sur les locuteurs. Références : 2 Timothée 3:16."
+    }
+  ],
+  "60:2:1": [
+    {
+      "fr": "Faux docteurs",
+      "heb": "ψευδοδιδάσκαλοι",
+      "tr": "pseudodidaskaloi",
+      "note": "Enseignants mensongers qui introduisent des doctrines destructrices. Références : Actes 20:29-30."
+    }
+  ],
+  "60:2:2": [
+    {
+      "fr": "Sera calomniée",
+      "heb": "βλασφημηθήσεται",
+      "tr": "blasphēmēthēsetai",
+      "note": "Sera insultée, diffamée; la conduite des faux enseignants discrédite la vérité. Références : Romains 2:24."
+    }
+  ],
+  "60:2:3": [
+    {
+      "fr": "Cupidité",
+      "heb": "πλεονεξίᾳ",
+      "tr": "pleonexia",
+      "note": "Désir d'avoir davantage, ici moteur d'une exploitation des croyants. Références : 1 Timothée 6:5."
+    }
+  ],
+  "60:2:4": [
+    {
+      "fr": "Précipités",
+      "heb": "ταρταρώσας",
+      "tr": "tartarōsas",
+      "note": "Précipiter au Tartare, terme grec rare ici employé pour la détention des anges dans l'attente du jugement. Références : Jude 1:6."
+    }
+  ],
+  "60:2:5": [
+    {
+      "fr": "Prédicateur",
+      "heb": "κήρυκα",
+      "tr": "kēruka",
+      "note": "Héraut, personne chargée de proclamer un message; Noé est associé à la justice. Références : Genèse 6:9."
+    }
+  ],
+  "60:2:6": [
+    {
+      "fr": "Exemple",
+      "heb": "ὑπόδειγμα",
+      "tr": "hupodeigma",
+      "note": "Modèle ou avertissement donné à observer; ici un exemple négatif. Références : Genèse 19:24-29."
+    }
+  ],
+  "60:2:7": [
+    {
+      "fr": "Profondément attristé",
+      "heb": "καταπονούμενον",
+      "tr": "kataponoumenon",
+      "note": "Accablé, épuisé par une situation; décrit la souffrance de Lot devant la conduite ambiante. Références : Genèse 19:1-11."
+    }
+  ],
+  "60:2:8": [
+    {
+      "fr": "Tourmentait",
+      "heb": "ἐβασάνιζεν",
+      "tr": "ebasanizen",
+      "note": "Imparfait : éprouvait continuellement une profonde souffrance. Références : Psaume 119:136."
+    }
+  ],
+  "60:2:9": [
+    {
+      "fr": "Délivrer",
+      "heb": "ῥύεσθαι",
+      "tr": "rhuesthai",
+      "note": "Arracher au danger, secourir; le Seigneur sait délivrer de l'épreuve. Références : 1 Corinthiens 10:13."
+    }
+  ],
+  "60:2:10": [
+    {
+      "fr": "Arrogants",
+      "heb": "αὐθάδεις",
+      "tr": "authadeis",
+      "note": "Entêtés, satisfaits d'eux-mêmes, méprisant les limites et l'autorité. Références : Tite 1:7."
+    }
+  ],
+  "60:2:11": [
+    {
+      "fr": "Injurieux",
+      "heb": "βλάσφημον",
+      "tr": "blasphēmon",
+      "note": "Diffamatoire ou outrageant; qualifie le jugement que même les anges ne portent pas. Références : Jude 1:9."
+    }
+  ],
+  "60:2:12": [
+    {
+      "fr": "Corruption",
+      "heb": "φθορᾷ",
+      "tr": "phthora",
+      "note": "Dégradation, destruction; le contexte relie la conduite corrompue à ses conséquences. Références : Galates 6:8."
+    }
+  ],
+  "60:2:13": [
+    {
+      "fr": "Salaire de l'injustice",
+      "heb": "μισθὸν ἀδικίας",
+      "tr": "misthon adikias",
+      "note": "Rétribution de l'injustice, expression qui annonce les conséquences de la conduite dénoncée. Références : Romains 6:23."
+    }
+  ],
+  "60:2:14": [
+    {
+      "fr": "Amorçant",
+      "heb": "δελεάζοντες",
+      "tr": "deleazontes",
+      "note": "Attirer par un appât, image de manipulation des personnes fragiles. Références : Jacques 1:14."
+    }
+  ],
+  "60:2:15": [
+    {
+      "fr": "Égarés",
+      "heb": "ἐπλανήθησαν",
+      "tr": "eplanēthēsan",
+      "note": "Se sont écartés du chemin, se sont trompés. Références : Nombres 22:7-22."
+    }
+  ],
+  "60:2:16": [
+    {
+      "fr": "Reprise",
+      "heb": "ἔλεγξιν",
+      "tr": "elegxin",
+      "note": "Réprimande ou mise en évidence d'une faute. Références : Nombres 22:28-31."
+    }
+  ],
+  "60:2:17": [
+    {
+      "fr": "Sans eau",
+      "heb": "ἄνυδροι",
+      "tr": "anudroi",
+      "note": "Privés d'eau; image de sources qui déçoivent l'attente de ceux qui ont soif. Références : Jude 1:12."
+    }
+  ],
+  "60:2:18": [
+    {
+      "fr": "Vanité",
+      "heb": "ματαιότητος",
+      "tr": "mataiotētos",
+      "note": "Vide, futilité; qualifie les discours grandiloquents. Références : Éphésiens 4:17."
+    }
+  ],
+  "60:2:19": [
+    {
+      "fr": "Liberté",
+      "heb": "ἐλευθερίαν",
+      "tr": "eleutherian",
+      "note": "Condition libre; ici promesse contredite par l'esclavage moral de ceux qui la font. Références : Romains 6:16."
+    }
+  ],
+  "60:2:20": [
+    {
+      "fr": "Enchevêtrés",
+      "heb": "ἐμπλακέντες",
+      "tr": "emplakentes",
+      "note": "Pris de nouveau dans un réseau ou un piège. Références : Hébreux 10:26-29."
+    }
+  ],
+  "60:2:21": [
+    {
+      "fr": "Commandement",
+      "heb": "ἐντολῆς",
+      "tr": "entolēs",
+      "note": "Ordre ou instruction donnée avec autorité; qualifié ici de saint. Références : 1 Jean 2:3-4."
+    }
+  ],
+  "60:2:22": [
+    {
+      "fr": "Proverbe",
+      "heb": "παροιμίας",
+      "tr": "paroimias",
+      "note": "Parole proverbiale; les deux images décrivent un retour aux anciennes pratiques. Références : Proverbes 26:11."
+    }
+  ],
+  "60:3:1": [
+    {
+      "fr": "Intelligence",
+      "heb": "διάνοιαν",
+      "tr": "dianoian",
+      "note": "Pensée, faculté de comprendre; qualifiée ici de sincère ou pure. Références : Romains 12:2."
+    }
+  ],
+  "60:3:2": [
+    {
+      "fr": "Se souvenir",
+      "heb": "μνησθῆναι",
+      "tr": "mnēsthēnai",
+      "note": "Se remémorer; le verbe relie les paroles prophétiques et le commandement apostolique. Références : Éphésiens 2:20."
+    }
+  ],
+  "60:3:3": [
+    {
+      "fr": "Moqueurs",
+      "heb": "ἐμπαῖκται",
+      "tr": "empaiktai",
+      "note": "Personnes qui tournent en dérision; ici celles qui contestent l'espérance en suivant leurs désirs. Références : Jude 1:18."
+    }
+  ],
+  "60:3:4": [
+    {
+      "fr": "Avènement",
+      "heb": "παρουσίας",
+      "tr": "parousias",
+      "note": "Venue ou présence; ici la venue promise du Seigneur. Références : 1 Thessaloniciens 4:15-17."
+    }
+  ],
+  "60:3:5": [
+    {
+      "fr": "Parole",
+      "heb": "λόγῳ",
+      "tr": "logō",
+      "note": "Parole ou expression; au datif, elle désigne ici le moyen par lequel Dieu établit la création. Références : Genèse 1:6-10."
+    }
+  ],
+  "60:3:6": [
+    {
+      "fr": "Submergé",
+      "heb": "κατακλυσθεὶς",
+      "tr": "kataklustheis",
+      "note": "Inondé, submergé; participe passif évoquant le déluge. Références : Genèse 7:17-24."
+    }
+  ],
+  "60:3:7": [
+    {
+      "fr": "Réservés",
+      "heb": "τηρούμενοι",
+      "tr": "tēroumenoi",
+      "note": "Gardés ou conservés en vue d'un événement futur, ici le jugement. Références : 2 Pierre 2:9."
+    }
+  ],
+  "60:3:8": [
+    {
+      "fr": "Mille ans",
+      "heb": "χίλια ἔτη",
+      "tr": "chilia etē",
+      "note": "Mille années; comparaison exprimant la différence entre le rapport de Dieu au temps et celui des humains. Références : Psaume 90:4."
+    }
+  ],
+  "60:3:9": [
+    {
+      "fr": "Patience",
+      "heb": "μακροθυμεῖ",
+      "tr": "makrothumei",
+      "note": "Faire preuve de longanimité, retenir sa colère; la patience laisse place à la repentance. Références : Romains 2:4."
+    }
+  ],
+  "60:3:10": [
+    {
+      "fr": "Comme un voleur",
+      "heb": "ὡς κλέπτης",
+      "tr": "hōs kleptēs",
+      "note": "Comparaison soulignant le caractère inattendu du jour du Seigneur, non sa moralité. Références : 1 Thessaloniciens 5:2."
+    }
+  ],
+  "60:3:11": [
+    {
+      "fr": "Conduites saintes",
+      "heb": "ἁγίαις ἀναστροφαῖς",
+      "tr": "hagiais anastrophais",
+      "note": "Manières de vivre consacrées à Dieu; le pluriel souligne les aspects concrets de la conduite. Références : 1 Pierre 1:15-16."
+    }
+  ],
+  "60:3:12": [
+    {
+      "fr": "Hâtant",
+      "heb": "σπεύδοντας",
+      "tr": "speudontas",
+      "note": "Se hâter, hâter ou désirer ardemment; la nuance exacte est discutée dans cette expression. Références : Matthieu 6:10."
+    }
+  ],
+  "60:3:13": [
+    {
+      "fr": "Nouveaux",
+      "heb": "καινοὺς",
+      "tr": "kainous",
+      "note": "Nouveaux, renouvelés; le terme qualifie les cieux et exprime avec la nouvelle terre l'espérance d'un monde où demeure la justice. Références : Ésaïe 65:17."
+    }
+  ],
+  "60:3:14": [
+    {
+      "fr": "Sans tache",
+      "heb": "ἄσπιλοι",
+      "tr": "aspiloi",
+      "note": "Sans souillure morale; décrit la conduite recherchée dans l'attente du Seigneur. Références : Philippiens 2:15."
+    }
+  ],
+  "60:3:15": [
+    {
+      "fr": "Salut",
+      "heb": "σωτηρίαν",
+      "tr": "sōtērian",
+      "note": "Délivrance, salut; la patience du Seigneur est ici comprise comme une occasion de salut. Références : 1 Timothée 2:4."
+    }
+  ],
+  "60:3:16": [
+    {
+      "fr": "Difficiles à comprendre",
+      "heb": "δυσνόητά",
+      "tr": "dusnoēta",
+      "note": "Difficiles à saisir intellectuellement; décrit certains passages des lettres de Paul. Références : Actes 17:11."
+    }
+  ],
+  "60:3:17": [
+    {
+      "fr": "Fermeté",
+      "heb": "στηριγμοῦ",
+      "tr": "stērigmou",
+      "note": "Stabilité, position solidement établie; ce que l'égarement menace de faire perdre. Références : Éphésiens 4:14."
+    }
+  ],
+  "60:3:18": [
+    {
+      "fr": "Croissez",
+      "heb": "αὐξάνετε",
+      "tr": "auxanete",
+      "note": "Grandissez, progressez; impératif présent invitant à une croissance continue. Références : Colossiens 1:10."
+    }
   ]
 }

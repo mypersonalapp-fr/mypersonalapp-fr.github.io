@@ -7316,5 +7316,181 @@
       "tr": "yashav",
       "note": "S'asseoir, rester, demeurer."
     }
+  ],
+  "7:4:1": [
+    {
+      "fr": "porte",
+      "heb": "שַׁעַר",
+      "tr": "sha'ar",
+      "note": "Porte de ville, lieu de vie publique et judiciaire."
+    }
+  ],
+  "7:4:2": [
+    {
+      "fr": "anciens",
+      "heb": "זְקֵנִים",
+      "tr": "zeqenim",
+      "note": "Anciens, personnes investies d'autorité communautaire."
+    }
+  ],
+  "7:4:3": [
+    {
+      "fr": "parcelle",
+      "heb": "חֶלְקָה",
+      "tr": "helqah",
+      "note": "Portion, parcelle de terrain."
+    }
+  ],
+  "7:4:4": [
+    {
+      "fr": "racheter",
+      "heb": "גָּאַל",
+      "tr": "ga'al",
+      "note": "Racheter un bien ou exercer une responsabilité de parent."
+    }
+  ],
+  "7:4:5": [
+    {
+      "fr": "héritage",
+      "heb": "נַחֲלָה",
+      "tr": "nahalah",
+      "note": "Possession transmise, patrimoine familial."
+    }
+  ],
+  "7:4:6": [
+    {
+      "fr": "détruire",
+      "heb": "שָׁחַת",
+      "tr": "shahat",
+      "note": "Détériorer, compromettre, détruire."
+    }
+  ],
+  "7:4:7": [
+    {
+      "fr": "sandale",
+      "heb": "נַעַל",
+      "tr": "na'al",
+      "note": "Chaussure, sandale."
+    }
+  ],
+  "7:4:8": [
+    {
+      "fr": "acquérir",
+      "heb": "קָנָה",
+      "tr": "qanah",
+      "note": "Acquérir, acheter."
+    }
+  ],
+  "7:4:9": [
+    {
+      "fr": "témoins",
+      "heb": "עֵדִים",
+      "tr": "edim",
+      "note": "Personnes attestant un fait."
+    }
+  ],
+  "7:4:10": [
+    {
+      "fr": "nom",
+      "heb": "שֵׁם",
+      "tr": "shem",
+      "note": "Nom, identité, mémoire."
+    }
+  ],
+  "7:4:11": [
+    {
+      "fr": "maison",
+      "heb": "בַּיִת",
+      "tr": "bayit",
+      "note": "Maison, foyer, famille ou lignée."
+    }
+  ],
+  "7:4:12": [
+    {
+      "fr": "descendance",
+      "heb": "זֶרַע",
+      "tr": "zera",
+      "note": "Semence, postérité."
+    }
+  ],
+  "7:4:13": [
+    {
+      "fr": "conception",
+      "heb": "הֵרָיוֹן",
+      "tr": "herayon",
+      "note": "Grossesse, conception."
+    }
+  ],
+  "7:4:14": [
+    {
+      "fr": "racheteur",
+      "heb": "גֹּאֵל",
+      "tr": "go'el",
+      "note": "Personne exerçant une responsabilité de rachat ou de protection familiale."
+    }
+  ],
+  "7:4:15": [
+    {
+      "fr": "aimer",
+      "heb": "אָהַב",
+      "tr": "ahav",
+      "note": "Aimer, éprouver de l'affection."
+    }
+  ],
+  "7:4:16": [
+    {
+      "fr": "nourrice",
+      "heb": "אֹמֶנֶת",
+      "tr": "omenet",
+      "note": "Femme qui prend soin d'un enfant, gardienne."
+    }
+  ],
+  "7:4:17": [
+    {
+      "fr": "Obed",
+      "heb": "עוֹבֵד",
+      "tr": "oved",
+      "note": "Nom lié au verbe servir ou travailler."
+    }
+  ],
+  "7:4:18": [
+    {
+      "fr": "généalogie",
+      "heb": "תּוֹלְדוֹת",
+      "tr": "toledot",
+      "note": "Générations, histoire d'une descendance."
+    }
+  ],
+  "7:4:19": [
+    {
+      "fr": "engendrer",
+      "heb": "יָלַד",
+      "tr": "yalad",
+      "note": "Engendrer, donner naissance."
+    }
+  ],
+  "7:4:20": [
+    {
+      "fr": "Nachschon",
+      "heb": "נַחְשׁוֹן",
+      "tr": "nahshon",
+      "note": "Nom propre d'un ancêtre de la tribu de Juda."
+    }
+  ],
+  "7:4:21": [
+    {
+      "fr": "Boaz",
+      "heb": "בֹּעַז",
+      "tr": "bo'az",
+      "note": "Nom propre du personnage central du récit; étymologie incertaine."
+    }
+  ],
+  "7:4:22": [
+    {
+      "fr": "David",
+      "heb": "דָּוִד",
+      "tr": "david",
+      "note": "Nom propre du roi d'Israël."
+    }
   ]
 }

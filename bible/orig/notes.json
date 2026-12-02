@@ -7492,5 +7492,149 @@
       "tr": "david",
       "note": "Nom propre du roi d'Israël."
     }
+  ],
+  "54:1:1": [
+    {
+      "fr": "promesse",
+      "heb": "ἐπαγγελία",
+      "tr": "epangelia",
+      "note": "Promesse, engagement annoncé."
+    }
+  ],
+  "54:1:2": [
+    {
+      "fr": "miséricorde",
+      "heb": "ἔλεος",
+      "tr": "eleos",
+      "note": "Compassion, miséricorde envers celui qui en a besoin."
+    }
+  ],
+  "54:1:3": [
+    {
+      "fr": "conscience",
+      "heb": "συνείδησις",
+      "tr": "syneidēsis",
+      "note": "Conscience morale, perception intérieure de ses actes."
+    }
+  ],
+  "54:1:4": [
+    {
+      "fr": "joie",
+      "heb": "χαρά",
+      "tr": "chara",
+      "note": "Joie, réjouissance."
+    }
+  ],
+  "54:1:5": [
+    {
+      "fr": "sincère",
+      "heb": "ἀνυπόκριτος",
+      "tr": "anypokritos",
+      "note": "Sans hypocrisie, authentique."
+    }
+  ],
+  "54:1:6": [
+    {
+      "fr": "ranimer",
+      "heb": "ἀναζωπυρέω",
+      "tr": "anazōpyreō",
+      "note": "Raviver un feu, ranimer ce qui a été reçu."
+    }
+  ],
+  "54:1:7": [
+    {
+      "fr": "maîtrise de soi",
+      "heb": "σωφρονισμός",
+      "tr": "sōphronismos",
+      "note": "Discipline de soi, maîtrise ou discernement."
+    }
+  ],
+  "54:1:8": [
+    {
+      "fr": "souffrir avec",
+      "heb": "συγκακοπαθέω",
+      "tr": "synkakopatheō",
+      "note": "Partager les difficultés ou les souffrances."
+    }
+  ],
+  "54:1:9": [
+    {
+      "fr": "vocation",
+      "heb": "κλῆσις",
+      "tr": "klēsis",
+      "note": "Appel, invitation; ici appel saint de Dieu."
+    }
+  ],
+  "54:1:10": [
+    {
+      "fr": "incorruptibilité",
+      "heb": "ἀφθαρσία",
+      "tr": "aphtharsia",
+      "note": "État de ce qui ne se corrompt pas, immortalité au sens contextuel."
+    }
+  ],
+  "54:1:11": [
+    {
+      "fr": "prédicateur",
+      "heb": "κῆρυξ",
+      "tr": "kēryx",
+      "note": "Héraut, personne chargée de proclamer un message."
+    }
+  ],
+  "54:1:12": [
+    {
+      "fr": "dépôt",
+      "heb": "παραθήκη",
+      "tr": "parathēkē",
+      "note": "Bien confié à la garde d'une personne."
+    }
+  ],
+  "54:1:13": [
+    {
+      "fr": "modèle",
+      "heb": "ὑποτύπωσις",
+      "tr": "hypotypōsis",
+      "note": "Modèle, exemple ou esquisse de référence."
+    }
+  ],
+  "54:1:14": [
+    {
+      "fr": "garder",
+      "heb": "φυλάσσω",
+      "tr": "phylassō",
+      "note": "Garder, protéger, préserver."
+    }
+  ],
+  "54:1:15": [
+    {
+      "fr": "se détourner",
+      "heb": "ἀποστρέφω",
+      "tr": "apostrephō",
+      "note": "Se détourner, abandonner selon le contexte."
+    }
+  ],
+  "54:1:16": [
+    {
+      "fr": "réconforter",
+      "heb": "ἀναψύχω",
+      "tr": "anapsychō",
+      "note": "Rafraîchir, ranimer, apporter du réconfort."
+    }
+  ],
+  "54:1:17": [
+    {
+      "fr": "chercher",
+      "heb": "ζητέω",
+      "tr": "zēteō",
+      "note": "Chercher, s'efforcer de trouver."
+    }
+  ],
+  "54:1:18": [
+    {
+      "fr": "servir",
+      "heb": "διακονέω",
+      "tr": "diakoneō",
+      "note": "Servir, apporter une assistance concrète."
+    }
   ]
 }

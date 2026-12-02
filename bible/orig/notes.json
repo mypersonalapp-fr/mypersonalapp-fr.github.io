@@ -2724,5 +2724,765 @@
       "tr": "kachotam",
       "note": "Chotam signifie sceau ou cachet ; le préfixe ka exprime la comparaison. Le sceau évoque ici l’autorité et la valeur du choix divin."
     }
+  ],
+  "31:1:1": [
+    {
+      "fr": "parole",
+      "heb": "דְּבַר",
+      "tr": "devar",
+      "note": "Forme construite de davar, parole ou message ; associée au nom divin, elle identifie l'origine de la mission."
+    }
+  ],
+  "31:1:2": [
+    {
+      "fr": "crie",
+      "heb": "וּקְרָא",
+      "tr": "uqera",
+      "note": "Impératif de qara, appeler ou proclamer, précédé de et ; Jonas doit prononcer un message contre la ville."
+    }
+  ],
+  "31:1:3": [
+    {
+      "fr": "s'enfuir",
+      "heb": "לִבְרֹחַ",
+      "tr": "livroach",
+      "note": "Infinitif de barach, fuir, indiquant le but du départ ; la répétition de loin de la face de Dieu souligne le refus de la mission."
+    }
+  ],
+  "31:1:4": [
+    {
+      "fr": "fit souffler",
+      "heb": "הֵטִיל",
+      "tr": "hetil",
+      "note": "Forme causative de tul, jeter ou lancer ; le récit décrit Dieu lançant le vent sur la mer."
+    }
+  ],
+  "31:1:5": [
+    {
+      "fr": "s'endormit profondément",
+      "heb": "וַיֵּרָדַם",
+      "tr": "vayy eradam",
+      "note": "Verbe radam, tomber dans un sommeil profond ; il marque le contraste avec la peur des marins."
+    }
+  ],
+  "31:1:6": [
+    {
+      "fr": "invoque",
+      "heb": "קְרָא",
+      "tr": "qera",
+      "note": "Impératif de qara, appeler ; le pilote reprend le vocabulaire de l'appel divin du verset 2."
+    }
+  ],
+  "31:1:7": [
+    {
+      "fr": "sort",
+      "heb": "גּוֹרָל",
+      "tr": "goral",
+      "note": "Objet ou résultat du tirage au sort ; le mot est répété pour souligner que Jonas est désigné."
+    }
+  ],
+  "31:1:8": [
+    {
+      "fr": "affaires",
+      "heb": "מְּלַאכְתְּךָ",
+      "tr": "melakhtekha",
+      "note": "Travail ou occupation, avec possessif ; les questions cherchent à identifier Jonas et sa situation."
+    }
+  ],
+  "31:1:9": [
+    {
+      "fr": "crains",
+      "heb": "יָרֵא",
+      "tr": "yare",
+      "note": "Craindre ou révérer ; Jonas affirme reconnaître l'autorité du Créateur de la mer et de la terre."
+    }
+  ],
+  "31:1:10": [
+    {
+      "fr": "frayeur",
+      "heb": "יִרְאָה",
+      "tr": "yirah",
+      "note": "Crainte ou effroi ; renforcée ici par grande, en lien avec la révélation de la fuite de Jonas."
+    }
+  ],
+  "31:1:11": [
+    {
+      "fr": "se calme",
+      "heb": "וְיִשְׁתֹּק",
+      "tr": "veyishtoq",
+      "note": "Verbe shataq, se taire ou devenir calme ; appliqué ici à la mer agitée."
+    }
+  ],
+  "31:1:12": [
+    {
+      "fr": "à cause de moi",
+      "heb": "בְשֶׁלִּי",
+      "tr": "veshelli",
+      "note": "Expression indiquant la cause, à cause de moi ; Jonas reconnaît sa part dans la crise."
+    }
+  ],
+  "31:1:13": [
+    {
+      "fr": "ramaient",
+      "heb": "וַיַּחְתְּרוּ",
+      "tr": "vayyachteru",
+      "note": "Verbe chatar, creuser, ici ramer avec effort ; il souligne leur tentative de rejoindre la terre."
+    }
+  ],
+  "31:1:14": [
+    {
+      "fr": "innocent",
+      "heb": "נָקִיא",
+      "tr": "naqi",
+      "note": "Adjectif signifiant innocent ou exempt de faute ; associé au sang dans la prière des marins."
+    }
+  ],
+  "31:1:15": [
+    {
+      "fr": "s'apaisa",
+      "heb": "וַיַּעֲמֹד",
+      "tr": "vayyaamod",
+      "note": "Verbe amad, se tenir ou s'arrêter ; la mer cesse son agitation."
+    }
+  ],
+  "31:1:16": [
+    {
+      "fr": "sacrifice",
+      "heb": "זֶבַח",
+      "tr": "zevach",
+      "note": "Offrande sacrificielle ; le nom suit un verbe de même racine, zavach, offrir en sacrifice."
+    }
+  ],
+  "31:1:17": [
+    {
+      "fr": "fit venir",
+      "heb": "וַיְמַן",
+      "tr": "vayman",
+      "note": "Verbe manah à la forme intensive, désigner ou préparer ; Dieu dispose le grand poisson. Le mot dag ne précise pas l'espèce."
+    }
+  ],
+  "31:2:1": [
+    {
+      "fr": "pria",
+      "heb": "וַיִּתְפַּלֵּל",
+      "tr": "vayyitpallel",
+      "note": "Forme réfléchie de palal, prier ; Jonas s'adresse à son Dieu depuis le poisson."
+    }
+  ],
+  "31:2:2": [
+    {
+      "fr": "séjour des morts",
+      "heb": "שְׁאוֹל",
+      "tr": "sheol",
+      "note": "Nom du séjour des morts ; dans cette poésie, il exprime la proximité de la mort sans affirmer nécessairement que Jonas est mort."
+    }
+  ],
+  "31:2:3": [
+    {
+      "fr": "abîme",
+      "heb": "מְצוּלָה",
+      "tr": "metsulah",
+      "note": "Profondeur aquatique ; la mention du cœur de la mer renforce l'image de submersion."
+    }
+  ],
+  "31:2:4": [
+    {
+      "fr": "chassé",
+      "heb": "נִגְרַשְׁתִּי",
+      "tr": "nigrashti",
+      "note": "Forme passive de garash, être expulsé ; Jonas décrit son sentiment d'éloignement."
+    }
+  ],
+  "31:2:5": [
+    {
+      "fr": "abîme",
+      "heb": "תְּהוֹם",
+      "tr": "tehom",
+      "note": "Profondeur ou masse des eaux ; le terme apparaît aussi en Genèse 1:2."
+    }
+  ],
+  "31:2:6": [
+    {
+      "fr": "fosse",
+      "heb": "מִשַּׁחַת",
+      "tr": "mishshachat",
+      "note": "De la fosse ou corruption, avec préposition min ; la remontée de la vie contraste avec la descente."
+    }
+  ],
+  "31:2:7": [
+    {
+      "fr": "me suis souvenu",
+      "heb": "זָכָרְתִּי",
+      "tr": "zakharti",
+      "note": "Forme accomplie de zakhar, se souvenir ; le souvenir oriente la prière vers l'Éternel."
+    }
+  ],
+  "31:2:8": [
+    {
+      "fr": "miséricorde",
+      "heb": "חַסְדָּם",
+      "tr": "chasdam",
+      "note": "Chesed avec suffixe pluriel, bonté ou fidélité ; le sens précis du possessif est discuté, mais le verset oppose les idoles à cette bonté."
+    }
+  ],
+  "31:2:9": [
+    {
+      "fr": "salut",
+      "heb": "יְשׁוּעָתָה",
+      "tr": "yeshuatah",
+      "note": "Forme de yeshuah, délivrance ou salut ; la construction attribue le salut à l'Éternel."
+    }
+  ],
+  "31:2:10": [
+    {
+      "fr": "vomit",
+      "heb": "וַיָּקֵא",
+      "tr": "vayyaqe",
+      "note": "Verbe qi, vomir ; expression concrète de l'expulsion du poisson vers la terre sèche."
+    }
+  ],
+  "31:3:1": [
+    {
+      "fr": "seconde fois",
+      "heb": "שֵׁנִית",
+      "tr": "shenit",
+      "note": "Adverbe signifiant une deuxième fois ; il souligne le renouvellement de l'appel."
+    }
+  ],
+  "31:3:2": [
+    {
+      "fr": "publication",
+      "heb": "הַקְּרִיאָה",
+      "tr": "haqeriah",
+      "note": "Proclamation, avec article ; le message est défini par ce que Dieu ordonne."
+    }
+  ],
+  "31:3:3": [
+    {
+      "fr": "selon la parole",
+      "heb": "כִּדְבַר",
+      "tr": "kidvar",
+      "note": "Préposition comparative suivie de davar à l'état construit ; conformément à la parole."
+    }
+  ],
+  "31:3:4": [
+    {
+      "fr": "détruite",
+      "heb": "נֶהְפָּכֶת",
+      "tr": "nehpakhet",
+      "note": "Participe passif de hafakh, renverser ou bouleverser ; dans le contexte, menace de destruction."
+    }
+  ],
+  "31:3:5": [
+    {
+      "fr": "crurent",
+      "heb": "וַיַּאֲמִינוּ",
+      "tr": "vayyaaminu",
+      "note": "Forme causative de aman, croire ou faire confiance ; la foi des habitants se manifeste par leurs actes."
+    }
+  ],
+  "31:3:6": [
+    {
+      "fr": "cendre",
+      "heb": "הָאֵפֶר",
+      "tr": "haefer",
+      "note": "Cendre avec article ; signe de deuil et d'humiliation dans le contexte ancien."
+    }
+  ],
+  "31:3:7": [
+    {
+      "fr": "ordre",
+      "heb": "מִטַּעַם",
+      "tr": "mittaam",
+      "note": "Expression signifiant par décret ou sur décision ; elle introduit la proclamation royale."
+    }
+  ],
+  "31:3:8": [
+    {
+      "fr": "reviennent",
+      "heb": "וְיָשֻׁבוּ",
+      "tr": "veyashuvu",
+      "note": "Verbe shuv, revenir ou se détourner ; ici il désigne l'abandon de la mauvaise conduite et de la violence."
+    }
+  ],
+  "31:3:9": [
+    {
+      "fr": "se repentira",
+      "heb": "וְנִחַם",
+      "tr": "venicham",
+      "note": "Forme de nacham, regretter ou renoncer à une action annoncée ; appliquée ici au jugement divin."
+    }
+  ],
+  "31:3:10": [
+    {
+      "fr": "leurs actes",
+      "heb": "מַעֲשֵׂיהֶם",
+      "tr": "maaseihem",
+      "note": "Actions ou œuvres, avec possessif ; le texte précise que Dieu voit leur changement de voie."
+    }
+  ],
+  "31:4:1": [
+    {
+      "fr": "déplut",
+      "heb": "וַיֵּרַע",
+      "tr": "vayyera",
+      "note": "Verbe raa, être mauvais ou déplaire ; le même champ lexical que le malheur écarté souligne le contraste."
+    }
+  ],
+  "31:4:2": [
+    {
+      "fr": "compatissant",
+      "heb": "חַנּוּן",
+      "tr": "channun",
+      "note": "Adjectif de la racine chanan, faire grâce ; associé à rachum, miséricordieux, et à chesed, bonté fidèle."
+    }
+  ],
+  "31:4:3": [
+    {
+      "fr": "vie",
+      "heb": "נַפְשִׁי",
+      "tr": "nafshi",
+      "note": "Nephesh avec suffixe de première personne, ma vie ou mon être ; Jonas exprime sa détresse et son désir de mourir."
+    }
+  ],
+  "31:4:4": [
+    {
+      "fr": "t'irriter",
+      "heb": "חָרָה",
+      "tr": "charah",
+      "note": "Verbe évoquant une colère qui brûle ; la question demande si cette colère est justifiée."
+    }
+  ],
+  "31:4:5": [
+    {
+      "fr": "cabane",
+      "heb": "סֻכָּה",
+      "tr": "sukkah",
+      "note": "Abri temporaire, hutte ; le mot désigne la protection que Jonas construit."
+    }
+  ],
+  "31:4:6": [
+    {
+      "fr": "ricin",
+      "heb": "קִיקָיוֹן",
+      "tr": "qiqayon",
+      "note": "Nom d'une plante dont l'identification botanique exacte reste discutée ; Segond traduit ricin."
+    }
+  ],
+  "31:4:7": [
+    {
+      "fr": "fit venir",
+      "heb": "וַיְמַן",
+      "tr": "vayman",
+      "note": "Même verbe de préparation ou désignation que pour le poisson et la plante (Jonas 1:17 ; 4:6)."
+    }
+  ],
+  "31:4:8": [
+    {
+      "fr": "défaillance",
+      "heb": "וַיִּתְעַלָּף",
+      "tr": "vayyital laf",
+      "note": "Verbe alaf à la forme réfléchie, s'évanouir ou défaillir ; la chaleur accable Jonas."
+    }
+  ],
+  "31:4:9": [
+    {
+      "fr": "fais-tu bien",
+      "heb": "הַהֵיטֵב",
+      "tr": "hahetev",
+      "note": "Forme interrogative liée à yatav, être bon ou agir justement ; elle remet en question la colère."
+    }
+  ],
+  "31:4:10": [
+    {
+      "fr": "pitié",
+      "heb": "חַסְתָּ",
+      "tr": "chasta",
+      "note": "Forme de chus, avoir compassion ou épargner ; Jonas s'attache à une plante qu'il n'a pas cultivée."
+    }
+  ],
+  "31:4:11": [
+    {
+      "fr": "aurais pitié",
+      "heb": "אָחוּס",
+      "tr": "achus",
+      "note": "Forme de première personne de chus, avoir compassion ; le mot répond directement à celui du verset précédent."
+    }
+  ],
+  "33:1:1": [
+    {
+      "fr": "Oracle",
+      "heb": "מַשָּׂא",
+      "tr": "massa",
+      "note": "Désigne une proclamation prophétique, ici dirigée contre Ninive ; le terme introduit aussi Habacuc 1:1."
+    }
+  ],
+  "33:1:2": [
+    {
+      "fr": "se venge",
+      "heb": "נֹקֵם",
+      "tr": "noqem",
+      "note": "Participe de naqam, répété trois fois : Dieu exerce lui-même la rétribution contre ses adversaires (Deutéronome 32:35)."
+    }
+  ],
+  "33:1:3": [
+    {
+      "fr": "lent à la colère",
+      "heb": "אֶרֶךְ אַפַּיִם",
+      "tr": "erekh appayim",
+      "note": "Littéralement long de narines, expression idiomatique de patience ; elle rappelle Exode 34:6-7, qui unit compassion et justice."
+    }
+  ],
+  "33:1:4": [
+    {
+      "fr": "menace",
+      "heb": "גּוֹעֵר",
+      "tr": "goer",
+      "note": "Le participe de gaar signifie réprimander ; la mer et les fleuves sont soumis à la parole divine (Psaume 106:9)."
+    }
+  ],
+  "33:1:5": [
+    {
+      "fr": "s’ébranlent",
+      "heb": "רָעֲשׁוּ",
+      "tr": "raashu",
+      "note": "Le verbe raash décrit le tremblement ; les montagnes figurent ici la création bouleversée devant Dieu (Psaume 97:4-5)."
+    }
+  ],
+  "33:1:6": [
+    {
+      "fr": "fureur",
+      "heb": "זַעְמוֹ",
+      "tr": "zaamo",
+      "note": "Zaam désigne ici l’indignation divine ; le suffixe signifie sa. Les questions soulignent l’impuissance devant son jugement (Psaume 76:8)."
+    }
+  ],
+  "33:1:7": [
+    {
+      "fr": "refuge",
+      "heb": "לְמָעוֹז",
+      "tr": "lemaoz",
+      "note": "Maoz signifie forteresse ou lieu de protection ; le préfixe le introduit ici la fonction de refuge. Compare Psaume 27:1."
+    }
+  ],
+  "33:1:8": [
+    {
+      "fr": "flots",
+      "heb": "וּבְשֶׁטֶף",
+      "tr": "uveshetef",
+      "note": "Shetef évoque un flot débordant ; l’image exprime un jugement irrésistible, comme en Ésaïe 8:7-8."
+    }
+  ],
+  "33:1:9": [
+    {
+      "fr": "méditez",
+      "heb": "תְּחַשְּׁבוּן",
+      "tr": "techashshevun",
+      "note": "Forme du verbe chashav, penser ou projeter ; il désigne ici les projets dirigés contre Dieu (Psaume 2:1-4)."
+    }
+  ],
+  "33:1:10": [
+    {
+      "fr": "paille",
+      "heb": "קַשׁ",
+      "tr": "qash",
+      "note": "Le mot désigne le chaume ou la paille ; la sécheresse de cette matière accentue sa vulnérabilité au feu (Ésaïe 5:24)."
+    }
+  ],
+  "33:1:11": [
+    {
+      "fr": "méchants desseins",
+      "heb": "בְּלִיָּעַל",
+      "tr": "beliyyaal",
+      "note": "Terme associé à la perversité ou à la conduite sans valeur ; il qualifie ici le conseil hostile à Dieu (1 Samuel 25:25)."
+    }
+  ],
+  "33:1:12": [
+    {
+      "fr": "humilier",
+      "heb": "עִנִּתִךְ",
+      "tr": "innitikh",
+      "note": "Le verbe anah au piel signifie affliger ou humilier ; Dieu annonce ici la fin de cette affliction pour son peuple."
+    }
+  ],
+  "33:1:13": [
+    {
+      "fr": "joug",
+      "heb": "מֹטֵהוּ",
+      "tr": "motehu",
+      "note": "Mot désignant la barre du joug, avec le suffixe son ; image de la domination imposée (Ésaïe 9:3)."
+    }
+  ],
+  "33:1:14": [
+    {
+      "fr": "images taillées",
+      "heb": "פֶּסֶל",
+      "tr": "pesel",
+      "note": "Le terme désigne une image sculptée, distinguée dans le verset de l’image de métal fondu (Exode 20:4)."
+    }
+  ],
+  "33:1:15": [
+    {
+      "fr": "annonce la paix",
+      "heb": "מְבַשֵּׂר",
+      "tr": "mevasser",
+      "note": "Participe de basar, annoncer une bonne nouvelle ; il est associé ici à shalom, la paix (Ésaïe 52:7)."
+    }
+  ],
+  "33:2:1": [
+    {
+      "fr": "destructeur",
+      "heb": "מֵפִיץ",
+      "tr": "mefits",
+      "note": "Participe de la racine puts, disperser ; l'envahisseur défait la concentration de puissance."
+    }
+  ],
+  "33:2:2": [
+    {
+      "fr": "gloire",
+      "heb": "גְּאוֹן",
+      "tr": "geon",
+      "note": "Majesté ou grandeur ; le contexte oppose le rétablissement de Jacob à son dépouillement."
+    }
+  ],
+  "33:2:3": [
+    {
+      "fr": "bouclier",
+      "heb": "מָגֵן",
+      "tr": "magen",
+      "note": "Protection portée au combat ; ici le terme appartient à la description poétique de l'armée."
+    }
+  ],
+  "33:2:4": [
+    {
+      "fr": "éclairs",
+      "heb": "כַּבְּרָקִים",
+      "tr": "kabberaqim",
+      "note": "Comme des éclairs ; comparaison qui exprime la rapidité et l'éclat des chars."
+    }
+  ],
+  "33:2:5": [
+    {
+      "fr": "chancellent",
+      "heb": "יִכָּשְׁלוּ",
+      "tr": "yikkashlu",
+      "note": "Verbe kashal, trébucher ; les hommes réputés forts perdent leur assurance."
+    }
+  ],
+  "33:2:6": [
+    {
+      "fr": "s'écroule",
+      "heb": "נָמוֹג",
+      "tr": "namog",
+      "note": "Fondre, se dissoudre ; l'image traduit l'effondrement du palais."
+    }
+  ],
+  "33:2:7": [
+    {
+      "fr": "colombes",
+      "heb": "יוֹנִים",
+      "tr": "yonim",
+      "note": "Pluriel de yonah, colombe ; le roucoulement figure la plainte."
+    }
+  ],
+  "33:2:8": [
+    {
+      "fr": "fuient",
+      "heb": "נָסִים",
+      "tr": "nasim",
+      "note": "Participe de nus, fuir ; le mouvement de fuite contraste avec les appels à s'arrêter."
+    }
+  ],
+  "33:2:9": [
+    {
+      "fr": "pillez",
+      "heb": "בֹּזּוּ",
+      "tr": "bozzu",
+      "note": "Impératif de bazaz, prendre du butin ; répété devant l'argent et l'or."
+    }
+  ],
+  "33:2:10": [
+    {
+      "fr": "dévastation",
+      "heb": "בּוּקָה",
+      "tr": "buqah",
+      "note": "Nom de dévastation ; trois termes aux sons proches renforcent l'image du vide."
+    }
+  ],
+  "33:2:11": [
+    {
+      "fr": "repaire",
+      "heb": "מְעוֹן",
+      "tr": "meon",
+      "note": "Lieu d'habitation ou refuge ; ici la demeure des lions."
+    }
+  ],
+  "33:2:12": [
+    {
+      "fr": "proie",
+      "heb": "טֶרֶף",
+      "tr": "teref",
+      "note": "Proie arrachée ; la répétition décrit l'accumulation obtenue par prédation."
+    }
+  ],
+  "33:2:13": [
+    {
+      "fr": "messagers",
+      "heb": "מַלְאָכֵכֵה",
+      "tr": "malakhekheh",
+      "note": "Forme de malakh, messager, avec possessif ; ici les envoyés de Ninive."
+    }
+  ],
+  "33:3:1": [
+    {
+      "fr": "sanguinaire",
+      "heb": "דָּמִים",
+      "tr": "damim",
+      "note": "Pluriel de dam, sang ; ville de sang, expression de violence meurtrière."
+    }
+  ],
+  "33:3:2": [
+    {
+      "fr": "bruit",
+      "heb": "קוֹל",
+      "tr": "qol",
+      "note": "Voix ou son ; répété pour évoquer le tumulte."
+    }
+  ],
+  "33:3:3": [
+    {
+      "fr": "cadavre",
+      "heb": "פָּגֶר",
+      "tr": "pager",
+      "note": "Corps sans vie ; la multitude exprime la gravité de la catastrophe."
+    }
+  ],
+  "33:3:4": [
+    {
+      "fr": "enchantements",
+      "heb": "כְּשָׁפִים",
+      "tr": "keshafim",
+      "note": "Pratiques de sorcellerie ; la métaphore décrit aussi la séduction exercée par la cité."
+    }
+  ],
+  "33:3:5": [
+    {
+      "fr": "honte",
+      "heb": "קְלוֹנֵךְ",
+      "tr": "qelonekh",
+      "note": "Déshonneur avec possessif féminin ; l'image concerne la ville personnifiée."
+    }
+  ],
+  "33:3:6": [
+    {
+      "fr": "impuretés",
+      "heb": "שִׁקֻּצִים",
+      "tr": "shiqqu tsim",
+      "note": "Choses répugnantes ou abominations ; ici image de déshonneur."
+    }
+  ],
+  "33:3:7": [
+    {
+      "fr": "consolateurs",
+      "heb": "מְנַחֲמִים",
+      "tr": "mena hamim",
+      "note": "Participe pluriel de nacham, consoler ; la question souligne leur absence."
+    }
+  ],
+  "33:3:8": [
+    {
+      "fr": "muraille",
+      "heb": "חוֹמָתָהּ",
+      "tr": "chomatah",
+      "note": "Muraille avec possessif féminin ; les eaux de No-Amon jouent ce rôle protecteur."
+    }
+  ],
+  "33:3:9": [
+    {
+      "fr": "force",
+      "heb": "עָצְמָה",
+      "tr": "otsmah",
+      "note": "Puissance ou force ; elle est ici liée aux ressources et alliés de la ville."
+    }
+  ],
+  "33:3:10": [
+    {
+      "fr": "exil",
+      "heb": "גֹּלָה",
+      "tr": "golah",
+      "note": "Déportation ou communauté exilée ; ici le déplacement forcé."
+    }
+  ],
+  "33:3:11": [
+    {
+      "fr": "refuge",
+      "heb": "מָעוֹז",
+      "tr": "maoz",
+      "note": "Lieu fortifié, refuge ; le même nom apparaît en Nahum 1:7."
+    }
+  ],
+  "33:3:12": [
+    {
+      "fr": "primeurs",
+      "heb": "בִּכּוּרִים",
+      "tr": "bikkurim",
+      "note": "Premiers fruits ; leur chute facile illustre la vulnérabilité des forteresses."
+    }
+  ],
+  "33:3:13": [
+    {
+      "fr": "verrous",
+      "heb": "בְּרִיחָיִךְ",
+      "tr": "berichayikh",
+      "note": "Barres de fermeture, avec possessif féminin ; elles matérialisent la sécurité perdue."
+    }
+  ],
+  "33:3:14": [
+    {
+      "fr": "forteresses",
+      "heb": "מִבְצָרָיִךְ",
+      "tr": "mivtsarayikh",
+      "note": "Ouvrages fortifiés ; le possessif vise Ninive."
+    }
+  ],
+  "33:3:15": [
+    {
+      "fr": "sauterelles",
+      "heb": "אַרְבֶּה",
+      "tr": "arbeh",
+      "note": "Sauterelle, image de multitude et de dévastation."
+    }
+  ],
+  "33:3:16": [
+    {
+      "fr": "marchands",
+      "heb": "רֹכְלַיִךְ",
+      "tr": "rokhlayikh",
+      "note": "Commerçants itinérants, avec possessif ; la comparaison évoque leur nombre et leur départ."
+    }
+  ],
+  "33:3:17": [
+    {
+      "fr": "froidure",
+      "heb": "קָרָה",
+      "tr": "qarah",
+      "note": "Froid ; les insectes immobiles au froid s'envolent au soleil."
+    }
+  ],
+  "33:3:18": [
+    {
+      "fr": "bergers",
+      "heb": "רֹעֶיךָ",
+      "tr": "roekha",
+      "note": "Ceux qui font paître, image des dirigeants responsables du peuple."
+    }
+  ],
+  "33:3:19": [
+    {
+      "fr": "blessure",
+      "heb": "מַכָּתֶךָ",
+      "tr": "makkatekha",
+      "note": "Coup ou plaie, avec possessif ; sa gravité figure l'issue irréversible annoncée à l'empire."
+    }
   ]
 }

@@ -7172,5 +7172,149 @@
       "tr": "hittah",
       "note": "Blé, céréale."
     }
+  ],
+  "7:3:1": [
+    {
+      "fr": "repos",
+      "heb": "מָנוֹחַ",
+      "tr": "manoah",
+      "note": "Lieu de repos, situation stable."
+    }
+  ],
+  "7:3:2": [
+    {
+      "fr": "vanner",
+      "heb": "זָרָה",
+      "tr": "zarah",
+      "note": "Disperser, séparer le grain de la balle."
+    }
+  ],
+  "7:3:3": [
+    {
+      "fr": "oindre",
+      "heb": "סוּךְ",
+      "tr": "sukh",
+      "note": "S'enduire d'huile."
+    }
+  ],
+  "7:3:4": [
+    {
+      "fr": "découvrir",
+      "heb": "גָּלָה",
+      "tr": "galah",
+      "note": "Découvrir, enlever ce qui couvre."
+    }
+  ],
+  "7:3:5": [
+    {
+      "fr": "faire",
+      "heb": "עָשָׂה",
+      "tr": "asah",
+      "note": "Faire, accomplir."
+    }
+  ],
+  "7:3:6": [
+    {
+      "fr": "descendre",
+      "heb": "יָרַד",
+      "tr": "yarad",
+      "note": "Descendre, aller vers un lieu inférieur."
+    }
+  ],
+  "7:3:7": [
+    {
+      "fr": "doucement",
+      "heb": "לָט",
+      "tr": "lat",
+      "note": "En secret, discrètement."
+    }
+  ],
+  "7:3:8": [
+    {
+      "fr": "nuit",
+      "heb": "לַיְלָה",
+      "tr": "laylah",
+      "note": "Nuit."
+    }
+  ],
+  "7:3:9": [
+    {
+      "fr": "aile",
+      "heb": "כָּנָף",
+      "tr": "kanaf",
+      "note": "Aile ou pan de vêtement, image de protection."
+    }
+  ],
+  "7:3:10": [
+    {
+      "fr": "bonté",
+      "heb": "חֶסֶד",
+      "tr": "hesed",
+      "note": "Bonté fidèle, loyauté."
+    }
+  ],
+  "7:3:11": [
+    {
+      "fr": "vertueuse",
+      "heb": "חַיִל",
+      "tr": "hayil",
+      "note": "Force, valeur, capacité; dans cette expression, qualité de caractère."
+    }
+  ],
+  "7:3:12": [
+    {
+      "fr": "proche",
+      "heb": "קָרוֹב",
+      "tr": "qarov",
+      "note": "Proche, notamment par parenté."
+    }
+  ],
+  "7:3:13": [
+    {
+      "fr": "racheter",
+      "heb": "גָּאַל",
+      "tr": "ga'al",
+      "note": "Exercer le droit de rachat familial."
+    }
+  ],
+  "7:3:14": [
+    {
+      "fr": "matin",
+      "heb": "בֹּקֶר",
+      "tr": "boqer",
+      "note": "Matin, début du jour."
+    }
+  ],
+  "7:3:15": [
+    {
+      "fr": "orge",
+      "heb": "שְׂעֹרִים",
+      "tr": "se'orim",
+      "note": "Orge, céréale."
+    }
+  ],
+  "7:3:16": [
+    {
+      "fr": "raconter",
+      "heb": "נָגַד",
+      "tr": "nagad",
+      "note": "Faire connaître, rapporter dans la forme employée ici."
+    }
+  ],
+  "7:3:17": [
+    {
+      "fr": "à vide",
+      "heb": "רֵיקָם",
+      "tr": "reqam",
+      "note": "Sans rien, les mains vides."
+    }
+  ],
+  "7:3:18": [
+    {
+      "fr": "attendre assise",
+      "heb": "יָשַׁב",
+      "tr": "yashav",
+      "note": "S'asseoir, rester, demeurer."
+    }
   ]
 }

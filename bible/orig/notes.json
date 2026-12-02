@@ -7636,5 +7636,525 @@
       "tr": "diakoneō",
       "note": "Servir, apporter une assistance concrète."
     }
+  ],
+  "54:2:1": [
+    {
+      "fr": "fortifier",
+      "heb": "ἐνδυναμόω",
+      "tr": "endynamoō",
+      "note": "Rendre fort, fortifier."
+    }
+  ],
+  "54:2:2": [
+    {
+      "fr": "confier",
+      "heb": "παρατίθημι",
+      "tr": "paratithēmi",
+      "note": "Remettre à la garde de quelqu'un."
+    }
+  ],
+  "54:2:3": [
+    {
+      "fr": "souffrir avec",
+      "heb": "συγκακοπαθέω",
+      "tr": "synkakopatheō",
+      "note": "Partager les souffrances."
+    }
+  ],
+  "54:2:4": [
+    {
+      "fr": "s'embarrasser",
+      "heb": "ἐμπλέκω",
+      "tr": "emplekō",
+      "note": "S'enchevêtrer, se laisser prendre."
+    }
+  ],
+  "54:2:5": [
+    {
+      "fr": "selon les règles",
+      "heb": "νομίμως",
+      "tr": "nomimōs",
+      "note": "Légalement, conformément aux règles."
+    }
+  ],
+  "54:2:6": [
+    {
+      "fr": "cultivateur",
+      "heb": "γεωργός",
+      "tr": "geōrgos",
+      "note": "Agriculteur, cultivateur."
+    }
+  ],
+  "54:2:7": [
+    {
+      "fr": "intelligence",
+      "heb": "σύνεσις",
+      "tr": "synesis",
+      "note": "Compréhension, discernement."
+    }
+  ],
+  "54:2:8": [
+    {
+      "fr": "ressusciter",
+      "heb": "ἐγείρω",
+      "tr": "egeirō",
+      "note": "Relever, réveiller, ressusciter."
+    }
+  ],
+  "54:2:9": [
+    {
+      "fr": "lier",
+      "heb": "δέω",
+      "tr": "deō",
+      "note": "Attacher, enchaîner."
+    }
+  ],
+  "54:2:10": [
+    {
+      "fr": "endurer",
+      "heb": "ὑπομένω",
+      "tr": "hypomenō",
+      "note": "Supporter avec persévérance."
+    }
+  ],
+  "54:2:11": [
+    {
+      "fr": "vivre avec",
+      "heb": "συζάω",
+      "tr": "syzaō",
+      "note": "Vivre conjointement avec quelqu'un."
+    }
+  ],
+  "54:2:12": [
+    {
+      "fr": "régner avec",
+      "heb": "συμβασιλεύω",
+      "tr": "symbasileuō",
+      "note": "Régner conjointement."
+    }
+  ],
+  "54:2:13": [
+    {
+      "fr": "fidèle",
+      "heb": "πιστός",
+      "tr": "pistos",
+      "note": "Fidèle, digne de confiance."
+    }
+  ],
+  "54:2:14": [
+    {
+      "fr": "disputer de mots",
+      "heb": "λογομαχέω",
+      "tr": "logomacheō",
+      "note": "Se quereller au sujet des mots."
+    }
+  ],
+  "54:2:15": [
+    {
+      "fr": "dispenser droitement",
+      "heb": "ὀρθοτομέω",
+      "tr": "orthotomeō",
+      "note": "Littéralement couper droit; ici traiter correctement la parole."
+    }
+  ],
+  "54:2:16": [
+    {
+      "fr": "discours vains",
+      "heb": "κενοφωνία",
+      "tr": "kenophōnia",
+      "note": "Parole vide, discours creux."
+    }
+  ],
+  "54:2:17": [
+    {
+      "fr": "gangrène",
+      "heb": "γάγγραινα",
+      "tr": "gangraina",
+      "note": "Gangrène, image d'une propagation destructrice."
+    }
+  ],
+  "54:2:18": [
+    {
+      "fr": "résurrection",
+      "heb": "ἀνάστασις",
+      "tr": "anastasis",
+      "note": "Relèvement, résurrection."
+    }
+  ],
+  "54:2:19": [
+    {
+      "fr": "sceau",
+      "heb": "σφραγίς",
+      "tr": "sphragis",
+      "note": "Sceau, marque d'authentification."
+    }
+  ],
+  "54:2:20": [
+    {
+      "fr": "récipient",
+      "heb": "σκεῦος",
+      "tr": "skeuos",
+      "note": "Vase, objet, instrument."
+    }
+  ],
+  "54:2:21": [
+    {
+      "fr": "utile",
+      "heb": "εὔχρηστος",
+      "tr": "euchrēstos",
+      "note": "Utile, propre à un usage."
+    }
+  ],
+  "54:2:22": [
+    {
+      "fr": "poursuivre",
+      "heb": "διώκω",
+      "tr": "diōkō",
+      "note": "Poursuivre activement, rechercher."
+    }
+  ],
+  "54:2:23": [
+    {
+      "fr": "querelles",
+      "heb": "μάχη",
+      "tr": "machē",
+      "note": "Combat, dispute."
+    }
+  ],
+  "54:2:24": [
+    {
+      "fr": "patient",
+      "heb": "ἀνεξίκακος",
+      "tr": "anexikakos",
+      "note": "Capable de supporter le mal sans représailles."
+    }
+  ],
+  "54:2:25": [
+    {
+      "fr": "repentance",
+      "heb": "μετάνοια",
+      "tr": "metanoia",
+      "note": "Changement de pensée et d'orientation."
+    }
+  ],
+  "54:2:26": [
+    {
+      "fr": "retrouver ses esprits",
+      "heb": "ἀνανήφω",
+      "tr": "ananēphō",
+      "note": "Revenir à la sobriété, retrouver sa lucidité."
+    }
+  ],
+  "54:3:1": [
+    {
+      "fr": "difficile",
+      "heb": "χαλεπός",
+      "tr": "chalepos",
+      "note": "Pénible, rude, dangereux."
+    }
+  ],
+  "54:3:2": [
+    {
+      "fr": "égoïste",
+      "heb": "φίλαυτος",
+      "tr": "philautos",
+      "note": "Amoureux de soi-même."
+    }
+  ],
+  "54:3:3": [
+    {
+      "fr": "calomniateur",
+      "heb": "διάβολος",
+      "tr": "diabolos",
+      "note": "Accusateur, calomniateur; ici adjectif appliqué à des humains."
+    }
+  ],
+  "54:3:4": [
+    {
+      "fr": "ami du plaisir",
+      "heb": "φιλήδονος",
+      "tr": "philēdonos",
+      "note": "Qui aime le plaisir."
+    }
+  ],
+  "54:3:5": [
+    {
+      "fr": "piété",
+      "heb": "εὐσέβεια",
+      "tr": "eusebeia",
+      "note": "Piété, respect vécu envers Dieu."
+    }
+  ],
+  "54:3:6": [
+    {
+      "fr": "captiver",
+      "heb": "αἰχμαλωτίζω",
+      "tr": "aichmalōtizō",
+      "note": "Faire captif, prendre sous son contrôle."
+    }
+  ],
+  "54:3:7": [
+    {
+      "fr": "connaissance",
+      "heb": "ἐπίγνωσις",
+      "tr": "epignōsis",
+      "note": "Connaissance, reconnaissance."
+    }
+  ],
+  "54:3:8": [
+    {
+      "fr": "s'opposer",
+      "heb": "ἀνθίστημι",
+      "tr": "anthistēmi",
+      "note": "Résister, s'opposer."
+    }
+  ],
+  "54:3:9": [
+    {
+      "fr": "folie",
+      "heb": "ἄνοια",
+      "tr": "anoia",
+      "note": "Manque de discernement, déraison."
+    }
+  ],
+  "54:3:10": [
+    {
+      "fr": "suivre de près",
+      "heb": "παρακολουθέω",
+      "tr": "parakoloutheō",
+      "note": "Suivre attentivement, observer de près."
+    }
+  ],
+  "54:3:11": [
+    {
+      "fr": "délivrer",
+      "heb": "ῥύομαι",
+      "tr": "rhyomai",
+      "note": "Arracher au danger, délivrer."
+    }
+  ],
+  "54:3:12": [
+    {
+      "fr": "persécuter",
+      "heb": "διώκω",
+      "tr": "diōkō",
+      "note": "Poursuivre, persécuter dans ce contexte."
+    }
+  ],
+  "54:3:13": [
+    {
+      "fr": "égarer",
+      "heb": "πλανάω",
+      "tr": "planaō",
+      "note": "Faire errer, tromper."
+    }
+  ],
+  "54:3:14": [
+    {
+      "fr": "demeurer",
+      "heb": "μένω",
+      "tr": "menō",
+      "note": "Rester, persister."
+    }
+  ],
+  "54:3:15": [
+    {
+      "fr": "rendre sage",
+      "heb": "σοφίζω",
+      "tr": "sophizō",
+      "note": "Rendre sage, donner de la sagesse."
+    }
+  ],
+  "54:3:16": [
+    {
+      "fr": "inspirée de Dieu",
+      "heb": "θεόπνευστος",
+      "tr": "theopneustos",
+      "note": "Soufflée par Dieu, inspirée de Dieu."
+    }
+  ],
+  "54:3:17": [
+    {
+      "fr": "équipé",
+      "heb": "ἐξαρτίζω",
+      "tr": "exartizō",
+      "note": "Équiper complètement, rendre apte."
+    }
+  ],
+  "54:4:1": [
+    {
+      "fr": "juger",
+      "heb": "κρίνω",
+      "tr": "krinō",
+      "note": "Juger, rendre une décision."
+    }
+  ],
+  "54:4:2": [
+    {
+      "fr": "proclamer",
+      "heb": "κηρύσσω",
+      "tr": "kēryssō",
+      "note": "Annoncer publiquement, proclamer."
+    }
+  ],
+  "54:4:3": [
+    {
+      "fr": "démanger",
+      "heb": "κνήθω",
+      "tr": "knēthō",
+      "note": "Gratter, démanger; image du désir d'entendre ce qui plaît."
+    }
+  ],
+  "54:4:4": [
+    {
+      "fr": "fable",
+      "heb": "μῦθος",
+      "tr": "mythos",
+      "note": "Récit, mythe; ici opposé à la vérité."
+    }
+  ],
+  "54:4:5": [
+    {
+      "fr": "évangéliste",
+      "heb": "εὐαγγελιστής",
+      "tr": "euangelistēs",
+      "note": "Personne qui annonce la bonne nouvelle."
+    }
+  ],
+  "54:4:6": [
+    {
+      "fr": "verser en libation",
+      "heb": "σπένδω",
+      "tr": "spendō",
+      "note": "Verser une offrande liquide."
+    }
+  ],
+  "54:4:7": [
+    {
+      "fr": "course",
+      "heb": "δρόμος",
+      "tr": "dromos",
+      "note": "Course, parcours."
+    }
+  ],
+  "54:4:8": [
+    {
+      "fr": "couronne",
+      "heb": "στέφανος",
+      "tr": "stephanos",
+      "note": "Couronne de victoire ou d'honneur."
+    }
+  ],
+  "54:4:9": [
+    {
+      "fr": "se hâter",
+      "heb": "σπουδάζω",
+      "tr": "spoudazō",
+      "note": "S'empresser, faire tout son possible."
+    }
+  ],
+  "54:4:10": [
+    {
+      "fr": "siècle",
+      "heb": "αἰών",
+      "tr": "aiōn",
+      "note": "Âge, époque; ici le monde présent."
+    }
+  ],
+  "54:4:11": [
+    {
+      "fr": "utile",
+      "heb": "εὔχρηστος",
+      "tr": "euchrēstos",
+      "note": "Utile, apte à servir."
+    }
+  ],
+  "54:4:12": [
+    {
+      "fr": "envoyer",
+      "heb": "ἀποστέλλω",
+      "tr": "apostellō",
+      "note": "Envoyer, dépêcher."
+    }
+  ],
+  "54:4:13": [
+    {
+      "fr": "parchemin",
+      "heb": "μεμβράνα",
+      "tr": "membrana",
+      "note": "Support d'écriture en peau préparée."
+    }
+  ],
+  "54:4:14": [
+    {
+      "fr": "rendre",
+      "heb": "ἀποδίδωμι",
+      "tr": "apodidōmi",
+      "note": "Rendre, restituer, rétribuer."
+    }
+  ],
+  "54:4:15": [
+    {
+      "fr": "se garder",
+      "heb": "φυλάσσω",
+      "tr": "phylassō",
+      "note": "Garder, se protéger."
+    }
+  ],
+  "54:4:16": [
+    {
+      "fr": "imputer",
+      "heb": "λογίζομαι",
+      "tr": "logizomai",
+      "note": "Compter, porter au compte."
+    }
+  ],
+  "54:4:17": [
+    {
+      "fr": "fortifier",
+      "heb": "ἐνδυναμόω",
+      "tr": "endynamoō",
+      "note": "Donner de la force."
+    }
+  ],
+  "54:4:18": [
+    {
+      "fr": "sauver",
+      "heb": "σῴζω",
+      "tr": "sōzō",
+      "note": "Sauver, délivrer, préserver."
+    }
+  ],
+  "54:4:19": [
+    {
+      "fr": "saluer",
+      "heb": "ἀσπάζομαι",
+      "tr": "aspazomai",
+      "note": "Saluer, accueillir."
+    }
+  ],
+  "54:4:20": [
+    {
+      "fr": "être malade",
+      "heb": "ἀσθενέω",
+      "tr": "astheneō",
+      "note": "Être faible, être malade."
+    }
+  ],
+  "54:4:21": [
+    {
+      "fr": "hiver",
+      "heb": "χειμών",
+      "tr": "cheimōn",
+      "note": "Hiver, saison de mauvais temps."
+    }
+  ],
+  "54:4:22": [
+    {
+      "fr": "grâce",
+      "heb": "χάρις",
+      "tr": "charis",
+      "note": "Faveur, grâce, bienfait gratuit."
+    }
   ]
 }

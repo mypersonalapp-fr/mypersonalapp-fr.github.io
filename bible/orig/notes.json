@@ -5484,5 +5484,749 @@
       "tr": "pneumatos",
       "note": "Génitif de pneuma ; ici dans la bénédiction adressée aux destinataires."
     }
+  ],
+  "55:1:1": [
+    {
+      "fr": "vérité",
+      "heb": "ἀληθείας",
+      "tr": "alētheias",
+      "note": "Génitif de alētheia, vérité."
+    }
+  ],
+  "55:1:2": [
+    {
+      "fr": "espérance",
+      "heb": "ἐλπίδι",
+      "tr": "elpidi",
+      "note": "Datif de elpis, attente confiante."
+    }
+  ],
+  "55:1:3": [
+    {
+      "fr": "proclamation",
+      "heb": "κηρύγματι",
+      "tr": "kērygmati",
+      "note": "Datif de kērygma, message proclamé."
+    }
+  ],
+  "55:1:4": [
+    {
+      "fr": "enfant",
+      "heb": "τέκνῳ",
+      "tr": "teknō",
+      "note": "Datif de teknon, enfant."
+    }
+  ],
+  "55:1:5": [
+    {
+      "fr": "anciens",
+      "heb": "πρεσβυτέρους",
+      "tr": "presbyterous",
+      "note": "Accusatif pluriel, responsables anciens."
+    }
+  ],
+  "55:1:6": [
+    {
+      "fr": "irréprochable",
+      "heb": "ἀνέγκλητος",
+      "tr": "anenklētos",
+      "note": "Non exposé à une accusation fondée."
+    }
+  ],
+  "55:1:7": [
+    {
+      "fr": "intendant",
+      "heb": "οἰκονόμον",
+      "tr": "oikonomon",
+      "note": "Gestionnaire d'une maison ou de biens confiés."
+    }
+  ],
+  "55:1:8": [
+    {
+      "fr": "hospitalier",
+      "heb": "φιλόξενον",
+      "tr": "philoxenon",
+      "note": "Adjectif désignant celui qui accueille les étrangers."
+    }
+  ],
+  "55:1:9": [
+    {
+      "fr": "saine",
+      "heb": "ὑγιαινούσῃ",
+      "tr": "hygiainousē",
+      "note": "Participe de hygiainō, être en bonne santé ; figurativement, être sain."
+    }
+  ],
+  "55:1:10": [
+    {
+      "fr": "trompeurs",
+      "heb": "φρεναπάται",
+      "tr": "phrenapatai",
+      "note": "Personnes qui trompent l'esprit."
+    }
+  ],
+  "55:1:11": [
+    {
+      "fr": "gain",
+      "heb": "κέρδους",
+      "tr": "kerdous",
+      "note": "Génitif de kerdos, profit."
+    }
+  ],
+  "55:1:12": [
+    {
+      "fr": "menteurs",
+      "heb": "ψεῦσται",
+      "tr": "pseustai",
+      "note": "Pluriel de pseustēs, menteur."
+    }
+  ],
+  "55:1:13": [
+    {
+      "fr": "reprends",
+      "heb": "ἔλεγχε",
+      "tr": "elenche",
+      "note": "Impératif de elenchō, reprendre ou convaincre."
+    }
+  ],
+  "55:1:14": [
+    {
+      "fr": "mythes",
+      "heb": "μύθοις",
+      "tr": "mythois",
+      "note": "Datif pluriel de mythos, récit ou fable."
+    }
+  ],
+  "55:1:15": [
+    {
+      "fr": "conscience",
+      "heb": "συνείδησις",
+      "tr": "syneidēsis",
+      "note": "Faculté de conscience morale."
+    }
+  ],
+  "55:1:16": [
+    {
+      "fr": "renient",
+      "heb": "ἀρνοῦνται",
+      "tr": "arnountai",
+      "note": "Présent de arneomai, nier ou renier."
+    }
+  ],
+  "55:2:1": [
+    {
+      "fr": "enseignement",
+      "heb": "διδασκαλίᾳ",
+      "tr": "didaskalia",
+      "note": "Datif de didaskalia, enseignement."
+    }
+  ],
+  "55:2:2": [
+    {
+      "fr": "persévérance",
+      "heb": "ὑπομονῇ",
+      "tr": "hypomonē",
+      "note": "Endurance ou constance dans l'épreuve."
+    }
+  ],
+  "55:2:3": [
+    {
+      "fr": "enseignant le bien",
+      "heb": "καλοδιδασκάλους",
+      "tr": "kalodidaskalous",
+      "note": "Adjectif composé désignant celles qui enseignent le bien."
+    }
+  ],
+  "55:2:4": [
+    {
+      "fr": "encourager",
+      "heb": "σωφρονίζωσιν",
+      "tr": "sōphronizōsin",
+      "note": "Subjonctif de sōphronizō, former au discernement."
+    }
+  ],
+  "55:2:5": [
+    {
+      "fr": "sensées",
+      "heb": "σώφρονας",
+      "tr": "sōphronas",
+      "note": "Accusatif pluriel, raisonnables ou maîtresses d'elles-mêmes."
+    }
+  ],
+  "55:2:6": [
+    {
+      "fr": "être raisonnable",
+      "heb": "σωφρονεῖν",
+      "tr": "sōphronein",
+      "note": "Infinitif, faire preuve de discernement."
+    }
+  ],
+  "55:2:7": [
+    {
+      "fr": "modèle",
+      "heb": "τύπον",
+      "tr": "typon",
+      "note": "Accusatif de typos, exemple ou empreinte."
+    }
+  ],
+  "55:2:8": [
+    {
+      "fr": "irréprochable",
+      "heb": "ἀκατάγνωστον",
+      "tr": "akatagnōston",
+      "note": "Qui ne mérite pas de condamnation."
+    }
+  ],
+  "55:2:9": [
+    {
+      "fr": "esclaves",
+      "heb": "δούλους",
+      "tr": "doulous",
+      "note": "Accusatif pluriel de doulos, esclave ou serviteur."
+    }
+  ],
+  "55:2:10": [
+    {
+      "fr": "orner",
+      "heb": "κοσμῶσιν",
+      "tr": "kosmōsin",
+      "note": "Subjonctif de kosmeō, parer ou rendre attrayant."
+    }
+  ],
+  "55:2:11": [
+    {
+      "fr": "salvatrice",
+      "heb": "σωτήριος",
+      "tr": "sōtērios",
+      "note": "Adjectif relatif au salut."
+    }
+  ],
+  "55:2:12": [
+    {
+      "fr": "éduquant",
+      "heb": "παιδεύουσα",
+      "tr": "paideuousa",
+      "note": "Participe de paideuō, former ou discipliner."
+    }
+  ],
+  "55:2:13": [
+    {
+      "fr": "manifestation",
+      "heb": "ἐπιφάνειαν",
+      "tr": "epiphaneian",
+      "note": "Apparition ou manifestation visible."
+    }
+  ],
+  "55:2:14": [
+    {
+      "fr": "racheter",
+      "heb": "λυτρώσηται",
+      "tr": "lytrōsētai",
+      "note": "Subjonctif de lytroō, délivrer par rachat."
+    }
+  ],
+  "55:2:15": [
+    {
+      "fr": "autorité",
+      "heb": "ἐπιταγῆς",
+      "tr": "epitagēs",
+      "note": "Génitif de epitagē, ordre ou autorité."
+    }
+  ],
+  "55:3:1": [
+    {
+      "fr": "être prêt",
+      "heb": "ἑτοίμους",
+      "tr": "hetoimous",
+      "note": "Adjectif pluriel, disposés ou préparés."
+    }
+  ],
+  "55:3:2": [
+    {
+      "fr": "douceur",
+      "heb": "πραΰτητα",
+      "tr": "prautēta",
+      "note": "Douceur ou disposition non agressive."
+    }
+  ],
+  "55:3:3": [
+    {
+      "fr": "égarés",
+      "heb": "πλανώμενοι",
+      "tr": "planōmenoi",
+      "note": "Participe de planaō, errer ou être trompé."
+    }
+  ],
+  "55:3:4": [
+    {
+      "fr": "amour des humains",
+      "heb": "φιλανθρωπία",
+      "tr": "philanthrōpia",
+      "note": "Bienveillance envers les êtres humains."
+    }
+  ],
+  "55:3:5": [
+    {
+      "fr": "renouvellement",
+      "heb": "ἀνακαινώσεως",
+      "tr": "anakainōseōs",
+      "note": "Génitif de anakainōsis, renouvellement."
+    }
+  ],
+  "55:3:6": [
+    {
+      "fr": "répandit",
+      "heb": "ἐξέχεεν",
+      "tr": "execheen",
+      "note": "Aoriste de ekcheō, verser ou répandre."
+    }
+  ],
+  "55:3:7": [
+    {
+      "fr": "héritiers",
+      "heb": "κληρονόμοι",
+      "tr": "klēronomoi",
+      "note": "Pluriel de klēronomos, héritier."
+    }
+  ],
+  "55:3:8": [
+    {
+      "fr": "s'appliquer",
+      "heb": "φροντίζωσιν",
+      "tr": "phrontizōsin",
+      "note": "Subjonctif de phrontizō, prendre soin ou s'appliquer."
+    }
+  ],
+  "55:3:9": [
+    {
+      "fr": "vaines",
+      "heb": "μάταιοι",
+      "tr": "mataioi",
+      "note": "Adjectif pluriel, sans résultat ou futile."
+    }
+  ],
+  "55:3:10": [
+    {
+      "fr": "factieux",
+      "heb": "αἱρετικὸν",
+      "tr": "hairetikon",
+      "note": "Adjectif désignant ici une personne partisane ou divisive."
+    }
+  ],
+  "55:3:11": [
+    {
+      "fr": "condamné par lui-même",
+      "heb": "αὐτοκατάκριτος",
+      "tr": "autokatakritos",
+      "note": "Adjectif composé, qui se condamne lui-même."
+    }
+  ],
+  "55:3:12": [
+    {
+      "fr": "hiverner",
+      "heb": "παραχειμάσαι",
+      "tr": "paracheimasai",
+      "note": "Infinitif aoriste, passer l'hiver."
+    }
+  ],
+  "55:3:13": [
+    {
+      "fr": "accompagner",
+      "heb": "πρόπεμψον",
+      "tr": "propempson",
+      "note": "Impératif de propempō, faire partir avec assistance."
+    }
+  ],
+  "55:3:14": [
+    {
+      "fr": "sans fruit",
+      "heb": "ἄκαρποι",
+      "tr": "akarpoi",
+      "note": "Adjectif pluriel, improductifs."
+    }
+  ],
+  "55:3:15": [
+    {
+      "fr": "grâce",
+      "heb": "χάρις",
+      "tr": "charis",
+      "note": "Faveur bienveillante, ici bénédiction finale."
+    }
+  ],
+  "52:1:1": [
+    {
+      "fr": "Église",
+      "heb": "ἐκκλησίᾳ",
+      "tr": "ekklēsia",
+      "note": "Datif de ekklēsia, assemblée."
+    }
+  ],
+  "52:1:2": [
+    {
+      "fr": "paix",
+      "heb": "εἰρήνη",
+      "tr": "eirēnē",
+      "note": "Paix ou état de réconciliation."
+    }
+  ],
+  "52:1:3": [
+    {
+      "fr": "croît fortement",
+      "heb": "ὑπεραυξάνει",
+      "tr": "hyperauxanei",
+      "note": "Verbe intensif, croître abondamment."
+    }
+  ],
+  "52:1:4": [
+    {
+      "fr": "persévérance",
+      "heb": "ὑπομονῆς",
+      "tr": "hypomonēs",
+      "note": "Génitif de hypomonē, endurance."
+    }
+  ],
+  "52:1:5": [
+    {
+      "fr": "jugement",
+      "heb": "κρίσεως",
+      "tr": "kriseōs",
+      "note": "Génitif de krisis, jugement."
+    }
+  ],
+  "52:1:6": [
+    {
+      "fr": "rendre en retour",
+      "heb": "ἀνταποδοῦναι",
+      "tr": "antapodounai",
+      "note": "Infinitif aoriste, rendre en retour."
+    }
+  ],
+  "52:1:7": [
+    {
+      "fr": "révélation",
+      "heb": "ἀποκαλύψει",
+      "tr": "apokalypsei",
+      "note": "Datif de apokalypsis, dévoilement."
+    }
+  ],
+  "52:1:8": [
+    {
+      "fr": "obéir",
+      "heb": "ὑπακούουσιν",
+      "tr": "hypakouousin",
+      "note": "Participe de hypakouō, écouter avec obéissance."
+    }
+  ],
+  "52:1:9": [
+    {
+      "fr": "destruction",
+      "heb": "ὄλεθρον",
+      "tr": "olethron",
+      "note": "Accusatif de olethros, ruine ou destruction."
+    }
+  ],
+  "52:1:10": [
+    {
+      "fr": "être glorifié",
+      "heb": "ἐνδοξασθῆναι",
+      "tr": "endoxasthēnai",
+      "note": "Infinitif aoriste passif, être glorifié."
+    }
+  ],
+  "52:1:11": [
+    {
+      "fr": "appel",
+      "heb": "κλήσεως",
+      "tr": "klēseōs",
+      "note": "Génitif de klēsis, appel."
+    }
+  ],
+  "52:1:12": [
+    {
+      "fr": "nom",
+      "heb": "ὄνομα",
+      "tr": "onoma",
+      "note": "Nom, pouvant représenter la personne et son autorité."
+    }
+  ],
+  "52:2:1": [
+    {
+      "fr": "rassemblement",
+      "heb": "ἐπισυναγωγῆς",
+      "tr": "episynagōgēs",
+      "note": "Génitif de episynagōgē, rassemblement."
+    }
+  ],
+  "52:2:2": [
+    {
+      "fr": "être ébranlés",
+      "heb": "σαλευθῆναι",
+      "tr": "saleuthēnai",
+      "note": "Infinitif aoriste passif, être secoué."
+    }
+  ],
+  "52:2:3": [
+    {
+      "fr": "révolte",
+      "heb": "ἀποστασία",
+      "tr": "apostasia",
+      "note": "Défection, rébellion ou abandon."
+    }
+  ],
+  "52:2:4": [
+    {
+      "fr": "s'élevant",
+      "heb": "ὑπεραιρόμενος",
+      "tr": "hyperairomenos",
+      "note": "Participe, s'élever excessivement."
+    }
+  ],
+  "52:2:5": [
+    {
+      "fr": "souvenez-vous",
+      "heb": "μνημονεύετε",
+      "tr": "mnēmoneuete",
+      "note": "Présent de mnēmoneuō, se souvenir."
+    }
+  ],
+  "52:2:6": [
+    {
+      "fr": "ce qui retient",
+      "heb": "κατέχον",
+      "tr": "katechon",
+      "note": "Participe neutre de katechō, retenir."
+    }
+  ],
+  "52:2:7": [
+    {
+      "fr": "mystère",
+      "heb": "μυστήριον",
+      "tr": "mystērion",
+      "note": "Réalité cachée ou mystère."
+    }
+  ],
+  "52:2:8": [
+    {
+      "fr": "souffle",
+      "heb": "πνεύματι",
+      "tr": "pneumati",
+      "note": "Datif de pneuma, souffle ou esprit."
+    }
+  ],
+  "52:2:9": [
+    {
+      "fr": "activité",
+      "heb": "ἐνέργειαν",
+      "tr": "energeian",
+      "note": "Accusatif de energeia, action efficace."
+    }
+  ],
+  "52:2:10": [
+    {
+      "fr": "tromperie",
+      "heb": "ἀπάτῃ",
+      "tr": "apatē",
+      "note": "Datif de apatē, tromperie."
+    }
+  ],
+  "52:2:11": [
+    {
+      "fr": "égarement",
+      "heb": "πλάνης",
+      "tr": "planēs",
+      "note": "Génitif de planē, erreur ou égarement."
+    }
+  ],
+  "52:2:12": [
+    {
+      "fr": "injustice",
+      "heb": "ἀδικίᾳ",
+      "tr": "adikia",
+      "note": "Datif de adikia, injustice."
+    }
+  ],
+  "52:2:13": [
+    {
+      "fr": "sanctification",
+      "heb": "ἁγιασμῷ",
+      "tr": "hagiasmō",
+      "note": "Datif de hagiasmos, consécration ou sanctification."
+    }
+  ],
+  "52:2:14": [
+    {
+      "fr": "acquisition",
+      "heb": "περιποίησιν",
+      "tr": "peripoiēsin",
+      "note": "Obtention ou possession."
+    }
+  ],
+  "52:2:15": [
+    {
+      "fr": "traditions",
+      "heb": "παραδόσεις",
+      "tr": "paradoseis",
+      "note": "Accusatif pluriel, enseignements transmis."
+    }
+  ],
+  "52:2:16": [
+    {
+      "fr": "consolation",
+      "heb": "παράκλησιν",
+      "tr": "paraklēsin",
+      "note": "Encouragement ou consolation."
+    }
+  ],
+  "52:2:17": [
+    {
+      "fr": "affermisse",
+      "heb": "στηρίξαι",
+      "tr": "stērixai",
+      "note": "Optatif aoriste de stērizō, rendre ferme."
+    }
+  ],
+  "52:3:1": [
+    {
+      "fr": "courre",
+      "heb": "τρέχῃ",
+      "tr": "trechē",
+      "note": "Subjonctif de trechō, courir ; image de diffusion."
+    }
+  ],
+  "52:3:2": [
+    {
+      "fr": "être délivrés",
+      "heb": "ῥυσθῶμεν",
+      "tr": "rhysthōmen",
+      "note": "Subjonctif aoriste passif, être délivrés."
+    }
+  ],
+  "52:3:3": [
+    {
+      "fr": "fidèle",
+      "heb": "πιστός",
+      "tr": "pistos",
+      "note": "Adjectif, fiable ou fidèle."
+    }
+  ],
+  "52:3:4": [
+    {
+      "fr": "confiance",
+      "heb": "πεποίθαμεν",
+      "tr": "pepoithamen",
+      "note": "Parfait de peithō, avoir confiance."
+    }
+  ],
+  "52:3:5": [
+    {
+      "fr": "dirige",
+      "heb": "κατευθύναι",
+      "tr": "kateuthynai",
+      "note": "Optatif aoriste, orienter ou diriger."
+    }
+  ],
+  "52:3:6": [
+    {
+      "fr": "dans le désordre",
+      "heb": "ἀτάκτως",
+      "tr": "ataktōs",
+      "note": "Adverbe, de manière désordonnée."
+    }
+  ],
+  "52:3:7": [
+    {
+      "fr": "imiter",
+      "heb": "μιμεῖσθαι",
+      "tr": "mimeisthai",
+      "note": "Infinitif de mimeomai, imiter."
+    }
+  ],
+  "52:3:8": [
+    {
+      "fr": "labeur",
+      "heb": "κόπῳ",
+      "tr": "kopō",
+      "note": "Datif de kopos, travail fatigant."
+    }
+  ],
+  "52:3:9": [
+    {
+      "fr": "droit",
+      "heb": "ἐξουσίαν",
+      "tr": "exousian",
+      "note": "Accusatif de exousia, droit ou autorité."
+    }
+  ],
+  "52:3:10": [
+    {
+      "fr": "veut",
+      "heb": "θέλει",
+      "tr": "thelei",
+      "note": "Présent de thelō, vouloir."
+    }
+  ],
+  "52:3:11": [
+    {
+      "fr": "s'affairant",
+      "heb": "περιεργαζομένους",
+      "tr": "periergazomenous",
+      "note": "Participe, s'occuper de choses qui ne regardent pas."
+    }
+  ],
+  "52:3:12": [
+    {
+      "fr": "tranquillité",
+      "heb": "ἡσυχίας",
+      "tr": "hēsychias",
+      "note": "Génitif de hēsychia, calme ou tranquillité."
+    }
+  ],
+  "52:3:13": [
+    {
+      "fr": "faire le bien",
+      "heb": "καλοποιοῦντες",
+      "tr": "kalopoiountes",
+      "note": "Participe de kalopoieō, agir bien."
+    }
+  ],
+  "52:3:14": [
+    {
+      "fr": "notez",
+      "heb": "σημειοῦσθε",
+      "tr": "sēmeiousthe",
+      "note": "Impératif de sēmeioomai, prendre note."
+    }
+  ],
+  "52:3:15": [
+    {
+      "fr": "avertissez",
+      "heb": "νουθετεῖτε",
+      "tr": "noutheteite",
+      "note": "Impératif de noutheteō, avertir ou conseiller."
+    }
+  ],
+  "52:3:16": [
+    {
+      "fr": "paix",
+      "heb": "εἰρήνης",
+      "tr": "eirēnēs",
+      "note": "Génitif de eirēnē, paix."
+    }
+  ],
+  "52:3:17": [
+    {
+      "fr": "signe",
+      "heb": "σημεῖον",
+      "tr": "sēmeion",
+      "note": "Marque distinctive ou signe."
+    }
+  ],
+  "52:3:18": [
+    {
+      "fr": "grâce",
+      "heb": "χάρις",
+      "tr": "charis",
+      "note": "Faveur bienveillante, bénédiction finale."
+    }
   ]
 }

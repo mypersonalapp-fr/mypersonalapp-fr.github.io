@@ -6812,5 +6812,181 @@
       "tr": "shokhen",
       "note": "Participe de shakhan, habiter ou demeurer."
     }
+  ],
+  "7:1:1": [
+    {
+      "fr": "famine",
+      "heb": "רָעָב",
+      "tr": "ra'av",
+      "note": "Manque de nourriture."
+    }
+  ],
+  "7:1:2": [
+    {
+      "fr": "demeurer",
+      "heb": "יָשַׁב",
+      "tr": "yashav",
+      "note": "Habiter, s'établir."
+    }
+  ],
+  "7:1:3": [
+    {
+      "fr": "mourut",
+      "heb": "מוּת",
+      "tr": "mut",
+      "note": "Mourir."
+    }
+  ],
+  "7:1:4": [
+    {
+      "fr": "femmes",
+      "heb": "נָשִׁים",
+      "tr": "nashim",
+      "note": "Femmes ou épouses."
+    }
+  ],
+  "7:1:5": [
+    {
+      "fr": "resta",
+      "heb": "שָׁאַר",
+      "tr": "sha'ar",
+      "note": "Rester, être laissé."
+    }
+  ],
+  "7:1:6": [
+    {
+      "fr": "visiter",
+      "heb": "פָּקַד",
+      "tr": "paqad",
+      "note": "Intervenir, prendre soin selon le contexte."
+    }
+  ],
+  "7:1:7": [
+    {
+      "fr": "retourner",
+      "heb": "שׁוּב",
+      "tr": "shuv",
+      "note": "Revenir, retourner."
+    }
+  ],
+  "7:1:8": [
+    {
+      "fr": "bonté",
+      "heb": "חֶסֶד",
+      "tr": "hesed",
+      "note": "Bonté loyale, fidélité relationnelle."
+    }
+  ],
+  "7:1:9": [
+    {
+      "fr": "repos",
+      "heb": "מְנוּחָה",
+      "tr": "menuhah",
+      "note": "Repos, lieu de tranquillité."
+    }
+  ],
+  "7:1:10": [
+    {
+      "fr": "peuple",
+      "heb": "עַם",
+      "tr": "am",
+      "note": "Peuple, communauté."
+    }
+  ],
+  "7:1:11": [
+    {
+      "fr": "fils",
+      "heb": "בָּנִים",
+      "tr": "banim",
+      "note": "Fils, enfants masculins."
+    }
+  ],
+  "7:1:12": [
+    {
+      "fr": "espérance",
+      "heb": "תִּקְוָה",
+      "tr": "tiqvah",
+      "note": "Attente, espoir."
+    }
+  ],
+  "7:1:13": [
+    {
+      "fr": "main",
+      "heb": "יָד",
+      "tr": "yad",
+      "note": "Main, image de puissance ou d'action."
+    }
+  ],
+  "7:1:14": [
+    {
+      "fr": "s'attacher",
+      "heb": "דָּבַק",
+      "tr": "davaq",
+      "note": "Adhérer, rester étroitement lié."
+    }
+  ],
+  "7:1:15": [
+    {
+      "fr": "dieux",
+      "heb": "אֱלֹהִים",
+      "tr": "elohim",
+      "note": "Dieu ou dieux selon le contexte."
+    }
+  ],
+  "7:1:16": [
+    {
+      "fr": "Dieu",
+      "heb": "אֱלֹהִים",
+      "tr": "elohim",
+      "note": "Désigne ici le Dieu de Naomi."
+    }
+  ],
+  "7:1:17": [
+    {
+      "fr": "mort",
+      "heb": "מָוֶת",
+      "tr": "mavet",
+      "note": "Mort."
+    }
+  ],
+  "7:1:18": [
+    {
+      "fr": "résolue",
+      "heb": "אָמַץ",
+      "tr": "amats",
+      "note": "Être fort, déterminé."
+    }
+  ],
+  "7:1:19": [
+    {
+      "fr": "Bethléhem",
+      "heb": "בֵּית לֶחֶם",
+      "tr": "beit lehem",
+      "note": "Maison du pain."
+    }
+  ],
+  "7:1:20": [
+    {
+      "fr": "amère",
+      "heb": "מָרָא",
+      "tr": "mara",
+      "note": "Nom choisi pour évoquer l'amertume."
+    }
+  ],
+  "7:1:21": [
+    {
+      "fr": "vide",
+      "heb": "רֵיקָם",
+      "tr": "reqam",
+      "note": "À vide, sans rien."
+    }
+  ],
+  "7:1:22": [
+    {
+      "fr": "moisson",
+      "heb": "קָצִיר",
+      "tr": "qatsir",
+      "note": "Récolte, temps de moisson."
+    }
   ]
 }

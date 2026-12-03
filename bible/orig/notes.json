@@ -12356,5 +12356,213 @@
       "tr": "episkeptomai",
       "note": "Visiter, prendre soin, veiller sur."
     }
+  ],
+  "58:2:1": [
+    {
+      "fr": "partialité",
+      "heb": "προσωπολημψία",
+      "tr": "prosōpolēmpsia",
+      "note": "Favoritisme, acception de personnes."
+    }
+  ],
+  "58:2:2": [
+    {
+      "fr": "assemblée",
+      "heb": "συναγωγή",
+      "tr": "synagōgē",
+      "note": "Rassemblement, assemblée."
+    }
+  ],
+  "58:2:3": [
+    {
+      "fr": "marchepied",
+      "heb": "ὑποπόδιον",
+      "tr": "hypopodion",
+      "note": "Support placé sous les pieds."
+    }
+  ],
+  "58:2:4": [
+    {
+      "fr": "juge",
+      "heb": "κριτής",
+      "tr": "kritēs",
+      "note": "Juge, personne qui porte un jugement."
+    }
+  ],
+  "58:2:5": [
+    {
+      "fr": "héritier",
+      "heb": "κληρονόμος",
+      "tr": "klēronomos",
+      "note": "Héritier, bénéficiaire d'un héritage."
+    }
+  ],
+  "58:2:6": [
+    {
+      "fr": "opprimer",
+      "heb": "καταδυναστεύω",
+      "tr": "katadynasteuō",
+      "note": "Dominer abusivement, opprimer."
+    }
+  ],
+  "58:2:7": [
+    {
+      "fr": "blasphémer",
+      "heb": "βλασφημέω",
+      "tr": "blasphēmeō",
+      "note": "Outrager, calomnier, blasphémer."
+    }
+  ],
+  "58:2:8": [
+    {
+      "fr": "royal",
+      "heb": "βασιλικός",
+      "tr": "basilikos",
+      "note": "Royal, relatif au roi."
+    }
+  ],
+  "58:2:9": [
+    {
+      "fr": "transgresseur",
+      "heb": "παραβάτης",
+      "tr": "parabatēs",
+      "note": "Personne qui franchit une limite légale."
+    }
+  ],
+  "58:2:10": [
+    {
+      "fr": "coupable",
+      "heb": "ἔνοχος",
+      "tr": "enochos",
+      "note": "Passible, responsable, coupable."
+    }
+  ],
+  "58:2:11": [
+    {
+      "fr": "commettre un meurtre",
+      "heb": "φονεύω",
+      "tr": "phoneuō",
+      "note": "Tuer, commettre un meurtre."
+    }
+  ],
+  "58:2:12": [
+    {
+      "fr": "juger",
+      "heb": "κρίνω",
+      "tr": "krinō",
+      "note": "Juger, décider."
+    }
+  ],
+  "58:2:13": [
+    {
+      "fr": "miséricorde",
+      "heb": "ἔλεος",
+      "tr": "eleos",
+      "note": "Miséricorde, compassion."
+    }
+  ],
+  "58:2:14": [
+    {
+      "fr": "foi",
+      "heb": "πίστις",
+      "tr": "pistis",
+      "note": "Foi, confiance, fidélité selon le contexte."
+    }
+  ],
+  "58:2:15": [
+    {
+      "fr": "quotidien",
+      "heb": "ἐφήμερος",
+      "tr": "ephēmeros",
+      "note": "Qui dure un jour, quotidien."
+    }
+  ],
+  "58:2:16": [
+    {
+      "fr": "nécessaire",
+      "heb": "ἐπιτήδειος",
+      "tr": "epitēdeios",
+      "note": "Utile, nécessaire, approprié."
+    }
+  ],
+  "58:2:17": [
+    {
+      "fr": "mort",
+      "heb": "νεκρός",
+      "tr": "nekros",
+      "note": "Mort, privé de vie."
+    }
+  ],
+  "58:2:18": [
+    {
+      "fr": "montrer",
+      "heb": "δείκνυμι",
+      "tr": "deiknymi",
+      "note": "Montrer, rendre manifeste."
+    }
+  ],
+  "58:2:19": [
+    {
+      "fr": "trembler",
+      "heb": "φρίσσω",
+      "tr": "phrissō",
+      "note": "Frissonner, trembler d'effroi."
+    }
+  ],
+  "58:2:20": [
+    {
+      "fr": "inutile",
+      "heb": "ἀργός",
+      "tr": "argos",
+      "note": "Inactif, improductif, inutile."
+    }
+  ],
+  "58:2:21": [
+    {
+      "fr": "justifier",
+      "heb": "δικαιόω",
+      "tr": "dikaioō",
+      "note": "Déclarer juste, justifier; la nuance est discutée ici."
+    }
+  ],
+  "58:2:22": [
+    {
+      "fr": "coopérer",
+      "heb": "συνεργέω",
+      "tr": "synergeō",
+      "note": "Agir ensemble, coopérer."
+    }
+  ],
+  "58:2:23": [
+    {
+      "fr": "imputer",
+      "heb": "λογίζομαι",
+      "tr": "logizomai",
+      "note": "Compter, considérer, porter au compte."
+    }
+  ],
+  "58:2:24": [
+    {
+      "fr": "seulement",
+      "heb": "μόνον",
+      "tr": "monon",
+      "note": "Seulement, uniquement."
+    }
+  ],
+  "58:2:25": [
+    {
+      "fr": "accueillir",
+      "heb": "ὑποδέχομαι",
+      "tr": "hypodechomai",
+      "note": "Recevoir, accueillir."
+    }
+  ],
+  "58:2:26": [
+    {
+      "fr": "souffle",
+      "heb": "πνεῦμα",
+      "tr": "pneuma",
+      "note": "Souffle, esprit; traduit ici par âme dans la LSG."
+    }
   ]
 }

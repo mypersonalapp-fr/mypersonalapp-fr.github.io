@@ -8396,5 +8396,109 @@
       "tr": "chara",
       "note": "Joie, réjouissance."
     }
+  ],
+  "51:3:1": [
+    {
+      "fr": "seul",
+      "heb": "μόνος",
+      "tr": "monos",
+      "note": "Seul, sans compagnon."
+    }
+  ],
+  "51:3:2": [
+    {
+      "fr": "affermir",
+      "heb": "στηρίζω",
+      "tr": "stērizō",
+      "note": "Rendre stable, fortifier."
+    }
+  ],
+  "51:3:3": [
+    {
+      "fr": "tribulation",
+      "heb": "θλῖψις",
+      "tr": "thlipsis",
+      "note": "Pression, détresse."
+    }
+  ],
+  "51:3:4": [
+    {
+      "fr": "annoncer d'avance",
+      "heb": "προλέγω",
+      "tr": "prolegō",
+      "note": "Dire auparavant."
+    }
+  ],
+  "51:3:5": [
+    {
+      "fr": "tenter",
+      "heb": "πειράζω",
+      "tr": "peirazō",
+      "note": "Éprouver, tenter selon le contexte."
+    }
+  ],
+  "51:3:6": [
+    {
+      "fr": "annoncer une bonne nouvelle",
+      "heb": "εὐαγγελίζω",
+      "tr": "euangelizō",
+      "note": "Apporter une bonne nouvelle."
+    }
+  ],
+  "51:3:7": [
+    {
+      "fr": "consoler",
+      "heb": "παρακαλέω",
+      "tr": "parakaleō",
+      "note": "Encourager, réconforter."
+    }
+  ],
+  "51:3:8": [
+    {
+      "fr": "tenir ferme",
+      "heb": "στήκω",
+      "tr": "stēkō",
+      "note": "Demeurer debout, tenir ferme."
+    }
+  ],
+  "51:3:9": [
+    {
+      "fr": "action de grâce",
+      "heb": "εὐχαριστία",
+      "tr": "eucharistia",
+      "note": "Reconnaissance, remerciement."
+    }
+  ],
+  "51:3:10": [
+    {
+      "fr": "compléter",
+      "heb": "καταρτίζω",
+      "tr": "katartizō",
+      "note": "Ajuster, restaurer, rendre complet."
+    }
+  ],
+  "51:3:11": [
+    {
+      "fr": "diriger",
+      "heb": "κατευθύνω",
+      "tr": "kateuthynō",
+      "note": "Diriger, rendre droit."
+    }
+  ],
+  "51:3:12": [
+    {
+      "fr": "abonder",
+      "heb": "περισσεύω",
+      "tr": "perisseuō",
+      "note": "Déborder, abonder."
+    }
+  ],
+  "51:3:13": [
+    {
+      "fr": "sainteté",
+      "heb": "ἁγιωσύνη",
+      "tr": "hagiōsynē",
+      "note": "Sainteté, qualité de ce qui est saint."
+    }
   ]
 }

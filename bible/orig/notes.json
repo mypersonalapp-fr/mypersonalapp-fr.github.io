@@ -9868,5 +9868,245 @@
       "tr": "agōn",
       "note": "Lutte, combat, effort."
     }
+  ],
+  "49:2:1": [
+    {
+      "fr": "consolation",
+      "heb": "παράκλησις",
+      "tr": "paraklēsis",
+      "note": "Encouragement, consolation."
+    }
+  ],
+  "49:2:2": [
+    {
+      "fr": "penser",
+      "heb": "φρονέω",
+      "tr": "phroneō",
+      "note": "Penser, adopter une disposition."
+    }
+  ],
+  "49:2:3": [
+    {
+      "fr": "humilité",
+      "heb": "ταπεινοφροσύνη",
+      "tr": "tapeinophrosynē",
+      "note": "Humilité, modestie."
+    }
+  ],
+  "49:2:4": [
+    {
+      "fr": "considérer",
+      "heb": "σκοπέω",
+      "tr": "skopeō",
+      "note": "Observer, porter son attention sur."
+    }
+  ],
+  "49:2:5": [
+    {
+      "fr": "disposition",
+      "heb": "φρονέω",
+      "tr": "phroneō",
+      "note": "Penser, adopter une attitude."
+    }
+  ],
+  "49:2:6": [
+    {
+      "fr": "proie",
+      "heb": "ἁρπαγμός",
+      "tr": "harpagmos",
+      "note": "Prise, avantage à saisir ou exploiter selon les interprétations."
+    }
+  ],
+  "49:2:7": [
+    {
+      "fr": "se dépouiller",
+      "heb": "κενόω",
+      "tr": "kenoō",
+      "note": "Vider; ici employé figurativement."
+    }
+  ],
+  "49:2:8": [
+    {
+      "fr": "humilier",
+      "heb": "ταπεινόω",
+      "tr": "tapeinoō",
+      "note": "Abaisser, humilier."
+    }
+  ],
+  "49:2:9": [
+    {
+      "fr": "exalter",
+      "heb": "ὑπερυψόω",
+      "tr": "hyperypsoō",
+      "note": "Élever souverainement."
+    }
+  ],
+  "49:2:10": [
+    {
+      "fr": "genou",
+      "heb": "γόνυ",
+      "tr": "gony",
+      "note": "Genou; fléchir le genou exprime ici l'hommage."
+    }
+  ],
+  "49:2:11": [
+    {
+      "fr": "Seigneur",
+      "heb": "κύριος",
+      "tr": "kyrios",
+      "note": "Seigneur, maître."
+    }
+  ],
+  "49:2:12": [
+    {
+      "fr": "mettre en œuvre",
+      "heb": "κατεργάζομαι",
+      "tr": "katergazomai",
+      "note": "Accomplir, produire, mener à bien."
+    }
+  ],
+  "49:2:13": [
+    {
+      "fr": "agir",
+      "heb": "ἐνεργέω",
+      "tr": "energeō",
+      "note": "Agir efficacement, être à l'œuvre."
+    }
+  ],
+  "49:2:14": [
+    {
+      "fr": "murmure",
+      "heb": "γογγυσμός",
+      "tr": "gongysmos",
+      "note": "Murmure, plainte."
+    }
+  ],
+  "49:2:15": [
+    {
+      "fr": "luminaire",
+      "heb": "φωστήρ",
+      "tr": "phōstēr",
+      "note": "Luminaire, astre."
+    }
+  ],
+  "49:2:16": [
+    {
+      "fr": "tenir",
+      "heb": "ἐπέχω",
+      "tr": "epechō",
+      "note": "Tenir fermement ou présenter selon le contexte."
+    }
+  ],
+  "49:2:17": [
+    {
+      "fr": "libation",
+      "heb": "σπένδω",
+      "tr": "spendō",
+      "note": "Verser en offrande liquide."
+    }
+  ],
+  "49:2:18": [
+    {
+      "fr": "se réjouir avec",
+      "heb": "συγχαίρω",
+      "tr": "synchairō",
+      "note": "Partager la joie de quelqu'un."
+    }
+  ],
+  "49:2:19": [
+    {
+      "fr": "espérer",
+      "heb": "ἐλπίζω",
+      "tr": "elpizō",
+      "note": "Espérer, attendre avec confiance."
+    }
+  ],
+  "49:2:20": [
+    {
+      "fr": "prendre soin",
+      "heb": "μεριμνάω",
+      "tr": "merimnaō",
+      "note": "Se soucier, prendre à cœur."
+    }
+  ],
+  "49:2:21": [
+    {
+      "fr": "chercher",
+      "heb": "ζητέω",
+      "tr": "zēteō",
+      "note": "Chercher, rechercher."
+    }
+  ],
+  "49:2:22": [
+    {
+      "fr": "qualité éprouvée",
+      "heb": "δοκιμή",
+      "tr": "dokimē",
+      "note": "Caractère éprouvé, preuve de fidélité."
+    }
+  ],
+  "49:2:23": [
+    {
+      "fr": "envoyer",
+      "heb": "πέμπω",
+      "tr": "pempō",
+      "note": "Envoyer."
+    }
+  ],
+  "49:2:24": [
+    {
+      "fr": "avoir confiance",
+      "heb": "πείθω",
+      "tr": "peithō",
+      "note": "Persuader; au parfait, être convaincu."
+    }
+  ],
+  "49:2:25": [
+    {
+      "fr": "collaborateur",
+      "heb": "συνεργός",
+      "tr": "synergos",
+      "note": "Personne travaillant avec une autre."
+    }
+  ],
+  "49:2:26": [
+    {
+      "fr": "être affligé",
+      "heb": "ἀδημονέω",
+      "tr": "adēmoneō",
+      "note": "Être profondément troublé ou angoissé."
+    }
+  ],
+  "49:2:27": [
+    {
+      "fr": "avoir pitié",
+      "heb": "ἐλεέω",
+      "tr": "eleeō",
+      "note": "Faire miséricorde, avoir compassion."
+    }
+  ],
+  "49:2:28": [
+    {
+      "fr": "empressement",
+      "heb": "σπουδαίως",
+      "tr": "spoudaiōs",
+      "note": "Avec empressement, avec diligence."
+    }
+  ],
+  "49:2:29": [
+    {
+      "fr": "honorable",
+      "heb": "ἔντιμος",
+      "tr": "entimos",
+      "note": "Estimé, digne d'honneur."
+    }
+  ],
+  "49:2:30": [
+    {
+      "fr": "risquer",
+      "heb": "παραβολεύομαι",
+      "tr": "paraboleuomai",
+      "note": "S'exposer au danger, risquer."
+    }
   ]
 }

@@ -10860,5 +10860,181 @@
       "tr": "episkopos",
       "note": "Surveillant, gardien, responsable."
     }
+  ],
+  "59:3:1": [
+    {
+      "fr": "gagner",
+      "heb": "κερδαίνω",
+      "tr": "kerdainō",
+      "note": "Gagner, obtenir; ici convaincre par le témoignage."
+    }
+  ],
+  "59:3:2": [
+    {
+      "fr": "pur",
+      "heb": "ἁγνός",
+      "tr": "hagnos",
+      "note": "Pur, chaste."
+    }
+  ],
+  "59:3:3": [
+    {
+      "fr": "parure",
+      "heb": "κόσμος",
+      "tr": "kosmos",
+      "note": "Ordre, monde ou ornement selon le contexte."
+    }
+  ],
+  "59:3:4": [
+    {
+      "fr": "doux",
+      "heb": "πραΰς",
+      "tr": "praus",
+      "note": "Doux, humble, sans brutalité."
+    }
+  ],
+  "59:3:5": [
+    {
+      "fr": "espérer",
+      "heb": "ἐλπίζω",
+      "tr": "elpizō",
+      "note": "Espérer, attendre avec confiance."
+    }
+  ],
+  "59:3:6": [
+    {
+      "fr": "terreur",
+      "heb": "πτόησις",
+      "tr": "ptoēsis",
+      "note": "Effroi, intimidation."
+    }
+  ],
+  "59:3:7": [
+    {
+      "fr": "cohéritier",
+      "heb": "συγκληρονόμος",
+      "tr": "synklēronomos",
+      "note": "Personne partageant un héritage."
+    }
+  ],
+  "59:3:8": [
+    {
+      "fr": "compatissant",
+      "heb": "συμπαθής",
+      "tr": "sympathēs",
+      "note": "Qui partage les sentiments ou souffrances d'autrui."
+    }
+  ],
+  "59:3:9": [
+    {
+      "fr": "bénir",
+      "heb": "εὐλογέω",
+      "tr": "eulogeō",
+      "note": "Dire du bien, bénir."
+    }
+  ],
+  "59:3:10": [
+    {
+      "fr": "tromperie",
+      "heb": "δόλος",
+      "tr": "dolos",
+      "note": "Ruse, tromperie."
+    }
+  ],
+  "59:3:11": [
+    {
+      "fr": "poursuivre",
+      "heb": "διώκω",
+      "tr": "diōkō",
+      "note": "Poursuivre, rechercher activement."
+    }
+  ],
+  "59:3:12": [
+    {
+      "fr": "supplication",
+      "heb": "δέησις",
+      "tr": "deēsis",
+      "note": "Prière de demande, supplication."
+    }
+  ],
+  "59:3:13": [
+    {
+      "fr": "zélé",
+      "heb": "ζηλωτής",
+      "tr": "zēlōtēs",
+      "note": "Personne ardente, zélée."
+    }
+  ],
+  "59:3:14": [
+    {
+      "fr": "heureux",
+      "heb": "μακάριος",
+      "tr": "makarios",
+      "note": "Heureux, bienheureux."
+    }
+  ],
+  "59:3:15": [
+    {
+      "fr": "défense",
+      "heb": "ἀπολογία",
+      "tr": "apologia",
+      "note": "Réponse argumentée, défense."
+    }
+  ],
+  "59:3:16": [
+    {
+      "fr": "conscience",
+      "heb": "συνείδησις",
+      "tr": "syneidēsis",
+      "note": "Conscience morale."
+    }
+  ],
+  "59:3:17": [
+    {
+      "fr": "souffrir",
+      "heb": "πάσχω",
+      "tr": "paschō",
+      "note": "Subir, souffrir."
+    }
+  ],
+  "59:3:18": [
+    {
+      "fr": "une fois",
+      "heb": "ἅπαξ",
+      "tr": "hapax",
+      "note": "Une fois, une fois pour toutes selon le contexte."
+    }
+  ],
+  "59:3:19": [
+    {
+      "fr": "proclamer",
+      "heb": "κηρύσσω",
+      "tr": "kēryssō",
+      "note": "Annoncer publiquement, proclamer."
+    }
+  ],
+  "59:3:20": [
+    {
+      "fr": "patience",
+      "heb": "μακροθυμία",
+      "tr": "makrothymia",
+      "note": "Longanimité, patience."
+    }
+  ],
+  "59:3:21": [
+    {
+      "fr": "engagement",
+      "heb": "ἐπερώτημα",
+      "tr": "eperōtēma",
+      "note": "Demande, appel ou engagement selon les interprétations."
+    }
+  ],
+  "59:3:22": [
+    {
+      "fr": "puissance",
+      "heb": "δύναμις",
+      "tr": "dynamis",
+      "note": "Force, puissance; ici puissance céleste."
+    }
   ]
 }

@@ -197,5 +197,127 @@
       "ch": "La justice du Christ éclaire le caractère de la vie nouvelle.",
       "auj": "Recherche une conduite équitable comme fruit de ta foi."
     }
+  },
+  "3": {
+    "1": {
+      "c": "L'auteur s'émerveille de l'amour du Père qui confère aux croyants leur identité d'enfants de Dieu.",
+      "ch": "Cette filiation est liée à la foi au Fils, explicitée au verset 23.",
+      "auj": "Ne fonde pas ta dignité sur la seule reconnaissance sociale."
+    },
+    "2": {
+      "c": "La filiation est présente tandis que sa manifestation future demeure partiellement inconnue.",
+      "ch": "La ressemblance future est liée à la vision de celui qui se manifestera, généralement compris comme le Christ.",
+      "auj": "Garde espoir sans prétendre connaître tous les détails de l'avenir."
+    },
+    "3": {
+      "c": "L'espérance future motive une purification présente de la conduite.",
+      "ch": "La pureté du Christ constitue le modèle de cette démarche.",
+      "auj": "Identifie une habitude à transformer en cohérence avec ton espérance."
+    },
+    "4": {
+      "c": "L'auteur caractérise le péché comme une opposition à la loi ou à l'ordre divin.",
+      "ch": "Le verset suivant présente Jésus comme celui qui ôte les péchés.",
+      "auj": "Reconnais les actes contraires à la justice sans minimiser leurs conséquences."
+    },
+    "5": {
+      "c": "La manifestation de Jésus est reliée à l'enlèvement des péchés et à son innocence.",
+      "ch": "Le Christ sans péché vient traiter le péché humain.",
+      "auj": "Accueille son pardon et recherche une conduite renouvelée."
+    },
+    "6": {
+      "c": "L'auteur oppose la permanence en Christ au péché; cette affirmation doit être lue avec 1.8-2.2, qui reconnaît la possibilité de fautes chez les croyants.",
+      "ch": "Demeurer en Jésus implique une rupture avec le péché comme orientation de vie.",
+      "auj": "Ne banalise pas tes fautes et ne confonds pas une chute avec une absence définitive de foi."
+    },
+    "7": {
+      "c": "L'auteur avertit contre la séduction et associe la justice à sa pratique concrète.",
+      "ch": "Le Christ juste est le modèle de cette conduite.",
+      "auj": "Vérifie tes convictions à travers tes actes."
+    },
+    "8": {
+      "c": "L'auteur oppose l'origine des œuvres du diable à la mission du Fils de Dieu.",
+      "ch": "Jésus est manifesté pour défaire les œuvres du diable.",
+      "auj": "Résiste aux comportements destructeurs sans attribuer chaque difficulté à une cause démoniaque."
+    },
+    "9": {
+      "c": "La naissance divine est décrite comme incompatible avec le péché, grâce à la semence divine qui demeure; la portée de cette image est discutée.",
+      "ch": "La vie reçue de Dieu en Christ transforme l'orientation du croyant.",
+      "auj": "Recherche une transformation durable tout en reconnaissant tes erreurs selon 1.9."
+    },
+    "10": {
+      "c": "L'auteur présente la justice et l'amour fraternel comme critères visibles de l'appartenance à Dieu.",
+      "ch": "Ces critères correspondent à la conduite et au commandement du Christ.",
+      "auj": "Ne sépare pas ta pratique religieuse du respect d'autrui."
+    },
+    "11": {
+      "c": "L'auteur rappelle le message d'amour reçu dès le commencement de l'instruction chrétienne.",
+      "ch": "Jésus commande l'amour mutuel en Jean 13.34.",
+      "auj": "Choisis aujourd'hui un acte concret de bienveillance."
+    },
+    "12": {
+      "c": "Le récit de Caïn en Genèse 4 illustre le contraste entre la haine meurtrière et la justice.",
+      "ch": "L'amour enseigné par Jésus s'oppose à cette violence.",
+      "auj": "Refuse de laisser la jalousie se transformer en hostilité."
+    },
+    "13": {
+      "c": "L'auteur prépare ses lecteurs à l'hostilité du monde envers leur foi.",
+      "ch": "Jésus avertit également ses disciples de cette possibilité en Jean 15.18.",
+      "auj": "Ne considère pas toute opposition comme un échec, mais examine aussi les critiques légitimes."
+    },
+    "14": {
+      "c": "L'amour fraternel est présenté comme signe du passage de la mort à la vie.",
+      "ch": "La vie nouvelle est liée au salut en Christ.",
+      "auj": "Cultive des relations qui manifestent cette vie nouvelle."
+    },
+    "15": {
+      "c": "L'auteur assimile moralement la haine au meurtre, sans effacer la distinction entre pensée et acte sur le plan juridique.",
+      "ch": "Jésus souligne aussi la gravité de la colère hostile en Matthieu 5.21-22.",
+      "auj": "Traite les ressentiments avant qu'ils ne conduisent à des actes nuisibles."
+    },
+    "16": {
+      "c": "L'auteur définit l'amour par le don de soi et en tire une obligation de solidarité fraternelle.",
+      "ch": "Jésus a donné sa vie pour les croyants.",
+      "auj": "Sers autrui avec générosité sans négliger ta sécurité."
+    },
+    "17": {
+      "c": "L'auteur confronte la possession de ressources au refus d'aider un frère dans le besoin.",
+      "ch": "L'amour sacrificiel du Christ donne son sens à cette solidarité matérielle.",
+      "auj": "Partage selon tes moyens avec une personne qui manque du nécessaire."
+    },
+    "18": {
+      "c": "L'auteur oppose les déclarations d'amour dépourvues d'effet aux actes sincères.",
+      "ch": "Jésus manifeste l'amour par son don de soi.",
+      "auj": "Transforme une promesse d'aide en action réalisable."
+    },
+    "19": {
+      "c": "L'amour concret permet de reconnaître l'appartenance à la vérité et de rassurer le cœur devant Dieu.",
+      "ch": "La vérité et l'amour sont manifestés en Christ.",
+      "auj": "Appuie ton examen de conscience sur des actes réels plutôt que sur des impressions seules."
+    },
+    "20": {
+      "c": "L'auteur oppose le jugement du cœur à la connaissance supérieure de Dieu; la syntaxe du passage admet plusieurs nuances.",
+      "ch": "La grâce du Christ offre un cadre à la confiance devant Dieu.",
+      "auj": "Ne traite pas chaque sentiment de culpabilité comme un verdict définitif."
+    },
+    "21": {
+      "c": "Une conscience qui ne condamne pas est associée à la liberté de s'approcher de Dieu.",
+      "ch": "Jésus est présenté auparavant comme avocat auprès du Père.",
+      "auj": "Prie avec confiance tout en restant ouvert à la correction."
+    },
+    "22": {
+      "c": "L'auteur relie les demandes exaucées à une vie orientée vers les commandements; 5.14 précise la conformité à la volonté divine.",
+      "ch": "La prière chrétienne s'inscrit dans la relation au Père par le Fils.",
+      "auj": "Présente tes demandes sans considérer la prière comme une garantie de tout obtenir."
+    },
+    "23": {
+      "c": "Le commandement rassemble la foi au nom de Jésus-Christ et l'amour mutuel.",
+      "ch": "Le Fils est explicitement l'objet de la foi et la source du commandement d'amour.",
+      "auj": "Associe la confession de foi à des gestes de solidarité."
+    },
+    "24": {
+      "c": "L'obéissance est associée à la demeure réciproque en Dieu et au témoignage de l'Esprit donné.",
+      "ch": "La communion avec Dieu s'inscrit dans la foi au Fils du verset précédent.",
+      "auj": "Recherche une vie cohérente avec l'enseignement reçu et le discernement spirituel."
+    }
   }
 }

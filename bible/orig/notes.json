@@ -8868,5 +8868,237 @@
       "tr": "charis",
       "note": "Faveur, grâce."
     }
+  ],
+  "50:1:1": [
+    {
+      "fr": "apôtre",
+      "heb": "ἀπόστολος",
+      "tr": "apostolos",
+      "note": "Envoyé, mandataire."
+    }
+  ],
+  "50:1:2": [
+    {
+      "fr": "saint",
+      "heb": "ἅγιος",
+      "tr": "hagios",
+      "note": "Saint, consacré à Dieu."
+    }
+  ],
+  "50:1:3": [
+    {
+      "fr": "rendre grâce",
+      "heb": "εὐχαριστέω",
+      "tr": "eucharisteō",
+      "note": "Remercier, exprimer sa gratitude."
+    }
+  ],
+  "50:1:4": [
+    {
+      "fr": "amour",
+      "heb": "ἀγάπη",
+      "tr": "agapē",
+      "note": "Amour, affection."
+    }
+  ],
+  "50:1:5": [
+    {
+      "fr": "espérance",
+      "heb": "ἐλπίς",
+      "tr": "elpis",
+      "note": "Attente confiante, espérance."
+    }
+  ],
+  "50:1:6": [
+    {
+      "fr": "porter du fruit",
+      "heb": "καρποφορέω",
+      "tr": "karpophoreō",
+      "note": "Produire du fruit, littéralement ou figurativement."
+    }
+  ],
+  "50:1:7": [
+    {
+      "fr": "compagnon de service",
+      "heb": "σύνδουλος",
+      "tr": "syndoulos",
+      "note": "Compagnon dans un même service."
+    }
+  ],
+  "50:1:8": [
+    {
+      "fr": "esprit",
+      "heb": "πνεῦμα",
+      "tr": "pneuma",
+      "note": "Souffle, esprit; ici l'Esprit Saint."
+    }
+  ],
+  "50:1:9": [
+    {
+      "fr": "connaissance",
+      "heb": "ἐπίγνωσις",
+      "tr": "epignōsis",
+      "note": "Connaissance, reconnaissance approfondie selon le contexte."
+    }
+  ],
+  "50:1:10": [
+    {
+      "fr": "marcher",
+      "heb": "περιπατέω",
+      "tr": "peripateō",
+      "note": "Marcher; figurativement mener sa vie."
+    }
+  ],
+  "50:1:11": [
+    {
+      "fr": "endurance",
+      "heb": "ὑπομονή",
+      "tr": "hypomonē",
+      "note": "Constance dans l'épreuve."
+    }
+  ],
+  "50:1:12": [
+    {
+      "fr": "rendre capable",
+      "heb": "ἱκανόω",
+      "tr": "hikanoō",
+      "note": "Rendre apte, qualifier."
+    }
+  ],
+  "50:1:13": [
+    {
+      "fr": "transférer",
+      "heb": "μεθίστημι",
+      "tr": "methistēmi",
+      "note": "Déplacer, transférer."
+    }
+  ],
+  "50:1:14": [
+    {
+      "fr": "rédemption",
+      "heb": "ἀπολύτρωσις",
+      "tr": "apolytrōsis",
+      "note": "Libération, délivrance, rédemption."
+    }
+  ],
+  "50:1:15": [
+    {
+      "fr": "premier-né",
+      "heb": "πρωτότοκος",
+      "tr": "prōtotokos",
+      "note": "Premier-né; peut exprimer un rang privilégié, comme en Ps 89.28."
+    }
+  ],
+  "50:1:16": [
+    {
+      "fr": "créer",
+      "heb": "κτίζω",
+      "tr": "ktizō",
+      "note": "Créer, fonder."
+    }
+  ],
+  "50:1:17": [
+    {
+      "fr": "subsister",
+      "heb": "συνίστημι",
+      "tr": "synistēmi",
+      "note": "Tenir ensemble, subsister."
+    }
+  ],
+  "50:1:18": [
+    {
+      "fr": "tête",
+      "heb": "κεφαλή",
+      "tr": "kephalē",
+      "note": "Tête; ici image du rapport du Christ à l'Église."
+    }
+  ],
+  "50:1:19": [
+    {
+      "fr": "plénitude",
+      "heb": "πλήρωμα",
+      "tr": "plērōma",
+      "note": "Totalité, plénitude."
+    }
+  ],
+  "50:1:20": [
+    {
+      "fr": "réconcilier",
+      "heb": "ἀποκαταλλάσσω",
+      "tr": "apokatallassō",
+      "note": "Réconcilier, rétablir une relation."
+    }
+  ],
+  "50:1:21": [
+    {
+      "fr": "étranger",
+      "heb": "ἀπαλλοτριόω",
+      "tr": "apallotrioō",
+      "note": "Rendre étranger, aliéner."
+    }
+  ],
+  "50:1:22": [
+    {
+      "fr": "irréprochable",
+      "heb": "ἀνέγκλητος",
+      "tr": "anenklētos",
+      "note": "Sans accusation recevable, irréprochable."
+    }
+  ],
+  "50:1:23": [
+    {
+      "fr": "inébranlable",
+      "heb": "ἑδραῖος",
+      "tr": "hedraios",
+      "note": "Stable, ferme."
+    }
+  ],
+  "50:1:24": [
+    {
+      "fr": "compléter",
+      "heb": "ἀνταναπληρόω",
+      "tr": "antanaplēroō",
+      "note": "Compléter à son tour ce qui manque."
+    }
+  ],
+  "50:1:25": [
+    {
+      "fr": "charge",
+      "heb": "οἰκονομία",
+      "tr": "oikonomia",
+      "note": "Administration, gestion, responsabilité confiée."
+    }
+  ],
+  "50:1:26": [
+    {
+      "fr": "mystère",
+      "heb": "μυστήριον",
+      "tr": "mystērion",
+      "note": "Réalité cachée puis révélée."
+    }
+  ],
+  "50:1:27": [
+    {
+      "fr": "gloire",
+      "heb": "δόξα",
+      "tr": "doxa",
+      "note": "Gloire, honneur, splendeur."
+    }
+  ],
+  "50:1:28": [
+    {
+      "fr": "parfait",
+      "heb": "τέλειος",
+      "tr": "teleios",
+      "note": "Accompli, mûr, complet."
+    }
+  ],
+  "50:1:29": [
+    {
+      "fr": "combattre",
+      "heb": "ἀγωνίζομαι",
+      "tr": "agōnizomai",
+      "note": "Lutter, fournir un effort soutenu."
+    }
   ]
 }

@@ -13004,5 +13004,165 @@
       "tr": "epistrepsē",
       "note": "Ramener, faire revenir."
     }
+  ],
+  "53:1:1": [
+    {
+      "fr": "ordre",
+      "heb": "ἐπιταγή",
+      "tr": "epitagē",
+      "note": "Ordre, commandement, mandat."
+    }
+  ],
+  "53:1:2": [
+    {
+      "fr": "espérance",
+      "heb": "ἐλπίς",
+      "tr": "elpis",
+      "note": "Espérance, attente confiante."
+    }
+  ],
+  "53:1:3": [
+    {
+      "fr": "enfant",
+      "heb": "τέκνον",
+      "tr": "teknon",
+      "note": "Enfant, personne considérée comme issue d'une relation."
+    }
+  ],
+  "53:1:4": [
+    {
+      "fr": "demeurer",
+      "heb": "προσμένω",
+      "tr": "prosmenō",
+      "note": "Rester, demeurer auprès de."
+    }
+  ],
+  "53:1:5": [
+    {
+      "fr": "fables",
+      "heb": "μῦθος",
+      "tr": "mythos",
+      "note": "Récit, fable, tradition spéculative."
+    }
+  ],
+  "53:1:6": [
+    {
+      "fr": "dispensation",
+      "heb": "οἰκονομία",
+      "tr": "oikonomia",
+      "note": "Administration, gestion d'une œuvre confiée."
+    }
+  ],
+  "53:1:7": [
+    {
+      "fr": "amour",
+      "heb": "ἀγάπη",
+      "tr": "agapē",
+      "note": "Amour orienté vers le bien de l'autre."
+    }
+  ],
+  "53:1:8": [
+    {
+      "fr": "docteurs",
+      "heb": "νομοδιδάσκαλοι",
+      "tr": "nomodidaskaloi",
+      "note": "Enseignants de la loi."
+    }
+  ],
+  "53:1:9": [
+    {
+      "fr": "saine",
+      "heb": "ὑγιαίνω",
+      "tr": "hygiainō",
+      "note": "Être sain, être conforme à la vérité."
+    }
+  ],
+  "53:1:10": [
+    {
+      "fr": "impies",
+      "heb": "ἀσεβής",
+      "tr": "asebēs",
+      "note": "Impies, sans respect pour Dieu."
+    }
+  ],
+  "53:1:11": [
+    {
+      "fr": "Évangile",
+      "heb": "εὐαγγέλιον",
+      "tr": "euangelion",
+      "note": "Bonne nouvelle, annonce du salut."
+    }
+  ],
+  "53:1:12": [
+    {
+      "fr": "fortifié",
+      "heb": "ἐνδυναμόω",
+      "tr": "endynamoō",
+      "note": "Rendre fort, fortifier."
+    }
+  ],
+  "53:1:13": [
+    {
+      "fr": "blasphémateur",
+      "heb": "βλάσφημος",
+      "tr": "blasphēmos",
+      "note": "Insultant, blasphémateur."
+    }
+  ],
+  "53:1:14": [
+    {
+      "fr": "surabondé",
+      "heb": "ὑπερπλεονάζω",
+      "tr": "hyperpleonazō",
+      "note": "Abonder au-delà, surabonder."
+    }
+  ],
+  "53:1:15": [
+    {
+      "fr": "sauver",
+      "heb": "σῴζω",
+      "tr": "sōzō",
+      "note": "Sauver, délivrer."
+    }
+  ],
+  "53:1:16": [
+    {
+      "fr": "patience",
+      "heb": "μακροθυμία",
+      "tr": "makrothymia",
+      "note": "Patience, longanimité."
+    }
+  ],
+  "53:1:17": [
+    {
+      "fr": "Roi",
+      "heb": "βασιλεύς",
+      "tr": "basileus",
+      "note": "Roi, souverain."
+    }
+  ],
+  "53:1:18": [
+    {
+      "fr": "combat",
+      "heb": "στρατεία",
+      "tr": "strateia",
+      "note": "Combat, service militaire, mission."
+    }
+  ],
+  "53:1:19": [
+    {
+      "fr": "naufrage",
+      "heb": "ναυαγέω",
+      "tr": "nauageō",
+      "note": "Faire naufrage, échouer."
+    }
+  ],
+  "53:1:20": [
+    {
+      "fr": "blasphémer",
+      "heb": "βλασφημέω",
+      "tr": "blasphēmeō",
+      "note": "Outrager, blasphémer."
+    }
   ]
 }

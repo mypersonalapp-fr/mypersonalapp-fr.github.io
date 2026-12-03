@@ -262,5 +262,224 @@
       "ch": "La transformation en Christ ne se réduit pas à la dureté envers le corps.",
       "auj": "Pratique une discipline équilibrée sans maltraiter ton corps."
     }
+  },
+  "3": {
+    "1": {
+      "c": "Paul tire les conséquences de la résurrection avec Christ en orientant les croyants vers les réalités célestes.",
+      "ch": "Jésus siège à la droite de Dieu, image de son autorité.",
+      "auj": "Oriente tes priorités vers les valeurs du royaume."
+    },
+    "2": {
+      "c": "Paul oppose l'orientation de la pensée vers les réalités d'en haut à celle vers les réalités terrestres.",
+      "ch": "Le Christ exalté donne son orientation à cette pensée.",
+      "auj": "Examine ce qui occupe tes pensées sans négliger tes responsabilités terrestres."
+    },
+    "3": {
+      "c": "La mort évoquée est celle de l'ancienne condition, tandis que la vie nouvelle demeure cachée en Dieu.",
+      "ch": "Cette vie est liée à Christ.",
+      "auj": "Ne fonde pas ton identité uniquement sur ce qui est visible."
+    },
+    "4": {
+      "c": "La manifestation future du Christ rendra manifeste la gloire des croyants.",
+      "ch": "Jésus est désigné comme leur vie.",
+      "auj": "Garde une espérance au-delà de ta situation actuelle."
+    },
+    "5": {
+      "c": "Paul demande de mettre à mort les comportements de l'ancienne vie, notamment la cupidité assimilée à l'idolâtrie.",
+      "ch": "L'union au Christ implique une rupture avec ces pratiques.",
+      "auj": "Identifie les désirs qui prennent le contrôle de tes décisions."
+    },
+    "6": {
+      "c": "Paul associe les comportements précédents au jugement divin; la mention des fils de la désobéissance varie selon les manuscrits.",
+      "ch": "Le Christ appelle à la repentance et à une vie renouvelée.",
+      "auj": "Prends au sérieux les conséquences du mal."
+    },
+    "7": {
+      "c": "Paul rappelle que les destinataires vivaient autrefois selon ces pratiques.",
+      "ch": "La vie nouvelle en Christ marque une rupture avec ce passé.",
+      "auj": "Souviens-toi de tes progrès sans mépriser ceux qui débutent."
+    },
+    "8": {
+      "c": "Paul demande de rejeter les attitudes hostiles et les paroles dégradantes.",
+      "ch": "Jésus enseigne que les paroles révèlent le cœur (Mt 12.34).",
+      "auj": "Maîtrise tes paroles lorsque tu es contrarié."
+    },
+    "9": {
+      "c": "L'interdiction du mensonge est liée au dépouillement de l'ancienne personne et de ses pratiques.",
+      "ch": "La vie en Christ est incompatible avec la tromperie entretenue.",
+      "auj": "Dis la vérité même lorsqu'elle est inconfortable."
+    },
+    "10": {
+      "c": "La personne nouvelle se renouvelle dans la connaissance selon l'image de son Créateur.",
+      "ch": "Le Christ est présenté comme image de Dieu en Col 1.15.",
+      "auj": "Accepte de progresser continuellement dans ta compréhension."
+    },
+    "11": {
+      "c": "Paul affirme que les distinctions ethniques, religieuses et sociales ne déterminent pas l'appartenance à la communauté nouvelle.",
+      "ch": "Christ est tout et en tous.",
+      "auj": "Refuse de hiérarchiser les personnes selon leur origine ou leur statut."
+    },
+    "12": {
+      "c": "Les croyants aimés de Dieu sont invités à revêtir compassion, bonté, humilité, douceur et patience.",
+      "ch": "Ces dispositions correspondent à la douceur du Christ (Mt 11.29).",
+      "auj": "Choisis une réponse bienveillante dans une situation tendue."
+    },
+    "13": {
+      "c": "Paul demande le pardon mutuel en prenant le pardon reçu pour modèle.",
+      "ch": "Le pardon du Seigneur fonde cette exhortation; certains manuscrits lisent Christ.",
+      "auj": "Pardonne sans confondre pardon et obligation de subir de nouveaux abus."
+    },
+    "14": {
+      "c": "L'amour couronne les qualités précédentes et assure leur cohésion.",
+      "ch": "Jésus fait de l'amour mutuel un signe de ses disciples (Jn 13.35).",
+      "auj": "Fais de l'amour le principe de tes relations."
+    },
+    "15": {
+      "c": "La paix du Christ doit gouverner les cœurs dans l'unité du corps, avec gratitude.",
+      "ch": "Jésus donne sa paix aux disciples (Jn 14.27).",
+      "auj": "Recherche une résolution paisible et juste des conflits."
+    },
+    "16": {
+      "c": "Paul associe la présence abondante de la parole du Christ à l'enseignement mutuel et aux chants.",
+      "ch": "La parole de Jésus nourrit la communauté.",
+      "auj": "Intègre lecture, enseignement et louange à ta vie."
+    },
+    "17": {
+      "c": "Toute parole et toute action doivent être accomplies au nom du Seigneur avec gratitude envers le Père.",
+      "ch": "Jésus est le médiateur de cette reconnaissance.",
+      "auj": "Demande-toi si tes actes honorent celui dont tu portes le nom."
+    },
+    "18": {
+      "c": "Paul s'adresse aux épouses dans le cadre domestique antique et qualifie son exhortation par la référence au Seigneur.",
+      "ch": "L'autorité du Christ ne légitime ni violence ni contrainte abusive.",
+      "auj": "Cultive le respect conjugal sans renoncer à ta sécurité ni à ta dignité."
+    },
+    "19": {
+      "c": "Paul exige des maris l'amour et l'absence d'amertume envers leurs épouses.",
+      "ch": "L'amour du Christ constitue un modèle de don de soi (Ep 5.25).",
+      "auj": "Refuse les paroles humiliantes et les comportements dominateurs."
+    },
+    "20": {
+      "c": "Paul encourage l'obéissance des enfants dans le cadre familial, en référence au Seigneur.",
+      "ch": "Jésus accueille les enfants et reconnaît leur dignité (Mc 10.14).",
+      "auj": "Enseigne le respect sans exiger d'un enfant qu'il accepte un acte dangereux."
+    },
+    "21": {
+      "c": "Paul limite l'exercice de l'autorité paternelle en interdisant de décourager les enfants.",
+      "ch": "La bienveillance de Jésus envers les petits éclaire cette responsabilité.",
+      "auj": "Corrige avec mesure et encourage les efforts de l'enfant."
+    },
+    "22": {
+      "c": "Paul s'adresse aux esclaves dans le système domestique romain; le texte ne constitue pas une justification de l'esclavage.",
+      "ch": "Le Seigneur demeure l'autorité ultime au-delà des maîtres humains.",
+      "auj": "Agis avec intégrité au travail tout en défendant les droits et la dignité de chacun."
+    },
+    "23": {
+      "c": "Paul demande un travail sincère plutôt qu'une conduite destinée à impressionner les maîtres.",
+      "ch": "Le Seigneur est présenté comme destinataire ultime du service.",
+      "auj": "Travaille consciencieusement même sans surveillance."
+    },
+    "24": {
+      "c": "Paul promet aux esclaves un héritage du Seigneur, en contraste avec leur statut social.",
+      "ch": "Christ est explicitement le Seigneur qu'ils servent.",
+      "auj": "Ne mesure pas ta dignité à ton statut professionnel ou social."
+    },
+    "25": {
+      "c": "Paul affirme que l'injustice reçoit sa rétribution sans favoritisme.",
+      "ch": "Le jugement du Seigneur ne dépend pas du rang social.",
+      "auj": "Assume tes responsabilités et traite chacun équitablement."
+    }
+  },
+  "4": {
+    "1": {
+      "c": "Paul demande aux maîtres antiques d'accorder justice et équité aux esclaves, en rappelant leur propre responsabilité devant Dieu.",
+      "ch": "Le Seigneur céleste est supérieur à toute autorité humaine.",
+      "auj": "Si tu exerces une autorité, respecte les droits de ceux qui dépendent de toi."
+    },
+    "2": {
+      "c": "Paul exhorte à une prière persévérante, vigilante et reconnaissante.",
+      "ch": "Jésus enseigne la persévérance dans la prière (Lc 18.1).",
+      "auj": "Prévois des moments réguliers de prière et de gratitude."
+    },
+    "3": {
+      "c": "Paul demande une occasion d'annoncer le mystère du Christ malgré son emprisonnement.",
+      "ch": "Le Christ est le contenu du message pour lequel il souffre.",
+      "auj": "Prie pour les personnes dont le service rencontre des obstacles."
+    },
+    "4": {
+      "c": "Paul souhaite rendre le message manifeste comme il convient.",
+      "ch": "L'annonce du Christ exige une communication claire.",
+      "auj": "Adapte tes explications pour être compris."
+    },
+    "5": {
+      "c": "Paul recommande une conduite sage envers les personnes extérieures à la communauté et un bon usage des occasions.",
+      "ch": "Jésus appelle ses disciples à une conduite visible et sage.",
+      "auj": "Saisis les occasions de faire le bien sans imposer tes convictions."
+    },
+    "6": {
+      "c": "La parole doit être gracieuse et assaisonnée de sel, image d'un discours approprié et pertinent.",
+      "ch": "Jésus associe ses disciples à l'image du sel (Mt 5.13).",
+      "auj": "Réponds avec tact en tenant compte de ton interlocuteur."
+    },
+    "7": {
+      "c": "Tychique est chargé de transmettre des nouvelles de Paul et reçoit plusieurs marques d'estime.",
+      "ch": "Son service est accompli dans le Seigneur.",
+      "auj": "Reconnais la fidélité des collaborateurs discrets."
+    },
+    "8": {
+      "c": "L'envoi de Tychique vise à informer et encourager la communauté; la formulation concernant les nouvelles varie dans les manuscrits.",
+      "ch": "La communion en Christ se nourrit de soutien mutuel.",
+      "auj": "Communique les informations utiles avec bienveillance."
+    },
+    "9": {
+      "c": "Onésime, également connu dans la lettre à Philémon, est présenté comme frère fidèle et bien-aimé.",
+      "ch": "L'appartenance au Christ fonde cette reconnaissance fraternelle.",
+      "auj": "Ne réduis pas une personne à son passé ou à son statut."
+    },
+    "10": {
+      "c": "Aristarque et Marc transmettent leurs salutations; Paul demande d'accueillir Marc s'il vient.",
+      "ch": "La collaboration au service du Christ implique l'accueil.",
+      "auj": "Laisse une place à la réconciliation et à la coopération."
+    },
+    "11": {
+      "c": "Jésus surnommé Justus est distingué du Seigneur Jésus; Paul reconnaît le réconfort apporté par ses collaborateurs juifs.",
+      "ch": "Ils travaillent ensemble pour le royaume de Dieu annoncé par Christ.",
+      "auj": "Valorise la diversité des personnes qui collaborent avec toi."
+    },
+    "12": {
+      "c": "Épaphras lutte dans la prière pour la maturité et la pleine assurance des croyants.",
+      "ch": "Il est présenté comme serviteur de Jésus-Christ.",
+      "auj": "Prie pour la croissance des autres, pas seulement pour leurs besoins immédiats."
+    },
+    "13": {
+      "c": "Paul témoigne du travail d'Épaphras pour trois communautés de la vallée du Lycus.",
+      "ch": "Le service du Christ dépasse une assemblée locale.",
+      "auj": "Soutiens aussi les initiatives utiles en dehors de ton groupe."
+    },
+    "14": {
+      "c": "Luc est identifié comme médecin et transmet ses salutations avec Démas.",
+      "ch": "Des personnes aux parcours différents participent au service chrétien.",
+      "auj": "Reconnais la valeur des compétences professionnelles dans la communauté."
+    },
+    "15": {
+      "c": "Paul salue les croyants de Laodicée et une Église réunie dans une maison; les manuscrits varient sur le genre du nom Nympha ou Nymphas.",
+      "ch": "La communauté du Christ peut se réunir dans un cadre domestique.",
+      "auj": "Accueille les rencontres fraternelles sans privilégier le prestige des lieux."
+    },
+    "16": {
+      "c": "Paul organise la lecture et l'échange de lettres entre les communautés; la lettre venant de Laodicée n'est pas identifiée avec certitude.",
+      "ch": "L'enseignement relatif au Christ est destiné à circuler.",
+      "auj": "Partage les ressources utiles à la formation des autres."
+    },
+    "17": {
+      "c": "Archippe reçoit une exhortation personnelle à accomplir pleinement le ministère reçu.",
+      "ch": "Ce service a été reçu dans le Seigneur.",
+      "auj": "Vérifie régulièrement l'accomplissement de tes engagements."
+    },
+    "18": {
+      "c": "Paul authentifie la salutation de sa main, rappelle ses chaînes et conclut par une bénédiction.",
+      "ch": "La grâce demeure au cœur de son service malgré la captivité.",
+      "auj": "Souviens-toi des personnes isolées et termine tes échanges avec bienveillance."
+    }
   }
 }

@@ -10460,5 +10460,205 @@
       "tr": "charis",
       "note": "Grâce, faveur."
     }
+  ],
+  "59:1:1": [
+    {
+      "fr": "étranger",
+      "heb": "παρεπίδημος",
+      "tr": "parepidēmos",
+      "note": "Résident temporaire, étranger de passage."
+    }
+  ],
+  "59:1:2": [
+    {
+      "fr": "prescience",
+      "heb": "πρόγνωσις",
+      "tr": "prognōsis",
+      "note": "Connaissance préalable."
+    }
+  ],
+  "59:1:3": [
+    {
+      "fr": "régénérer",
+      "heb": "ἀναγεννάω",
+      "tr": "anagennaō",
+      "note": "Engendrer de nouveau."
+    }
+  ],
+  "59:1:4": [
+    {
+      "fr": "incorruptible",
+      "heb": "ἄφθαρτος",
+      "tr": "aphthartos",
+      "note": "Qui ne se corrompt pas."
+    }
+  ],
+  "59:1:5": [
+    {
+      "fr": "garder",
+      "heb": "φρουρέω",
+      "tr": "phroureō",
+      "note": "Garder, protéger."
+    }
+  ],
+  "59:1:6": [
+    {
+      "fr": "épreuve",
+      "heb": "πειρασμός",
+      "tr": "peirasmos",
+      "note": "Épreuve, mise à l'épreuve, tentation selon le contexte."
+    }
+  ],
+  "59:1:7": [
+    {
+      "fr": "caractère éprouvé",
+      "heb": "δοκίμιον",
+      "tr": "dokimion",
+      "note": "Épreuve ou authenticité éprouvée."
+    }
+  ],
+  "59:1:8": [
+    {
+      "fr": "ineffable",
+      "heb": "ἀνεκλάλητος",
+      "tr": "aneklalētos",
+      "note": "Qui ne peut être exprimé par des paroles."
+    }
+  ],
+  "59:1:9": [
+    {
+      "fr": "aboutissement",
+      "heb": "τέλος",
+      "tr": "telos",
+      "note": "Fin, but, résultat."
+    }
+  ],
+  "59:1:10": [
+    {
+      "fr": "examiner",
+      "heb": "ἐξεραυνάω",
+      "tr": "exeraunaō",
+      "note": "Rechercher attentivement."
+    }
+  ],
+  "59:1:11": [
+    {
+      "fr": "attester d'avance",
+      "heb": "προμαρτύρομαι",
+      "tr": "promartyromai",
+      "note": "Témoigner à l'avance."
+    }
+  ],
+  "59:1:12": [
+    {
+      "fr": "se pencher",
+      "heb": "παρακύπτω",
+      "tr": "parakyptō",
+      "note": "Se pencher pour regarder attentivement."
+    }
+  ],
+  "59:1:13": [
+    {
+      "fr": "être sobre",
+      "heb": "νήφω",
+      "tr": "nēphō",
+      "note": "Être sobre, vigilant."
+    }
+  ],
+  "59:1:14": [
+    {
+      "fr": "se conformer",
+      "heb": "συσχηματίζομαι",
+      "tr": "syschēmatizomai",
+      "note": "Se modeler sur, se conformer."
+    }
+  ],
+  "59:1:15": [
+    {
+      "fr": "saint",
+      "heb": "ἅγιος",
+      "tr": "hagios",
+      "note": "Saint, consacré."
+    }
+  ],
+  "59:1:16": [
+    {
+      "fr": "saint",
+      "heb": "ἅγιος",
+      "tr": "hagios",
+      "note": "Saint, mis à part pour Dieu."
+    }
+  ],
+  "59:1:17": [
+    {
+      "fr": "impartialement",
+      "heb": "ἀπροσωπολήμπτως",
+      "tr": "aprosōpolēmptōs",
+      "note": "Sans favoritisme ni partialité."
+    }
+  ],
+  "59:1:18": [
+    {
+      "fr": "racheter",
+      "heb": "λυτρόω",
+      "tr": "lytroō",
+      "note": "Libérer moyennant rançon, racheter."
+    }
+  ],
+  "59:1:19": [
+    {
+      "fr": "précieux",
+      "heb": "τίμιος",
+      "tr": "timios",
+      "note": "Précieux, de grande valeur."
+    }
+  ],
+  "59:1:20": [
+    {
+      "fr": "connaître d'avance",
+      "heb": "προγινώσκω",
+      "tr": "proginōskō",
+      "note": "Connaître auparavant; ici au participe passif."
+    }
+  ],
+  "59:1:21": [
+    {
+      "fr": "espérance",
+      "heb": "ἐλπίς",
+      "tr": "elpis",
+      "note": "Espérance, attente."
+    }
+  ],
+  "59:1:22": [
+    {
+      "fr": "ardemment",
+      "heb": "ἐκτενῶς",
+      "tr": "ektenōs",
+      "note": "Avec intensité, avec constance."
+    }
+  ],
+  "59:1:23": [
+    {
+      "fr": "semence",
+      "heb": "σπορά",
+      "tr": "spora",
+      "note": "Semence, principe de génération."
+    }
+  ],
+  "59:1:24": [
+    {
+      "fr": "herbe",
+      "heb": "χόρτος",
+      "tr": "chortos",
+      "note": "Herbe, végétation."
+    }
+  ],
+  "59:1:25": [
+    {
+      "fr": "parole",
+      "heb": "ῥῆμα",
+      "tr": "rhēma",
+      "note": "Parole prononcée, message."
+    }
   ]
 }

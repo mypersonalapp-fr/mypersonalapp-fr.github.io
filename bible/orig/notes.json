@@ -10660,5 +10660,205 @@
       "tr": "rhēma",
       "note": "Parole prononcée, message."
     }
+  ],
+  "59:2:1": [
+    {
+      "fr": "ruse",
+      "heb": "δόλος",
+      "tr": "dolos",
+      "note": "Ruse, tromperie."
+    }
+  ],
+  "59:2:2": [
+    {
+      "fr": "pur",
+      "heb": "ἄδολος",
+      "tr": "adolos",
+      "note": "Sans ruse, sans mélange trompeur."
+    }
+  ],
+  "59:2:3": [
+    {
+      "fr": "goûter",
+      "heb": "γεύομαι",
+      "tr": "geuomai",
+      "note": "Goûter, faire l'expérience."
+    }
+  ],
+  "59:2:4": [
+    {
+      "fr": "pierre",
+      "heb": "λίθος",
+      "tr": "lithos",
+      "note": "Pierre, matériau de construction."
+    }
+  ],
+  "59:2:5": [
+    {
+      "fr": "sacerdoce",
+      "heb": "ἱεράτευμα",
+      "tr": "hierateuma",
+      "note": "Corps sacerdotal, sacerdoce."
+    }
+  ],
+  "59:2:6": [
+    {
+      "fr": "angulaire",
+      "heb": "ἀκρογωνιαῖος",
+      "tr": "akrogōniaios",
+      "note": "Situé à l'angle, pierre angulaire."
+    }
+  ],
+  "59:2:7": [
+    {
+      "fr": "rejeter",
+      "heb": "ἀποδοκιμάζω",
+      "tr": "apodokimazō",
+      "note": "Rejeter après examen."
+    }
+  ],
+  "59:2:8": [
+    {
+      "fr": "achoppement",
+      "heb": "πρόσκομμα",
+      "tr": "proskomma",
+      "note": "Obstacle contre lequel on trébuche."
+    }
+  ],
+  "59:2:9": [
+    {
+      "fr": "acquisition",
+      "heb": "περιποίησις",
+      "tr": "peripoiēsis",
+      "note": "Acquisition, possession."
+    }
+  ],
+  "59:2:10": [
+    {
+      "fr": "faire miséricorde",
+      "heb": "ἐλεέω",
+      "tr": "eleeō",
+      "note": "Avoir compassion, faire miséricorde."
+    }
+  ],
+  "59:2:11": [
+    {
+      "fr": "faire la guerre",
+      "heb": "στρατεύομαι",
+      "tr": "strateuomai",
+      "note": "Servir comme soldat, combattre."
+    }
+  ],
+  "59:2:12": [
+    {
+      "fr": "visitation",
+      "heb": "ἐπισκοπή",
+      "tr": "episkopē",
+      "note": "Visite, inspection, intervention."
+    }
+  ],
+  "59:2:13": [
+    {
+      "fr": "se soumettre",
+      "heb": "ὑποτάσσω",
+      "tr": "hypotassō",
+      "note": "Placer sous une autorité, se soumettre."
+    }
+  ],
+  "59:2:14": [
+    {
+      "fr": "gouverneur",
+      "heb": "ἡγεμών",
+      "tr": "hēgemōn",
+      "note": "Dirigeant, gouverneur."
+    }
+  ],
+  "59:2:15": [
+    {
+      "fr": "réduire au silence",
+      "heb": "φιμόω",
+      "tr": "phimoō",
+      "note": "Museler, faire taire."
+    }
+  ],
+  "59:2:16": [
+    {
+      "fr": "voile",
+      "heb": "ἐπικάλυμμα",
+      "tr": "epikalymma",
+      "note": "Couverture, prétexte dissimulant quelque chose."
+    }
+  ],
+  "59:2:17": [
+    {
+      "fr": "honorer",
+      "heb": "τιμάω",
+      "tr": "timaō",
+      "note": "Honorer, estimer."
+    }
+  ],
+  "59:2:18": [
+    {
+      "fr": "domestique",
+      "heb": "οἰκέτης",
+      "tr": "oiketēs",
+      "note": "Serviteur domestique, souvent esclave."
+    }
+  ],
+  "59:2:19": [
+    {
+      "fr": "conscience",
+      "heb": "συνείδησις",
+      "tr": "syneidēsis",
+      "note": "Conscience, conscience morale."
+    }
+  ],
+  "59:2:20": [
+    {
+      "fr": "endurer",
+      "heb": "ὑπομένω",
+      "tr": "hypomenō",
+      "note": "Demeurer ferme, supporter."
+    }
+  ],
+  "59:2:21": [
+    {
+      "fr": "exemple",
+      "heb": "ὑπογραμμός",
+      "tr": "hypogrammos",
+      "note": "Modèle à reproduire, exemple."
+    }
+  ],
+  "59:2:22": [
+    {
+      "fr": "péché",
+      "heb": "ἁμαρτία",
+      "tr": "hamartia",
+      "note": "Péché, faute."
+    }
+  ],
+  "59:2:23": [
+    {
+      "fr": "insulter",
+      "heb": "λοιδορέω",
+      "tr": "loidoreō",
+      "note": "Injurier, outrager."
+    }
+  ],
+  "59:2:24": [
+    {
+      "fr": "meurtrissure",
+      "heb": "μώλωψ",
+      "tr": "mōlōps",
+      "note": "Marque de coup, blessure."
+    }
+  ],
+  "59:2:25": [
+    {
+      "fr": "gardien",
+      "heb": "ἐπίσκοπος",
+      "tr": "episkopos",
+      "note": "Surveillant, gardien, responsable."
+    }
   ]
 }

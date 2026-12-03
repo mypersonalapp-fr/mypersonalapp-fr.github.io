@@ -9100,5 +9100,189 @@
       "tr": "agōnizomai",
       "note": "Lutter, fournir un effort soutenu."
     }
+  ],
+  "50:2:1": [
+    {
+      "fr": "combat",
+      "heb": "ἀγών",
+      "tr": "agōn",
+      "note": "Lutte, effort soutenu."
+    }
+  ],
+  "50:2:2": [
+    {
+      "fr": "unir",
+      "heb": "συμβιβάζω",
+      "tr": "symbibazō",
+      "note": "Assembler, unir, rapprocher."
+    }
+  ],
+  "50:2:3": [
+    {
+      "fr": "trésor",
+      "heb": "θησαυρός",
+      "tr": "thēsauros",
+      "note": "Trésor, réserve précieuse."
+    }
+  ],
+  "50:2:4": [
+    {
+      "fr": "discours persuasif",
+      "heb": "πιθανολογία",
+      "tr": "pithanologia",
+      "note": "Argumentation persuasive, discours plausible."
+    }
+  ],
+  "50:2:5": [
+    {
+      "fr": "fermeté",
+      "heb": "στερέωμα",
+      "tr": "stereōma",
+      "note": "Solidité, stabilité."
+    }
+  ],
+  "50:2:6": [
+    {
+      "fr": "marcher",
+      "heb": "περιπατέω",
+      "tr": "peripateō",
+      "note": "Marcher, mener sa vie."
+    }
+  ],
+  "50:2:7": [
+    {
+      "fr": "enraciner",
+      "heb": "ῥιζόω",
+      "tr": "rhizoō",
+      "note": "Faire prendre racine, enraciner."
+    }
+  ],
+  "50:2:8": [
+    {
+      "fr": "faire captif",
+      "heb": "συλαγωγέω",
+      "tr": "sylagōgeō",
+      "note": "Emporter comme butin, réduire en captivité."
+    }
+  ],
+  "50:2:9": [
+    {
+      "fr": "divinité",
+      "heb": "θεότης",
+      "tr": "theotēs",
+      "note": "Nature divine, divinité."
+    }
+  ],
+  "50:2:10": [
+    {
+      "fr": "remplir",
+      "heb": "πληρόω",
+      "tr": "plēroō",
+      "note": "Remplir, rendre complet."
+    }
+  ],
+  "50:2:11": [
+    {
+      "fr": "circoncision",
+      "heb": "περιτομή",
+      "tr": "peritomē",
+      "note": "Circoncision, ici employée figurativement."
+    }
+  ],
+  "50:2:12": [
+    {
+      "fr": "ressusciter avec",
+      "heb": "συνεγείρω",
+      "tr": "synegeirō",
+      "note": "Relever conjointement, ressusciter avec."
+    }
+  ],
+  "50:2:13": [
+    {
+      "fr": "pardonner",
+      "heb": "χαρίζομαι",
+      "tr": "charizomai",
+      "note": "Accorder gratuitement, pardonner."
+    }
+  ],
+  "50:2:14": [
+    {
+      "fr": "acte écrit",
+      "heb": "χειρόγραφον",
+      "tr": "cheirographon",
+      "note": "Document manuscrit, notamment reconnaissance de dette."
+    }
+  ],
+  "50:2:15": [
+    {
+      "fr": "triompher",
+      "heb": "θριαμβεύω",
+      "tr": "thriambeuō",
+      "note": "Mener en triomphe, manifester une victoire."
+    }
+  ],
+  "50:2:16": [
+    {
+      "fr": "juger",
+      "heb": "κρίνω",
+      "tr": "krinō",
+      "note": "Juger, prononcer un jugement."
+    }
+  ],
+  "50:2:17": [
+    {
+      "fr": "ombre",
+      "heb": "σκιά",
+      "tr": "skia",
+      "note": "Ombre, silhouette projetée."
+    }
+  ],
+  "50:2:18": [
+    {
+      "fr": "disqualifier",
+      "heb": "καταβραβεύω",
+      "tr": "katabrabeuō",
+      "note": "Priver du prix, disqualifier."
+    }
+  ],
+  "50:2:19": [
+    {
+      "fr": "croissance",
+      "heb": "αὔξησις",
+      "tr": "auxēsis",
+      "note": "Accroissement, croissance."
+    }
+  ],
+  "50:2:20": [
+    {
+      "fr": "éléments",
+      "heb": "στοιχεῖον",
+      "tr": "stoicheion",
+      "note": "Élément fondamental; ici sens cosmique ou religieux discuté."
+    }
+  ],
+  "50:2:21": [
+    {
+      "fr": "goûter",
+      "heb": "γεύομαι",
+      "tr": "geuomai",
+      "note": "Goûter, prendre de la nourriture."
+    }
+  ],
+  "50:2:22": [
+    {
+      "fr": "enseignement",
+      "heb": "διδασκαλία",
+      "tr": "didaskalia",
+      "note": "Doctrine, enseignement."
+    }
+  ],
+  "50:2:23": [
+    {
+      "fr": "sévérité",
+      "heb": "ἀφειδία",
+      "tr": "apheidia",
+      "note": "Absence de ménagement, traitement sévère."
+    }
   ]
 }

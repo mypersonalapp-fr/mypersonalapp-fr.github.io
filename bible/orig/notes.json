@@ -11612,5 +11612,197 @@
       "tr": "gennaō",
       "note": "Engendrer, donner naissance."
     }
+  ],
+  "61:3:1": [
+    {
+      "fr": "enfant",
+      "heb": "τέκνον",
+      "tr": "teknon",
+      "note": "Enfant, descendant."
+    }
+  ],
+  "61:3:2": [
+    {
+      "fr": "semblable",
+      "heb": "ὅμοιος",
+      "tr": "homoios",
+      "note": "Semblable, comparable."
+    }
+  ],
+  "61:3:3": [
+    {
+      "fr": "purifier",
+      "heb": "ἁγνίζω",
+      "tr": "hagnizō",
+      "note": "Purifier, rendre pur."
+    }
+  ],
+  "61:3:4": [
+    {
+      "fr": "iniquité",
+      "heb": "ἀνομία",
+      "tr": "anomia",
+      "note": "Absence de loi, transgression, iniquité."
+    }
+  ],
+  "61:3:5": [
+    {
+      "fr": "ôter",
+      "heb": "αἴρω",
+      "tr": "airō",
+      "note": "Lever, enlever, emporter."
+    }
+  ],
+  "61:3:6": [
+    {
+      "fr": "pécher",
+      "heb": "ἁμαρτάνω",
+      "tr": "hamartanō",
+      "note": "Pécher; le présent grec ne suffit pas à lui seul à établir une habitude."
+    }
+  ],
+  "61:3:7": [
+    {
+      "fr": "juste",
+      "heb": "δίκαιος",
+      "tr": "dikaios",
+      "note": "Juste, conforme à la justice."
+    }
+  ],
+  "61:3:8": [
+    {
+      "fr": "détruire",
+      "heb": "λύω",
+      "tr": "lyō",
+      "note": "Délier, défaire, détruire."
+    }
+  ],
+  "61:3:9": [
+    {
+      "fr": "semence",
+      "heb": "σπέρμα",
+      "tr": "sperma",
+      "note": "Semence, descendance; ici image de la vie reçue de Dieu."
+    }
+  ],
+  "61:3:10": [
+    {
+      "fr": "manifeste",
+      "heb": "φανερός",
+      "tr": "phaneros",
+      "note": "Visible, manifeste, évident."
+    }
+  ],
+  "61:3:11": [
+    {
+      "fr": "message",
+      "heb": "ἀγγελία",
+      "tr": "angelia",
+      "note": "Annonce, message."
+    }
+  ],
+  "61:3:12": [
+    {
+      "fr": "tuer",
+      "heb": "σφάζω",
+      "tr": "sphazō",
+      "note": "Égorger, mettre à mort."
+    }
+  ],
+  "61:3:13": [
+    {
+      "fr": "s'étonner",
+      "heb": "θαυμάζω",
+      "tr": "thaumazō",
+      "note": "S'étonner, être surpris."
+    }
+  ],
+  "61:3:14": [
+    {
+      "fr": "passer",
+      "heb": "μεταβαίνω",
+      "tr": "metabainō",
+      "note": "Passer d'un lieu ou état à un autre."
+    }
+  ],
+  "61:3:15": [
+    {
+      "fr": "meurtrier",
+      "heb": "ἀνθρωποκτόνος",
+      "tr": "anthrōpoktonos",
+      "note": "Meurtrier, celui qui tue un être humain."
+    }
+  ],
+  "61:3:16": [
+    {
+      "fr": "vie",
+      "heb": "ψυχή",
+      "tr": "psychē",
+      "note": "Vie, âme, personne selon le contexte."
+    }
+  ],
+  "61:3:17": [
+    {
+      "fr": "entrailles",
+      "heb": "σπλάγχνον",
+      "tr": "splanchnon",
+      "note": "Entrailles; figurativement siège de la compassion."
+    }
+  ],
+  "61:3:18": [
+    {
+      "fr": "acte",
+      "heb": "ἔργον",
+      "tr": "ergon",
+      "note": "Œuvre, action, acte."
+    }
+  ],
+  "61:3:19": [
+    {
+      "fr": "persuader",
+      "heb": "πείθω",
+      "tr": "peithō",
+      "note": "Persuader, convaincre, rassurer dans ce contexte."
+    }
+  ],
+  "61:3:20": [
+    {
+      "fr": "condamner",
+      "heb": "καταγινώσκω",
+      "tr": "kataginōskō",
+      "note": "Blâmer, condamner, reconnaître une faute."
+    }
+  ],
+  "61:3:21": [
+    {
+      "fr": "assurance",
+      "heb": "παρρησία",
+      "tr": "parrēsia",
+      "note": "Liberté de parole, assurance, confiance."
+    }
+  ],
+  "61:3:22": [
+    {
+      "fr": "agréable",
+      "heb": "ἀρεστός",
+      "tr": "arestos",
+      "note": "Agréable, qui plaît."
+    }
+  ],
+  "61:3:23": [
+    {
+      "fr": "croire",
+      "heb": "πιστεύω",
+      "tr": "pisteuō",
+      "note": "Croire, faire confiance."
+    }
+  ],
+  "61:3:24": [
+    {
+      "fr": "esprit",
+      "heb": "πνεῦμα",
+      "tr": "pneuma",
+      "note": "Souffle, esprit; ici l'Esprit donné par Dieu."
+    }
   ]
 }

@@ -11804,5 +11804,341 @@
       "tr": "pneuma",
       "note": "Souffle, esprit; ici l'Esprit donné par Dieu."
     }
+  ],
+  "61:4:1": [
+    {
+      "fr": "éprouver",
+      "heb": "δοκιμάζω",
+      "tr": "dokimazō",
+      "note": "Examiner, mettre à l'épreuve."
+    }
+  ],
+  "61:4:2": [
+    {
+      "fr": "chair",
+      "heb": "σάρξ",
+      "tr": "sarx",
+      "note": "Chair; ici existence humaine incarnée."
+    }
+  ],
+  "61:4:3": [
+    {
+      "fr": "antéchrist",
+      "heb": "ἀντίχριστος",
+      "tr": "antichristos",
+      "note": "Opposant au Christ."
+    }
+  ],
+  "61:4:4": [
+    {
+      "fr": "vaincre",
+      "heb": "νικάω",
+      "tr": "nikaō",
+      "note": "Remporter la victoire."
+    }
+  ],
+  "61:4:5": [
+    {
+      "fr": "écouter",
+      "heb": "ἀκούω",
+      "tr": "akouō",
+      "note": "Entendre, écouter."
+    }
+  ],
+  "61:4:6": [
+    {
+      "fr": "erreur",
+      "heb": "πλάνη",
+      "tr": "planē",
+      "note": "Égarement, erreur."
+    }
+  ],
+  "61:4:7": [
+    {
+      "fr": "amour",
+      "heb": "ἀγάπη",
+      "tr": "agapē",
+      "note": "Amour, affection; le contexte précise sa nature."
+    }
+  ],
+  "61:4:8": [
+    {
+      "fr": "connaître",
+      "heb": "γινώσκω",
+      "tr": "ginōskō",
+      "note": "Connaître, reconnaître."
+    }
+  ],
+  "61:4:9": [
+    {
+      "fr": "unique",
+      "heb": "μονογενής",
+      "tr": "monogenēs",
+      "note": "Unique, seul de son genre; ici le Fils unique."
+    }
+  ],
+  "61:4:10": [
+    {
+      "fr": "expiation",
+      "heb": "ἱλασμός",
+      "tr": "hilasmos",
+      "note": "Expiation, moyen de traiter le péché."
+    }
+  ],
+  "61:4:11": [
+    {
+      "fr": "devoir",
+      "heb": "ὀφείλω",
+      "tr": "opheilō",
+      "note": "Devoir, être tenu de."
+    }
+  ],
+  "61:4:12": [
+    {
+      "fr": "accomplir",
+      "heb": "τελειόω",
+      "tr": "teleioō",
+      "note": "Mener à son accomplissement."
+    }
+  ],
+  "61:4:13": [
+    {
+      "fr": "esprit",
+      "heb": "πνεῦμα",
+      "tr": "pneuma",
+      "note": "Souffle, esprit; ici l'Esprit divin."
+    }
+  ],
+  "61:4:14": [
+    {
+      "fr": "sauveur",
+      "heb": "σωτήρ",
+      "tr": "sōtēr",
+      "note": "Sauveur, libérateur."
+    }
+  ],
+  "61:4:15": [
+    {
+      "fr": "confesser",
+      "heb": "ὁμολογέω",
+      "tr": "homologeō",
+      "note": "Reconnaître, confesser."
+    }
+  ],
+  "61:4:16": [
+    {
+      "fr": "demeurer",
+      "heb": "μένω",
+      "tr": "menō",
+      "note": "Rester, demeurer."
+    }
+  ],
+  "61:4:17": [
+    {
+      "fr": "assurance",
+      "heb": "παρρησία",
+      "tr": "parrēsia",
+      "note": "Confiance, liberté de parole."
+    }
+  ],
+  "61:4:18": [
+    {
+      "fr": "châtiment",
+      "heb": "κόλασις",
+      "tr": "kolasis",
+      "note": "Punition, châtiment."
+    }
+  ],
+  "61:4:19": [
+    {
+      "fr": "premier",
+      "heb": "πρῶτος",
+      "tr": "prōtos",
+      "note": "Premier; ici priorité de l'initiative divine."
+    }
+  ],
+  "61:4:20": [
+    {
+      "fr": "haïr",
+      "heb": "μισέω",
+      "tr": "miseō",
+      "note": "Haïr, détester."
+    }
+  ],
+  "61:4:21": [
+    {
+      "fr": "commandement",
+      "heb": "ἐντολή",
+      "tr": "entolē",
+      "note": "Ordre, commandement."
+    }
+  ],
+  "61:5:1": [
+    {
+      "fr": "engendrer",
+      "heb": "γεννάω",
+      "tr": "gennaō",
+      "note": "Engendrer, donner naissance."
+    }
+  ],
+  "61:5:2": [
+    {
+      "fr": "aimer",
+      "heb": "ἀγαπάω",
+      "tr": "agapaō",
+      "note": "Aimer, manifester de l'affection."
+    }
+  ],
+  "61:5:3": [
+    {
+      "fr": "pesant",
+      "heb": "βαρύς",
+      "tr": "barys",
+      "note": "Lourd, pénible, accablant."
+    }
+  ],
+  "61:5:4": [
+    {
+      "fr": "victoire",
+      "heb": "νίκη",
+      "tr": "nikē",
+      "note": "Victoire."
+    }
+  ],
+  "61:5:5": [
+    {
+      "fr": "croire",
+      "heb": "πιστεύω",
+      "tr": "pisteuō",
+      "note": "Croire, faire confiance."
+    }
+  ],
+  "61:5:6": [
+    {
+      "fr": "témoigner",
+      "heb": "μαρτυρέω",
+      "tr": "martyreō",
+      "note": "Rendre témoignage, attester."
+    }
+  ],
+  "61:5:7": [
+    {
+      "fr": "trois",
+      "heb": "τρεῖς",
+      "tr": "treis",
+      "note": "Trois."
+    }
+  ],
+  "61:5:8": [
+    {
+      "fr": "sang",
+      "heb": "αἷμα",
+      "tr": "haima",
+      "note": "Sang."
+    }
+  ],
+  "61:5:9": [
+    {
+      "fr": "témoignage",
+      "heb": "μαρτυρία",
+      "tr": "martyria",
+      "note": "Témoignage, attestation."
+    }
+  ],
+  "61:5:10": [
+    {
+      "fr": "menteur",
+      "heb": "ψεύστης",
+      "tr": "pseustēs",
+      "note": "Personne qui ment."
+    }
+  ],
+  "61:5:11": [
+    {
+      "fr": "éternel",
+      "heb": "αἰώνιος",
+      "tr": "aiōnios",
+      "note": "Éternel, appartenant à l'âge à venir selon le contexte."
+    }
+  ],
+  "61:5:12": [
+    {
+      "fr": "vie",
+      "heb": "ζωή",
+      "tr": "zōē",
+      "note": "Vie; ici vie éternelle."
+    }
+  ],
+  "61:5:13": [
+    {
+      "fr": "savoir",
+      "heb": "οἶδα",
+      "tr": "oida",
+      "note": "Savoir, connaître."
+    }
+  ],
+  "61:5:14": [
+    {
+      "fr": "volonté",
+      "heb": "θέλημα",
+      "tr": "thelēma",
+      "note": "Volonté, désir."
+    }
+  ],
+  "61:5:15": [
+    {
+      "fr": "demander",
+      "heb": "αἰτέω",
+      "tr": "aiteō",
+      "note": "Demander, solliciter."
+    }
+  ],
+  "61:5:16": [
+    {
+      "fr": "mort",
+      "heb": "θάνατος",
+      "tr": "thanatos",
+      "note": "Mort; sa portée ici est discutée."
+    }
+  ],
+  "61:5:17": [
+    {
+      "fr": "injustice",
+      "heb": "ἀδικία",
+      "tr": "adikia",
+      "note": "Injustice, faute."
+    }
+  ],
+  "61:5:18": [
+    {
+      "fr": "garder",
+      "heb": "τηρέω",
+      "tr": "tēreō",
+      "note": "Garder, préserver."
+    }
+  ],
+  "61:5:19": [
+    {
+      "fr": "malin",
+      "heb": "πονηρός",
+      "tr": "ponēros",
+      "note": "Mauvais, méchant; substantivé ici le malin."
+    }
+  ],
+  "61:5:20": [
+    {
+      "fr": "intelligence",
+      "heb": "διάνοια",
+      "tr": "dianoia",
+      "note": "Intelligence, faculté de comprendre."
+    }
+  ],
+  "61:5:21": [
+    {
+      "fr": "idole",
+      "heb": "εἴδωλον",
+      "tr": "eidōlon",
+      "note": "Image, idole, objet de culte."
+    }
   ]
 }

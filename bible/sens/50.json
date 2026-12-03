@@ -145,5 +145,122 @@
       "ch": "La force du Christ soutient son ministère.",
       "auj": "Associe effort personnel et dépendance envers Dieu."
     }
+  },
+  "2": {
+    "1": {
+      "c": "Paul évoque son combat pour les communautés de Colosses et Laodicée, y compris les personnes qu'il n'a jamais rencontrées.",
+      "ch": "Le service du Christ dépasse les relations personnelles.",
+      "auj": "Prie aussi pour les personnes que tu ne connais pas directement."
+    },
+    "2": {
+      "c": "Paul souhaite des cœurs encouragés, unis dans l'amour et éclairés par la connaissance du mystère divin.",
+      "ch": "Le mystère est identifié au Christ, malgré des variantes manuscrites dans la formulation.",
+      "auj": "Associe connaissance et amour dans ton étude."
+    },
+    "3": {
+      "c": "Les trésors de sagesse et de connaissance sont cachés dans le Christ.",
+      "ch": "Jésus est le centre de la sagesse recherchée par les croyants.",
+      "auj": "Ne sépare pas ta recherche spirituelle de l'Évangile."
+    },
+    "4": {
+      "c": "Paul explique que son enseignement vise à protéger contre les raisonnements trompeurs.",
+      "ch": "La connaissance du Christ sert de repère face aux séductions.",
+      "auj": "Examine les arguments même lorsqu'ils semblent convaincants."
+    },
+    "5": {
+      "c": "Malgré son absence physique, Paul se réjouit de l'ordre et de la stabilité de la communauté.",
+      "ch": "Leur foi ferme est orientée vers Christ.",
+      "auj": "Entretiens les liens et la fidélité malgré la distance."
+    },
+    "6": {
+      "c": "Paul demande de poursuivre sa conduite conformément à la réception initiale du Seigneur.",
+      "ch": "La vie chrétienne se déroule en Jésus-Christ.",
+      "auj": "Applique chaque jour ce que tu as reçu dans la foi."
+    },
+    "7": {
+      "c": "Les images des racines et de la construction décrivent la stabilité de la foi, accompagnée de gratitude.",
+      "ch": "Christ est le fondement de cette croissance.",
+      "auj": "Approfondis tes fondements plutôt que de rechercher constamment la nouveauté."
+    },
+    "8": {
+      "c": "Paul avertit contre un enseignement trompeur fondé sur les traditions humaines et les éléments du monde; il ne condamne pas toute réflexion philosophique.",
+      "ch": "Le critère décisif est la conformité au Christ.",
+      "auj": "Évalue les enseignements à la lumière de leur contenu."
+    },
+    "9": {
+      "c": "Paul affirme que toute la plénitude de la divinité habite corporellement en Christ.",
+      "ch": "Jésus manifeste pleinement la réalité divine.",
+      "auj": "Place le Christ au centre de ta recherche de Dieu."
+    },
+    "10": {
+      "c": "Les croyants ont reçu leur plénitude en celui qui domine toutes les autorités.",
+      "ch": "Jésus est présenté comme leur chef et supérieur aux puissances.",
+      "auj": "Ne cherche pas dans des pouvoirs concurrents ce que tu crois recevoir en Christ."
+    },
+    "11": {
+      "c": "Paul emploie la circoncision non faite de main humaine pour décrire une transformation spirituelle.",
+      "ch": "Cette transformation est liée au Christ et au dépouillement de l'ancienne condition.",
+      "auj": "Privilégie la transformation intérieure aux seuls signes extérieurs."
+    },
+    "12": {
+      "c": "Le baptême est associé à l'ensevelissement et à la résurrection avec Christ par la foi en l'action divine.",
+      "ch": "Dieu a ressuscité Jésus et associe les croyants à sa vie.",
+      "auj": "Vis conformément à la nouvelle vie signifiée par ton baptême."
+    },
+    "13": {
+      "c": "Paul oppose l'ancienne mort spirituelle à la vie reçue avec Christ et au pardon des fautes.",
+      "ch": "La vie nouvelle est inséparable du pardon accordé en Christ.",
+      "auj": "Ne laisse pas tes anciennes fautes définir toute ton identité."
+    },
+    "14": {
+      "c": "L'image de l'acte de dette effacé et cloué à la croix exprime la suppression de ce qui accusait les croyants.",
+      "ch": "La croix de Jésus est au centre de cette délivrance.",
+      "auj": "Accueille le pardon sans nier la responsabilité de tes actes."
+    },
+    "15": {
+      "c": "Paul décrit la défaite publique des puissances par une image de triomphe; certaines nuances grammaticales sont discutées.",
+      "ch": "La croix manifeste la victoire divine sur les puissances.",
+      "auj": "Ne confonds pas faiblesse apparente et défaite définitive."
+    },
+    "16": {
+      "c": "Paul refuse que les croyants soient jugés sur les pratiques alimentaires ou le calendrier religieux.",
+      "ch": "Le verset suivant situe ces pratiques par rapport au Christ.",
+      "auj": "Évite de mesurer la foi d'autrui à des observances alimentaires ou calendaires."
+    },
+    "17": {
+      "c": "Les observances précédentes sont comparées à une ombre, par opposition à la réalité liée au Christ.",
+      "ch": "Jésus constitue la réalité vers laquelle pointe l'image.",
+      "auj": "Ne confonds pas un signe religieux avec sa finalité."
+    },
+    "18": {
+      "c": "Paul avertit contre les prétentions visionnaires, l'humilité affichée et le culte des anges, expression dont l'interprétation précise est discutée.",
+      "ch": "Ces pratiques ne doivent pas détourner de la relation au Christ.",
+      "auj": "Examine les revendications spirituelles sans te laisser impressionner."
+    },
+    "19": {
+      "c": "Le corps reçoit sa cohésion et sa croissance en demeurant attaché à sa tête.",
+      "ch": "Christ est la tête de l'Église selon Col 1.18.",
+      "auj": "Favorise les relations qui renforcent l'unité de la communauté."
+    },
+    "20": {
+      "c": "Paul interroge la soumission à des prescriptions liées aux éléments du monde après la mort avec Christ.",
+      "ch": "L'union à sa mort transforme le rapport à ces prescriptions.",
+      "auj": "Distingue les exigences de la foi des règles humaines imposées arbitrairement."
+    },
+    "21": {
+      "c": "Paul cite des interdictions de manipulation, de consommation et de contact pour illustrer les prescriptions contestées.",
+      "ch": "La liberté en Christ ne repose pas sur ces interdictions comme moyen de salut.",
+      "auj": "Évalue la raison d'une règle avant de l'imposer aux autres."
+    },
+    "22": {
+      "c": "Les objets concernés disparaissent par l'usage; les prescriptions sont attribuées à des commandements humains.",
+      "ch": "Jésus distingue les traditions humaines du commandement divin (Mc 7.8).",
+      "auj": "Ne transforme pas une préférence personnelle en obligation universelle."
+    },
+    "23": {
+      "c": "Paul critique l'apparence de sagesse des pratiques ascétiques et leur rapport aux désirs charnels; la dernière proposition grecque admet plusieurs interprétations.",
+      "ch": "La transformation en Christ ne se réduit pas à la dureté envers le corps.",
+      "auj": "Pratique une discipline équilibrée sans maltraiter ton corps."
+    }
   }
 }

@@ -11300,5 +11300,85 @@
       "tr": "eirēnē",
       "note": "Paix, concorde."
     }
+  ],
+  "61:1:1": [
+    {
+      "fr": "toucher",
+      "heb": "ψηλαφάω",
+      "tr": "psēlaphaō",
+      "note": "Toucher, palper."
+    }
+  ],
+  "61:1:2": [
+    {
+      "fr": "manifester",
+      "heb": "φανερόω",
+      "tr": "phaneroō",
+      "note": "Rendre visible, manifester."
+    }
+  ],
+  "61:1:3": [
+    {
+      "fr": "communion",
+      "heb": "κοινωνία",
+      "tr": "koinōnia",
+      "note": "Participation, communion, partage."
+    }
+  ],
+  "61:1:4": [
+    {
+      "fr": "joie",
+      "heb": "χαρά",
+      "tr": "chara",
+      "note": "Joie, réjouissance."
+    }
+  ],
+  "61:1:5": [
+    {
+      "fr": "lumière",
+      "heb": "φῶς",
+      "tr": "phōs",
+      "note": "Lumière; ici image de la vérité et de la sainteté."
+    }
+  ],
+  "61:1:6": [
+    {
+      "fr": "marcher",
+      "heb": "περιπατέω",
+      "tr": "peripateō",
+      "note": "Marcher; figurativement mener sa vie."
+    }
+  ],
+  "61:1:7": [
+    {
+      "fr": "purifier",
+      "heb": "καθαρίζω",
+      "tr": "katharizō",
+      "note": "Nettoyer, purifier."
+    }
+  ],
+  "61:1:8": [
+    {
+      "fr": "égarer",
+      "heb": "πλανάω",
+      "tr": "planaō",
+      "note": "Égarer, tromper."
+    }
+  ],
+  "61:1:9": [
+    {
+      "fr": "confesser",
+      "heb": "ὁμολογέω",
+      "tr": "homologeō",
+      "note": "Reconnaître, confesser ouvertement."
+    }
+  ],
+  "61:1:10": [
+    {
+      "fr": "menteur",
+      "heb": "ψεύστης",
+      "tr": "pseustēs",
+      "note": "Menteur, personne qui dit le faux."
+    }
   ]
 }

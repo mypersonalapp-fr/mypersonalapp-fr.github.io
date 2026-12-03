@@ -9628,5 +9628,245 @@
       "tr": "desmos",
       "note": "Lien, entrave, chaîne."
     }
+  ],
+  "49:1:1": [
+    {
+      "fr": "serviteur",
+      "heb": "δοῦλος",
+      "tr": "doulos",
+      "note": "Esclave, serviteur."
+    }
+  ],
+  "49:1:2": [
+    {
+      "fr": "grâce",
+      "heb": "χάρις",
+      "tr": "charis",
+      "note": "Faveur, grâce."
+    }
+  ],
+  "49:1:3": [
+    {
+      "fr": "souvenir",
+      "heb": "μνεία",
+      "tr": "mneia",
+      "note": "Souvenir, mention."
+    }
+  ],
+  "49:1:4": [
+    {
+      "fr": "joie",
+      "heb": "χαρά",
+      "tr": "chara",
+      "note": "Joie, réjouissance."
+    }
+  ],
+  "49:1:5": [
+    {
+      "fr": "participation",
+      "heb": "κοινωνία",
+      "tr": "koinōnia",
+      "note": "Communion, participation."
+    }
+  ],
+  "49:1:6": [
+    {
+      "fr": "achever",
+      "heb": "ἐπιτελέω",
+      "tr": "epiteleō",
+      "note": "Mener à son terme."
+    }
+  ],
+  "49:1:7": [
+    {
+      "fr": "coparticipant",
+      "heb": "συγκοινωνός",
+      "tr": "synkoinōnos",
+      "note": "Personne partageant une même réalité."
+    }
+  ],
+  "49:1:8": [
+    {
+      "fr": "tendresse",
+      "heb": "σπλάγχνον",
+      "tr": "splanchnon",
+      "note": "Entrailles; figurativement siège de la compassion."
+    }
+  ],
+  "49:1:9": [
+    {
+      "fr": "discernement",
+      "heb": "αἴσθησις",
+      "tr": "aisthēsis",
+      "note": "Perception, discernement moral."
+    }
+  ],
+  "49:1:10": [
+    {
+      "fr": "examiner",
+      "heb": "δοκιμάζω",
+      "tr": "dokimazō",
+      "note": "Éprouver, reconnaître après examen."
+    }
+  ],
+  "49:1:11": [
+    {
+      "fr": "justice",
+      "heb": "δικαιοσύνη",
+      "tr": "dikaiosynē",
+      "note": "Justice, droiture."
+    }
+  ],
+  "49:1:12": [
+    {
+      "fr": "progrès",
+      "heb": "προκοπή",
+      "tr": "prokopē",
+      "note": "Avancement, progression."
+    }
+  ],
+  "49:1:13": [
+    {
+      "fr": "liens",
+      "heb": "δεσμός",
+      "tr": "desmos",
+      "note": "Lien, chaîne, captivité."
+    }
+  ],
+  "49:1:14": [
+    {
+      "fr": "oser",
+      "heb": "τολμάω",
+      "tr": "tolmaō",
+      "note": "Oser, avoir le courage."
+    }
+  ],
+  "49:1:15": [
+    {
+      "fr": "envie",
+      "heb": "φθόνος",
+      "tr": "phthonos",
+      "note": "Envie, jalousie."
+    }
+  ],
+  "49:1:16": [
+    {
+      "fr": "défense",
+      "heb": "ἀπολογία",
+      "tr": "apologia",
+      "note": "Défense, réponse argumentée."
+    }
+  ],
+  "49:1:17": [
+    {
+      "fr": "rivalité",
+      "heb": "ἐριθεία",
+      "tr": "eritheia",
+      "note": "Ambition intéressée, esprit partisan."
+    }
+  ],
+  "49:1:18": [
+    {
+      "fr": "annoncer",
+      "heb": "καταγγέλλω",
+      "tr": "katangellō",
+      "note": "Proclamer, annoncer publiquement."
+    }
+  ],
+  "49:1:19": [
+    {
+      "fr": "soutien",
+      "heb": "ἐπιχορηγία",
+      "tr": "epichorēgia",
+      "note": "Assistance, provision."
+    }
+  ],
+  "49:1:20": [
+    {
+      "fr": "assurance",
+      "heb": "παρρησία",
+      "tr": "parrēsia",
+      "note": "Liberté de parole, assurance."
+    }
+  ],
+  "49:1:21": [
+    {
+      "fr": "gain",
+      "heb": "κέρδος",
+      "tr": "kerdos",
+      "note": "Gain, avantage."
+    }
+  ],
+  "49:1:22": [
+    {
+      "fr": "fruit",
+      "heb": "καρπός",
+      "tr": "karpos",
+      "note": "Fruit, résultat."
+    }
+  ],
+  "49:1:23": [
+    {
+      "fr": "partir",
+      "heb": "ἀναλύω",
+      "tr": "analyō",
+      "note": "Partir, quitter un lieu."
+    }
+  ],
+  "49:1:24": [
+    {
+      "fr": "nécessaire",
+      "heb": "ἀναγκαῖος",
+      "tr": "anankaios",
+      "note": "Nécessaire, indispensable."
+    }
+  ],
+  "49:1:25": [
+    {
+      "fr": "avancement",
+      "heb": "προκοπή",
+      "tr": "prokopē",
+      "note": "Progression, avancement."
+    }
+  ],
+  "49:1:26": [
+    {
+      "fr": "fierté",
+      "heb": "καύχημα",
+      "tr": "kauchēma",
+      "note": "Motif de fierté, sujet de réjouissance."
+    }
+  ],
+  "49:1:27": [
+    {
+      "fr": "se conduire",
+      "heb": "πολιτεύομαι",
+      "tr": "politeuomai",
+      "note": "Vivre comme citoyen, se conduire."
+    }
+  ],
+  "49:1:28": [
+    {
+      "fr": "effrayer",
+      "heb": "πτύρω",
+      "tr": "ptyrō",
+      "note": "Effrayer, intimider."
+    }
+  ],
+  "49:1:29": [
+    {
+      "fr": "accorder",
+      "heb": "χαρίζομαι",
+      "tr": "charizomai",
+      "note": "Accorder gracieusement."
+    }
+  ],
+  "49:1:30": [
+    {
+      "fr": "combat",
+      "heb": "ἀγών",
+      "tr": "agōn",
+      "note": "Lutte, combat, effort."
+    }
   ]
 }

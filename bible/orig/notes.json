@@ -8236,5 +8236,165 @@
       "tr": "anamenō",
       "note": "Attendre avec constance."
     }
+  ],
+  "51:2:1": [
+    {
+      "fr": "vain",
+      "heb": "κενός",
+      "tr": "kenos",
+      "note": "Vide, sans résultat."
+    }
+  ],
+  "51:2:2": [
+    {
+      "fr": "parler avec assurance",
+      "heb": "παρρησιάζομαι",
+      "tr": "parrēsiazomai",
+      "note": "Parler ouvertement et courageusement."
+    }
+  ],
+  "51:2:3": [
+    {
+      "fr": "fraude",
+      "heb": "δόλος",
+      "tr": "dolos",
+      "note": "Ruse, tromperie."
+    }
+  ],
+  "51:2:4": [
+    {
+      "fr": "éprouver",
+      "heb": "δοκιμάζω",
+      "tr": "dokimazō",
+      "note": "Examiner, approuver après examen."
+    }
+  ],
+  "51:2:5": [
+    {
+      "fr": "cupidité",
+      "heb": "πλεονεξία",
+      "tr": "pleonexia",
+      "note": "Désir d'avoir davantage."
+    }
+  ],
+  "51:2:6": [
+    {
+      "fr": "gloire",
+      "heb": "δόξα",
+      "tr": "doxa",
+      "note": "Gloire, honneur."
+    }
+  ],
+  "51:2:7": [
+    {
+      "fr": "nourrice",
+      "heb": "τροφός",
+      "tr": "trophos",
+      "note": "Personne qui nourrit et prend soin."
+    }
+  ],
+  "51:2:8": [
+    {
+      "fr": "partager",
+      "heb": "μεταδίδωμι",
+      "tr": "metadidōmi",
+      "note": "Donner une part, partager."
+    }
+  ],
+  "51:2:9": [
+    {
+      "fr": "peine",
+      "heb": "μόχθος",
+      "tr": "mochthos",
+      "note": "Labeur pénible."
+    }
+  ],
+  "51:2:10": [
+    {
+      "fr": "irréprochablement",
+      "heb": "ἀμέμπτως",
+      "tr": "amemptōs",
+      "note": "Sans reproche."
+    }
+  ],
+  "51:2:11": [
+    {
+      "fr": "encourager",
+      "heb": "παρακαλέω",
+      "tr": "parakaleō",
+      "note": "Exhorter, encourager, consoler."
+    }
+  ],
+  "51:2:12": [
+    {
+      "fr": "dignement",
+      "heb": "ἀξίως",
+      "tr": "axiōs",
+      "note": "D'une manière digne."
+    }
+  ],
+  "51:2:13": [
+    {
+      "fr": "agir",
+      "heb": "ἐνεργέω",
+      "tr": "energeō",
+      "note": "Être à l'œuvre, agir efficacement."
+    }
+  ],
+  "51:2:14": [
+    {
+      "fr": "compatriote",
+      "heb": "συμφυλέτης",
+      "tr": "symphylētēs",
+      "note": "Membre du même peuple."
+    }
+  ],
+  "51:2:15": [
+    {
+      "fr": "persécuter",
+      "heb": "ἐκδιώκω",
+      "tr": "ekdiōkō",
+      "note": "Chasser, poursuivre."
+    }
+  ],
+  "51:2:16": [
+    {
+      "fr": "empêcher",
+      "heb": "κωλύω",
+      "tr": "kōlyō",
+      "note": "Interdire, empêcher."
+    }
+  ],
+  "51:2:17": [
+    {
+      "fr": "être séparé",
+      "heb": "ἀπορφανίζω",
+      "tr": "aporphanizō",
+      "note": "Priver de présence, séparer comme un orphelin."
+    }
+  ],
+  "51:2:18": [
+    {
+      "fr": "entraver",
+      "heb": "ἐγκόπτω",
+      "tr": "enkoptō",
+      "note": "Faire obstacle, entraver."
+    }
+  ],
+  "51:2:19": [
+    {
+      "fr": "avènement",
+      "heb": "παρουσία",
+      "tr": "parousia",
+      "note": "Présence, arrivée, venue."
+    }
+  ],
+  "51:2:20": [
+    {
+      "fr": "joie",
+      "heb": "χαρά",
+      "tr": "chara",
+      "note": "Joie, réjouissance."
+    }
   ]
 }

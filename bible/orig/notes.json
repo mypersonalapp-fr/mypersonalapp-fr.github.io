@@ -8500,5 +8500,373 @@
       "tr": "hagiōsynē",
       "note": "Sainteté, qualité de ce qui est saint."
     }
+  ],
+  "51:4:1": [
+    {
+      "fr": "abonder",
+      "heb": "περισσεύω",
+      "tr": "perisseuō",
+      "note": "Croître, abonder."
+    }
+  ],
+  "51:4:2": [
+    {
+      "fr": "précepte",
+      "heb": "παραγγελία",
+      "tr": "parangelia",
+      "note": "Instruction, commandement."
+    }
+  ],
+  "51:4:3": [
+    {
+      "fr": "sanctification",
+      "heb": "ἁγιασμός",
+      "tr": "hagiasmos",
+      "note": "Consécration, sanctification."
+    }
+  ],
+  "51:4:4": [
+    {
+      "fr": "vase",
+      "heb": "σκεῦος",
+      "tr": "skeuos",
+      "note": "Récipient, instrument; sens figuré discuté ici."
+    }
+  ],
+  "51:4:5": [
+    {
+      "fr": "désir",
+      "heb": "ἐπιθυμία",
+      "tr": "epithymia",
+      "note": "Désir, convoitise selon le contexte."
+    }
+  ],
+  "51:4:6": [
+    {
+      "fr": "léser",
+      "heb": "πλεονεκτέω",
+      "tr": "pleonekteō",
+      "note": "Prendre avantage sur quelqu'un."
+    }
+  ],
+  "51:4:7": [
+    {
+      "fr": "impureté",
+      "heb": "ἀκαθαρσία",
+      "tr": "akatharsia",
+      "note": "Impureté morale ou rituelle selon le contexte."
+    }
+  ],
+  "51:4:8": [
+    {
+      "fr": "rejeter",
+      "heb": "ἀθετέω",
+      "tr": "atheteō",
+      "note": "Écarter, déclarer sans valeur."
+    }
+  ],
+  "51:4:9": [
+    {
+      "fr": "amour fraternel",
+      "heb": "φιλαδελφία",
+      "tr": "philadelphia",
+      "note": "Affection entre frères et sœurs."
+    }
+  ],
+  "51:4:10": [
+    {
+      "fr": "abonder",
+      "heb": "περισσεύω",
+      "tr": "perisseuō",
+      "note": "Être en abondance, progresser."
+    }
+  ],
+  "51:4:11": [
+    {
+      "fr": "vivre paisiblement",
+      "heb": "ἡσυχάζω",
+      "tr": "hēsychazō",
+      "note": "Être tranquille, mener une vie paisible."
+    }
+  ],
+  "51:4:12": [
+    {
+      "fr": "honorablement",
+      "heb": "εὐσχημόνως",
+      "tr": "euschēmonōs",
+      "note": "Convenablement, dignement."
+    }
+  ],
+  "51:4:13": [
+    {
+      "fr": "dormir",
+      "heb": "κοιμάω",
+      "tr": "koimaō",
+      "note": "Dormir; ici image de la mort."
+    }
+  ],
+  "51:4:14": [
+    {
+      "fr": "ressusciter",
+      "heb": "ἀνίστημι",
+      "tr": "anistēmi",
+      "note": "Se lever, ressusciter."
+    }
+  ],
+  "51:4:15": [
+    {
+      "fr": "devancer",
+      "heb": "φθάνω",
+      "tr": "phthanō",
+      "note": "Précéder, arriver avant."
+    }
+  ],
+  "51:4:16": [
+    {
+      "fr": "signal",
+      "heb": "κέλευσμα",
+      "tr": "keleusma",
+      "note": "Ordre donné à haute voix, signal."
+    }
+  ],
+  "51:4:17": [
+    {
+      "fr": "enlever",
+      "heb": "ἁρπάζω",
+      "tr": "harpazō",
+      "note": "Saisir, emporter vivement."
+    }
+  ],
+  "51:4:18": [
+    {
+      "fr": "consoler",
+      "heb": "παρακαλέω",
+      "tr": "parakaleō",
+      "note": "Encourager, réconforter."
+    }
+  ],
+  "51:5:1": [
+    {
+      "fr": "moment",
+      "heb": "καιρός",
+      "tr": "kairos",
+      "note": "Moment déterminé, occasion."
+    }
+  ],
+  "51:5:2": [
+    {
+      "fr": "voleur",
+      "heb": "κλέπτης",
+      "tr": "kleptēs",
+      "note": "Voleur."
+    }
+  ],
+  "51:5:3": [
+    {
+      "fr": "soudain",
+      "heb": "αἰφνίδιος",
+      "tr": "aiphnidios",
+      "note": "Inattendu, soudain."
+    }
+  ],
+  "51:5:4": [
+    {
+      "fr": "ténèbres",
+      "heb": "σκότος",
+      "tr": "skotos",
+      "note": "Obscurité, ténèbres."
+    }
+  ],
+  "51:5:5": [
+    {
+      "fr": "lumière",
+      "heb": "φῶς",
+      "tr": "phōs",
+      "note": "Lumière."
+    }
+  ],
+  "51:5:6": [
+    {
+      "fr": "veiller",
+      "heb": "γρηγορέω",
+      "tr": "grēgoreō",
+      "note": "Rester éveillé, être vigilant."
+    }
+  ],
+  "51:5:7": [
+    {
+      "fr": "s'enivrer",
+      "heb": "μεθύω",
+      "tr": "methyō",
+      "note": "Être ivre."
+    }
+  ],
+  "51:5:8": [
+    {
+      "fr": "cuirasse",
+      "heb": "θώραξ",
+      "tr": "thōrax",
+      "note": "Protection du torse, cuirasse."
+    }
+  ],
+  "51:5:9": [
+    {
+      "fr": "salut",
+      "heb": "σωτηρία",
+      "tr": "sōtēria",
+      "note": "Salut, délivrance."
+    }
+  ],
+  "51:5:10": [
+    {
+      "fr": "vivre",
+      "heb": "ζάω",
+      "tr": "zaō",
+      "note": "Vivre."
+    }
+  ],
+  "51:5:11": [
+    {
+      "fr": "édifier",
+      "heb": "οἰκοδομέω",
+      "tr": "oikodomeō",
+      "note": "Construire, fortifier au sens figuré."
+    }
+  ],
+  "51:5:12": [
+    {
+      "fr": "diriger",
+      "heb": "προΐστημι",
+      "tr": "proistēmi",
+      "note": "Être à la tête, prendre soin."
+    }
+  ],
+  "51:5:13": [
+    {
+      "fr": "être en paix",
+      "heb": "εἰρηνεύω",
+      "tr": "eirēneuō",
+      "note": "Vivre en paix."
+    }
+  ],
+  "51:5:14": [
+    {
+      "fr": "être patient",
+      "heb": "μακροθυμέω",
+      "tr": "makrothymeō",
+      "note": "Faire preuve de patience."
+    }
+  ],
+  "51:5:15": [
+    {
+      "fr": "poursuivre",
+      "heb": "διώκω",
+      "tr": "diōkō",
+      "note": "Rechercher activement, poursuivre."
+    }
+  ],
+  "51:5:16": [
+    {
+      "fr": "se réjouir",
+      "heb": "χαίρω",
+      "tr": "chairō",
+      "note": "Se réjouir."
+    }
+  ],
+  "51:5:17": [
+    {
+      "fr": "sans cesse",
+      "heb": "ἀδιαλείπτως",
+      "tr": "adialeiptōs",
+      "note": "Continuellement, régulièrement sans abandon."
+    }
+  ],
+  "51:5:18": [
+    {
+      "fr": "rendre grâce",
+      "heb": "εὐχαριστέω",
+      "tr": "eucharisteō",
+      "note": "Remercier, rendre grâce."
+    }
+  ],
+  "51:5:19": [
+    {
+      "fr": "éteindre",
+      "heb": "σβέννυμι",
+      "tr": "sbennymi",
+      "note": "Éteindre un feu, étouffer."
+    }
+  ],
+  "51:5:20": [
+    {
+      "fr": "prophétie",
+      "heb": "προφητεία",
+      "tr": "prophēteia",
+      "note": "Parole prophétique."
+    }
+  ],
+  "51:5:21": [
+    {
+      "fr": "examiner",
+      "heb": "δοκιμάζω",
+      "tr": "dokimazō",
+      "note": "Mettre à l'épreuve, approuver après examen."
+    }
+  ],
+  "51:5:22": [
+    {
+      "fr": "s'abstenir",
+      "heb": "ἀπέχομαι",
+      "tr": "apechomai",
+      "note": "Se tenir à distance, s'abstenir."
+    }
+  ],
+  "51:5:23": [
+    {
+      "fr": "entièrement",
+      "heb": "ὁλοτελής",
+      "tr": "holotelēs",
+      "note": "Complet, entier."
+    }
+  ],
+  "51:5:24": [
+    {
+      "fr": "fidèle",
+      "heb": "πιστός",
+      "tr": "pistos",
+      "note": "Digne de confiance, fidèle."
+    }
+  ],
+  "51:5:25": [
+    {
+      "fr": "prier",
+      "heb": "προσεύχομαι",
+      "tr": "proseuchomai",
+      "note": "Adresser une prière à Dieu."
+    }
+  ],
+  "51:5:26": [
+    {
+      "fr": "baiser",
+      "heb": "φίλημα",
+      "tr": "philēma",
+      "note": "Baiser, geste de salutation."
+    }
+  ],
+  "51:5:27": [
+    {
+      "fr": "lire",
+      "heb": "ἀναγινώσκω",
+      "tr": "anaginōskō",
+      "note": "Lire, notamment à haute voix."
+    }
+  ],
+  "51:5:28": [
+    {
+      "fr": "grâce",
+      "heb": "χάρις",
+      "tr": "charis",
+      "note": "Faveur, grâce."
+    }
   ]
 }

@@ -9284,5 +9284,349 @@
       "tr": "apheidia",
       "note": "Absence de ménagement, traitement sévère."
     }
+  ],
+  "50:3:1": [
+    {
+      "fr": "chercher",
+      "heb": "ζητέω",
+      "tr": "zēteō",
+      "note": "Chercher, rechercher activement."
+    }
+  ],
+  "50:3:2": [
+    {
+      "fr": "penser",
+      "heb": "φρονέω",
+      "tr": "phroneō",
+      "note": "Penser, orienter ses dispositions."
+    }
+  ],
+  "50:3:3": [
+    {
+      "fr": "cacher",
+      "heb": "κρύπτω",
+      "tr": "kryptō",
+      "note": "Cacher, dissimuler."
+    }
+  ],
+  "50:3:4": [
+    {
+      "fr": "manifester",
+      "heb": "φανερόω",
+      "tr": "phaneroō",
+      "note": "Rendre visible, manifester."
+    }
+  ],
+  "50:3:5": [
+    {
+      "fr": "faire mourir",
+      "heb": "νεκρόω",
+      "tr": "nekroō",
+      "note": "Mettre à mort; ici au sens figuré."
+    }
+  ],
+  "50:3:6": [
+    {
+      "fr": "colère",
+      "heb": "ὀργή",
+      "tr": "orgē",
+      "note": "Colère, indignation."
+    }
+  ],
+  "50:3:7": [
+    {
+      "fr": "marcher",
+      "heb": "περιπατέω",
+      "tr": "peripateō",
+      "note": "Mener sa vie, se conduire."
+    }
+  ],
+  "50:3:8": [
+    {
+      "fr": "parole honteuse",
+      "heb": "αἰσχρολογία",
+      "tr": "aischrologia",
+      "note": "Langage honteux ou injurieux."
+    }
+  ],
+  "50:3:9": [
+    {
+      "fr": "dépouiller",
+      "heb": "ἀπεκδύομαι",
+      "tr": "apekdyomai",
+      "note": "Se dévêtir, se dépouiller."
+    }
+  ],
+  "50:3:10": [
+    {
+      "fr": "renouveler",
+      "heb": "ἀνακαινόω",
+      "tr": "anakainoō",
+      "note": "Rendre nouveau, renouveler."
+    }
+  ],
+  "50:3:11": [
+    {
+      "fr": "Scythe",
+      "heb": "Σκύθης",
+      "tr": "Skythēs",
+      "note": "Membre d'un peuple ancien souvent considéré comme étranger par les Grecs."
+    }
+  ],
+  "50:3:12": [
+    {
+      "fr": "bonté",
+      "heb": "χρηστότης",
+      "tr": "chrēstotēs",
+      "note": "Bonté, bienveillance."
+    }
+  ],
+  "50:3:13": [
+    {
+      "fr": "pardonner",
+      "heb": "χαρίζομαι",
+      "tr": "charizomai",
+      "note": "Accorder gratuitement, pardonner."
+    }
+  ],
+  "50:3:14": [
+    {
+      "fr": "lien",
+      "heb": "σύνδεσμος",
+      "tr": "syndesmos",
+      "note": "Lien, attache."
+    }
+  ],
+  "50:3:15": [
+    {
+      "fr": "régner",
+      "heb": "βραβεύω",
+      "tr": "brabeuō",
+      "note": "Arbitrer, gouverner."
+    }
+  ],
+  "50:3:16": [
+    {
+      "fr": "habiter",
+      "heb": "ἐνοικέω",
+      "tr": "enoikeō",
+      "note": "Habiter dans, demeurer."
+    }
+  ],
+  "50:3:17": [
+    {
+      "fr": "nom",
+      "heb": "ὄνομα",
+      "tr": "onoma",
+      "note": "Nom; peut exprimer l'autorité ou la représentation."
+    }
+  ],
+  "50:3:18": [
+    {
+      "fr": "se soumettre",
+      "heb": "ὑποτάσσω",
+      "tr": "hypotassō",
+      "note": "Se placer sous un ordre, se soumettre."
+    }
+  ],
+  "50:3:19": [
+    {
+      "fr": "s'aigrir",
+      "heb": "πικραίνω",
+      "tr": "pikrainō",
+      "note": "Rendre amer, devenir amer."
+    }
+  ],
+  "50:3:20": [
+    {
+      "fr": "obéir",
+      "heb": "ὑπακούω",
+      "tr": "hypakouō",
+      "note": "Écouter et obéir."
+    }
+  ],
+  "50:3:21": [
+    {
+      "fr": "se décourager",
+      "heb": "ἀθυμέω",
+      "tr": "athymeō",
+      "note": "Perdre courage, être abattu."
+    }
+  ],
+  "50:3:22": [
+    {
+      "fr": "esclave",
+      "heb": "δοῦλος",
+      "tr": "doulos",
+      "note": "Esclave, personne asservie; parfois serviteur au sens figuré."
+    }
+  ],
+  "50:3:23": [
+    {
+      "fr": "âme",
+      "heb": "ψυχή",
+      "tr": "psychē",
+      "note": "Âme, vie; ici dans une expression signifiant de tout cœur."
+    }
+  ],
+  "50:3:24": [
+    {
+      "fr": "héritage",
+      "heb": "κληρονομία",
+      "tr": "klēronomia",
+      "note": "Héritage, bien reçu en partage."
+    }
+  ],
+  "50:3:25": [
+    {
+      "fr": "favoritisme",
+      "heb": "προσωπολημψία",
+      "tr": "prosōpolēmpsia",
+      "note": "Partialité fondée sur la personne ou son statut."
+    }
+  ],
+  "50:4:1": [
+    {
+      "fr": "équité",
+      "heb": "ἰσότης",
+      "tr": "isotēs",
+      "note": "Égalité, équité."
+    }
+  ],
+  "50:4:2": [
+    {
+      "fr": "persévérer",
+      "heb": "προσκαρτερέω",
+      "tr": "proskartereō",
+      "note": "S'attacher avec constance à une activité."
+    }
+  ],
+  "50:4:3": [
+    {
+      "fr": "porte",
+      "heb": "θύρα",
+      "tr": "thyra",
+      "note": "Porte; ici image d'une occasion."
+    }
+  ],
+  "50:4:4": [
+    {
+      "fr": "manifester",
+      "heb": "φανερόω",
+      "tr": "phaneroō",
+      "note": "Rendre manifeste, faire connaître."
+    }
+  ],
+  "50:4:5": [
+    {
+      "fr": "racheter",
+      "heb": "ἐξαγοράζω",
+      "tr": "exagorazō",
+      "note": "Racheter; ici tirer parti d'une occasion."
+    }
+  ],
+  "50:4:6": [
+    {
+      "fr": "sel",
+      "heb": "ἅλας",
+      "tr": "halas",
+      "note": "Sel; image de la qualité du discours."
+    }
+  ],
+  "50:4:7": [
+    {
+      "fr": "fidèle",
+      "heb": "πιστός",
+      "tr": "pistos",
+      "note": "Digne de confiance, fidèle."
+    }
+  ],
+  "50:4:8": [
+    {
+      "fr": "encourager",
+      "heb": "παρακαλέω",
+      "tr": "parakaleō",
+      "note": "Encourager, consoler, exhorter."
+    }
+  ],
+  "50:4:9": [
+    {
+      "fr": "frère",
+      "heb": "ἀδελφός",
+      "tr": "adelphos",
+      "note": "Frère; ici membre de la communauté croyante."
+    }
+  ],
+  "50:4:10": [
+    {
+      "fr": "cousin",
+      "heb": "ἀνεψιός",
+      "tr": "anepsios",
+      "note": "Cousin."
+    }
+  ],
+  "50:4:11": [
+    {
+      "fr": "réconfort",
+      "heb": "παρηγορία",
+      "tr": "parēgoria",
+      "note": "Consolation, soulagement."
+    }
+  ],
+  "50:4:12": [
+    {
+      "fr": "combattre",
+      "heb": "ἀγωνίζομαι",
+      "tr": "agōnizomai",
+      "note": "Lutter, fournir un effort soutenu."
+    }
+  ],
+  "50:4:13": [
+    {
+      "fr": "peine",
+      "heb": "πόνος",
+      "tr": "ponos",
+      "note": "Peine, labeur; certains manuscrits emploient un terme désignant le zèle."
+    }
+  ],
+  "50:4:14": [
+    {
+      "fr": "médecin",
+      "heb": "ἰατρός",
+      "tr": "iatros",
+      "note": "Médecin."
+    }
+  ],
+  "50:4:15": [
+    {
+      "fr": "assemblée",
+      "heb": "ἐκκλησία",
+      "tr": "ekklēsia",
+      "note": "Assemblée, communauté, Église."
+    }
+  ],
+  "50:4:16": [
+    {
+      "fr": "lire",
+      "heb": "ἀναγινώσκω",
+      "tr": "anaginōskō",
+      "note": "Lire, notamment à haute voix."
+    }
+  ],
+  "50:4:17": [
+    {
+      "fr": "ministère",
+      "heb": "διακονία",
+      "tr": "diakonia",
+      "note": "Service, ministère."
+    }
+  ],
+  "50:4:18": [
+    {
+      "fr": "chaînes",
+      "heb": "δεσμός",
+      "tr": "desmos",
+      "note": "Lien, entrave, chaîne."
+    }
   ]
 }

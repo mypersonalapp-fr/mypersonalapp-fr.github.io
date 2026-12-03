@@ -12564,5 +12564,149 @@
       "tr": "pneuma",
       "note": "Souffle, esprit; traduit ici par âme dans la LSG."
     }
+  ],
+  "58:3:1": [
+    {
+      "fr": "enseignant",
+      "heb": "διδάσκαλος",
+      "tr": "didaskalos",
+      "note": "Maître, enseignant."
+    }
+  ],
+  "58:3:2": [
+    {
+      "fr": "broncher",
+      "heb": "πταίω",
+      "tr": "ptaiō",
+      "note": "Trébucher, commettre une faute."
+    }
+  ],
+  "58:3:3": [
+    {
+      "fr": "mors",
+      "heb": "χαλινός",
+      "tr": "chalinos",
+      "note": "Mors, bride."
+    }
+  ],
+  "58:3:4": [
+    {
+      "fr": "gouvernail",
+      "heb": "πηδάλιον",
+      "tr": "pēdalion",
+      "note": "Gouvernail, instrument de direction."
+    }
+  ],
+  "58:3:5": [
+    {
+      "fr": "feu",
+      "heb": "πῦρ",
+      "tr": "pyr",
+      "note": "Feu."
+    }
+  ],
+  "58:3:6": [
+    {
+      "fr": "géhenne",
+      "heb": "γέεννα",
+      "tr": "geenna",
+      "note": "Géhenne, terme issu du nom de la vallée de Hinnom et employé comme image du jugement."
+    }
+  ],
+  "58:3:7": [
+    {
+      "fr": "dompter",
+      "heb": "δαμάζω",
+      "tr": "damazō",
+      "note": "Domestiquer, maîtriser."
+    }
+  ],
+  "58:3:8": [
+    {
+      "fr": "venin",
+      "heb": "ἰός",
+      "tr": "ios",
+      "note": "Poison, venin; peut aussi désigner la rouille selon le contexte."
+    }
+  ],
+  "58:3:9": [
+    {
+      "fr": "ressemblance",
+      "heb": "ὁμοίωσις",
+      "tr": "homoiōsis",
+      "note": "Ressemblance, similitude."
+    }
+  ],
+  "58:3:10": [
+    {
+      "fr": "bénédiction",
+      "heb": "εὐλογία",
+      "tr": "eulogia",
+      "note": "Bénédiction, parole favorable."
+    }
+  ],
+  "58:3:11": [
+    {
+      "fr": "source",
+      "heb": "πηγή",
+      "tr": "pēgē",
+      "note": "Source, fontaine."
+    }
+  ],
+  "58:3:12": [
+    {
+      "fr": "figuier",
+      "heb": "συκῆ",
+      "tr": "sykē",
+      "note": "Figuier."
+    }
+  ],
+  "58:3:13": [
+    {
+      "fr": "douceur",
+      "heb": "πραΰτης",
+      "tr": "prautēs",
+      "note": "Douceur, mansuétude."
+    }
+  ],
+  "58:3:14": [
+    {
+      "fr": "rivalité",
+      "heb": "ἐριθεία",
+      "tr": "eritheia",
+      "note": "Ambition intéressée, esprit de rivalité."
+    }
+  ],
+  "58:3:15": [
+    {
+      "fr": "terrestre",
+      "heb": "ἐπίγειος",
+      "tr": "epigeios",
+      "note": "Terrestre, appartenant à la terre."
+    }
+  ],
+  "58:3:16": [
+    {
+      "fr": "désordre",
+      "heb": "ἀκαταστασία",
+      "tr": "akatastasia",
+      "note": "Instabilité, désordre, agitation."
+    }
+  ],
+  "58:3:17": [
+    {
+      "fr": "pacifique",
+      "heb": "εἰρηνικός",
+      "tr": "eirēnikos",
+      "note": "Paisible, pacifique."
+    }
+  ],
+  "58:3:18": [
+    {
+      "fr": "paix",
+      "heb": "εἰρήνη",
+      "tr": "eirēnē",
+      "note": "Paix, concorde."
+    }
   ]
 }

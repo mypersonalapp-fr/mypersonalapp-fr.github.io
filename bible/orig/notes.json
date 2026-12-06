@@ -13008,81 +13008,99 @@
   "53:1:1": [
     {
       "fr": "ordre",
-      "heb": "ἐπιταγή",
-      "tr": "epitagē",
-      "note": "Ordre, commandement, mandat."
+      "heb": "ἐπιταγὴν",
+      "tr": "epitagēn",
+      "note": "Mandat ou ordre reçu. Paul tient son apostolat de Dieu et du Christ ; il ne s'attribue pas cette mission."
+    },
+    {
+      "fr": "espérance",
+      "heb": "ἐλπίδος",
+      "tr": "elpidos",
+      "note": "Forme de ἐλπίς, « espérance ». Paul ne présente pas seulement le Christ comme celui qui donne l'espérance : il l'appelle notre espérance."
     }
   ],
   "53:1:2": [
     {
-      "fr": "espérance",
-      "heb": "ἐλπίς",
-      "tr": "elpis",
-      "note": "Espérance, attente confiante."
+      "fr": "enfant",
+      "heb": "τέκνῳ",
+      "tr": "teknō",
+      "note": "Forme de τέκνον, « enfant ». Le mot qui l'accompagne, γνησίῳ, précise que cette relation est authentique ; elle est qualifiée par la foi et non par la filiation biologique."
     }
   ],
   "53:1:3": [
     {
-      "fr": "enfant",
-      "heb": "τέκνον",
-      "tr": "teknon",
-      "note": "Enfant, personne considérée comme issue d'une relation."
+      "fr": "rester",
+      "heb": "προσμεῖναι",
+      "tr": "prosmeinai",
+      "note": "Infinitif de προσμένω, « demeurer, rester ». Paul rappelle une mission précise : Timothée doit demeurer à Éphèse pour répondre à certains enseignements."
     }
   ],
   "53:1:4": [
     {
-      "fr": "demeurer",
-      "heb": "προσμένω",
-      "tr": "prosmenō",
-      "note": "Rester, demeurer auprès de."
+      "fr": "fables",
+      "heb": "μύθοις",
+      "tr": "muthois",
+      "note": "Forme plurielle de μῦθος, « récit, fable ». Avec les généalogies sans fin, ces récits détournent ici l'attention vers des spéculations."
+    },
+    {
+      "fr": "oeuvre",
+      "heb": "οἰκονομίαν",
+      "tr": "oikonomian",
+      "note": "Forme de οἰκονομία, qui évoque une administration ou une responsabilité confiée. Segond le rend ici par « œuvre de Dieu » ; Paul l'oppose aux controverses sans fruit."
     }
   ],
   "53:1:5": [
     {
-      "fr": "fables",
-      "heb": "μῦθος",
-      "tr": "mythos",
-      "note": "Récit, fable, tradition spéculative."
+      "fr": "charité",
+      "heb": "ἀγάπη",
+      "tr": "agapē",
+      "note": "Amour. Segond traduit ici par « charité ». Dans ce verset, l'amour est le but de l'instruction, et Paul en précise les sources : cœur pur, bonne conscience et foi sans hypocrisie."
     }
   ],
   "53:1:6": [
     {
-      "fr": "dispensation",
-      "heb": "οἰκονομία",
-      "tr": "oikonomia",
-      "note": "Administration, gestion d'une œuvre confiée."
+      "fr": "vains discours",
+      "heb": "ματαιολογίαν",
+      "tr": "mataiologian",
+      "note": "Forme de ματαιολογία : paroles vides ou sans fruit. Paul décrit ce vers quoi certains se tournent après avoir perdu de vue le but de l'instruction (1 Timothée 1:5)."
     }
   ],
   "53:1:7": [
     {
-      "fr": "amour",
-      "heb": "ἀγάπη",
-      "tr": "agapē",
-      "note": "Amour orienté vers le bien de l'autre."
+      "fr": "docteurs de la loi",
+      "heb": "νομοδιδάσκαλοι",
+      "tr": "nomodidaskaloi",
+      "note": "Enseignants de la loi. Le verset souligne l'écart entre le rôle qu'ils souhaitent occuper et le manque de compréhension de ce qu'ils affirment."
     }
   ],
   "53:1:8": [
     {
-      "fr": "docteurs",
-      "heb": "νομοδιδάσκαλοι",
-      "tr": "nomodidaskaloi",
-      "note": "Enseignants de la loi."
+      "fr": "usage légitime",
+      "heb": "νομίμως",
+      "tr": "nomimōs",
+      "note": "Adverbe : « conformément à la loi » ou « de manière légitime ». Le rapprochement avec νόμος (« loi ») souligne que la question porte sur la façon d'utiliser une loi que Paul dit bonne."
     }
   ],
   "53:1:9": [
     {
-      "fr": "saine",
-      "heb": "ὑγιαίνω",
-      "tr": "hygiainō",
-      "note": "Être sain, être conforme à la vérité."
+      "fr": "impies",
+      "heb": "ἀσεβέσιν",
+      "tr": "asebesin",
+      "note": "Forme plurielle de ἀσεβής, « impie, sans respect pour Dieu ». Le terme figure parmi les comportements et dispositions visés par la loi dans ce verset."
     }
   ],
   "53:1:10": [
     {
-      "fr": "impies",
-      "heb": "ἀσεβής",
-      "tr": "asebēs",
-      "note": "Impies, sans respect pour Dieu."
+      "fr": "saine",
+      "heb": "ὑγιαινούσῃ",
+      "tr": "hugiainousē",
+      "note": "Forme de ὑγιαίνω, « être en bonne santé ». Le mot qualifie ici l'enseignement : l'image de la santé décrit une doctrine saine, en accord avec l'Évangile mentionné au verset suivant."
+    },
+    {
+      "fr": "voleurs d'hommes",
+      "heb": "ἀνδραποδισταῖς",
+      "tr": "andrapodistais",
+      "note": "Ceux qui enlèvent des personnes pour les asservir, ou font commerce d'êtres humains. Paul inclut l'asservissement parmi les pratiques contraires à l'enseignement sain."
     }
   ],
   "53:1:11": [

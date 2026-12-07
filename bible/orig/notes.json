@@ -14790,5 +14790,141 @@
       "tr": "emet",
       "note": "Vérité, fiabilité ou fidélité. Associé ici au serment et à la bonté fidèle, le mot insiste sur le fait que l’on peut compter sur la parole donnée."
     }
+  ],
+  "21:1:1": [
+    {
+      "fr": "Cantique des cantiques",
+      "heb": "שִׁיר הַשִּׁירִים",
+      "tr": "shir hashshirim",
+      "note": "Littéralement « chant des chants ». Cette construction sert à marquer l’excellence : un chant par excellence."
+    }
+  ],
+  "21:1:2": [
+    {
+      "fr": "ton amour",
+      "heb": "דֹּדֶיךָ",
+      "tr": "dodekha",
+      "note": "Forme plurielle avec le possessif « ton ». Le mot évoque ici les marques d’affection et les tendresses de l’amant."
+    }
+  ],
+  "21:1:3": [
+    {
+      "fr": "Ton nom",
+      "heb": "שְׁמֶךָ",
+      "tr": "shemekha",
+      "note": "« Ton nom ». La proximité des sons avec shemen, « huile », unit les deux termes que la traduction sépare."
+    }
+  ],
+  "21:1:4": [
+    {
+      "fr": "Entraîne-moi",
+      "heb": "מָשְׁכֵנִי",
+      "tr": "moshkheni",
+      "note": "Impératif adressé à l’homme, suivi de « moi » : « tire-moi, entraîne-moi ». C’est la femme qui formule elle-même l’invitation."
+    }
+  ],
+  "21:1:5": [
+    {
+      "fr": "mais je suis belle",
+      "heb": "וְנָאוָה",
+      "tr": "venavah",
+      "note": "La conjonction signifie couramment « et » ; elle peut prendre une nuance de contraste si le contexte le demande. Le texte permet d’entendre « noire et belle »."
+    }
+  ],
+  "21:1:6": [
+    {
+      "fr": "Ma vigne",
+      "heb": "כַּרְמִי",
+      "tr": "karmi",
+      "note": "« Ma vigne ». L’hébreu renforce le possessif avec « à moi » : le contraste porte sur ce dont elle-même n’a pas pu prendre soin."
+    }
+  ],
+  "21:1:7": [
+    {
+      "fr": "Où tu fais paître",
+      "heb": "אֵיכָה תִרְעֶה",
+      "tr": "eikhah tir‘eh",
+      "note": "« Où fais-tu paître ? » Le verbe renvoie au soin du troupeau et prépare la réponse, dans le même vocabulaire, au verset suivant."
+    }
+  ],
+  "21:1:8": [
+    {
+      "fr": "traces",
+      "heb": "בְּעִקְבֵי",
+      "tr": "be‘iqvei",
+      "note": "« Dans les traces » ou « sur les pas ». La forme renvoie à des empreintes qu’on peut suivre plutôt qu’à une direction abstraite."
+    }
+  ],
+  "21:1:9": [
+    {
+      "fr": "mon amie",
+      "heb": "רַעְיָתִי",
+      "tr": "ra‘yati",
+      "note": "Formule affectueuse pour la compagne ou la bien-aimée. Le possessif marque le lien dans le dialogue, pas une définition juridique du couple."
+    }
+  ],
+  "21:1:10": [
+    {
+      "fr": "rangées de perles",
+      "heb": "בַּחֲרוּזִים",
+      "tr": "baḥaruzim",
+      "note": "Désigne vraisemblablement des rangs d’éléments enfilés. « Perles » donne une image en français sans identifier avec certitude la matière de chaque élément."
+    }
+  ],
+  "21:1:11": [
+    {
+      "fr": "points d’argent",
+      "heb": "נְקֻדּוֹת הַכָּסֶף",
+      "tr": "nequddot hakkasef",
+      "note": "« Points d’argent ». L’expression évoque de petits accents ou ornements d’argent sur les bijoux d’or."
+    }
+  ],
+  "21:1:12": [
+    {
+      "fr": "Mon nard",
+      "heb": "נִרְדִּי",
+      "tr": "nirdi",
+      "note": "« Mon nard ». Il s’agit du parfum tiré d’une plante aromatique ; le suffixe fait entendre la voix de la femme."
+    }
+  ],
+  "21:1:13": [
+    {
+      "fr": "un bouquet de myrrhe",
+      "heb": "צְרוֹר הַמֹּר",
+      "tr": "tseror hammor",
+      "note": "« Un sachet » ou « un petit paquet de myrrhe ». Il s’agit d’un aromate gardé près du corps pour son parfum."
+    }
+  ],
+  "21:1:14": [
+    {
+      "fr": "troëne",
+      "heb": "הַכֹּפֶר",
+      "tr": "hakkofer",
+      "note": "Nom de la plante qu’on identifie habituellement au henné dans ce verset. La Segond emploie un nom de plante familier à ses lecteurs."
+    }
+  ],
+  "21:1:15": [
+    {
+      "fr": "des colombes",
+      "heb": "יוֹנִים",
+      "tr": "yonim",
+      "note": "Pluriel de « colombe ». Le texte juxtapose les yeux et les colombes sans préciser un seul trait pour expliquer la comparaison."
+    }
+  ],
+  "21:1:16": [
+    {
+      "fr": "Notre lit",
+      "heb": "עַרְשֵׂנוּ",
+      "tr": "‘arsenu",
+      "note": "« Notre couche » ou « notre lit ». Le suffixe pluriel est important : le lieu est dit partagé, et la verdure lui donne son caractère."
+    }
+  ],
+  "21:1:17": [
+    {
+      "fr": "solives",
+      "heb": "קֹרוֹת",
+      "tr": "qorot",
+      "note": "Poutres ou pièces de charpente. Avec « nos maisons », le mot installe un langage d’architecture au milieu d’images végétales."
+    }
   ]
 }

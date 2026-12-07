@@ -14382,5 +14382,125 @@
       "tr": "vadoshi",
       "note": "« Et bats le grain », impératif féminin adressé à Sion. Le terme renvoie à l’aire du verset 12 et explique la métaphore agricole."
     }
+  ],
+  "32:5:1": [
+    {
+      "fr": "juge",
+      "heb": "שֹׁפֵט",
+      "tr": "shofet",
+      "note": "Participe du verbe « juger ». Le terme désigne ici une figure qui gouverne ou rend la justice au nom d’Israël."
+    }
+  ],
+  "32:5:2": [
+    {
+      "fr": "aux temps anciens",
+      "heb": "מִקֶּדֶם",
+      "tr": "miqqedem",
+      "note": "« Depuis longtemps » ou « depuis les temps anciens ». Ici, l’expression est renforcée par la mention des jours d’autrefois."
+    }
+  ],
+  "32:5:3": [
+    {
+      "fr": "Reviendra",
+      "heb": "יְשׁוּבוּן",
+      "tr": "yeshuvun",
+      "note": "Forme plurielle de « revenir ». La Segond emploie le singulier parce que le sujet français est « le reste de ses frères »."
+    }
+  ],
+  "32:5:4": [
+    {
+      "fr": "gouvernera",
+      "heb": "וְרָעָה",
+      "tr": "vera‘ah",
+      "note": "Littéralement « et il fera paître ». La Segond rend la fonction royale ; l’hébreu conserve l’image du berger qui conduit et nourrit."
+    }
+  ],
+  "32:5:5": [
+    {
+      "fr": "paix",
+      "heb": "שָׁלוֹם",
+      "tr": "shalom",
+      "note": "Paix, sécurité ou bien-être. Dans l’oracle, la paix se voit dans le fait de vivre sans être livré à la menace."
+    }
+  ],
+  "32:5:6": [
+    {
+      "fr": "délivrera",
+      "heb": "וְהִצִּיל",
+      "tr": "vehitsil",
+      "note": "« Et il délivrera » ou « il arrachera à un danger ». Le verbe renvoie ici au secours face à l’Assyrie."
+    }
+  ],
+  "32:5:7": [
+    {
+      "fr": "une rosée",
+      "heb": "כְּטַל",
+      "tr": "ketal",
+      "note": "« Comme la rosée ». La comparaison souligne un bienfait qui vient sans dépendre d’une décision humaine."
+    }
+  ],
+  "32:5:8": [
+    {
+      "fr": "un lion",
+      "heb": "כְּאַרְיֵה",
+      "tr": "ke’aryeh",
+      "note": "« Comme un lion ». Ce premier terme est suivi d’un second qui désigne un jeune lion ; le redoublement souligne la force de l’image."
+    }
+  ],
+  "32:5:9": [
+    {
+      "fr": "soient exterminés",
+      "heb": "יִכָּרֵתוּ",
+      "tr": "yikkaretu",
+      "note": "Forme passive de « couper, retrancher ». La même racine revient dès le verset suivant, avec Dieu comme sujet du retranchement."
+    }
+  ],
+  "32:5:10": [
+    {
+      "fr": "tes chars",
+      "heb": "מַרְכְּבֹתֶיךָ",
+      "tr": "markevotekha",
+      "note": "Le pluriel avec suffixe signifie « tes chars ». Associés aux chevaux, ils représentent ici la capacité militaire du peuple."
+    }
+  ],
+  "32:5:11": [
+    {
+      "fr": "forteresses",
+      "heb": "מִבְצָרֶיךָ",
+      "tr": "mivtsarekha",
+      "note": "« Tes places fortifiées ». Le suffixe tourne l’annonce vers Israël lui-même, et non vers les ouvrages de ses adversaires."
+    }
+  ],
+  "32:5:12": [
+    {
+      "fr": "enchantements",
+      "heb": "כְשָׁפִים",
+      "tr": "keshafim",
+      "note": "Pratiques de sorcellerie ou sortilèges. Le mot précède celui qui désigne des praticiens de la divination ou de présages."
+    }
+  ],
+  "32:5:13": [
+    {
+      "fr": "statues",
+      "heb": "מַצֵּבוֹתֶיךָ",
+      "tr": "matsevotekha",
+      "note": "« Tes stèles » ou « tes pierres dressées ». Dans cette liste, le contexte indique leur fonction cultuelle."
+    }
+  ],
+  "32:5:14": [
+    {
+      "fr": "idoles d’Astarté",
+      "heb": "אֲשֵׁירֶיךָ",
+      "tr": "asherekha",
+      "note": "« Tes ashéras », objets cultuels liés à Ashéra. Le terme ne nomme pas Astarté ; il faut distinguer les deux malgré le choix de traduction de la Segond."
+    }
+  ],
+  "32:5:15": [
+    {
+      "fr": "écouté",
+      "heb": "שָׁמֵעוּ",
+      "tr": "shame‘u",
+      "note": "Le verbe « entendre » peut impliquer qu’on tient compte de ce qui a été entendu. Ici, ne pas écouter comporte une idée de refus."
+    }
   ]
 }

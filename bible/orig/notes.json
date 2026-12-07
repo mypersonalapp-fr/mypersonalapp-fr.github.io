@@ -13182,5 +13182,149 @@
       "tr": "blasphēmeō",
       "note": "Outrager, blasphémer."
     }
+  ],
+  "53:2:1": [
+    {
+      "fr": "supplications",
+      "heb": "δεήσεις",
+      "tr": "deēseis",
+      "note": "Demandes qui expriment un besoin. Le verset les associe aux prières, aux requêtes et à la gratitude sans imposer quatre rites distincts."
+    },
+    {
+      "fr": "requêtes",
+      "heb": "ἐντεύξεις",
+      "tr": "enteuxeis",
+      "note": "Requêtes ou démarches d’intercession. Ici, elles sont formulées en faveur d’autrui."
+    }
+  ],
+  "53:2:2": [
+    {
+      "fr": "élevés en dignité",
+      "heb": "ὑπεροχῇ",
+      "tr": "huperochē",
+      "note": "Position supérieure ou rang élevé. L’expression désigne ici les personnes en situation d’autorité ; elle ne leur attribue pas une supériorité morale."
+    }
+  ],
+  "53:2:3": [
+    {
+      "fr": "agréable",
+      "heb": "ἀπόδεκτον",
+      "tr": "apodekton",
+      "note": "Qui est accueilli favorablement ou jugé acceptable. L’expression est qualifiée par « devant Dieu », non par le jugement du groupe."
+    }
+  ],
+  "53:2:4": [
+    {
+      "fr": "connaissance",
+      "heb": "ἐπίγνωσιν",
+      "tr": "epignōsin",
+      "note": "Connaissance ou reconnaissance. Le complément « de la vérité » indique ce à quoi on parvient ; le mot seul n’impose pas l’idée d’une connaissance exhaustive."
+    }
+  ],
+  "53:2:5": [
+    {
+      "fr": "médiateur",
+      "heb": "μεσίτης",
+      "tr": "mesitēs",
+      "note": "Intermédiaire entre deux parties. Le verset nomme ces parties et identifie Jésus-Christ comme celui qui les relie."
+    }
+  ],
+  "53:2:6": [
+    {
+      "fr": "rançon",
+      "heb": "ἀντίλυτρον",
+      "tr": "antilutron",
+      "note": "Rançon ou prix de libération. Le mot est rare et l’expression « s’est donné lui-même » en précise ici le contenu."
+    }
+  ],
+  "53:2:7": [
+    {
+      "fr": "prédicateur",
+      "heb": "κῆρυξ",
+      "tr": "kērux",
+      "note": "Héraut ou proclamateur chargé de transmettre un message. Le terme souligne la mission d’annoncer plutôt que le statut de celui qui parle."
+    },
+    {
+      "fr": "païens",
+      "heb": "ἐθνῶν",
+      "tr": "ethnōn",
+      "note": "Forme de ἔθνος, « nation ». Dans ce contexte, il s’agit des nations non juives, destinataires de l’enseignement de Paul."
+    }
+  ],
+  "53:2:8": [
+    {
+      "fr": "colère",
+      "heb": "ὀργῆς",
+      "tr": "orgēs",
+      "note": "Forme de ὀργή, « colère ». Le contexte la met en contraste avec la disposition attendue dans la prière commune."
+    }
+  ],
+  "53:2:9": [
+    {
+      "fr": "modestie",
+      "heb": "σωφροσύνης",
+      "tr": "sōphrosunēs",
+      "note": "Retenue, bon jugement ou maîtrise de soi. Dans ce verset, le mot qualifie la manière de se présenter. Il revient au verset 15."
+    }
+  ],
+  "53:2:10": [
+    {
+      "fr": "bonnes oeuvres",
+      "heb": "ἔργων ἀγαθῶν",
+      "tr": "ergōn agathōn",
+      "note": "Littéralement « œuvres bonnes ». La construction indique par quoi doit se manifester l’engagement envers Dieu : des actes, plutôt que des signes de rang."
+    }
+  ],
+  "53:2:11": [
+    {
+      "fr": "écoute l'instruction",
+      "heb": "μανθανέτω",
+      "tr": "manthanetō",
+      "note": "Impératif : « qu’elle apprenne ». L’accent du verbe porte sur l’apprentissage, pas sur une simple interdiction de parler."
+    },
+    {
+      "fr": "silence",
+      "heb": "ἡσυχίᾳ",
+      "tr": "hēsuchia",
+      "note": "Calme ou tranquillité ; Segond rend ici le terme par « silence ». Le contexte doit guider le degré de silence impliqué."
+    }
+  ],
+  "53:2:12": [
+    {
+      "fr": "prendre de l'autorité",
+      "heb": "αὐθεντεῖν",
+      "tr": "authentein",
+      "note": "Infinitif rare, unique dans le Nouveau Testament. Le sens précis est discuté : exercer l’autorité, ou exercer une autorité de façon dominatrice selon certaines lectures. Le mot seul ne tranche pas la portée de la consigne."
+    }
+  ],
+  "53:2:13": [
+    {
+      "fr": "formé",
+      "heb": "ἐπλάσθη",
+      "tr": "eplasthē",
+      "note": "Forme passive de πλάσσω, « façonner, former ». Le verbe renvoie au récit de formation d’Adam."
+    }
+  ],
+  "53:2:14": [
+    {
+      "fr": "transgression",
+      "heb": "παραβάσει",
+      "tr": "parabasei",
+      "note": "Forme de παράβασις, « transgression ». Le terme désigne ici le fait d’avoir franchi une limite posée, non un trait attribué à toutes les femmes."
+    }
+  ],
+  "53:2:15": [
+    {
+      "fr": "sera néanmoins sauvée",
+      "heb": "σωθήσεται",
+      "tr": "sōthēsetai",
+      "note": "Futur passif de σῴζω, « sauver » ou « préserver » selon le contexte. La forme indique un sujet singulier ; les mots qui suivent passent au pluriel, ce que certaines traductions françaises ne rendent pas."
+    },
+    {
+      "fr": "en devenant mère",
+      "heb": "τεκνογονίας",
+      "tr": "teknogonias",
+      "note": "Forme de τεκνογονία : enfantement ou mise au monde d’enfants. Le terme ne dit pas en lui-même comment comprendre la relation entre l’enfantement et le salut."
+    }
   ]
 }

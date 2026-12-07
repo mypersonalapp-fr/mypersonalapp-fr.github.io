@@ -15062,5 +15062,93 @@
       "tr": "sov",
       "note": "Impératif de « tourner, se retourner ». « Reviens » est l’interprétation de la Segond ; le verbe lui-même indique un changement de direction."
     }
+  ],
+  "21:3:1": [
+    {
+      "fr": "j'ai cherché",
+      "heb": "בִּקַּשְׁתִּי",
+      "tr": "biqqashti",
+      "note": "« J’ai cherché. » Le même verbe revient dans le verset avec un suffixe qui désigne celui qu’elle cherche."
+    }
+  ],
+  "21:3:2": [
+    {
+      "fr": "Je me lèverai",
+      "heb": "אָקוּמָה",
+      "tr": "aqumah",
+      "note": "Forme de première personne qui exprime une résolution : « que je me lève », ou « je vais me lever ». La femme décide de passer à l’action."
+    }
+  ],
+  "21:3:3": [
+    {
+      "fr": "m'ont rencontrée",
+      "heb": "מְצָאוּנִי",
+      "tr": "metsa’uni",
+      "note": "« Ils m’ont trouvée. » C’est le même verbe que dans « je ne l’ai pas trouvé » aux versets précédents, mais le sujet et l’objet ont changé."
+    }
+  ],
+  "21:3:4": [
+    {
+      "fr": "Je l'ai saisi",
+      "heb": "אֲחַזְתִּיו",
+      "tr": "aḥaztiv",
+      "note": "« Je l’ai pris » ou « je l’ai tenu ». Le verset enchaîne avec le verbe « lâcher », employé à la forme négative."
+    }
+  ],
+  "21:3:5": [
+    {
+      "fr": "Je vous en conjure",
+      "heb": "הִשְׁבַּעְתִּי",
+      "tr": "hishba‘ti",
+      "note": "« Je vous ai fait jurer » ou « je vous conjure ». Le verbe donne au refrain la force d’une demande solennelle."
+    }
+  ],
+  "21:3:6": [
+    {
+      "fr": "encens",
+      "heb": "לְבוֹנָה",
+      "tr": "levonah",
+      "note": "Résine aromatique, souvent appelée oliban. Associée ici à la myrrhe, elle donne son caractère odorant à la colonne de fumée."
+    }
+  ],
+  "21:3:7": [
+    {
+      "fr": "la litière",
+      "heb": "מִטָּתוֹ",
+      "tr": "mittato",
+      "note": "« Sa couche » ou « son lit ». Le contexte du cortège explique que la Segond parle d’une litière, une couche portée."
+    }
+  ],
+  "21:3:8": [
+    {
+      "fr": "alarmes nocturnes",
+      "heb": "פַּחַד בַּלֵּילּוֹת",
+      "tr": "paḥad balleilot",
+      "note": "« Frayeur dans les nuits ». Le français « alarmes » rend les craintes auxquelles répond la présence des gardes."
+    }
+  ],
+  "21:3:9": [
+    {
+      "fr": "une litière",
+      "heb": "אַפִּרְיוֹן",
+      "tr": "appiryon",
+      "note": "Terme rare, rencontré seulement ici dans la Bible hébraïque. Le contexte suggère un siège porté ou une litière, sans en fixer tous les détails."
+    }
+  ],
+  "21:3:10": [
+    {
+      "fr": "oeuvre d'amour",
+      "heb": "רָצוּף אַהֲבָה",
+      "tr": "ratsuf ahavah",
+      "note": "Formule difficile, quelque chose comme « garni d’amour ». Le mot « broderie » de la Segond rend une interprétation, non une description textile incontestable."
+    }
+  ],
+  "21:3:11": [
+    {
+      "fr": "fiançailles",
+      "heb": "חֲתֻנָּתוֹ",
+      "tr": "ḥatunnato",
+      "note": "« Ses noces » ou « son mariage ». Le mot situe la couronne dans une célébration nuptiale, non dans une accession au pouvoir."
+    }
   ]
 }

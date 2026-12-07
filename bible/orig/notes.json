@@ -14502,5 +14502,133 @@
       "tr": "shame‘u",
       "note": "Le verbe « entendre » peut impliquer qu’on tient compte de ce qui a été entendu. Ici, ne pas écouter comporte une idée de refus."
     }
+  ],
+  "32:6:1": [
+    {
+      "fr": "plaide",
+      "heb": "רִיב",
+      "tr": "riv",
+      "note": "Impératif de « contester, plaider ». Au verset suivant, la même racine donne le nom du litige."
+    }
+  ],
+  "32:6:2": [
+    {
+      "fr": "procès",
+      "heb": "רִיב",
+      "tr": "riv",
+      "note": "Nom qui signifie « litige, contestation ». Employé deux fois ici, il organise la scène entre le Seigneur et Israël."
+    }
+  ],
+  "32:6:3": [
+    {
+      "fr": "fatigué",
+      "heb": "הֶלְאֵתִיךָ",
+      "tr": "hel’etikha",
+      "note": "« Je t’ai fait peiner » ou « je t’ai lassé ». Le suffixe rend la question directement personnelle."
+    }
+  ],
+  "32:6:4": [
+    {
+      "fr": "délivré",
+      "heb": "פְּדִיתִיךָ",
+      "tr": "peditikha",
+      "note": "« Je t’ai racheté » ou « libéré ». Le contexte précise la réalité dont Israël est dégagé : la servitude en Égypte."
+    }
+  ],
+  "32:6:5": [
+    {
+      "fr": "bienfaits",
+      "heb": "צִדְקוֹת",
+      "tr": "tsidqot",
+      "note": "Pluriel d’un mot de la famille de « justice ». Ici, il désigne les actes par lesquels le Seigneur s’est montré juste et fidèle envers Israël."
+    }
+  ],
+  "32:6:6": [
+    {
+      "fr": "holocaustes",
+      "heb": "בְעוֹלוֹת",
+      "tr": "ve‘olot",
+      "note": "« Avec des holocaustes », des offrandes entièrement consumées sur l’autel. La question porte sur ce que l’on attend de telles offrandes."
+    }
+  ],
+  "32:6:7": [
+    {
+      "fr": "mon premier-né",
+      "heb": "בְּכוֹרִי",
+      "tr": "bekhori",
+      "note": "« Mon premier-né ». Dans cette question rhétorique, le mot marque le point extrême de l’escalade des offrandes."
+    }
+  ],
+  "32:6:8": [
+    {
+      "fr": "miséricorde",
+      "heb": "חֶסֶד",
+      "tr": "ḥesed",
+      "note": "Bonté loyale, fidélité bienveillante ou amour fidèle. Le mot évoque une manière durable de traiter autrui, pas seulement un élan de compassion."
+    }
+  ],
+  "32:6:9": [
+    {
+      "fr": "verge",
+      "heb": "מַטֶּה",
+      "tr": "matteh",
+      "note": "Le mot peut désigner un bâton ou une verge, ainsi qu’une tribu dans d’autres contextes. La Segond retient ici l’image de la correction."
+    }
+  ],
+  "32:6:10": [
+    {
+      "fr": "un épha",
+      "heb": "אֵיפַת",
+      "tr": "efat",
+      "note": "Forme construite de « épha ». La suite précise qu’il s’agit d’une mesure insuffisante ; le tort vient de l’écart caché entre ce qui est annoncé et livré."
+    }
+  ],
+  "32:6:11": [
+    {
+      "fr": "faux poids",
+      "heb": "אַבְנֵי מִרְמָה",
+      "tr": "avnei mirmah",
+      "note": "Littéralement « pierres de tromperie ». Les pierres servaient de poids ; leur calibrage trompeur permettait de fausser les pesées."
+    }
+  ],
+  "32:6:12": [
+    {
+      "fr": "violence",
+      "heb": "חָמָס",
+      "tr": "ḥamas",
+      "note": "Violence, tort ou injustice subie. Le mot ne s’arrête pas à la brutalité physique : ici, il résume aussi des formes d’oppression."
+    }
+  ],
+  "32:6:13": [
+    {
+      "fr": "à cause de tes péchés",
+      "heb": "עַל חַטֹּאתֶךָ",
+      "tr": "‘al ḥattotekha",
+      "note": "Le groupe donne la raison énoncée dans l’oracle. Le suffixe désigne le destinataire collectif interpellé, la ville et ses habitants."
+    }
+  ],
+  "32:6:14": [
+    {
+      "fr": "te rassasier",
+      "heb": "תִשְׂבָּע",
+      "tr": "tisba‘",
+      "note": "Verbe « être rassasié, avoir assez ». Sa négation juste après « tu mangeras » met en relief le décalage entre le geste et son effet."
+    }
+  ],
+  "32:6:15": [
+    {
+      "fr": "tu ne moissonneras pas",
+      "heb": "וְלֹא תִקְצוֹר",
+      "tr": "velo tiqtsor",
+      "note": "« Mais tu ne récolteras pas. » Le contraste avec le semis décrit un effort dont le résultat échappe à celui qui l’a fourni."
+    }
+  ],
+  "32:6:16": [
+    {
+      "fr": "coutumes",
+      "heb": "חֻקּוֹת",
+      "tr": "ḥuqqot",
+      "note": "Prescriptions ou usages établis. Avec le nom d’Omri, le mot désigne un ordre de pratiques choisi à la place de celui que Dieu demande."
+    }
   ]
 }

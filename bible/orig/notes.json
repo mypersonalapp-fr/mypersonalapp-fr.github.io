@@ -13326,5 +13326,133 @@
       "tr": "teknogonias",
       "note": "Forme de τεκνογονία : enfantement ou mise au monde d’enfants. Le terme ne dit pas en lui-même comment comprendre la relation entre l’enfantement et le salut."
     }
+  ],
+  "53:3:1": [
+    {
+      "fr": "charge d'évêque",
+      "heb": "ἐπισκοπῆς",
+      "tr": "episkopēs",
+      "note": "Forme de ἐπισκοπή, charge de veille ou de supervision. Ici elle est présentée comme une œuvre à accomplir plutôt que comme un rang à obtenir."
+    }
+  ],
+  "53:3:2": [
+    {
+      "fr": "propre à l'enseignement",
+      "heb": "διδακτικόν",
+      "tr": "didaktikon",
+      "note": "Adjectif signifiant « apte à enseigner ». Dans la liste, la capacité à transmettre vient avec des qualités de conduite, et non à leur place."
+    }
+  ],
+  "53:3:3": [
+    {
+      "fr": "désintéressé",
+      "heb": "ἀφιλάργυρον",
+      "tr": "aphilarguron",
+      "note": "Littéralement « qui n’aime pas l’argent ». Le mot décrit une disposition ; il ne rend pas illégitime une rémunération juste."
+    }
+  ],
+  "53:3:4": [
+    {
+      "fr": "dirige",
+      "heb": "προϊστάμενον",
+      "tr": "proistamenon",
+      "note": "Participe de προΐστημι : être à la tête de, diriger ou prendre en charge. La question du verset suivant précise que cette responsabilité vise le soin."
+    }
+  ],
+  "53:3:5": [
+    {
+      "fr": "prendra-t-il soin",
+      "heb": "ἐπιμελήσεται",
+      "tr": "epimelēsetai",
+      "note": "Futur signifiant « prendre soin de ». Le même verbe décrit le soin apporté par le Samaritain en Luc 10:34–35."
+    }
+  ],
+  "53:3:6": [
+    {
+      "fr": "nouveau converti",
+      "heb": "νεόφυτον",
+      "tr": "neophuton",
+      "note": "Littéralement « nouvellement planté ». L’image concerne la récente entrée dans la foi, pas l’âge de la personne."
+    }
+  ],
+  "53:3:7": [
+    {
+      "fr": "témoignage",
+      "heb": "μαρτυρίαν",
+      "tr": "marturian",
+      "note": "Témoignage ou attestation. Le complément « de ceux du dehors » indique d’où doit aussi venir ce constat."
+    }
+  ],
+  "53:3:8": [
+    {
+      "fr": "duplicité",
+      "heb": "διλόγους",
+      "tr": "dilogous",
+      "note": "Littéralement « qui parle double ». Ici, ne pas adapter sa version ou ses promesses selon les personnes auxquelles on parle."
+    }
+  ],
+  "53:3:9": [
+    {
+      "fr": "mystère",
+      "heb": "μυστήριον",
+      "tr": "mustērion",
+      "note": "Réalité jusque-là cachée ou non connue, maintenant donnée à connaître. Le contexte parle de la foi qu’on tient avec une conscience intègre."
+    }
+  ],
+  "53:3:10": [
+    {
+      "fr": "éprouve",
+      "heb": "δοκιμαζέσθωσαν",
+      "tr": "dokimazesthōsan",
+      "note": "Impératif passif : « qu’ils soient mis à l’épreuve », ou évalués. « D’abord » ordonne cette étape avant l’exercice du service."
+    }
+  ],
+  "53:3:11": [
+    {
+      "fr": "femmes",
+      "heb": "γυναῖκας",
+      "tr": "gunaikas",
+      "note": "Forme de γυνή, « femme » ou « épouse » selon le contexte. Le grec de ce verset ne fournit pas de possessif qui tranche la lecture."
+    }
+  ],
+  "53:3:12": [
+    {
+      "fr": "maris d'une seule femme",
+      "heb": "μιᾶς γυναικὸς ἄνδρες",
+      "tr": "mias gunaikos andres",
+      "note": "Littéralement « hommes d’une seule femme ». La fidélité conjugale est une lecture importante ; l’application aux situations particulières reste discutée."
+    }
+  ],
+  "53:3:13": [
+    {
+      "fr": "assurance",
+      "heb": "παρρησίαν",
+      "tr": "parrēsian",
+      "note": "Liberté de parler, assurance ou confiance. Le complément « dans la foi en Jésus-Christ » en situe ici l’horizon."
+    }
+  ],
+  "53:3:14": [
+    {
+      "fr": "espérance",
+      "heb": "ἐλπίζων",
+      "tr": "elpizōn",
+      "note": "Participe du verbe « espérer ». Il présente le voyage comme un projet souhaité, non comme une arrivée garantie."
+    }
+  ],
+  "53:3:15": [
+    {
+      "fr": "appui",
+      "heb": "ἑδραίωμα",
+      "tr": "hedraiōma",
+      "note": "Soutien ou élément qui stabilise. Avec « colonne », le mot décrit la fonction de l’Église à l’égard de la vérité."
+    }
+  ],
+  "53:3:16": [
+    {
+      "fr": "justifié",
+      "heb": "ἐδικαιώθη",
+      "tr": "edikaiōthē",
+      "note": "Forme passive de δικαιόω. Appliquée ici à Jésus, elle peut se comprendre comme « reconnu juste » ou « attesté comme juste », non comme le pardon d’un péché."
+    }
   ]
 }

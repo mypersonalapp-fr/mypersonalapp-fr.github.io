@@ -13950,5 +13950,133 @@
       "tr": "ēstochēsan",
       "note": "Ils ont manqué le but ou dévié de la cible. Le même verbe en 1:6 relie l’avertissement final à celui de l’ouverture."
     }
+  ],
+  "32:1:1": [
+    {
+      "fr": "prophétie",
+      "heb": "חָזָה",
+      "tr": "ḥazah",
+      "note": "Verbe « voir, avoir une vision ». La phrase dit littéralement que Michée a « vu » la parole au sujet des deux villes."
+    }
+  ],
+  "32:1:2": [
+    {
+      "fr": "témoin",
+      "heb": "לְעֵד",
+      "tr": "le‘ed",
+      "note": "La préposition le introduit la fonction : Dieu intervient « en témoin ». Le contexte donne à ce témoignage une portée accusatrice."
+    }
+  ],
+  "32:1:3": [
+    {
+      "fr": "il marche",
+      "heb": "וְדָרַךְ",
+      "tr": "vedarakh",
+      "note": "Du verbe « fouler, poser le pied sur ». Dans cette scène, l’image est plus forte qu’une simple promenade."
+    }
+  ],
+  "32:1:4": [
+    {
+      "fr": "se fondent",
+      "heb": "וְנָמַסּוּ",
+      "tr": "venamassu",
+      "note": "Le verbe décrit ce qui fond ou perd sa consistance. La comparaison avec la cire précise l’image."
+    }
+  ],
+  "32:1:5": [
+    {
+      "fr": "crime",
+      "heb": "פֶשַׁע",
+      "tr": "pesha‘",
+      "note": "Le mot évoque une transgression ou une révolte. Ici, il dit une rupture de fidélité, pas seulement une erreur involontaire."
+    }
+  ],
+  "32:1:6": [
+    {
+      "fr": "fondements",
+      "heb": "וִיסֹדֶיהָ",
+      "tr": "visodeha",
+      "note": "« Et ses fondations » : le suffixe renvoie à Samarie. Mettre les bases à nu souligne l’étendue du renversement."
+    }
+  ],
+  "32:1:7": [
+    {
+      "fr": "salaire de la prostitution",
+      "heb": "אֶתְנַן זוֹנָה",
+      "tr": "etnan zonah",
+      "note": "L’expression désigne la rétribution d’une prostituée. Michée l’emploie pour qualifier les gains liés à l’infidélité qu’il dénonce."
+    }
+  ],
+  "32:1:8": [
+    {
+      "fr": "je pleurerai",
+      "heb": "אֶסְפְּדָה",
+      "tr": "espedah",
+      "note": "Verbe du deuil exprimé à haute voix : se lamenter, mener le deuil. La forme annonce la réponse personnelle du prophète."
+    }
+  ],
+  "32:1:9": [
+    {
+      "fr": "douloureuse",
+      "heb": "אֲנוּשָׁה",
+      "tr": "anushah",
+      "note": "L’adjectif qualifie une blessure grave, même incurable. Le mot décrit la profondeur de la crise dans cette scène."
+    }
+  ],
+  "32:1:10": [
+    {
+      "fr": "poussière",
+      "heb": "עָפָר",
+      "tr": "‘afar",
+      "note": "Le mot « poussière » fait écho à la fin de Beth-Leaphra. Une traduction donne le geste de deuil, mais laisse souvent perdre ce jeu sonore."
+    }
+  ],
+  "32:1:11": [
+    {
+      "fr": "honte",
+      "heb": "בֹשֶׁת",
+      "tr": "boshet",
+      "note": "Le nom désigne la honte ou le déshonneur. Il fait contraste avec le nom de Schaphir, qui évoque la beauté."
+    }
+  ],
+  "32:1:12": [
+    {
+      "fr": "malheur",
+      "heb": "רָע",
+      "tr": "ra‘",
+      "note": "Le mot peut désigner le mal moral ou un événement funeste. Opposé ici au « bien » attendu, il désigne le désastre qui survient."
+    }
+  ],
+  "32:1:13": [
+    {
+      "fr": "coursiers",
+      "heb": "לָרֶכֶשׁ",
+      "tr": "larekhesh",
+      "note": "Le terme désigne ici les chevaux auxquels on attelle le char. La sonorité de rekhesh rappelle celle de Lakhish, sans que les deux mots aient la même origine."
+    }
+  ],
+  "32:1:14": [
+    {
+      "fr": "une source trompeuse",
+      "heb": "לְאַכְזָב",
+      "tr": "le‘akhzav",
+      "note": "Le mot indique ce qui déçoit ou trompe. En hébreu, l’écho entre Aczib et ‘akhzav rend la déconvenue audible."
+    }
+  ],
+  "32:1:15": [
+    {
+      "fr": "un nouveau maître",
+      "heb": "הַיֹּרֵשׁ",
+      "tr": "hayyoresh",
+      "note": "Le participe de « prendre possession, hériter » désigne ici celui qui prendra le contrôle. Sonorité proche de Maréscha."
+    }
+  ],
+  "32:1:16": [
+    {
+      "fr": "s’en vont en captivité",
+      "heb": "גָלוּ",
+      "tr": "galu",
+      "note": "Du verbe « partir en exil, être déporté ». La forme présente le départ comme accompli dans la scène que la lamentation donne à voir."
+    }
   ]
 }

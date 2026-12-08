@@ -15974,5 +15974,125 @@
       "tr": "’ammits libbo baggibborim",
       "note": "« Le cœur ferme parmi les vaillants. » Le cœur figure ici le courage ; le portrait fait ressortir l’humiliation de la fuite."
     }
+  ],
+  "29:3:1": [
+    {
+      "fr": "toute la famille",
+      "heb": "כָּל הַמִּשְׁפָּחָה",
+      "tr": "kol hammishpaḥah",
+      "note": "« Toute la famille. » Le singulier rassemble les descendants concernés par le souvenir commun de la sortie d’Égypte."
+    }
+  ],
+  "29:3:2": [
+    {
+      "fr": "Je vous ai choisis",
+      "heb": "אֶתְכֶם יָדַעְתִּי",
+      "tr": "’etkhem yada‘ti",
+      "note": "« Je vous ai connus. » Le choix de Segond explicite le sens relationnel du verbe dans le contexte."
+    }
+  ],
+  "29:3:3": [
+    {
+      "fr": "en être convenus",
+      "heb": "נוֹעָדוּ",
+      "tr": "no‘adu",
+      "note": "Forme du verbe employé pour une rencontre, notamment une rencontre fixée. Segond retient l’idée d’un accord préalable."
+    }
+  ],
+  "29:3:4": [
+    {
+      "fr": "une proie",
+      "heb": "טֶרֶף",
+      "tr": "teref",
+      "note": "« Une proie. » Dans cette paire de questions, elle fournit la cause proposée pour comprendre le rugissement."
+    }
+  ],
+  "29:3:5": [
+    {
+      "fr": "un piège",
+      "heb": "מוֹקֵשׁ",
+      "tr": "moqesh",
+      "note": "« Un piège » ou « un élément qui prend au piège ». Le mot répond au filet dans la première question du verset."
+    }
+  ],
+  "29:3:6": [
+    {
+      "fr": "un malheur",
+      "heb": "רָעָה",
+      "tr": "ra‘ah",
+      "note": "Le mot peut désigner le mal moral ou un malheur subi. Ici, dans la phrase sur ce qui arrive à une ville, Segond traduit « malheur »."
+    }
+  ],
+  "29:3:7": [
+    {
+      "fr": "son secret",
+      "heb": "סוֹדוֹ",
+      "tr": "sodo",
+      "note": "« Son conseil » ou « sa délibération confidentielle ». Le contexte parle d’une décision rendue connue aux prophètes, non d’une énigme à déchiffrer."
+    }
+  ],
+  "29:3:8": [
+    {
+      "fr": "qui ne prophétiserait",
+      "heb": "מִי לֹא יִנָּבֵא",
+      "tr": "mi lo’ yinnave’",
+      "note": "« Qui ne prophétisera pas ? » La question attend la réponse « personne » : c’est la force de l’appel qui rend le silence difficile."
+    }
+  ],
+  "29:3:9": [
+    {
+      "fr": "au milieu d'elle",
+      "heb": "בְּתוֹכָהּ",
+      "tr": "betokhah",
+      "note": "« À l’intérieur d’elle. » Le suffixe renvoie à Samarie : les témoins regardent ce qui se produit dans la ville, non ce qu’un ennemi lui ferait."
+    }
+  ],
+  "29:3:10": [
+    {
+      "fr": "Ils entassent",
+      "heb": "הָאוֹצְרִים",
+      "tr": "ha’otserim",
+      "note": "« Ceux qui accumulent, mettent en réserve. » Le verbe qu’on attend pour un trésor reçoit ici comme objets la violence et la rapine."
+    }
+  ],
+  "29:3:11": [
+    {
+      "fr": "tes palais seront pillés",
+      "heb": "וְנָבֹזּוּ אַרְמְנוֹתָיִךְ",
+      "tr": "venavozzu ’armenotayikh",
+      "note": "« Et tes palais seront pillés. » Le possessif s’adresse à la ville ; le palais devient ce qui subit le pillage."
+    }
+  ],
+  "29:3:12": [
+    {
+      "fr": "Ainsi se sauveront",
+      "heb": "כֵּן יִנָּצְלוּ",
+      "tr": "ken yinnatselu",
+      "note": "« Ainsi ils seront arrachés, délivrés. » Le verbe répond à celui qui désigne l’action du berger en début de verset ; la comparaison précise la portée limitée du sauvetage."
+    }
+  ],
+  "29:3:13": [
+    {
+      "fr": "déclarez ceci",
+      "heb": "וְהָעִידוּ",
+      "tr": "veha‘idu",
+      "note": "« Et témoignez » ou « attestez ». L’impératif pluriel ajoute une tâche à celle d’écouter."
+    }
+  ],
+  "29:3:14": [
+    {
+      "fr": "Les cornes de l'autel",
+      "heb": "קַרְנוֹת הַמִּזְבֵּחַ",
+      "tr": "qarnot hammizbeaḥ",
+      "note": "« Les cornes de l’autel. » Ce sont les saillies à ses angles ; Exode 27:2 donne un exemple de cette forme."
+    }
+  ],
+  "29:3:15": [
+    {
+      "fr": "Les palais d'ivoire",
+      "heb": "בָּתֵּי הַשֵּׁן",
+      "tr": "batte hashshen",
+      "note": "« Les maisons de l’ivoire », désignant des demeures caractérisées par cet ornement. Le terme hébreu pour ivoire est aussi le mot « dent »."
+    }
   ]
 }

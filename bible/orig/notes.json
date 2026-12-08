@@ -15846,5 +15846,133 @@
       "tr": "hu’ vesarav yaḥdav",
       "note": "« Lui et ses chefs ensemble. » Le dernier mot souligne que le dirigeant ne part pas en exil à part de ceux qui exerçaient le pouvoir avec lui."
     }
+  ],
+  "29:2:1": [
+    {
+      "fr": "les os du roi d'Édom",
+      "heb": "עַצְמוֹת מֶלֶךְ אֱדוֹם",
+      "tr": "‘atsmot melekh ’Edom",
+      "note": "« Les os du roi d’Édom. » Le texte désigne les restes du souverain, sans donner son nom ni dater l’épisode."
+    }
+  ],
+  "29:2:2": [
+    {
+      "fr": "au milieu du tumulte",
+      "heb": "בְּשָׁאוֹן",
+      "tr": "besha’on",
+      "note": "« Dans le tumulte. » Le nom rend l’agitation collective, puis le reste du verset précise ce qu’on entend."
+    }
+  ],
+  "29:2:3": [
+    {
+      "fr": "le juge",
+      "heb": "שׁוֹפֵט",
+      "tr": "shofet",
+      "note": "« Celui qui juge. » Le mot peut désigner ici un dirigeant et ne présuppose pas notre séparation moderne entre fonctions judiciaires et politiques."
+    }
+  ],
+  "29:2:4": [
+    {
+      "fr": "la loi de l'Éternel",
+      "heb": "תּוֹרַת יְהוָה",
+      "tr": "torat YHWH",
+      "note": "« L’instruction de l’Éternel. » Torah peut désigner une instruction reçue de Dieu, pas seulement une liste de sanctions."
+    }
+  ],
+  "29:2:5": [
+    {
+      "fr": "les palais de Jérusalem",
+      "heb": "אַרְמְנוֹת יְרוּשָׁלִָם",
+      "tr": "’armenot Yerushalayim",
+      "note": "« Les palais de Jérusalem. » La formule appliquée aux centres de pouvoir étrangers est reprise pour la capitale de Juda."
+    }
+  ],
+  "29:2:6": [
+    {
+      "fr": "une paire de souliers",
+      "heb": "נַעֲלָיִם",
+      "tr": "na‘alayim",
+      "note": "« Des sandales », au duel : la forme désigne une paire. Elle ne précise pas à elle seule si le prophète vise une dette ou un avantage donné à quelqu’un."
+    }
+  ],
+  "29:2:7": [
+    {
+      "fr": "le droit des malheureux",
+      "heb": "דֶרֶךְ עֲנָוִים",
+      "tr": "derekh ‘anavim",
+      "note": "Littéralement « le chemin des humbles ou des affligés ». Le verbe le montre détourné ; Segond en explicite le sens judiciaire par « droit »."
+    }
+  ],
+  "29:2:8": [
+    {
+      "fr": "des vêtements pris en gage",
+      "heb": "בְּגָדִים חֲבֻלִים",
+      "tr": "begadim ḥavulim",
+      "note": "« Des vêtements mis en gage. » Ils servent de garantie pour une obligation, mais restent des vêtements indispensables à qui les a remis."
+    }
+  ],
+  "29:2:9": [
+    {
+      "fr": "leurs racines en bas",
+      "heb": "שָׁרָשָׁיו מִתָּחַת",
+      "tr": "sharashav mittaḥat",
+      "note": "« Ses racines, en dessous. » Le singulier hébreu suit « l’Amoréen » comme désignation collective ; la racine répond au fruit situé en haut."
+    }
+  ],
+  "29:2:10": [
+    {
+      "fr": "dans le désert",
+      "heb": "בַּמִּדְבָּר",
+      "tr": "bammidbar",
+      "note": "« Dans le désert. » Le texte distingue la montée hors d’Égypte et le temps de conduite qui suit."
+    }
+  ],
+  "29:2:11": [
+    {
+      "fr": "des nazaréens",
+      "heb": "לִנְזִרִים",
+      "tr": "linzirim",
+      "note": "« Comme naziréens » : personnes mises à part par une consécration. Nombres 6:1-4 décrit notamment l’abstention de vin."
+    }
+  ],
+  "29:2:12": [
+    {
+      "fr": "Ne prophétisez pas",
+      "heb": "לֹא תִּנָּבְאוּ",
+      "tr": "lo’ tinnave’u",
+      "note": "« Ne prophétisez pas. » Le pluriel s’adresse aux prophètes ; la phrase précédente nomme ceux qui donnent l’ordre."
+    }
+  ],
+  "29:2:13": [
+    {
+      "fr": "un chariot",
+      "heb": "הָעֲגָלָה",
+      "tr": "ha‘agalah",
+      "note": "« Le chariot. » Ce terme est clair même si le verbe qui décrit la pression du véhicule fait débat."
+    }
+  ],
+  "29:2:14": [
+    {
+      "fr": "ne sauvera pas sa vie",
+      "heb": "לֹא יְמַלֵּט נַפְשׁוֹ",
+      "tr": "lo’ yemallet nafsho",
+      "note": "« Il ne fera pas échapper sa vie » ou « il ne se sauvera pas ». Nefesh désigne ici la personne en vie."
+    }
+  ],
+  "29:2:15": [
+    {
+      "fr": "Celui qui a les pieds légers",
+      "heb": "קַל בְּרַגְלָיו",
+      "tr": "qal beraglav",
+      "note": "« Léger sur ses pieds », autrement dit rapide à la course. La phrase lui refuse pourtant l’échappatoire attendue."
+    }
+  ],
+  "29:2:16": [
+    {
+      "fr": "Le plus courageux des guerriers",
+      "heb": "אַמִּיץ לִבּוֹ בַּגִּבּוֹרִים",
+      "tr": "’ammits libbo baggibborim",
+      "note": "« Le cœur ferme parmi les vaillants. » Le cœur figure ici le courage ; le portrait fait ressortir l’humiliation de la fuite."
+    }
   ]
 }

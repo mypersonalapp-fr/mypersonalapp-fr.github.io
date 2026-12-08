@@ -15726,5 +15726,125 @@
       "tr": "beraḥ dodi",
       "note": "« Fuis » ou « élance-toi vite, mon bien-aimé ». L’impératif marque l’urgence du mouvement ; son sens relationnel dépend du contexte poétique."
     }
+  ],
+  "29:1:1": [
+    {
+      "fr": "des bergers",
+      "heb": "בַנֹּקְדִים",
+      "tr": "vannoqedim",
+      "note": "« Parmi les éleveurs de troupeaux. » Ce terme rare apparaît aussi en 2 Rois 3:4 ; il ne dit pas, à lui seul, si Amos était pauvre ou riche."
+    }
+  ],
+  "29:1:2": [
+    {
+      "fr": "rugit",
+      "heb": "יִשְׁאָג",
+      "tr": "yish’ag",
+      "note": "« Il rugit », le cri associé au lion. En Amos 3:8, le rugissement revient pour expliquer pourquoi le prophète ne peut se taire."
+    }
+  ],
+  "29:1:3": [
+    {
+      "fr": "crimes de Damas",
+      "heb": "פִּשְׁעֵי דַמֶּשֶׂק",
+      "tr": "pish‘e Dammeseq",
+      "note": "« Les transgressions de Damas. » Le nom désigne des actes de rupture ou de révolte, pas de petites erreurs involontaires."
+    }
+  ],
+  "29:1:4": [
+    {
+      "fr": "la maison de Hazaël",
+      "heb": "בְּבֵית חֲזָאֵל",
+      "tr": "bevet Ḥaza’el",
+      "note": "La « maison » peut désigner la dynastie de Hazaël, pas seulement un bâtiment ; le parallèle mentionne les palais de Ben-Hadad."
+    }
+  ],
+  "29:1:5": [
+    {
+      "fr": "les verrous de Damas",
+      "heb": "בְּרִיחַ דַּמֶּשֶׂק",
+      "tr": "beriaḥ Dammeseq",
+      "note": "« La barre de Damas. » Le verrou d’une porte représente ici la protection de la ville."
+    }
+  ],
+  "29:1:6": [
+    {
+      "fr": "une foule de captifs",
+      "heb": "גָּלוּת שְׁלֵמָה",
+      "tr": "galut shelemah",
+      "note": "« Une déportation entière » ou « un groupe entier d’exilés ». L’adjectif souligne la totalité, non un chiffre précis."
+    }
+  ],
+  "29:1:7": [
+    {
+      "fr": "dans les murs de Gaza",
+      "heb": "בְּחוֹמַת עַזָּה",
+      "tr": "beḥomat ‘Azzah",
+      "note": "« Dans la muraille de Gaza. » Le nom au singulier désigne l’enceinte de la ville."
+    }
+  ],
+  "29:1:8": [
+    {
+      "fr": "le sceptre",
+      "heb": "שֵׁבֶט",
+      "tr": "shevet",
+      "note": "Un bâton qui, dans la formule « tenir le sceptre », désigne ici l’autorité du dirigeant."
+    }
+  ],
+  "29:1:9": [
+    {
+      "fr": "l'alliance fraternelle",
+      "heb": "בְּרִית אַחִים",
+      "tr": "berit ’aḥim",
+      "note": "« Une alliance de frères. » Le mot « frères » peut exprimer un lien entre partenaires, sans supposer nécessairement une parenté biologique."
+    }
+  ],
+  "29:1:10": [
+    {
+      "fr": "dans les murs de Tyr",
+      "heb": "בְּחוֹמַת צֹר",
+      "tr": "beḥomat Tsor",
+      "note": "« Dans la muraille de Tyr. » La formule reprend celle de Gaza en 1:7 et remplace seulement le nom de la ville."
+    }
+  ],
+  "29:1:11": [
+    {
+      "fr": "sa compassion",
+      "heb": "רַחֲמָיו",
+      "tr": "raḥamav",
+      "note": "« Ses marques de compassion » ou « sa compassion ». La forme plurielle hébraïque exprime ici la pitié ou la tendresse que le verset dit détruite."
+    }
+  ],
+  "29:1:12": [
+    {
+      "fr": "les palais de Botsra",
+      "heb": "אַרְמְנוֹת בָּצְרָה",
+      "tr": "’armenot Botsrah",
+      "note": "« Les palais de Botsra. » L’expression vise des lieux de pouvoir d’Édom ; elle ne confond pas cette ville avec la Bassora actuelle."
+    }
+  ],
+  "29:1:13": [
+    {
+      "fr": "leur territoire",
+      "heb": "גְּבוּלָם",
+      "tr": "gevulam",
+      "note": "« Leur frontière » ou « leur territoire ». La phrase de but associe explicitement l’acte dénoncé à l’élargissement de cette limite."
+    }
+  ],
+  "29:1:14": [
+    {
+      "fr": "au milieu des cris de guerre",
+      "heb": "בִּתְרוּעָה",
+      "tr": "bitru‘ah",
+      "note": "« Dans une clameur » ou « avec le cri ». Le contexte du combat donne ici sa couleur à ce mot, qui peut aussi désigner une acclamation dans d’autres textes."
+    }
+  ],
+  "29:1:15": [
+    {
+      "fr": "Lui, et ses chefs avec lui",
+      "heb": "הוּא וְשָׂרָיו יַחְדָּו",
+      "tr": "hu’ vesarav yaḥdav",
+      "note": "« Lui et ses chefs ensemble. » Le dernier mot souligne que le dirigeant ne part pas en exil à part de ceux qui exerçaient le pouvoir avec lui."
+    }
   ]
 }

@@ -15150,5 +15150,133 @@
       "tr": "ḥatunnato",
       "note": "« Ses noces » ou « son mariage ». Le mot situe la couronne dans une célébration nuptiale, non dans une accession au pouvoir."
     }
+  ],
+  "21:4:1": [
+    {
+      "fr": "voile",
+      "heb": "צַמָּתֵךְ",
+      "tr": "tsammatekh",
+      "note": "« Ton voile », selon la traduction courante. L’objet laisse certains traits partiellement visibles."
+    }
+  ],
+  "21:4:2": [
+    {
+      "fr": "Toutes portent des jumeaux",
+      "heb": "מַתְאִימוֹת",
+      "tr": "mat’imot",
+      "note": "Le terme évoque le fait d’aller par deux ou de donner des jumeaux. Dans la comparaison, il met l’accent sur les paires et l’absence de manque."
+    }
+  ],
+  "21:4:3": [
+    {
+      "fr": "un fil cramoisi",
+      "heb": "כְּחוּט הַשָּׁנִי",
+      "tr": "keḥut hashshani",
+      "note": "« Comme un fil d’écarlate ». L’image rapproche la finesse du fil et le rouge vif des lèvres."
+    }
+  ],
+  "21:4:4": [
+    {
+      "fr": "la tour de David",
+      "heb": "מִגְדַּל דָּוִיד",
+      "tr": "migdal David",
+      "note": "« Tour de David ». L’hébreu y ajoute une comparaison par le préfixe « comme » ; la Segond la rend explicitement."
+    }
+  ],
+  "21:4:5": [
+    {
+      "fr": "deux faons",
+      "heb": "כִּשְׁנֵי עֳפָרִים",
+      "tr": "kishnei ‘ofarim",
+      "note": "« Comme deux faons ». Le verset en fait des jumeaux ; la comparaison insiste sur la correspondance des deux."
+    }
+  ],
+  "21:4:6": [
+    {
+      "fr": "myrrhe",
+      "heb": "הַמּוֹר",
+      "tr": "hammor",
+      "note": "« La myrrhe », résine odorante déjà évoquée en 1:13 et 3:6. Ici, elle donne son nom à une montagne du poème."
+    }
+  ],
+  "21:4:7": [
+    {
+      "fr": "défaut",
+      "heb": "מוּם",
+      "tr": "mum",
+      "note": "Un défaut ou une imperfection. Le mot, nié ici, appartient au compliment global qui termine le portrait."
+    }
+  ],
+  "21:4:8": [
+    {
+      "fr": "ma fiancée",
+      "heb": "כַּלָּה",
+      "tr": "kallah",
+      "note": "« Fiancée » ou « épouse » selon le contexte. Dans le chapitre, le mot sert d’adresse aimante ; il ne suffit pas à dater la scène."
+    }
+  ],
+  "21:4:9": [
+    {
+      "fr": "Tu me ravis le coeur",
+      "heb": "לִבַּבְתִּנִי",
+      "tr": "libbavtini",
+      "note": "Verbe formé sur « cœur », répété dans le verset. La Segond rend son effet par « tu me ravis le cœur »."
+    }
+  ],
+  "21:4:10": [
+    {
+      "fr": "ton amour",
+      "heb": "דֹדַיִךְ",
+      "tr": "dodayikh",
+      "note": "Forme plurielle qui évoque les tendresses ou marques d’affection. Le suffixe s’adresse ici à la femme, à la différence de 1:2."
+    }
+  ],
+  "21:4:11": [
+    {
+      "fr": "distillent",
+      "heb": "תִּטֹּפְנָה",
+      "tr": "tittofnah",
+      "note": "« Gouttent » ou « laissent couler ». Le verbe fait du miel une douceur perceptible, plutôt qu’une abstraction."
+    }
+  ],
+  "21:4:12": [
+    {
+      "fr": "un jardin fermé",
+      "heb": "גַּן נָעוּל",
+      "tr": "gan na‘ul",
+      "note": "« Jardin verrouillé » ou « fermé ». L’image se prolonge par celle de la fontaine scellée et prend un relief nouveau quand la femme invite au verset 16."
+    }
+  ],
+  "21:4:13": [
+    {
+      "fr": "un jardin",
+      "heb": "פַּרְדֵּס",
+      "tr": "pardes",
+      "note": "Parc ou verger planté. Les grenadiers et les fruits qui suivent précisent l’image."
+    }
+  ],
+  "21:4:14": [
+    {
+      "fr": "l'aloès",
+      "heb": "וַאֲהָלוֹת",
+      "tr": "va’ahalot",
+      "note": "« Et des aloès », ici des aromates, souvent compris comme un bois parfumé. Il ne faut pas présumer qu’il s’agit de l’aloès utilisé aujourd’hui pour son gel."
+    }
+  ],
+  "21:4:15": [
+    {
+      "fr": "eaux vives",
+      "heb": "מַיִם חַיִּים",
+      "tr": "mayim ḥayyim",
+      "note": "« Eaux vivantes » : une eau vive ou courante, par contraste avec de l’eau stagnante."
+    }
+  ],
+  "21:4:16": [
+    {
+      "fr": "mon jardin",
+      "heb": "גַנִּי",
+      "tr": "ganni",
+      "note": "« Mon jardin », avec le possessif de la femme. Sa parole passe ensuite à « son jardin », dans le cadre de l’invitation qu’elle formule."
+    }
   ]
 }

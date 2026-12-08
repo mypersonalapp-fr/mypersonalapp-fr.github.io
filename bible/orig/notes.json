@@ -15278,5 +15278,133 @@
       "tr": "ganni",
       "note": "« Mon jardin », avec le possessif de la femme. Sa parole passe ensuite à « son jardin », dans le cadre de l’invitation qu’elle formule."
     }
+  ],
+  "21:5:1": [
+    {
+      "fr": "J'entre",
+      "heb": "בָּאתִי",
+      "tr": "ba’ti",
+      "note": "« Je suis venu », rendu ici par « j’entre ». La réponse reprend l’invitation à venir que la femme a formulée en 4:16."
+    }
+  ],
+  "21:5:2": [
+    {
+      "fr": "mon coeur veillait",
+      "heb": "וְלִבִּי עֵר",
+      "tr": "velibbi ‘er",
+      "note": "« Mais mon cœur est éveillé. » Le cœur désigne ici la vie intérieure de celle qui parle, par contraste avec son sommeil."
+    }
+  ],
+  "21:5:3": [
+    {
+      "fr": "comment",
+      "heb": "אֵיכָכָה",
+      "tr": "’ekhakhah",
+      "note": "« Comment donc ? » La même forme revient dans ses deux questions, chacune après un geste déjà accompli."
+    }
+  ],
+  "21:5:4": [
+    {
+      "fr": "mes entrailles",
+      "heb": "וּמֵעַי",
+      "tr": "ume‘ai",
+      "note": "« Et mes entrailles. » Le mot évoque le corps comme lieu d’un émoi intime ; il ne s’agit pas d’un malaise physique expliqué par le texte."
+    }
+  ],
+  "21:5:5": [
+    {
+      "fr": "la poignée du verrou",
+      "heb": "כַּפּוֹת הַמַּנְעוּל",
+      "tr": "kappot hamman‘ul",
+      "note": "Expression désignant les éléments du verrou que la main saisit. Le poème situe la myrrhe à l’endroit précis où elle agit."
+    }
+  ],
+  "21:5:6": [
+    {
+      "fr": "il ne m'a point répondu",
+      "heb": "וְלֹא עָנָנִי",
+      "tr": "velo’ ‘anani",
+      "note": "« Et il ne m’a pas répondu. » La même négation revient pour les deux démarches de la femme : elle ne le trouve pas, puis ne reçoit pas de réponse."
+    }
+  ],
+  "21:5:7": [
+    {
+      "fr": "les gardes",
+      "heb": "הַשֹּׁמְרִים",
+      "tr": "hashshomerim",
+      "note": "« Ceux qui gardent. » La racine signifie garder ou veiller ; le nom de leur fonction rend leur comportement d’autant plus choquant."
+    }
+  ],
+  "21:5:8": [
+    {
+      "fr": "malade d'amour",
+      "heb": "שֶׁחוֹלַת אַהֲבָה",
+      "tr": "sheḥolat ’ahavah",
+      "note": "« Que je suis malade d’amour. » La formule reprend l’expression employée en 2:5 ; elle décrit l’intensité du manque."
+    }
+  ],
+  "21:5:9": [
+    {
+      "fr": "de plus qu'un autre",
+      "heb": "דּוֹדֵךְ מִדּוֹד",
+      "tr": "dodekh middod",
+      "note": "Littéralement « ton bien-aimé par rapport à un bien-aimé ». La comparaison répète le même nom et place l’accent sur ce lien particulier."
+    }
+  ],
+  "21:5:10": [
+    {
+      "fr": "blanc et vermeil",
+      "heb": "צַח וְאָדוֹם",
+      "tr": "tsaḥ ve’adom",
+      "note": "« Éclatant et rougeâtre » ou « clair et vermeil ». Le premier adjectif exprime la clarté ou l’éclat ; le second apporte une nuance rouge."
+    }
+  ],
+  "21:5:11": [
+    {
+      "fr": "Noires comme le corbeau",
+      "heb": "שְׁחֹרוֹת כָּעוֹרֵב",
+      "tr": "sheḥorot ka‘orev",
+      "note": "L’adjectif au féminin pluriel qualifie les boucles. Le corbeau sert de comparaison pour la couleur."
+    }
+  ],
+  "21:5:12": [
+    {
+      "fr": "comme des colombes",
+      "heb": "כְּיוֹנִים",
+      "tr": "keyonim",
+      "note": "La particule initiale « comme » marque la comparaison. Les actions qui suivent prolongent l’image des colombes près de l’eau."
+    }
+  ],
+  "21:5:13": [
+    {
+      "fr": "D'où découle la myrrhe",
+      "heb": "נֹטְפוֹת מוֹר עֹבֵר",
+      "tr": "notefot mor ‘over",
+      "note": "« Qui distillent de la myrrhe. » Le participe fait écho à la myrrhe qui coule des mains de la femme en 5:5."
+    }
+  ],
+  "21:5:14": [
+    {
+      "fr": "chrysolithes",
+      "heb": "בַּתַּרְשִׁישׁ",
+      "tr": "battarshish",
+      "note": "« Avec la pierre de tarshish », en parlant de l’ornement qui garnit les anneaux. L’identification minérale de cette pierre ancienne est incertaine ; « chrysolithe » est le choix de Segond."
+    }
+  ],
+  "21:5:15": [
+    {
+      "fr": "comme le Liban",
+      "heb": "כַּלְּבָנוֹן",
+      "tr": "kallevanon",
+      "note": "« Comme le Liban. » La fin du verset précise l’image par les cèdres associés à ce paysage."
+    }
+  ],
+  "21:5:16": [
+    {
+      "fr": "mon ami",
+      "heb": "רֵעִי",
+      "tr": "re‘i",
+      "note": "« Mon ami », « mon compagnon ». C’est le second nom qu’elle donne au bien-aimé dans la conclusion du portrait."
+    }
   ]
 }

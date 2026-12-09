@@ -16662,5 +16662,237 @@
       "tr": "galoh yigleh",
       "note": "Deux formes du même verbe sont associées pour marquer la certitude : le peuple ira bel et bien en exil."
     }
+  ],
+  "29:8:1": [
+    {
+      "fr": "corbeille de fruits",
+      "heb": "כְּלוּב קָיִץ",
+      "tr": "keluv qayits",
+      "note": "Une corbeille de fruits d’été. Qayits prépare le jeu sonore du verset 2."
+    }
+  ],
+  "29:8:2": [
+    {
+      "fr": "La fin est venue",
+      "heb": "בָּא הַקֵּץ",
+      "tr": "ba haqqets",
+      "note": "Qets signifie « fin ». Sa proximité sonore avec qayits, « fruits d’été », explique le choix de la corbeille."
+    }
+  ],
+  "29:8:3": [
+    {
+      "fr": "en silence",
+      "heb": "הָס",
+      "tr": "has",
+      "note": "L’hébreu se termine par une interjection : « Chut ! » C’est plus brusque qu’une simple description du silence."
+    }
+  ],
+  "29:8:4": [
+    {
+      "fr": "l'indigent",
+      "heb": "אֶבְיוֹן",
+      "tr": "evyon",
+      "note": "Le mot désigne une personne dans le besoin. Il précise qui subit le tort, au lieu de parler de fraude en général."
+    }
+  ],
+  "29:8:5": [
+    {
+      "fr": "l'épha",
+      "heb": "אֵיפָה",
+      "tr": "efah",
+      "note": "Une mesure de volume pour le grain. La diminuer revient à remettre moins que la quantité annoncée."
+    }
+  ],
+  "29:8:6": [
+    {
+      "fr": "pour une paire de souliers",
+      "heb": "בַּעֲבוּר נַעֲלָיִם",
+      "tr": "ba‘avur na‘alayim",
+      "note": "L’expression indique l’échange : « en contrepartie de sandales ». Le détail accentue la disproportion."
+    }
+  ],
+  "29:8:7": [
+    {
+      "fr": "Je n'oublierai jamais",
+      "heb": "אִם אֶשְׁכַּח לָנֶצַח",
+      "tr": "im eshkaḥ lanetsaḥ",
+      "note": "Dans ce serment, im n’introduit pas une simple hypothèse : la formule affirme avec force que Dieu n’oubliera pas."
+    }
+  ],
+  "29:8:8": [
+    {
+      "fr": "le fleuve d'Égypte",
+      "heb": "כִּיאוֹר מִצְרָיִם",
+      "tr": "ki’or Mitsrayim",
+      "note": "« Comme le fleuve d’Égypte », c’est-à-dire le Nil. Le mouvement de ses eaux rend le bouleversement visible."
+    }
+  ],
+  "29:8:9": [
+    {
+      "fr": "à midi",
+      "heb": "בַּצָּהֳרָיִם",
+      "tr": "batsohorayim",
+      "note": "Le mot indique le milieu du jour. Le contraste avec le coucher du soleil fait la force de l’image."
+    }
+  ],
+  "29:8:10": [
+    {
+      "fr": "comme pour un fils unique",
+      "heb": "כְּאֵבֶל יָחִיד",
+      "tr": "ke’evel yaḥid",
+      "note": "« Comme un deuil pour un unique. » L’expression compare la perte du pays à un deuil familial particulièrement profond."
+    }
+  ],
+  "29:8:11": [
+    {
+      "fr": "d'entendre les paroles de l'Éternel",
+      "heb": "לִשְׁמֹעַ אֵת דִּבְרֵי יְהוָה",
+      "tr": "lishmoa‘ et divrei Adonai",
+      "note": "L’action centrale est « entendre ». Adonai est la lecture traditionnelle du nom divin écrit dans le texte."
+    }
+  ],
+  "29:8:12": [
+    {
+      "fr": "ils ne la trouveront pas",
+      "heb": "וְלֹא יִמְצָאוּ",
+      "tr": "velo yimtsa’u",
+      "note": "« Et ils ne trouveront pas. » Le contraste porte sur l’échec de la recherche, pas sur un manque d’effort."
+    }
+  ],
+  "29:8:13": [
+    {
+      "fr": "mourront de soif",
+      "heb": "תִּתְעַלַּפְנָה",
+      "tr": "tit‘allafnah",
+      "note": "Ce verbe signifie « défaillir » ou « s’évanouir ». La Louis Segond accentue l’issue ; l’hébreu fait d’abord voir l’effondrement."
+    }
+  ],
+  "29:8:14": [
+    {
+      "fr": "Ils jurent",
+      "heb": "הַנִּשְׁבָּעִים",
+      "tr": "hannishba‘im",
+      "note": "« Ceux qui jurent. » La suite du verset cite les formules qui rendent visible leur allégeance."
+    }
+  ],
+  "29:9:1": [
+    {
+      "fr": "les seuils",
+      "heb": "הַסִּפִּים",
+      "tr": "hassippim",
+      "note": "Les seuils sont au niveau du sol, à l’opposé des chapiteaux : la secousse atteint l’édifice de haut en bas."
+    }
+  ],
+  "29:9:2": [
+    {
+      "fr": "séjour des morts",
+      "heb": "בִשְׁאוֹל",
+      "tr": "vish’ol",
+      "note": "« Dans le shéol », le séjour des morts dans le langage du texte. Il n’est pas à identifier d’office à l’enfer."
+    }
+  ],
+  "29:9:3": [
+    {
+      "fr": "dans le fond de la mer",
+      "heb": "בְּקַרְקַע הַיָּם",
+      "tr": "beqarqa‘ hayyam",
+      "note": "« Au sol de la mer », son fond. L’image descend jusqu’au lieu qui semble le plus éloigné du regard."
+    }
+  ],
+  "29:9:4": [
+    {
+      "fr": "Pour faire du mal et non du bien",
+      "heb": "לְרָעָה וְלֹא לְטוֹבָה",
+      "tr": "lera‘ah velo letovah",
+      "note": "La formule oppose ici malheur et bienfait. Elle décrit l’effet de ce jugement annoncé, pas une faute morale en Dieu."
+    }
+  ],
+  "29:9:5": [
+    {
+      "fr": "touche la terre",
+      "heb": "הַנּוֹגֵעַ בָּאָרֶץ",
+      "tr": "hannogea‘ ba’arets",
+      "note": "« Celui qui touche la terre. » La tournure oppose la simplicité du geste à l’ampleur de son effet."
+    }
+  ],
+  "29:9:6": [
+    {
+      "fr": "Il appelle les eaux de la mer",
+      "heb": "הַקֹּרֵא לְמֵי הַיָּם",
+      "tr": "haqqore lemei hayyam",
+      "note": "« Celui qui appelle les eaux de la mer. » Cette image de commandement réapparaît après Amos 5:8."
+    }
+  ],
+  "29:9:7": [
+    {
+      "fr": "enfants des Éthiopiens",
+      "heb": "כִבְנֵי כֻשִׁיִּים",
+      "tr": "khivnei khushiyyim",
+      "note": "« Comme les fils des Koushites. » Koush est le nom ancien ; la Louis Segond rend ici ce nom par « Éthiopiens »."
+    }
+  ],
+  "29:9:8": [
+    {
+      "fr": "Toutefois",
+      "heb": "אֶפֶס כִּי",
+      "tr": "efes ki",
+      "note": "La tournure annonce ici une réserve décisive à ce qui précède : la destruction ne sera pas totale."
+    }
+  ],
+  "29:9:9": [
+    {
+      "fr": "avec le crible",
+      "heb": "בַּכְּבָרָה",
+      "tr": "bakkhevarah",
+      "note": "« Dans le crible », un tamis que l’on secoue. Le geste met l’accent sur une séparation qui ne se fait pas au hasard."
+    }
+  ],
+  "29:9:10": [
+    {
+      "fr": "les pécheurs de mon peuple",
+      "heb": "חַטָּאֵי עַמִּי",
+      "tr": "ḥatta’ei ‘ammi",
+      "note": "La formule tient ensemble « pécheurs » et « mon peuple » : appartenir au peuple ne dispense pas de rendre compte."
+    }
+  ],
+  "29:9:11": [
+    {
+      "fr": "la maison de David",
+      "heb": "סֻכַּת דָּוִיד",
+      "tr": "sukkat David",
+      "note": "Littéralement « l’abri de David ». Sukkah désigne une cabane ou un abri ; la fragilité de l’image compte."
+    }
+  ],
+  "29:9:12": [
+    {
+      "fr": "le reste d'Édom",
+      "heb": "שְׁאֵרִית אֱדוֹם",
+      "tr": "she’erit Edom",
+      "note": "Le texte hébreu dit bien « Édom ». La forme grecque citée en Actes 15 parle du reste des humains : la différence est importante."
+    }
+  ],
+  "29:9:13": [
+    {
+      "fr": "le moût",
+      "heb": "עָסִיס",
+      "tr": "‘asis",
+      "note": "Le jus sucré du raisin. Son ruissellement dessine l’abondance de la récolte."
+    }
+  ],
+  "29:9:14": [
+    {
+      "fr": "Je ramènerai les captifs",
+      "heb": "וְשַׁבְתִּי אֶת שְׁבוּת",
+      "tr": "veshavti et shevut",
+      "note": "L’expression peut se rendre par « je rétablirai la situation » ou « je ramènerai les captifs ». Les maisons, les vignes et les jardins précisent ce qui est rétabli."
+    }
+  ],
+  "29:9:15": [
+    {
+      "fr": "Je les planterai",
+      "heb": "וּנְטַעְתִּים",
+      "tr": "uneta‘tim",
+      "note": "Le verbe « planter » répond à « être arrachés » dans la suite du verset. Dieu est le sujet du premier geste."
+    }
   ]
 }

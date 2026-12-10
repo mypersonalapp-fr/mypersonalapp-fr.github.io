@@ -19846,5 +19846,717 @@
       "tr": "doxa",
       "note": "Le nom exprime ici l’honneur rendu à Dieu. La phrase ne demande pas la gloire pour le groupe, mais la rend « à lui »."
     }
+  ],
+  "48:4:1": [
+    {
+      "fr": "marcher",
+      "heb": "περιπατῆσαι",
+      "tr": "peripatēsai",
+      "note": "L’infinitif signifie marcher et, par image, mener sa vie. Il introduit des gestes relationnels dans les versets suivants."
+    }
+  ],
+  "48:4:2": [
+    {
+      "fr": "douceur",
+      "heb": "πραΰτητος",
+      "tr": "prautētos",
+      "note": "Le mot désigne une manière douce de traiter autrui. Associé à la patience, il ne supprime pas la possibilité d’un désaccord."
+    }
+  ],
+  "48:4:3": [
+    {
+      "fr": "conserver",
+      "heb": "τηρεῖν",
+      "tr": "tērein",
+      "note": "Le verbe signifie garder ou préserver. Il présuppose ce que les croyants ont reçu et doivent protéger."
+    }
+  ],
+  "48:4:4": [
+    {
+      "fr": "espérance",
+      "heb": "ἐλπίδι",
+      "tr": "elpidi",
+      "note": "Le datif présente l’espérance qui accompagne l’appel commun. Le nombre « une seule » souligne qu’elle est partagée."
+    }
+  ],
+  "48:4:5": [
+    {
+      "fr": "baptême",
+      "heb": "βάπτισμα",
+      "tr": "baptisma",
+      "note": "Le nom désigne le baptême. Ici, sa répétition dans la série des « un » rappelle un repère commun."
+    }
+  ],
+  "48:4:6": [
+    {
+      "fr": "Père de tous",
+      "heb": "πατὴρ πάντων",
+      "tr": "patēr pantōn",
+      "note": "La formule rapporte la paternité à tous ceux évoqués dans cette confession d’unité, plutôt qu’à une partie seulement."
+    }
+  ],
+  "48:4:7": [
+    {
+      "fr": "à chacun",
+      "heb": "ἑκάστῳ",
+      "tr": "hekastō",
+      "note": "Le datif individualise les destinataires. Le don commun du Christ prend une forme distribuée."
+    }
+  ],
+  "48:4:8": [
+    {
+      "fr": "dons",
+      "heb": "δόματα",
+      "tr": "domata",
+      "note": "Ce pluriel désigne des présents accordés. Il prépare ce que le Christ donne à la communauté dans la suite."
+    }
+  ],
+  "48:4:9": [
+    {
+      "fr": "descendu",
+      "heb": "κατέβη",
+      "tr": "katebē",
+      "note": "Le verbe signifie descendre. C’est le complément qui laisse ouvertes des lectures différentes."
+    }
+  ],
+  "48:4:10": [
+    {
+      "fr": "remplir",
+      "heb": "πληρώσῃ",
+      "tr": "plērōsē",
+      "note": "Ce verbe signifie remplir ou porter à son accomplissement. La phrase donne « toutes choses » comme objet."
+    }
+  ],
+  "48:4:11": [
+    {
+      "fr": "pasteurs",
+      "heb": "ποιμένας",
+      "tr": "poimenas",
+      "note": "Le nom signifie bergers. Dans ce contexte, il décrit des responsables qui prennent soin de personnes."
+    }
+  ],
+  "48:4:12": [
+    {
+      "fr": "perfectionnement",
+      "heb": "καταρτισμὸν",
+      "tr": "katartismon",
+      "note": "Ce nom évoque le fait de mettre en état ou de préparer. Le but nommé est le service."
+    }
+  ],
+  "48:4:13": [
+    {
+      "fr": "d’homme fait",
+      "heb": "ἄνδρα τέλειον",
+      "tr": "andra teleion",
+      "note": "L’expression désigne un adulte accompli. Au singulier, elle figure ici la croissance de l’ensemble vers la maturité."
+    }
+  ],
+  "48:4:14": [
+    {
+      "fr": "flottants",
+      "heb": "κλυδωνιζόμενοι",
+      "tr": "klydōnizomenoi",
+      "note": "Le participe peint des personnes ballottées par les flots. L’image suivante parle de vents changeants."
+    }
+  ],
+  "48:4:15": [
+    {
+      "fr": "professant la vérité",
+      "heb": "ἀληθεύοντες",
+      "tr": "alētheuontes",
+      "note": "Le verbe peut porter sur le fait de dire la vérité et d’agir avec vérité. Son cadre est l’amour."
+    }
+  ],
+  "48:4:16": [
+    {
+      "fr": "accroissement",
+      "heb": "αὔξησιν",
+      "tr": "auxēsin",
+      "note": "Le nom désigne la croissance. Le verset l’associe à l’action de chaque partie et à la construction commune."
+    }
+  ],
+  "48:4:17": [
+    {
+      "fr": "vanité",
+      "heb": "ματαιότητι",
+      "tr": "mataiotēti",
+      "note": "Ce mot évoque le vide ou la futilité. Le complément vise le fonctionnement de la pensée, pas la valeur d’une personne."
+    }
+  ],
+  "48:4:18": [
+    {
+      "fr": "l’endurcissement",
+      "heb": "πώρωσιν",
+      "tr": "pōrōsin",
+      "note": "Le terme évoque un durcissement. Le cœur désigne ici le centre du jugement et de la volonté, pas seulement les émotions."
+    }
+  ],
+  "48:4:19": [
+    {
+      "fr": "cupidité",
+      "heb": "πλεονεξίᾳ",
+      "tr": "pleonexia",
+      "note": "Ce nom évoque le désir d’avoir toujours davantage. Dans ce contexte, il dépasse la seule question de l’argent."
+    }
+  ],
+  "48:4:20": [
+    {
+      "fr": "appris",
+      "heb": "ἐμάθετε",
+      "tr": "emathete",
+      "note": "Le verbe signifie apprendre, et son objet direct est Christ. Cette formulation place une personne au cœur de l’apprentissage."
+    }
+  ],
+  "48:4:21": [
+    {
+      "fr": "vérité",
+      "heb": "ἀλήθεια",
+      "tr": "alētheia",
+      "note": "Le nom situe le critère de l’enseignement en Jésus. Les versets suivants précisent comment cela change la conduite."
+    }
+  ],
+  "48:4:22": [
+    {
+      "fr": "vous dépouiller",
+      "heb": "ἀποθέσθαι",
+      "tr": "apothesthai",
+      "note": "Le verbe signifie mettre de côté ou retirer. Le vêtement nouveau répondra à cette image au verset 24."
+    }
+  ],
+  "48:4:23": [
+    {
+      "fr": "être renouvelés",
+      "heb": "ἀνανεοῦσθαι",
+      "tr": "ananeousthai",
+      "note": "Cet infinitif passif signifie être rendu nouveau. Il ne présente pas les croyants comme les seuls auteurs du changement."
+    }
+  ],
+  "48:4:24": [
+    {
+      "fr": "revêtir",
+      "heb": "ἐνδύσασθαι",
+      "tr": "endysasthai",
+      "note": "Le verbe signifie mettre sur soi comme un vêtement. Il répond directement au retrait du verset 22."
+    }
+  ],
+  "48:4:25": [
+    {
+      "fr": "mensonge",
+      "heb": "ψεῦδος",
+      "tr": "pseudos",
+      "note": "Ce nom désigne ce qui est faux. Paul l’oppose à la vérité dite au prochain, dans une relation mutuelle."
+    }
+  ],
+  "48:4:26": [
+    {
+      "fr": "péchez",
+      "heb": "ἁμαρτάνετε",
+      "tr": "hamartanete",
+      "note": "Le verbe apparaît avec la négation. Le texte interdit une conduite pécheresse au milieu de la colère au lieu de confondre les deux."
+    }
+  ],
+  "48:4:27": [
+    {
+      "fr": "accès",
+      "heb": "τόπον",
+      "tr": "topon",
+      "note": "Le mot signifie littéralement place ou lieu. La formule évoque l’espace qu’une conduite peut laisser à une action nuisible."
+    }
+  ],
+  "48:4:28": [
+    {
+      "fr": "donner",
+      "heb": "μεταδιδόναι",
+      "tr": "metadidonai",
+      "note": "Ce verbe signifie partager avec quelqu’un. Il donne au travail une finalité tournée vers le besoin d’autrui."
+    }
+  ],
+  "48:4:29": [
+    {
+      "fr": "mauvaise",
+      "heb": "σαπρὸς",
+      "tr": "sapros",
+      "note": "L’adjectif désigne ce qui est pourri ou impropre. Appliqué à la parole, il contraste avec celle qui construit."
+    }
+  ],
+  "48:4:30": [
+    {
+      "fr": "scellés",
+      "heb": "ἐσφραγίσθητε",
+      "tr": "esphragisthēte",
+      "note": "Le passif signifie être marqué d’un sceau. Ici, la mention du jour de la rédemption oriente ce signe vers l’avenir."
+    }
+  ],
+  "48:4:31": [
+    {
+      "fr": "amertume",
+      "heb": "πικρία",
+      "tr": "pikria",
+      "note": "Ce nom évoque un goût amer et, figurativement, une rancœur. Il ouvre la série du côté de l’attitude intérieure."
+    }
+  ],
+  "48:4:32": [
+    {
+      "fr": "pardonnant",
+      "heb": "χαριζόμενοι",
+      "tr": "charizomenoi",
+      "note": "Le participe évoque un acte de grâce et, dans ce contexte, le pardon. Le verbe est repris pour le pardon donné par Dieu."
+    }
+  ],
+  "48:5:1": [
+    {
+      "fr": "imitateurs",
+      "heb": "μιμηταὶ",
+      "tr": "mimētai",
+      "note": "Le nom désigne des personnes qui prennent un autre pour modèle. L’image des enfants précise le type de ressemblance."
+    }
+  ],
+  "48:5:2": [
+    {
+      "fr": "offrande",
+      "heb": "προσφορὰν",
+      "tr": "prosphoran",
+      "note": "Le mot désigne ce qui est présenté à Dieu. Ici c’est le Christ lui-même qui s’offre."
+    }
+  ],
+  "48:5:3": [
+    {
+      "fr": "cupidité",
+      "heb": "πλεονεξία",
+      "tr": "pleonexia",
+      "note": "Le nom désigne la volonté d’avoir davantage. Dans ce contexte, elle peut se manifester au-delà de l’argent."
+    }
+  ],
+  "48:5:4": [
+    {
+      "fr": "actions de grâces",
+      "heb": "εὐχαριστία",
+      "tr": "eucharistia",
+      "note": "Ce nom signifie remerciement ou reconnaissance. Le texte en fait une alternative à une manière blessante de parler."
+    }
+  ],
+  "48:5:5": [
+    {
+      "fr": "idolâtre",
+      "heb": "εἰδωλολάτρης",
+      "tr": "eidōlolatrēs",
+      "note": "Le nom désigne un adorateur d’idoles. Ici, il dévoile la place que peut occuper la cupidité."
+    }
+  ],
+  "48:5:6": [
+    {
+      "fr": "vains discours",
+      "heb": "κενοῖς λόγοις",
+      "tr": "kenois logois",
+      "note": "L’expression désigne des paroles vides, sans contenu solide malgré leur force de persuasion."
+    }
+  ],
+  "48:5:7": [
+    {
+      "fr": "part",
+      "heb": "συμμέτοχοι",
+      "tr": "symmetochoi",
+      "note": "Le terme désigne des personnes qui partagent ou participent. Le verset 11 rend explicite ce qui ne doit pas être partagé."
+    }
+  ],
+  "48:5:8": [
+    {
+      "fr": "lumière",
+      "heb": "φῶς",
+      "tr": "phōs",
+      "note": "Ce nom est appliqué aux croyants avec la précision décisive « dans le Seigneur »."
+    }
+  ],
+  "48:5:9": [
+    {
+      "fr": "fruit",
+      "heb": "καρπὸς",
+      "tr": "karpos",
+      "note": "Le fruit est le résultat observable. Les trois termes suivants donnent son contenu concret."
+    }
+  ],
+  "48:5:10": [
+    {
+      "fr": "Examinez",
+      "heb": "δοκιμάζοντες",
+      "tr": "dokimazontes",
+      "note": "Le verbe signifie mettre à l’épreuve pour discerner. La forme grecque présente cette démarche comme une façon de marcher."
+    }
+  ],
+  "48:5:11": [
+    {
+      "fr": "infructueuses",
+      "heb": "ἀκάρποις",
+      "tr": "akarpois",
+      "note": "Le terme signifie sans fruit. Il répond au fruit de la lumière décrit au verset 9."
+    }
+  ],
+  "48:5:12": [
+    {
+      "fr": "en secret",
+      "heb": "κρυφῇ",
+      "tr": "kryphē",
+      "note": "Cet adverbe désigne ce qui est fait en cachette. Il prépare le contraste avec la lumière."
+    }
+  ],
+  "48:5:13": [
+    {
+      "fr": "manifesté",
+      "heb": "φανεροῦται",
+      "tr": "phaneroutai",
+      "note": "Le passif signifie être rendu visible. Le grec de la fin de la phrase est parfois rattaché au début du verset suivant."
+    }
+  ],
+  "48:5:14": [
+    {
+      "fr": "t’éclairera",
+      "heb": "ἐπιφαύσει",
+      "tr": "epiphausei",
+      "note": "Le verbe au futur exprime la lumière que le Christ fera briller sur celui qui se relève."
+    }
+  ],
+  "48:5:15": [
+    {
+      "fr": "avec circonspection",
+      "heb": "ἀκριβῶς",
+      "tr": "akribōs",
+      "note": "L’adverbe signifie avec soin ou précision. Il porte ici sur l’attention accordée à la manière de vivre."
+    }
+  ],
+  "48:5:16": [
+    {
+      "fr": "temps",
+      "heb": "καιρόν",
+      "tr": "kairon",
+      "note": "Le mot désigne ici un moment favorable ou une occasion, plutôt qu’une durée à mesurer."
+    }
+  ],
+  "48:5:17": [
+    {
+      "fr": "volonté",
+      "heb": "θέλημα",
+      "tr": "thelēma",
+      "note": "Le mot désigne ce que veut le Seigneur. Le verbe « comprendre » appelle une intelligence en éveil."
+    }
+  ],
+  "48:5:18": [
+    {
+      "fr": "remplis",
+      "heb": "πληροῦσθε",
+      "tr": "plērousthe",
+      "note": "L’impératif passif exprime un accueil répété de l’action de l’Esprit, pas une performance à produire seul."
+    }
+  ],
+  "48:5:19": [
+    {
+      "fr": "cantiques",
+      "heb": "ᾠδαῖς",
+      "tr": "ōdais",
+      "note": "Le mot désigne des chants. L’adjectif « spirituels » décrit leur lien à la vie de l’Esprit."
+    }
+  ],
+  "48:5:20": [
+    {
+      "fr": "rendez continuellement grâces",
+      "heb": "εὐχαριστοῦντες",
+      "tr": "eucharistountes",
+      "note": "Le participe signifie rendre grâce. L’adverbe voisin en fait une pratique qui demeure."
+    }
+  ],
+  "48:5:21": [
+    {
+      "fr": "les uns aux autres",
+      "heb": "ἀλλήλοις",
+      "tr": "allēlois",
+      "note": "Le pronom exprime une réciprocité. Le Christ est le repère donné juste après."
+    }
+  ],
+  "48:5:22": [
+    {
+      "fr": "à vos maris",
+      "heb": "τοῖς ἰδίοις ἀνδράσιν",
+      "tr": "tois idiois andrasin",
+      "note": "Le datif renvoie à leurs propres maris. L’expression précise la relation visée, et non une règle entre tous les hommes et toutes les femmes."
+    }
+  ],
+  "48:5:23": [
+    {
+      "fr": "chef",
+      "heb": "κεφαλὴ",
+      "tr": "kephalē",
+      "note": "Le mot signifie littéralement tête. Le contexte associe Jésus à son corps et réserve au Christ le rôle de Sauveur."
+    }
+  ],
+  "48:5:24": [
+    {
+      "fr": "en toutes choses",
+      "heb": "ἐν παντί",
+      "tr": "en panti",
+      "note": "La formule exprime une portée générale. Son sens doit rester lié au cadre donné par Christ et aux responsabilités énoncées autour d’elle."
+    }
+  ],
+  "48:5:25": [
+    {
+      "fr": "aimez",
+      "heb": "ἀγαπᾶτε",
+      "tr": "agapate",
+      "note": "L’impératif est adressé aux maris. La comparaison qui suit donne la mesure et la forme de cet amour."
+    }
+  ],
+  "48:5:26": [
+    {
+      "fr": "la sanctifier",
+      "heb": "ἁγιάσῃ",
+      "tr": "hagiasē",
+      "note": "Le verbe signifie rendre saint ou mettre à part pour Dieu. Le passage l’attribue au Christ."
+    }
+  ],
+  "48:5:27": [
+    {
+      "fr": "tache",
+      "heb": "σπίλον",
+      "tr": "spilon",
+      "note": "Ce mot désigne une tache visible. Dans la comparaison, il illustre ce dont l’Église est délivrée, pas un défaut corporel."
+    }
+  ],
+  "48:5:28": [
+    {
+      "fr": "propres corps",
+      "heb": "ἑαυτῶν σώματα",
+      "tr": "heautōn sōmata",
+      "note": "Le possessif met le soin de l’autre en regard du soin que chacun accorde à son propre corps."
+    }
+  ],
+  "48:5:29": [
+    {
+      "fr": "en prend soin",
+      "heb": "θάλπει",
+      "tr": "thalpei",
+      "note": "Le verbe peut évoquer le fait de réchauffer, de tenir avec tendresse ou de soigner. Il complète le verbe nourrir."
+    }
+  ],
+  "48:5:30": [
+    {
+      "fr": "membres",
+      "heb": "μέλη",
+      "tr": "melē",
+      "note": "Ce pluriel désigne les parties d’un corps. Il relie ici le soin du Christ à l’appartenance des croyants."
+    }
+  ],
+  "48:5:31": [
+    {
+      "fr": "une seule chair",
+      "heb": "σάρκα μίαν",
+      "tr": "sarka mian",
+      "note": "La formule décrit l’unité des deux dans leur vie corporelle et relationnelle. Les deux restent nommés avant l’unité."
+    }
+  ],
+  "48:5:32": [
+    {
+      "fr": "mystère",
+      "heb": "μυστήριον",
+      "tr": "mystērion",
+      "note": "Le mot désigne ici une réalité dévoilée. Paul en indique directement les deux termes : Christ et l’Église."
+    }
+  ],
+  "48:5:33": [
+    {
+      "fr": "respecte",
+      "heb": "φοβῆται",
+      "tr": "phobētai",
+      "note": "Le verbe appartient au vocabulaire de la crainte. Dans une relation décrite par l’amour, le traduire par « respecter » ne transforme pas la peur d’un abus en devoir."
+    }
+  ],
+  "48:6:1": [
+    {
+      "fr": "obéissez",
+      "heb": "ὑπακούετε",
+      "tr": "hypakouete",
+      "note": "Le verbe signifie obéir. La précision « dans le Seigneur » donne le cadre que Paul vient de donner aux relations."
+    }
+  ],
+  "48:6:2": [
+    {
+      "fr": "Honore",
+      "heb": "τίμα",
+      "tr": "tima",
+      "note": "L’impératif signifie honorer, reconnaître la valeur. Il est repris d’un commandement de la Torah."
+    }
+  ],
+  "48:6:3": [
+    {
+      "fr": "longtemps",
+      "heb": "μακροχρόνιος",
+      "tr": "makrochronios",
+      "note": "L’adjectif désigne celui qui vit longtemps. Il appartient à la promesse citée, non à une prédiction individuelle."
+    }
+  ],
+  "48:6:4": [
+    {
+      "fr": "élevez-les",
+      "heb": "ἐκτρέφετε",
+      "tr": "ektrephete",
+      "note": "Le verbe signifie nourrir et élever. Il place l’éducation au service de la croissance de l’enfant."
+    }
+  ],
+  "48:6:5": [
+    {
+      "fr": "Serviteurs",
+      "heb": "δοῦλοι",
+      "tr": "douloi",
+      "note": "Le terme désigne ici des esclaves. Ce sens historique est nécessaire pour ne pas transformer la situation en simple rapport de travail."
+    }
+  ],
+  "48:6:6": [
+    {
+      "fr": "sous leurs yeux",
+      "heb": "ὀφθαλμοδουλίαν",
+      "tr": "ophthalmodoulian",
+      "note": "Ce mot rare évoque un service rendu seulement sous le regard de celui qui commande. Paul l’oppose à l’intention du cœur."
+    }
+  ],
+  "48:6:7": [
+    {
+      "fr": "empressement",
+      "heb": "εὐνοίας",
+      "tr": "eunoias",
+      "note": "Le nom désigne la bonne volonté. La comparaison « comme pour le Seigneur » situe l’orientation intérieure de ce service."
+    }
+  ],
+  "48:6:8": [
+    {
+      "fr": "recevra",
+      "heb": "κομίσεται",
+      "tr": "komisetai",
+      "note": "Le futur signifie recevoir en retour. Le Seigneur, et non le maître terrestre ou son rang, est celui qui rend compte du bien."
+    }
+  ],
+  "48:6:9": [
+    {
+      "fr": "menaces",
+      "heb": "ἀπειλήν",
+      "tr": "apeilēn",
+      "note": "Ce nom désigne la menace. Paul en demande explicitement l’abandon à ceux qui exercent le pouvoir."
+    }
+  ],
+  "48:6:10": [
+    {
+      "fr": "fortifiez-vous",
+      "heb": "ἐνδυναμοῦσθε",
+      "tr": "endynamousthe",
+      "note": "La forme verbale peut se comprendre comme « soyez rendus forts ». La source de la force est précisée immédiatement."
+    }
+  ],
+  "48:6:11": [
+    {
+      "fr": "toutes les armes",
+      "heb": "πανοπλίαν",
+      "tr": "panoplian",
+      "note": "Le mot désigne un équipement complet. La suite en donne une application entièrement figurée."
+    }
+  ],
+  "48:6:12": [
+    {
+      "fr": "lutter",
+      "heb": "πάλη",
+      "tr": "palē",
+      "note": "Le nom évoque une lutte rapprochée. Paul en donne aussitôt la portée par ce contre quoi elle n’est pas dirigée."
+    }
+  ],
+  "48:6:13": [
+    {
+      "fr": "résister",
+      "heb": "ἀντιστῆναι",
+      "tr": "antistēnai",
+      "note": "Le verbe signifie s’opposer ou résister. L’infinitif qui ferme le verset revient à l’idée de rester debout."
+    }
+  ],
+  "48:6:14": [
+    {
+      "fr": "cuirasse",
+      "heb": "θώρακα",
+      "tr": "thōraka",
+      "note": "Le nom désigne une protection de la poitrine. Le complément montre de quoi cette protection est l’image : la justice."
+    }
+  ],
+  "48:6:15": [
+    {
+      "fr": "zèle",
+      "heb": "ἑτοιμασίᾳ",
+      "tr": "hetoimasia",
+      "note": "Le nom signifie préparation ou disposition à être prêt. La traduction « zèle » met l’accent sur l’élan qui en découle."
+    }
+  ],
+  "48:6:16": [
+    {
+      "fr": "bouclier",
+      "heb": "θυρεὸν",
+      "tr": "thyreon",
+      "note": "Le nom désigne une protection portée devant soi. Ici sa fonction est figurée et attribuée à la confiance en Dieu."
+    }
+  ],
+  "48:6:17": [
+    {
+      "fr": "parole",
+      "heb": "ῥῆμα",
+      "tr": "rhēma",
+      "note": "Le nom désigne une parole énoncée. La phrase identifie par ce terme ce que l’image de l’épée représente."
+    }
+  ],
+  "48:6:18": [
+    {
+      "fr": "persévérance",
+      "heb": "προσκαρτερήσει",
+      "tr": "proskarterēsei",
+      "note": "Le nom signifie constance ou attention soutenue. Paul l’applique au soin de prier pour les autres."
+    }
+  ],
+  "48:6:19": [
+    {
+      "fr": "hardiment et librement",
+      "heb": "παρρησίᾳ",
+      "tr": "parrēsia",
+      "note": "Le terme désigne l’assurance ou la franchise dans la parole. Il ne signifie pas l’agressivité."
+    }
+  ],
+  "48:6:20": [
+    {
+      "fr": "je suis ambassadeur",
+      "heb": "πρεσβεύω",
+      "tr": "presbeuō",
+      "note": "Le verbe signifie agir comme représentant ou ambassadeur. « Dans les chaînes » accentue le paradoxe."
+    }
+  ],
+  "48:6:21": [
+    {
+      "fr": "fidèle",
+      "heb": "πιστὸς",
+      "tr": "pistos",
+      "note": "L’adjectif signifie digne de confiance dans ce contexte. Il qualifie le service rendu par Tychique."
+    }
+  ],
+  "48:6:22": [
+    {
+      "fr": "console",
+      "heb": "παρακαλέσῃ",
+      "tr": "parakalesē",
+      "note": "Le verbe peut signifier encourager ou consoler. Avec les cœurs pour objet, il vise le soutien des personnes informées."
+    }
+  ],
+  "48:6:23": [
+    {
+      "fr": "avec la foi",
+      "heb": "μετὰ πίστεως",
+      "tr": "meta pisteōs",
+      "note": "La préposition signifie avec. La formule associe la confiance au vœu d’amour qui la précède."
+    }
+  ],
+  "48:6:24": [
+    {
+      "fr": "inaltérable",
+      "heb": "ἀφθαρσίᾳ",
+      "tr": "aphtharsia",
+      "note": "Le nom signifie incorruptibilité ou permanence. La traduction l’applique à l’amour, mais le lien exact de la formule reste discuté."
+    }
   ]
 }

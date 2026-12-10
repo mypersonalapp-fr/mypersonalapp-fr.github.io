@@ -21038,5 +21038,141 @@
       "tr": "navokhah",
       "note": "La forme décrit une ville troublée ou déconcertée. Le contraste avec ceux qui boivent donne au mot son relief."
     }
+  ],
+  "16:4:1": [
+    {
+      "fr": "des cris amers",
+      "heb": "זְעָקָה גְדֹלָה וּמָרָה",
+      "tr": "ze’aqah gedolah umarah",
+      "note": "L’hébreu dit un cri grand et amer. La répétition du verbe et du nom donne du poids à la plainte."
+    }
+  ],
+  "16:4:2": [
+    {
+      "fr": "revêtue d’un sac",
+      "heb": "בִּלְבוּשׁ שָׂק",
+      "tr": "bilvoush saq",
+      "note": "L’expression désigne l’habit de sac porté en signe de deuil. C’est le motif concret de l’interdiction d’entrer."
+    }
+  ],
+  "16:4:3": [
+    {
+      "fr": "grande désolation",
+      "heb": "אֵבֶל גָּדוֹל",
+      "tr": "evel gadol",
+      "note": "Il s’agit littéralement d’un grand deuil. Le terme désigne la réponse des communautés menacées, non un simple malaise."
+    }
+  ],
+  "16:4:4": [
+    {
+      "fr": "il ne les accepta pas",
+      "heb": "וְלֹא קִבֵּל",
+      "tr": "velo qibbel",
+      "note": "La formulation marque le refus de recevoir. Elle ne donne pas un jugement sur la bienveillance d’Esther."
+    }
+  ],
+  "16:4:5": [
+    {
+      "fr": "ce que c’était",
+      "heb": "מַה זֶּה",
+      "tr": "mah zeh",
+      "note": "Littéralement « qu’est-ce que c’est ? ». La question suivante demande pour quelle raison cela arrive."
+    }
+  ],
+  "16:4:6": [
+    {
+      "fr": "la place de la ville",
+      "heb": "רְחוֹב הָעִיר",
+      "tr": "rechov ha’ir",
+      "note": "L’expression désigne l’espace public de la ville. Le verset le situe juste devant la porte royale."
+    }
+  ],
+  "16:4:7": [
+    {
+      "fr": "la somme d’argent",
+      "heb": "פָּרָשַׁת הַכֶּסֶף",
+      "tr": "parashat hakkesef",
+      "note": "La formule renvoie au détail de l’argent promis. Elle ancre le récit de Mardochée dans un élément précis."
+    }
+  ],
+  "16:4:8": [
+    {
+      "fr": "une copie de l’édit",
+      "heb": "פַּתְשֶׁגֶן כְּתָב הַדָּת",
+      "tr": "patshegen ketav haddat",
+      "note": "La formule désigne une copie du document portant le décret. Elle distingue le texte officiel du récit oral."
+    }
+  ],
+  "16:4:9": [
+    {
+      "fr": "rapporter",
+      "heb": "וַיַּגֵּד",
+      "tr": "vayyagged",
+      "note": "Le verbe signifie raconter ou faire connaître. Il marque l’accomplissement de la mission confiée à Hathac."
+    }
+  ],
+  "16:4:10": [
+    {
+      "fr": "Esther chargea",
+      "heb": "וַתְּצַוֵּהוּ",
+      "tr": "vatetsavvehu",
+      "note": "Le verbe signifie qu’elle lui donne une instruction. Esther devient celle dont Hathac porte la parole."
+    }
+  ],
+  "16:4:11": [
+    {
+      "fr": "sceptre d’or",
+      "heb": "שַׁרְבִיט הַזָּהָב",
+      "tr": "sharvit hazzahav",
+      "note": "Le sceptre est le signe matériel dont l’extension par le roi rend possible la survie d’une personne entrée sans appel."
+    }
+  ],
+  "16:4:12": [
+    {
+      "fr": "les paroles d’Esther",
+      "heb": "דִּבְרֵי אֶסְתֵּר",
+      "tr": "divrei Ester",
+      "note": "La formule indique à qui appartiennent les paroles transmises. Elle équilibre la mention des paroles de Mardochée au verset 9."
+    }
+  ],
+  "16:4:13": [
+    {
+      "fr": "échapperas",
+      "heb": "לְהִמָּלֵט",
+      "tr": "lehimaleṭ",
+      "note": "Le verbe signifie s’échapper ou être sauvé d’un danger. Mardochée conteste ici cette possibilité comme assurance personnelle."
+    }
+  ],
+  "16:4:14": [
+    {
+      "fr": "pour un temps comme celui-ci",
+      "heb": "לְעֵת כָּזֹאת",
+      "tr": "le’et kazot",
+      "note": "L’expression désigne un moment pareil au présent. Elle est introduite par une question et non par une déclaration de certitude."
+    }
+  ],
+  "16:4:15": [
+    {
+      "fr": "envoya dire",
+      "heb": "לְהָשִׁיב",
+      "tr": "lehashiv",
+      "note": "Le verbe signifie faire revenir une réponse. Il introduit la décision qu’Esther formule au verset suivant."
+    }
+  ],
+  "16:4:16": [
+    {
+      "fr": "jeûnez pour moi",
+      "heb": "וְצוּמוּ עָלַי",
+      "tr": "vetsumu alay",
+      "note": "Les mots relient le jeûne du groupe à la démarche d’Esther. Dans le récit, elle s’associe elle-même à cette préparation."
+    }
+  ],
+  "16:4:17": [
+    {
+      "fr": "tout ce qu’Esther lui avait ordonné",
+      "heb": "כְּכֹל אֲשֶׁר צִוְּתָה עָלָיו אֶסְתֵּר",
+      "tr": "kekhol asher tsivvetah alav Ester",
+      "note": "La formule souligne que Mardochée exécute l’instruction d’Esther. Elle clôt le renversement de l’initiative dans leur échange."
+    }
   ]
 }

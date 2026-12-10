@@ -20558,5 +20558,181 @@
       "tr": "aphtharsia",
       "note": "Le nom signifie incorruptibilité ou permanence. La traduction l’applique à l’amour, mais le lien exact de la formule reste discuté."
     }
+  ],
+  "16:1:1": [
+    {
+      "fr": "provinces",
+      "heb": "מְדִינָה",
+      "tr": "medinah",
+      "note": "Le nom désigne un territoire administré. Il reste au singulier avec le nombre donné en hébreu."
+    }
+  ],
+  "16:1:2": [
+    {
+      "fr": "Suse",
+      "heb": "בְּשׁוּשַׁן",
+      "tr": "beShoushan",
+      "note": "Shoushan est le nom hébreu de Suse. Le préfixe indique ici « à Suse »."
+    }
+  ],
+  "16:1:3": [
+    {
+      "fr": "festin",
+      "heb": "מִשְׁתֶּה",
+      "tr": "mishteh",
+      "note": "Le mot désigne un banquet, avec une place donnée à la boisson. Il reviendra à des moments décisifs du livre."
+    }
+  ],
+  "16:1:4": [
+    {
+      "fr": "Il montra",
+      "heb": "בְּהַרְאֹתוֹ",
+      "tr": "behar’oto",
+      "note": "La forme exprime « en montrant » ou « quand il montrait ». Le verbe revient dans l’ordre concernant Vasthi."
+    }
+  ],
+  "16:1:5": [
+    {
+      "fr": "jusqu’au plus petit",
+      "heb": "וְעַד־קָטָן",
+      "tr": "ve’ad qatan",
+      "note": "La formule marque l’autre extrémité de l’échelle sociale et fait entendre toute l’étendue de l’invitation."
+    }
+  ],
+  "16:1:6": [
+    {
+      "fr": "et de pourpre",
+      "heb": "וְאַרְגָּמָן",
+      "tr": "ve’argaman",
+      "note": "Le nom, précédé de « et », désigne la pourpre, une couleur de tissu recherchée. La liste en fait un élément concret du prestige palatial."
+    }
+  ],
+  "16:1:7": [
+    {
+      "fr": "vases d’or",
+      "heb": "בִּכְלֵי זָהָב",
+      "tr": "bikhlei zahav",
+      "note": "Littéralement « dans des récipients d’or ». La matière compte autant que la variété dans la description."
+    }
+  ],
+  "16:1:8": [
+    {
+      "fr": "on ne forçait personne",
+      "heb": "אֵין אֹנֵס",
+      "tr": "ein ones",
+      "note": "L’expression nie la contrainte. Elle décrit précisément la manière de servir à boire, pas une règle générale du palais."
+    }
+  ],
+  "16:1:9": [
+    {
+      "fr": "la reine",
+      "heb": "הַמַּלְכָּה",
+      "tr": "hamalkah",
+      "note": "Le titre est répété avec le nom de Vasthi. Il fait ressortir sa fonction avant que le roi ne décide de la lui retirer."
+    }
+  ],
+  "16:1:10": [
+    {
+      "fr": "par le vin",
+      "heb": "בַּיַּיִן",
+      "tr": "bayayin",
+      "note": "La formule indique le rôle du vin dans l’état du roi. Elle introduit le moment où il donne l’ordre."
+    }
+  ],
+  "16:1:11": [
+    {
+      "fr": "montrer",
+      "heb": "לְהַרְאוֹת",
+      "tr": "lehar’ot",
+      "note": "L’infinitif signifie faire voir. Il précise le but exprimé par le roi, non le motif du refus de Vasthi."
+    }
+  ],
+  "16:1:12": [
+    {
+      "fr": "refusa",
+      "heb": "וַתְּמָאֵן",
+      "tr": "vatema’en",
+      "note": "Le verbe raconte un refus effectif. La suite décrit la réaction du roi, mais ne donne pas les raisons de la reine."
+    }
+  ],
+  "16:1:13": [
+    {
+      "fr": "les lois et le droit",
+      "heb": "דָּת וָדִין",
+      "tr": "dat vadin",
+      "note": "Les deux noms associent règle ou décret et jugement ou droit. Ils présentent les compétences attendues de ces conseillers."
+    }
+  ],
+  "16:1:14": [
+    {
+      "fr": "la face du roi",
+      "heb": "פְּנֵי הַמֶּלֶךְ",
+      "tr": "penei hammelekh",
+      "note": "La formule parle du visage du roi. Le contexte indique le privilège de pouvoir paraître devant lui."
+    }
+  ],
+  "16:1:15": [
+    {
+      "fr": "Quelle loi",
+      "heb": "כְּדָת",
+      "tr": "kedat",
+      "note": "Le mot avec son préfixe signifie « selon la loi ». En hébreu, la phrase demande ce qu’il faut faire selon cette règle."
+    }
+  ],
+  "16:1:16": [
+    {
+      "fr": "a mal agi",
+      "heb": "עָוְתָה",
+      "tr": "avetah",
+      "note": "Le verbe signifie agir injustement ou faire du tort. Ici, il appartient à l’accusation prononcée par Memucan."
+    }
+  ],
+  "16:1:17": [
+    {
+      "fr": "mépriser",
+      "heb": "לְהַבְזוֹת",
+      "tr": "lehavzot",
+      "note": "L’infinitif exprime le fait de traiter avec mépris. Il appartient à la conséquence que le conseiller annonce, non à une scène vécue."
+    }
+  ],
+  "16:1:18": [
+    {
+      "fr": "colère",
+      "heb": "וָקָצֶף",
+      "tr": "vaqatsef",
+      "note": "Le mot signifie colère, précédé de « et ». Il fait écho à la colère déjà racontée chez le roi au verset 12."
+    }
+  ],
+  "16:1:19": [
+    {
+      "fr": "ordonnance royale",
+      "heb": "דְּבַר־מַלְכוּת",
+      "tr": "devar malkhut",
+      "note": "L’expression désigne une parole ou décision royale. Dans la proposition, elle doit devenir une règle écrite."
+    }
+  ],
+  "16:1:20": [
+    {
+      "fr": "honneur",
+      "heb": "יְקָר",
+      "tr": "yeqar",
+      "note": "Ce nom signifie honneur ou valeur reconnue. Ici, le conseiller l’annonce comme effet attendu de l’édit."
+    }
+  ],
+  "16:1:21": [
+    {
+      "fr": "Cet avis",
+      "heb": "הַדָּבָר",
+      "tr": "haddavar",
+      "note": "Littéralement « la parole » ou « l’affaire ». Il s’agit ici de la proposition de Memucan que le roi met en œuvre."
+    }
+  ],
+  "16:1:22": [
+    {
+      "fr": "lettres",
+      "heb": "סְפָרִים",
+      "tr": "sefarim",
+      "note": "Le pluriel désigne ici des documents écrits envoyés aux provinces. Il fait voir le moyen concret de diffusion du décret."
+    }
   ]
 }

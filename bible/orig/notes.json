@@ -20918,5 +20918,125 @@
       "tr": "besefer divrei hayyamim",
       "note": "L’expression désigne le registre des événements, littéralement le livre des affaires des jours. Il s’agit ici de l’archive royale, pas du livre biblique des Chroniques."
     }
+  ],
+  "16:3:1": [
+    {
+      "fr": "son siège",
+      "heb": "כִּסְאוֹ",
+      "tr": "kis’o",
+      "note": "Le mot désigne son siège ou son trône. Sa position au-dessus des autres traduit la place officielle qu’il a reçue."
+    }
+  ],
+  "16:3:2": [
+    {
+      "fr": "ne fléchissait point le genou",
+      "heb": "לֹא יִכְרַע",
+      "tr": "lo yikhra",
+      "note": "La négation porte sur le verbe s’agenouiller ou plier le genou. Le texte la répète pour la prosternation."
+    }
+  ],
+  "16:3:3": [
+    {
+      "fr": "l’ordre du roi",
+      "heb": "מִצְוַת הַמֶּלֶךְ",
+      "tr": "mitsvat hammelekh",
+      "note": "La construction signifie « commandement du roi ». L’autorité nommée est celle du souverain, non une parole attribuée à Dieu."
+    }
+  ],
+  "16:3:4": [
+    {
+      "fr": "chaque jour",
+      "heb": "יוֹם וָיוֹם",
+      "tr": "yom vayom",
+      "note": "La répétition, littéralement « jour et jour », marque la durée de la pression avant le rapport."
+    }
+  ],
+  "16:3:5": [
+    {
+      "fr": "fureur",
+      "heb": "חֵמָה",
+      "tr": "chemah",
+      "note": "Le nom désigne ici une colère brûlante. Le même champ lexical décrivait déjà la réaction du roi envers Vasthi."
+    }
+  ],
+  "16:3:6": [
+    {
+      "fr": "détruire",
+      "heb": "לְהַשְׁמִיד",
+      "tr": "lehashmid",
+      "note": "Le verbe exprime l’idée d’anéantir. Le groupe visé est explicitement tout un peuple, et non le seul homme qui a refusé."
+    }
+  ],
+  "16:3:7": [
+    {
+      "fr": "le pur",
+      "heb": "פּוּר",
+      "tr": "pur",
+      "note": "Le récit explique ce terme par un mot hébreu pour le sort. Le pluriel est repris pour nommer Pourim en Esther 9:26."
+    }
+  ],
+  "16:3:8": [
+    {
+      "fr": "dispersé et à part",
+      "heb": "מְפֻזָּר וּמְפֹרָד",
+      "tr": "mefuzzar umeforad",
+      "note": "Les deux formes décrivent la dispersion et la séparation selon les mots d’Haman. Elles ne prouvent pas l’accusation qui suit."
+    }
+  ],
+  "16:3:9": [
+    {
+      "fr": "je pèserai",
+      "heb": "אֶשְׁקוֹל",
+      "tr": "eshqol",
+      "note": "Le verbe renvoie au fait de peser le métal. Le futur de la promesse est distinct d’un paiement déjà effectué."
+    }
+  ],
+  "16:3:10": [
+    {
+      "fr": "son anneau",
+      "heb": "טַבַּעְתּוֹ",
+      "tr": "tabba’to",
+      "note": "Le suffixe indique que l’anneau est celui du roi. La suite précise qu’il sert à sceller l’édit."
+    }
+  ],
+  "16:3:11": [
+    {
+      "fr": "ce que tu voudras",
+      "heb": "כַּטּוֹב בְּעֵינֶיךָ",
+      "tr": "kattov be’eynekha",
+      "note": "Littéralement « comme ce qui est bon à tes yeux ». La formule laisse le choix à Haman, sans contrôle exposé dans la scène."
+    }
+  ],
+  "16:3:12": [
+    {
+      "fr": "on scella",
+      "heb": "וְנֶחְתָּם",
+      "tr": "venectam",
+      "note": "La forme passive décrit ce qui a été scellé. L’anneau du roi donne au document son caractère officiel."
+    }
+  ],
+  "16:3:13": [
+    {
+      "fr": "pillage",
+      "heb": "לָבוֹז",
+      "tr": "lavoz",
+      "note": "Le verbe indique l’action de piller. Dans le décret, l’autorisation de prendre les biens ajoute un avantage pour ceux qui participeraient."
+    }
+  ],
+  "16:3:14": [
+    {
+      "fr": "publié",
+      "heb": "גָּלוּי",
+      "tr": "galui",
+      "note": "Le mot signifie ouvert ou manifeste. Il souligne que le texte doit être connu des peuples et pas seulement des responsables."
+    }
+  ],
+  "16:3:15": [
+    {
+      "fr": "dans la consternation",
+      "heb": "נָבוֹכָה",
+      "tr": "navokhah",
+      "note": "La forme décrit une ville troublée ou déconcertée. Le contraste avec ceux qui boivent donne au mot son relief."
+    }
   ]
 }

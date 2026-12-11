@@ -28446,5 +28446,269 @@
       "tr": "dokimos",
       "note": "L’adjectif désigne celui dont la valeur a été reconnue après examen."
     }
+  ],
+  "46:11:1": [
+    {
+      "fr": "me supportez",
+      "heb": "ἀνέχεσθέ",
+      "tr": "anechesthe",
+      "note": "Le verbe signifie supporter ou faire preuve de patience envers quelqu’un."
+    }
+  ],
+  "46:11:2": [
+    {
+      "fr": "je vous ai fiancés",
+      "heb": "ἡρμοσάμην",
+      "tr": "hērmosamēn",
+      "note": "Le verbe signifie joindre ou fiancer dans le contexte."
+    }
+  ],
+  "46:11:3": [
+    {
+      "fr": "par sa ruse",
+      "heb": "πανουργίᾳ",
+      "tr": "panourgia",
+      "note": "Le mot désigne la ruse ou l’habileté trompeuse."
+    }
+  ],
+  "46:11:4": [
+    {
+      "fr": "un autre Évangile",
+      "heb": "εὐαγγέλιον ἕτερον",
+      "tr": "euangelion heteron",
+      "note": "Ces mots désignent une bonne nouvelle différente de celle d’abord reçue."
+    }
+  ],
+  "46:11:5": [
+    {
+      "fr": "par excellence",
+      "heb": "ὑπερλίαν",
+      "tr": "hyperlian",
+      "note": "L’adverbe signifie excessivement ou au plus haut degré. Paul l’emploie de manière ironique."
+    }
+  ],
+  "46:11:6": [
+    {
+      "fr": "un ignorant",
+      "heb": "ἰδιώτης",
+      "tr": "idiōtēs",
+      "note": "Le terme désigne ici un non-spécialiste de la parole savante, pas quelqu’un sans intelligence."
+    }
+  ],
+  "46:11:7": [
+    {
+      "fr": "gratuitement",
+      "heb": "δωρεάν",
+      "tr": "dōrean",
+      "note": "L’adverbe signifie à titre gratuit. Paul précise le mode de son service à Corinthe."
+    }
+  ],
+  "46:11:8": [
+    {
+      "fr": "un salaire",
+      "heb": "ὀψώνιον",
+      "tr": "opsōnion",
+      "note": "Le mot désigne des provisions ou une rémunération. Il sert à nommer l’aide reçue."
+    }
+  ],
+  "46:11:9": [
+    {
+      "fr": "ce qui me manquait",
+      "heb": "ὑστέρημά",
+      "tr": "hysterēma",
+      "note": "Le mot désigne un manque réel. L’aide comble ce manque."
+    }
+  ],
+  "46:11:10": [
+    {
+      "fr": "ce sujet de gloire",
+      "heb": "καύχησις",
+      "tr": "kauchēsis",
+      "note": "Le nom désigne le fait ou le motif de se glorifier, ici limité par le contexte."
+    }
+  ],
+  "46:11:11": [
+    {
+      "fr": "je ne vous aime pas",
+      "heb": "ἀγαπῶ",
+      "tr": "agapō",
+      "note": "Le verbe signifie aimer. La négation est dans la question, que Paul récuse."
+    }
+  ],
+  "46:11:12": [
+    {
+      "fr": "un prétexte",
+      "heb": "ἀφορμήν",
+      "tr": "aphormēn",
+      "note": "Le mot désigne une occasion ou un point de départ dont on cherche à profiter."
+    }
+  ],
+  "46:11:13": [
+    {
+      "fr": "de faux apôtres",
+      "heb": "ψευδαπόστολοι",
+      "tr": "pseudapostoloi",
+      "note": "Le nom composé signifie faux envoyés ou faux apôtres."
+    }
+  ],
+  "46:11:14": [
+    {
+      "fr": "ange de lumière",
+      "heb": "ἄγγελον φωτός",
+      "tr": "angelon phōtos",
+      "note": "Les mots signifient ange ou messager de lumière. L’apparence ne prouve pas l’origine."
+    }
+  ],
+  "46:11:15": [
+    {
+      "fr": "selon leurs oeuvres",
+      "heb": "κατὰ τὰ ἔργα",
+      "tr": "kata ta erga",
+      "note": "L’expression mesure l’issue d’après les actes."
+    }
+  ],
+  "46:11:16": [
+    {
+      "fr": "comme un insensé",
+      "heb": "ὡς ἄφρονα",
+      "tr": "hōs aphrona",
+      "note": "L’expression signifie « comme quelqu’un sans bon sens ». Elle qualifie la posture rhétorique adoptée."
+    }
+  ],
+  "46:11:17": [
+    {
+      "fr": "comme par folie",
+      "heb": "ἐν ἀφροσύνῃ",
+      "tr": "en aphrosynē",
+      "note": "Les mots signifient « dans la déraison » ; le contexte souligne le caractère joué de cette prise de parole."
+    }
+  ],
+  "46:11:18": [
+    {
+      "fr": "selon la chair",
+      "heb": "κατὰ σάρκα",
+      "tr": "kata sarka",
+      "note": "La formule marque le registre humain des comparaisons dans cette phrase."
+    }
+  ],
+  "46:11:19": [
+    {
+      "fr": "volontiers",
+      "heb": "ἡδέως",
+      "tr": "hēdeōs",
+      "note": "L’adverbe signifie avec plaisir ou volontiers ; il porte l’ironie."
+    }
+  ],
+  "46:11:20": [
+    {
+      "fr": "vous asservit",
+      "heb": "καταδουλοῖ",
+      "tr": "katadouloi",
+      "note": "Le verbe signifie réduire sous sa domination ou asservir."
+    }
+  ],
+  "46:11:21": [
+    {
+      "fr": "je l'ose",
+      "heb": "τολμῶ",
+      "tr": "tolmō",
+      "note": "Le verbe signifie oser. Il commence une réponse dont Paul signale le ton volontairement excessif."
+    }
+  ],
+  "46:11:22": [
+    {
+      "fr": "de la postérité d'Abraham",
+      "heb": "σπέρμα Ἀβραάμ",
+      "tr": "sperma Abraam",
+      "note": "L’expression signifie descendance d’Abraham ; elle nomme une appartenance revendiquée par Paul."
+    }
+  ],
+  "46:11:23": [
+    {
+      "fr": "ministres de Christ",
+      "heb": "διάκονοι Χριστοῦ",
+      "tr": "diakonoi Christou",
+      "note": "Le nom désigne des serviteurs ou ministres. Paul répond à une revendication de service du Christ."
+    }
+  ],
+  "46:11:24": [
+    {
+      "fr": "j'ai reçu",
+      "heb": "ἔλαβον",
+      "tr": "elabon",
+      "note": "Le verbe signifie recevoir ou subir dans ce contexte. Le sujet est Paul qui témoigne."
+    }
+  ],
+  "46:11:25": [
+    {
+      "fr": "j'ai fait naufrage",
+      "heb": "ἐναυάγησα",
+      "tr": "enauagēsa",
+      "note": "Le verbe signifie subir un naufrage ; Paul est la personne exposée."
+    }
+  ],
+  "46:11:26": [
+    {
+      "fr": "en péril",
+      "heb": "κινδύνοις",
+      "tr": "kindynois",
+      "note": "Le nom pluriel signifie dans des dangers ; sa répétition rythme le verset."
+    }
+  ],
+  "46:11:27": [
+    {
+      "fr": "dans la peine",
+      "heb": "μόχθῳ",
+      "tr": "mochthō",
+      "note": "Le mot désigne un labeur pénible ou une peine soutenue."
+    }
+  ],
+  "46:11:28": [
+    {
+      "fr": "les soucis",
+      "heb": "μέριμνα",
+      "tr": "merimna",
+      "note": "Le nom désigne la préoccupation attentive qui pèse au quotidien."
+    }
+  ],
+  "46:11:29": [
+    {
+      "fr": "je ne sois faible",
+      "heb": "ἀσθενῶ",
+      "tr": "asthenō",
+      "note": "Le verbe signifie être faible ou vulnérable. Paul l’applique aussi à lui-même."
+    }
+  ],
+  "46:11:30": [
+    {
+      "fr": "ma faiblesse",
+      "heb": "ἀσθενείας",
+      "tr": "astheneias",
+      "note": "Le nom désigne la faiblesse ou la fragilité. Il devient le motif inattendu de fierté."
+    }
+  ],
+  "46:11:31": [
+    {
+      "fr": "je ne mens point",
+      "heb": "οὐ ψεύδομαι",
+      "tr": "ou pseudomai",
+      "note": "L’expression nie le mensonge. Elle appuie la véracité de son récit."
+    }
+  ],
+  "46:11:32": [
+    {
+      "fr": "pour se saisir de moi",
+      "heb": "πιάσαι",
+      "tr": "piasai",
+      "note": "Le verbe signifie saisir ou arrêter. Il indique le but de la menace."
+    }
+  ],
+  "46:11:33": [
+    {
+      "fr": "j'échappai",
+      "heb": "ἐξέφυγον",
+      "tr": "exephygon",
+      "note": "Le verbe signifie s’échapper. Le passif précédent montre que Paul a été aidé."
+    }
   ]
 }

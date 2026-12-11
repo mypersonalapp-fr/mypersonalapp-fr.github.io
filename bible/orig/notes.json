@@ -33822,5 +33822,397 @@
       "tr": "‘ad",
       "note": "Marque une borne dans le récit ; le mot ne signifie pas à lui seul que Daniel y est mort."
     }
+  ],
+  "26:2:1": [
+    {
+      "fr": "des songes",
+      "heb": "חֲלֹמוֹת",
+      "tr": "ḥalomot",
+      "note": "Hébreu : Le nom est au pluriel, avant le récit d’un songe particulier."
+    }
+  ],
+  "26:2:2": [
+    {
+      "fr": "fit appeler",
+      "heb": "לִקְרֹא",
+      "tr": "liqro",
+      "note": "Hébreu : L’infinitif signifie « appeler » ou « convoquer »."
+    }
+  ],
+  "26:2:3": [
+    {
+      "fr": "connaître ce songe",
+      "heb": "לָדַעַת",
+      "tr": "lada‘at",
+      "note": "Hébreu : « Connaître » décrit ce que le roi cherche au milieu de son trouble."
+    }
+  ],
+  "26:2:4": [
+    {
+      "fr": "en langue araméenne",
+      "heb": "אֲרָמִית",
+      "tr": "aramit",
+      "note": "Hébreu : Le mot hébreu annonce la langue du discours ; à partir de « Ô roi », le texte passe à l’araméen jusqu’à 7:28."
+    }
+  ],
+  "26:2:5": [
+    {
+      "fr": "La chose m'a échappé",
+      "heb": "מִלְּתָא מִנִּי אַזְדָּא",
+      "tr": "milləta minni azda",
+      "note": "Araméen biblique : La formule est discutée : la Segond évoque l’oubli ; d’autres comprennent une décision ferme du roi."
+    }
+  ],
+  "26:2:6": [
+    {
+      "fr": "de grands honneurs",
+      "heb": "וִיקָר שַׂגִּיא",
+      "tr": "viqar saggi",
+      "note": "Araméen biblique : L’expression désigne un grand honneur ou une grande dignité."
+    }
+  ],
+  "26:2:7": [
+    {
+      "fr": "pour la seconde fois",
+      "heb": "תִנְיָנוּת",
+      "tr": "tinyanut",
+      "note": "Araméen biblique : L’adverbe indique que la demande est répétée."
+    }
+  ],
+  "26:2:8": [
+    {
+      "fr": "gagner du temps",
+      "heb": "עִדָּנָא אַנְתּוּן זָבְנִין",
+      "tr": "‘iddana antun zavnin",
+      "note": "Araméen biblique : Littéralement « vous achetez du temps »."
+    }
+  ],
+  "26:2:9": [
+    {
+      "fr": "des mensonges",
+      "heb": "כִדְבָה",
+      "tr": "khidvah",
+      "note": "Araméen biblique : Le terme désigne ici une parole mensongère selon l’accusation du roi."
+    }
+  ],
+  "26:2:10": [
+    {
+      "fr": "personne sur la terre",
+      "heb": "לָא אִיתַי אֲנָשׁ",
+      "tr": "la itay enash",
+      "note": "Araméen biblique : La formule signifie « il n’existe personne » ; la suite précise « sur la terre »."
+    }
+  ],
+  "26:2:11": [
+    {
+      "fr": "excepté les dieux",
+      "heb": "אֱלָהִין",
+      "tr": "elahin",
+      "note": "Araméen biblique : Forme plurielle dans ce discours des conseillers babyloniens."
+    }
+  ],
+  "26:2:12": [
+    {
+      "fr": "tous les sages",
+      "heb": "לְכֹל חַכִּימֵי",
+      "tr": "lekhol ḥakkimei",
+      "note": "Araméen biblique : « À tous les sages » donne à l’ordre une portée collective."
+    }
+  ],
+  "26:2:13": [
+    {
+      "fr": "La sentence fut publiée",
+      "heb": "וְדָתָא נֶפְקַת",
+      "tr": "vedata nefqat",
+      "note": "Araméen biblique : « Et le décret sortit », c’est-à-dire qu’il est rendu public et entre en action."
+    }
+  ],
+  "26:2:14": [
+    {
+      "fr": "prudente et sensée",
+      "heb": "עֵטָא וּטְעֵם",
+      "tr": "‘eta ute‘em",
+      "note": "Araméen biblique : Le couple de mots évoque le conseil et le discernement."
+    }
+  ],
+  "26:2:15": [
+    {
+      "fr": "si sévère",
+      "heb": "מְהַחְצְפָה",
+      "tr": "mehaḥtsefa",
+      "note": "Araméen biblique : Le terme peut faire entendre la précipitation ou la dureté du décret."
+    }
+  ],
+  "26:2:16": [
+    {
+      "fr": "du temps",
+      "heb": "זְמָן",
+      "tr": "zeman",
+      "note": "Araméen biblique : Le nom signifie « temps » ou « délai »."
+    }
+  ],
+  "26:2:17": [
+    {
+      "fr": "ses compagnons",
+      "heb": "חַבְרוֹהִי",
+      "tr": "ḥavrohi",
+      "note": "Araméen biblique : Le pluriel avec suffixe signifie « ses compagnons »."
+    }
+  ],
+  "26:2:18": [
+    {
+      "fr": "la miséricorde",
+      "heb": "רַחֲמִין",
+      "tr": "raḥamin",
+      "note": "Araméen biblique : Le pluriel porte l’idée de compassion et de miséricorde demandées."
+    }
+  ],
+  "26:2:19": [
+    {
+      "fr": "le secret fut révélé",
+      "heb": "רָזָה גֲלִי",
+      "tr": "raza geli",
+      "note": "Araméen biblique : Le secret est « découvert » ou révélé ; le sujet humain ne se le procure pas lui-même."
+    }
+  ],
+  "26:2:20": [
+    {
+      "fr": "d'éternité en éternité",
+      "heb": "מִן עָלְמָא וְעַד עָלְמָא",
+      "tr": "min ‘alma ve‘ad ‘alma",
+      "note": "Araméen biblique : La répétition de ‘alma exprime la durée sans terme de la bénédiction."
+    }
+  ],
+  "26:2:21": [
+    {
+      "fr": "change les temps",
+      "heb": "מְהַשְׁנֵא עִדָּנַיָּא",
+      "tr": "mehashne ‘iddanayya",
+      "note": "Araméen biblique : Le verbe signifie « fait changer », appliqué ici aux temps."
+    }
+  ],
+  "26:2:22": [
+    {
+      "fr": "ce qui est profond",
+      "heb": "עַמִּיקָתָא",
+      "tr": "‘ammiqata",
+      "note": "Araméen biblique : Le mot désigne les choses profondes, associé à ce qui est caché."
+    }
+  ],
+  "26:2:23": [
+    {
+      "fr": "Dieu de mes pères",
+      "heb": "אֱלָהּ אֲבָהָתִי",
+      "tr": "elah avahati",
+      "note": "Araméen biblique : « Dieu de mes pères », adresse personnelle qui inscrit sa gratitude dans une mémoire familiale."
+    }
+  ],
+  "26:2:24": [
+    {
+      "fr": "Ne fais pas périr",
+      "heb": "אַל תְּהוֹבֵד",
+      "tr": "al tehoved",
+      "note": "Araméen biblique : Défense adressée directement à Arjoc : « ne détruis pas ». Dieu avait été invoqué face à ce danger."
+    }
+  ],
+  "26:2:25": [
+    {
+      "fr": "J'ai trouvé",
+      "heb": "הַשְׁכַּחַת",
+      "tr": "hashkaḥat",
+      "note": "Araméen biblique : Le verbe à la première personne souligne comment Arjoc présente sa découverte."
+    }
+  ],
+  "26:2:26": [
+    {
+      "fr": "Es-tu capable",
+      "heb": "כָּהֵל",
+      "tr": "kahel",
+      "note": "Araméen biblique : Terme de capacité : le roi interroge Daniel sur ce qu’il peut faire."
+    }
+  ],
+  "26:2:27": [
+    {
+      "fr": "un secret",
+      "heb": "רָזָה",
+      "tr": "raza",
+      "note": "Araméen biblique : Le terme signifie « mystère » ou « secret », ce qui n’est pas à la portée de l’enquête des sages."
+    }
+  ],
+  "26:2:28": [
+    {
+      "fr": "révèle les secrets",
+      "heb": "גָּלֵא רָזִין",
+      "tr": "gale razin",
+      "note": "Araméen biblique : « Révèle des secrets » ; le participe appelle l’attention sur l’action de Dieu."
+    }
+  ],
+  "26:2:29": [
+    {
+      "fr": "après ce temps-ci",
+      "heb": "אַחֲרֵי דְנָה",
+      "tr": "aḥarei denah",
+      "note": "Araméen biblique : L’expression signifie « après ceci », sans donner de date à elle seule."
+    }
+  ],
+  "26:2:30": [
+    {
+      "fr": "une sagesse supérieure",
+      "heb": "לָא בְחָכְמָה",
+      "tr": "la veḥokhmah",
+      "note": "Araméen biblique : « Non par la sagesse » : Daniel refuse d’attribuer la révélation à une supériorité personnelle."
+    }
+  ],
+  "26:2:31": [
+    {
+      "fr": "une grande statue",
+      "heb": "צְלֵם חַד שַׂגִּיא",
+      "tr": "tselem ḥad saggi",
+      "note": "Araméen biblique : Un seul grand objet, une image ou statue ; les divisions viennent ensuite."
+    }
+  ],
+  "26:2:32": [
+    {
+      "fr": "d'or pur",
+      "heb": "דְהַב טָב",
+      "tr": "dehav tav",
+      "note": "Araméen biblique : « Bon or » désigne ici un or de qualité et correspond à « or pur »."
+    }
+  ],
+  "26:2:33": [
+    {
+      "fr": "en partie d'argile",
+      "heb": "חֲסַף",
+      "tr": "ḥasaf",
+      "note": "Araméen biblique : Le nom désigne ici l’argile ou la matière de poterie contrastant avec le fer."
+    }
+  ],
+  "26:2:34": [
+    {
+      "fr": "sans le secours d'aucune main",
+      "heb": "לָא בִידַיִן",
+      "tr": "la vidayin",
+      "note": "Araméen biblique : Littéralement « pas par des mains » ; la pierre arrive sans intervention humaine représentée."
+    }
+  ],
+  "26:2:35": [
+    {
+      "fr": "une grande montagne",
+      "heb": "לְטוּר רַב",
+      "tr": "letur rav",
+      "note": "Araméen biblique : « En une grande montagne » décrit ce que devient la pierre, non ce qu’elle était au départ."
+    }
+  ],
+  "26:2:36": [
+    {
+      "fr": "l'explication",
+      "heb": "וּפִשְׁרֵהּ",
+      "tr": "ufishreh",
+      "note": "Araméen biblique : « Et son interprétation » introduit la seconde étape après le récit du rêve."
+    }
+  ],
+  "26:2:37": [
+    {
+      "fr": "l'empire",
+      "heb": "מַלְכוּתָא",
+      "tr": "malkhuta",
+      "note": "Araméen biblique : Le nom désigne ici la royauté ou l’autorité d’un royaume."
+    }
+  ],
+  "26:2:38": [
+    {
+      "fr": "la tête d'or",
+      "heb": "רֵאשָׁה דִּי דַהֲבָא",
+      "tr": "resha di dahava",
+      "note": "Araméen biblique : « La tête d’or » ; c’est la première identification explicite dans l’explication."
+    }
+  ],
+  "26:2:39": [
+    {
+      "fr": "un autre royaume",
+      "heb": "מַלְכוּ אָחֳרִי",
+      "tr": "malkhu aḥori",
+      "note": "Araméen biblique : Le royaume est dit « autre », sans nom propre dans cette phrase."
+    }
+  ],
+  "26:2:40": [
+    {
+      "fr": "fort comme du fer",
+      "heb": "תַקִּיפָה כְּפַרְזְלָא",
+      "tr": "taqqifa kefarzla",
+      "note": "Araméen biblique : La comparaison porte sur la dureté du fer et sur sa puissance destructive dans l’image."
+    }
+  ],
+  "26:2:41": [
+    {
+      "fr": "ce royaume sera divisé",
+      "heb": "מַלְכוּ פְלִיגָה",
+      "tr": "malkhu feligah",
+      "note": "Araméen biblique : « Un royaume divisé » ; la solidité du fer n’annule pas la division."
+    }
+  ],
+  "26:2:42": [
+    {
+      "fr": "fragile",
+      "heb": "תְבִירָה",
+      "tr": "tevirah",
+      "note": "Araméen biblique : Terme qui évoque ce qui est cassant ou susceptible de se briser."
+    }
+  ],
+  "26:2:43": [
+    {
+      "fr": "par des alliances humaines",
+      "heb": "בִּזְרַע אֲנָשָׁא",
+      "tr": "bizra‘ enasha",
+      "note": "Araméen biblique : Littéralement « par de la semence humaine » ; la formule peut évoquer des alliances dynastiques par mariage."
+    }
+  ],
+  "26:2:44": [
+    {
+      "fr": "ne sera jamais détruit",
+      "heb": "לְעָלְמִין לָא תִתְחַבַּל",
+      "tr": "le‘almin la titḥabbal",
+      "note": "Araméen biblique : La négation avec « pour toujours » exprime la permanence du royaume établi par Dieu."
+    }
+  ],
+  "26:2:45": [
+    {
+      "fr": "sans le secours d'aucune main",
+      "heb": "לָא בִידַיִן",
+      "tr": "la vidayin",
+      "note": "Araméen biblique : La formule du verset 34 revient et désigne à nouveau l’absence de main humaine."
+    }
+  ],
+  "26:2:46": [
+    {
+      "fr": "se prosterna",
+      "heb": "סְגִד",
+      "tr": "segid",
+      "note": "Araméen biblique : Le verbe signifie « se prosterner » ; les présents et parfums signalent un honneur exceptionnel."
+    }
+  ],
+  "26:2:47": [
+    {
+      "fr": "le Seigneur des rois",
+      "heb": "וּמָרֵא מַלְכִין",
+      "tr": "umare malkhin",
+      "note": "Araméen biblique : « Et maître des rois » ; le roi confesse une autorité au-dessus de la sienne."
+    }
+  ],
+  "26:2:48": [
+    {
+      "fr": "la province de Babylone",
+      "heb": "מְדִינַת בָּבֶל",
+      "tr": "medinat bavel",
+      "note": "Araméen biblique : La formule désigne la province de Babylone, un ressort administratif nommé dans le récit."
+    }
+  ],
+  "26:2:49": [
+    {
+      "fr": "à la cour du roi",
+      "heb": "בִּתְרַע מַלְכָּא",
+      "tr": "bitra‘ malka",
+      "note": "Araméen biblique : Littéralement « à la porte du roi », lieu lié à la présence et au service de cour."
+    }
   ]
 }

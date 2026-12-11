@@ -33654,5 +33654,173 @@
       "tr": "hē charis",
       "note": "Le mot désigne la faveur donnée. Dans la salutation finale, elle est souhaitée à tous."
     }
+  ],
+  "26:1:1": [
+    {
+      "fr": "Jérusalem",
+      "heb": "יְרוּשָׁלִַם",
+      "tr": "Yerushalayim",
+      "note": "Le nom désigne la ville assiégée, avant que le récit ne se déplace vers Babylone."
+    }
+  ],
+  "26:1:2": [
+    {
+      "fr": "livra",
+      "heb": "וַיִּתֵּן",
+      "tr": "vayyitten",
+      "note": "Littéralement « et il donna ». Le même verbe présente des dons différents aux versets 9 et 17."
+    }
+  ],
+  "26:1:3": [
+    {
+      "fr": "de race royale",
+      "heb": "מִזֶּרַע הַמְּלוּכָה",
+      "tr": "mizzera‘ hammelukhah",
+      "note": "L’expression désigne la descendance royale, et non une catégorie ethnique distincte."
+    }
+  ],
+  "26:1:4": [
+    {
+      "fr": "la langue des Chaldéens",
+      "heb": "לְשׁוֹן כַּשְׂדִּים",
+      "tr": "leshon kasdim",
+      "note": "« Langue des Chaldéens » renvoie ici au milieu culturel de la formation babylonienne."
+    }
+  ],
+  "26:1:5": [
+    {
+      "fr": "pour chaque jour",
+      "heb": "יוֹם בְּיוֹמוֹ",
+      "tr": "yom beyomo",
+      "note": "La répétition de « jour » décrit une provision réglée au jour le jour."
+    }
+  ],
+  "26:1:6": [
+    {
+      "fr": "parmi eux",
+      "heb": "בָהֶם",
+      "tr": "vahem",
+      "note": "« Parmi eux » ; les quatre jeunes sont distingués au sein d’un groupe plus grand."
+    }
+  ],
+  "26:1:7": [
+    {
+      "fr": "des noms",
+      "heb": "שֵׁמוֹת",
+      "tr": "shemot",
+      "note": "Pluriel de shem, « nom ». Le geste est attribué au chef des eunuques."
+    }
+  ],
+  "26:1:8": [
+    {
+      "fr": "résolut",
+      "heb": "עַל לִבּוֹ",
+      "tr": "‘al libbo",
+      "note": "« Sur son cœur » ; ici le cœur est le lieu de la décision, non seulement des émotions."
+    }
+  ],
+  "26:1:9": [
+    {
+      "fr": "faveur et grâce",
+      "heb": "לְחֶסֶד",
+      "tr": "leḥesed",
+      "note": "Le mot évoque ici une disposition bienveillante, associée à la compassion dans la phrase."
+    }
+  ],
+  "26:1:10": [
+    {
+      "fr": "Je crains",
+      "heb": "יָרֵא אֲנִי",
+      "tr": "yare ani",
+      "note": "« Je crains » : le responsable nomme sa crainte du roi, pas une objection à la foi de Daniel."
+    }
+  ],
+  "26:1:11": [
+    {
+      "fr": "l'intendant",
+      "heb": "הַמֶּלְצַר",
+      "tr": "hammeltsar",
+      "note": "Terme rare, compris ici comme le titre de la personne chargée de la surveillance des quatre jeunes."
+    }
+  ],
+  "26:1:12": [
+    {
+      "fr": "dix jours",
+      "heb": "יָמִים עֲשָׂרָה",
+      "tr": "yamim ‘asarah",
+      "note": "« Dix jours » fixe une durée précise à l’essai proposé."
+    }
+  ],
+  "26:1:13": [
+    {
+      "fr": "d'après ce que tu auras vu",
+      "heb": "וְכַאֲשֶׁר תִּרְאֵה",
+      "tr": "vekha’asher tir’eh",
+      "note": "« Et selon ce que tu verras » donne à l’intendant le rôle d’observateur."
+    }
+  ],
+  "26:1:14": [
+    {
+      "fr": "Il leur accorda",
+      "heb": "וַיִּשְׁמַע לָהֶם",
+      "tr": "vayyishma‘ lahem",
+      "note": "Littéralement « il les écouta » ; ici, écouter conduit à donner suite à la demande."
+    }
+  ],
+  "26:1:15": [
+    {
+      "fr": "plus d'embonpoint",
+      "heb": "וּבְרִיאֵי בָּשָׂר",
+      "tr": "uveri’ei vasar",
+      "note": "Expression décrivant une chair bien nourrie, signe positif aux yeux de l’intendant dans ce récit."
+    }
+  ],
+  "26:1:16": [
+    {
+      "fr": "des légumes",
+      "heb": "זֵרְעֹנִים",
+      "tr": "zer‘onim",
+      "note": "Le terme évoque des graines ou des produits semés ; la traduction française dit « légumes »."
+    }
+  ],
+  "26:1:17": [
+    {
+      "fr": "de la sagesse",
+      "heb": "וְחָכְמָה",
+      "tr": "veḥokhmah",
+      "note": "« Et de la sagesse » ; le don commun aux quatre est distingué des visions comprises par Daniel."
+    }
+  ],
+  "26:1:18": [
+    {
+      "fr": "les présenta",
+      "heb": "וַיְבִיאֵם",
+      "tr": "vayevi’em",
+      "note": "Forme signifiant « il les amena » ; le chef est l’intermédiaire qui les conduit devant le roi."
+    }
+  ],
+  "26:1:19": [
+    {
+      "fr": "au service du roi",
+      "heb": "לִפְנֵי הַמֶּלֶךְ",
+      "tr": "lifnei hammelekh",
+      "note": "« Devant le roi » ; se tenir devant lui signifie ici être admis à son service."
+    }
+  ],
+  "26:1:20": [
+    {
+      "fr": "dix fois",
+      "heb": "עֶשֶׂר יָדוֹת",
+      "tr": "‘eser yadot",
+      "note": "Littéralement « dix mains/parts » ; l’expression marque ici une supériorité frappante."
+    }
+  ],
+  "26:1:21": [
+    {
+      "fr": "jusqu'à",
+      "heb": "עַד",
+      "tr": "‘ad",
+      "note": "Marque une borne dans le récit ; le mot ne signifie pas à lui seul que Daniel y est mort."
+    }
   ]
 }

@@ -25158,5 +25158,149 @@
       "tr": "kena‘ani",
       "note": "Le terme peut désigner un Cananéen ou un marchand. La Segond choisit le second sens dans cette scène du temple."
     }
+  ],
+  "20:1:1": [
+    {
+      "fr": "l'Ecclésiaste",
+      "heb": "קֹהֶלֶת",
+      "tr": "qohélet",
+      "note": "Ce titre est apparenté au verbe qui signifie rassembler. « L’Ecclésiaste » ou « le maître de l’assemblée » désigne la voix principale du livre."
+    }
+  ],
+  "20:1:2": [
+    {
+      "fr": "Vanité des vanités",
+      "heb": "הֲבֵל הֲבָלִים",
+      "tr": "havel havalim",
+      "note": "Le redoublement intensifie l’image du souffle. Ici « vanité » ne désigne pas le fait de se trouver supérieur aux autres."
+    }
+  ],
+  "20:1:3": [
+    {
+      "fr": "avantage",
+      "heb": "יִּתְרוֹן",
+      "tr": "yitron",
+      "note": "Le nom désigne un gain, un surplus ou un avantage. La question porte sur ce que l’on retire de sa peine."
+    }
+  ],
+  "20:1:4": [
+    {
+      "fr": "Une génération",
+      "heb": "דּוֹר",
+      "tr": "dor",
+      "note": "Le même terme revient pour la génération qui part et pour celle qui vient. Cette répétition met en relief la succession."
+    }
+  ],
+  "20:1:5": [
+    {
+      "fr": "il soupire",
+      "heb": "שׁוֹאֵף",
+      "tr": "sho'ef",
+      "note": "Le verbe évoque le souffle pressé ou la hâte. Appliqué au soleil, il rend le mouvement du cycle sensible."
+    }
+  ],
+  "20:1:6": [
+    {
+      "fr": "il tourne encore",
+      "heb": "סוֹבֵב סֹבֵב",
+      "tr": "sovev sovev",
+      "note": "Deux formes du même verbe se suivent. Cette répétition imite le mouvement circulaire qu’elle décrit."
+    }
+  ],
+  "20:1:7": [
+    {
+      "fr": "n'est point remplie",
+      "heb": "אֵינֶנּוּ מָלֵא",
+      "tr": "einennou malé",
+      "note": "La formule signifie que la mer n’est pas pleine. Le contraste avec « tous les fleuves » est le ressort de l’image."
+    }
+  ],
+  "20:1:8": [
+    {
+      "fr": "ne se rassasie pas",
+      "heb": "תִשְׂבַּע",
+      "tr": "tisba‘",
+      "note": "Le verbe signifie se rassasier. Il est ici appliqué à l’œil et précédé d’une négation."
+    }
+  ],
+  "20:1:9": [
+    {
+      "fr": "sous le soleil",
+      "heb": "תַּחַת הַשָּׁמֶשׁ",
+      "tr": "taḥat hashamesh",
+      "note": "La formule situe l’observation dans la vie terrestre. Elle sert souvent de cadre à l’enquête de Qohélet."
+    }
+  ],
+  "20:1:10": [
+    {
+      "fr": "c'est nouveau",
+      "heb": "חָדָשׁ",
+      "tr": "ḥadash",
+      "note": "L’adjectif signifie « nouveau ». Il apparaît ici dans la bouche d’une personne que le maître imagine."
+    }
+  ],
+  "20:1:11": [
+    {
+      "fr": "souvenir",
+      "heb": "זִכָּרוֹן",
+      "tr": "zikaron",
+      "note": "Le terme renvoie à la mémoire ou au souvenir. Le mot revient pour relier ceux d’avant à ceux qui viendront."
+    }
+  ],
+  "20:1:12": [
+    {
+      "fr": "j'ai été roi",
+      "heb": "הָיִיתִי מֶלֶךְ",
+      "tr": "hayiti melekh",
+      "note": "La formule associe le verbe « être » au titre de roi. Elle introduit le récit à la première personne."
+    }
+  ],
+  "20:1:13": [
+    {
+      "fr": "mon coeur",
+      "heb": "לִבִּי",
+      "tr": "libbi",
+      "note": "Le mot « cœur » porte le suffixe « mon ». Dans cette construction, il marque l’attention et la volonté investies dans la recherche."
+    }
+  ],
+  "20:1:14": [
+    {
+      "fr": "poursuite du vent",
+      "heb": "וּרְעוּת רוּחַ",
+      "tr": "oure‘out rouaḥ",
+      "note": "« Poursuite du vent » est la lecture suivie par la Segond. Le tour hébreu évoque une entreprise qui ne permet pas de retenir le vent."
+    }
+  ],
+  "20:1:15": [
+    {
+      "fr": "Ce qui est courbé",
+      "heb": "מְעֻוָּת",
+      "tr": "me‘ouvvat",
+      "note": "La forme passive désigne ce qui est tordu. L’image porte sur une réalité déjà constatée, et non sur sa cause."
+    }
+  ],
+  "20:1:16": [
+    {
+      "fr": "sagesse et de science",
+      "heb": "חָכְמָה וָדָעַת",
+      "tr": "ḥokhmah vada‘at",
+      "note": "Les mots associent la sagesse à la connaissance. Le mot « science » de la Segond ne désigne pas ici une discipline scientifique moderne."
+    }
+  ],
+  "20:1:17": [
+    {
+      "fr": "la sottise et la folie",
+      "heb": "הוֹלֵלוֹת וְשִׂכְלוּת",
+      "tr": "holelot vesikhlout",
+      "note": "Les deux mots mêlent les idées de déraison et de sottise. La Segond les présente dans un ordre français qui ne fixe pas une correspondance mot à mot."
+    }
+  ],
+  "20:1:18": [
+    {
+      "fr": "sa douleur",
+      "heb": "מַכְאוֹב",
+      "tr": "makh'ov",
+      "note": "Le nom signifie « douleur ». Le même verbe « ajouter » rapproche l’augmentation du savoir et celle de la douleur."
+    }
   ]
 }

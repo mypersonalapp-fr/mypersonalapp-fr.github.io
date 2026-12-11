@@ -23822,5 +23822,205 @@
       "tr": "tiqre’ou",
       "note": "Le verbe signifie appeler ou inviter. Il se construit ici avec chacun et son prochain."
     }
+  ],
+  "37:4:1": [
+    {
+      "fr": "il me réveilla",
+      "heb": "וַיְעִירֵנִי",
+      "tr": "vay‘ireni",
+      "note": "Le verbe raconte ce qui arrive au prophète : l’ange le tire d’un état comparé au sommeil."
+    }
+  ],
+  "37:4:2": [
+    {
+      "fr": "un chandelier tout d’or",
+      "heb": "מְנוֹרַת זָהָב",
+      "tr": "menorat zahav",
+      "note": "La formule désigne un porte-lampes en or. Le réservoir et les lampes font partie du même objet dans la vision."
+    }
+  ],
+  "37:4:3": [
+    {
+      "fr": "deux oliviers",
+      "heb": "וּשְׁנַיִם זֵיתִים",
+      "tr": "oushenayim zetim",
+      "note": "Le mot désigne deux oliviers. Le reste du verset les situe de part et d’autre du réservoir."
+    }
+  ],
+  "37:4:4": [
+    {
+      "fr": "Que signifient ces choses",
+      "heb": "מָה אֵלֶּה",
+      "tr": "mah elleh",
+      "note": "Littéralement « que sont ces choses ? ». Zacharie cherche leur portée, pas seulement leur nom."
+    }
+  ],
+  "37:4:5": [
+    {
+      "fr": "Non, mon seigneur",
+      "heb": "לֹא אֲדֹנִי",
+      "tr": "lo adoni",
+      "note": "La réponse associe une négation brève à la formule de respect adressée à l’ange."
+    }
+  ],
+  "37:4:6": [
+    {
+      "fr": "par mon esprit",
+      "heb": "בְּרוּחִי",
+      "tr": "berouchi",
+      "note": "Le suffixe signifie « mon ». Le Seigneur attribue la ressource décisive à son propre Esprit."
+    }
+  ],
+  "37:4:7": [
+    {
+      "fr": "grande montagne",
+      "heb": "הַר הַגָּדוֹל",
+      "tr": "har haggadol",
+      "note": "L’obstacle est comparé à une grande montagne, puis à un terrain aplani. Le contraste exprime la possibilité nouvelle."
+    }
+  ],
+  "37:4:8": [
+    {
+      "fr": "me fut adressée",
+      "heb": "אֵלַי",
+      "tr": "elai",
+      "note": "Le mot signifie « à moi » ou « vers moi ». Il désigne Zacharie comme destinataire de la parole."
+    }
+  ],
+  "37:4:9": [
+    {
+      "fr": "ses mains",
+      "heb": "וְיָדָיו",
+      "tr": "veyadav",
+      "note": "Le mot porte « ses » et un « et » initial. La répétition relie la fondation à l’achèvement."
+    }
+  ],
+  "37:4:10": [
+    {
+      "fr": "des faibles commencements",
+      "heb": "לְיוֹם קְטַנּוֹת",
+      "tr": "leyom qetannot",
+      "note": "Littéralement « au jour des petites choses ». Le reproche porte sur le mépris du début visible."
+    }
+  ],
+  "37:4:11": [
+    {
+      "fr": "du chandelier",
+      "heb": "הַמְּנוֹרָה",
+      "tr": "hammenorah",
+      "note": "Le mot désigne le porte-lampes déjà décrit. Les deux oliviers sont qualifiés par leur position auprès de lui."
+    }
+  ],
+  "37:4:12": [
+    {
+      "fr": "les deux rameaux d’olivier",
+      "heb": "שְׁתֵּי שִׁבֲּלֵי הַזֵּיתִים",
+      "tr": "shetei shibolei hazzetim",
+      "note": "La formule désigne deux rameaux ou branches d’olivier entrant dans le tableau de l’alimentation."
+    }
+  ],
+  "37:4:13": [
+    {
+      "fr": "Ne sais-tu pas",
+      "heb": "הֲלוֹא יָדַעְתָּ",
+      "tr": "halo yada’ta",
+      "note": "La question porte sur la connaissance du prophète. Elle reprend la forme du verset 5."
+    }
+  ],
+  "37:4:14": [
+    {
+      "fr": "les deux oints",
+      "heb": "שְׁנֵי בְנֵי הַיִּצְהָר",
+      "tr": "shenei venei hayitshar",
+      "note": "Littéralement « les deux fils de l’huile fraîche ». La Segond rend l’image par les deux oints."
+    }
+  ],
+  "37:5:1": [
+    {
+      "fr": "un rouleau qui volait",
+      "heb": "מְגִלָּה עָפָה",
+      "tr": "megillah afah",
+      "note": "Le premier mot désigne un rouleau. Le participe le montre en mouvement dans la vision."
+    }
+  ],
+  "37:5:2": [
+    {
+      "fr": "de largeur",
+      "heb": "וְרָחְבָּהּ",
+      "tr": "verochbah",
+      "note": "Le mot porte « sa largeur » avec un « et » initial. Il complète la longueur annoncée juste avant."
+    }
+  ],
+  "37:5:3": [
+    {
+      "fr": "la malédiction",
+      "heb": "הָאָלָה",
+      "tr": "ha’alah",
+      "note": "Le mot désigne une malédiction ou sanction associée à un serment. Ici l’ange identifie ainsi le rouleau."
+    }
+  ],
+  "37:5:4": [
+    {
+      "fr": "celui qui jure faussement en mon nom",
+      "heb": "הַנִּשְׁבָּע בִּשְׁמִי לַשָּׁקֶר",
+      "tr": "hannishba bishmi lashaqer",
+      "note": "La formule désigne celui qui engage le nom du Seigneur dans un mensonge."
+    }
+  ],
+  "37:5:5": [
+    {
+      "fr": "Lève les yeux",
+      "heb": "שָׂא נָא עֵינֶיךָ",
+      "tr": "sa na einekha",
+      "note": "L’expression est une invitation directe à regarder. La particule donne sa forme à l’appel."
+    }
+  ],
+  "37:5:6": [
+    {
+      "fr": "l’épha",
+      "heb": "הָאֵיפָה",
+      "tr": "ha’eifah",
+      "note": "Le mot désigne une mesure de volume sec, notamment pour le grain. Dans la vision, c’est aussi le contenant."
+    }
+  ],
+  "37:5:7": [
+    {
+      "fr": "une masse de plomb",
+      "heb": "כִּכַּר עֹפֶרֶת",
+      "tr": "kikkar oferet",
+      "note": "Le mot peut désigner une masse arrondie ou un poids. La matière est le plomb dans cette scène."
+    }
+  ],
+  "37:5:8": [
+    {
+      "fr": "l’iniquité",
+      "heb": "הָרִשְׁעָה",
+      "tr": "harish’ah",
+      "note": "Le nom désigne la méchanceté ou l’injustice. L’ange emploie ce terme pour interpréter la figure, pas pour désigner toutes les femmes."
+    }
+  ],
+  "37:5:9": [
+    {
+      "fr": "comme celles de la cigogne",
+      "heb": "כְּכַנְפֵי הַחֲסִידָה",
+      "tr": "kekhanfei hachasidah",
+      "note": "Littéralement « comme les ailes de la cigogne ». La comparaison décrit les ailes, pas la nature des personnages."
+    }
+  ],
+  "37:5:10": [
+    {
+      "fr": "Où",
+      "heb": "אָנָה",
+      "tr": "anah",
+      "note": "Le mot interroge la direction. Le déplacement du récipient est le détail que Zacharie demande d’éclairer."
+    }
+  ],
+  "37:5:11": [
+    {
+      "fr": "dans le pays de Schinear",
+      "heb": "בְּאֶרֶץ שִׁנְעָר",
+      "tr": "be’erets Shin’ar",
+      "note": "L’expression nomme la région de destination. Elle donne à l’éloignement une place distincte de celle d’où part l’épha."
+    }
   ]
 }

@@ -29638,5 +29638,109 @@
       "tr": "be‘areihem",
       "note": "Le possessif signifie « leurs ». La formule de résidence est répétée dans le verset."
     }
+  ],
+  "14:3:1": [
+    {
+      "fr": "comme un seul homme",
+      "heb": "כְּאִישׁ אֶחָד",
+      "tr": "ke’ish eḥad",
+      "note": "La comparaison décrit un mouvement collectif commun. Elle ne nie pas les différences entre les personnes."
+    }
+  ],
+  "14:3:2": [
+    {
+      "fr": "selon ce qui est écrit",
+      "heb": "כַּכָּתוּב",
+      "tr": "kakkatuv",
+      "note": "La formule signifie « comme c’est écrit ». Elle identifie ici la loi de Moïse comme référence."
+    }
+  ],
+  "14:3:3": [
+    {
+      "fr": "du matin et du soir",
+      "heb": "לַבֹּקֶר וְלָעָרֶב",
+      "tr": "labboqer vela‘arev",
+      "note": "Les deux moments donnent à l’offrande un rythme quotidien."
+    }
+  ],
+  "14:3:4": [
+    {
+      "fr": "la fête des tabernacles",
+      "heb": "חַג הַסֻּכּוֹת",
+      "tr": "ḥag hassoukkot",
+      "note": "La formule désigne Soukkot, la fête des Tentes ou des cabanes."
+    }
+  ],
+  "14:3:5": [
+    {
+      "fr": "l'holocauste perpétuel",
+      "heb": "עֹלַת תָּמִיד",
+      "tr": "‘olat tamid",
+      "note": "Tamid signifie continu ou régulier. L’expression distingue cette offrande des occasions particulières."
+    }
+  ],
+  "14:3:6": [
+    {
+      "fr": "n'étaient pas encore posés",
+      "heb": "לֹא יֻסָּד",
+      "tr": "lo youssad",
+      "note": "La forme passive dit que le temple n’avait pas encore reçu ses fondations."
+    }
+  ],
+  "14:3:7": [
+    {
+      "fr": "des bois de cèdre",
+      "heb": "עֲצֵי אֲרָזִים",
+      "tr": "‘atsei arazim",
+      "note": "L’expression désigne du bois de cèdre. Le récit nomme sa provenance et son port d’arrivée."
+    }
+  ],
+  "14:3:8": [
+    {
+      "fr": "surveiller",
+      "heb": "לְנַצֵּחַ",
+      "tr": "lenatseaḥ",
+      "note": "Dans ce contexte, l’infinitif signifie diriger ou superviser le travail."
+    }
+  ],
+  "14:3:9": [
+    {
+      "fr": "tous ensemble",
+      "heb": "כְּאֶחָד",
+      "tr": "ke’eḥad",
+      "note": "Littéralement « comme un ». Le mot souligne l’action concertée dans ce contexte."
+    }
+  ],
+  "14:3:10": [
+    {
+      "fr": "les fondements",
+      "heb": "וְיִסְּדוּ",
+      "tr": "veyissedou",
+      "note": "Le verbe signifie qu’ils posèrent une fondation. Il répond au constat du verset 6."
+    }
+  ],
+  "14:3:11": [
+    {
+      "fr": "sa miséricorde",
+      "heb": "חַסְדּוֹ",
+      "tr": "ḥasdo",
+      "note": "Le mot ḥesed évoque une bonté fidèle. Le suffixe renvoie au Seigneur."
+    }
+  ],
+  "14:3:12": [
+    {
+      "fr": "la première maison",
+      "heb": "הַבַּיִת הָרִאשׁוֹן",
+      "tr": "habbayit harishon",
+      "note": "Les mots désignent ici le premier temple, celui que les anciens ont vu."
+    }
+  ],
+  "14:3:13": [
+    {
+      "fr": "le bruit des pleurs",
+      "heb": "לְקוֹל בְּכִי",
+      "tr": "leqol bekhi",
+      "note": "Le mot bekhi désigne les pleurs. La phrase les oppose au son de joie sans parvenir à séparer les deux."
+    }
   ]
 }

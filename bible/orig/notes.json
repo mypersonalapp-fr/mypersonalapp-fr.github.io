@@ -41318,5 +41318,149 @@
       "tr": "be‘arêhem",
       "note": "Hébreu : Le possessif rattache les personnes à leurs différentes villes ; Segond 7:73 correspond à WLC 7:72."
     }
+  ],
+  "15:8:1": [
+    {
+      "fr": "comme un seul homme",
+      "heb": "כְּאִישׁ אֶחָד",
+      "tr": "ke’ish eḥad",
+      "note": "Hébreu : La comparaison souligne le rassemblement commun, pas l’absence de différences entre les personnes."
+    }
+  ],
+  "15:8:2": [
+    {
+      "fr": "capables de l'entendre",
+      "heb": "מֵבִין לִשְׁמֹעַ",
+      "tr": "mevin lishmoa‘",
+      "note": "Hébreu : L’expression associe l’écoute à la capacité de comprendre."
+    }
+  ],
+  "15:8:3": [
+    {
+      "fr": "depuis le matin",
+      "heb": "מִן הָאוֹר",
+      "tr": "min ha’or",
+      "note": "Hébreu : Littéralement « depuis la lumière », c’est-à-dire depuis le début du jour."
+    }
+  ],
+  "15:8:4": [
+    {
+      "fr": "une estrade de bois",
+      "heb": "מִגְדַּל עֵץ",
+      "tr": "migdal ‘ets",
+      "note": "Hébreu : La formule désigne une structure en bois préparée pour cette lecture."
+    }
+  ],
+  "15:8:5": [
+    {
+      "fr": "ouvrit le livre",
+      "heb": "וַיִּפְתַּח",
+      "tr": "vayyiftaḥ",
+      "note": "Hébreu : Le verbe raconte l’ouverture du livre ; la suite précise qu’elle se fait sous les yeux du peuple."
+    }
+  ],
+  "15:8:6": [
+    {
+      "fr": "Amen! amen!",
+      "heb": "אָמֵן אָמֵן",
+      "tr": "amen amen",
+      "note": "Hébreu : La répétition marque l’assentiment public du peuple à la bénédiction."
+    }
+  ],
+  "15:8:7": [
+    {
+      "fr": "expliquaient",
+      "heb": "מְבִינִים",
+      "tr": "mevinim",
+      "note": "Hébreu : La forme exprime ici l’action d’aider les autres à comprendre."
+    }
+  ],
+  "15:8:8": [
+    {
+      "fr": "distinctement",
+      "heb": "מְפֹרָשׁ",
+      "tr": "meforash",
+      "note": "Hébreu : Le mot évoque une lecture rendue claire ou explicitée ; il ne prouve pas à lui seul qu’une traduction araméenne a été faite."
+    }
+  ],
+  "15:8:9": [
+    {
+      "fr": "dans les larmes",
+      "heb": "תִּבְכּוּ",
+      "tr": "tivkou",
+      "note": "Hébreu : Le verbe signifie « pleurer » ; la négation dans la phrase concerne ce jour consacré."
+    }
+  ],
+  "15:8:10": [
+    {
+      "fr": "la joie de l'Éternel",
+      "heb": "חֶדְוַת יְהוָה",
+      "tr": "ḥedvat Adonaï",
+      "note": "Hébreu : La formule lie la joie au Seigneur ; la phrase la présente comme un appui ou un refuge pour le peuple."
+    }
+  ],
+  "15:8:11": [
+    {
+      "fr": "calmaient",
+      "heb": "מַחְשִׁים",
+      "tr": "maḥshim",
+      "note": "Hébreu : La forme décrit les Lévites qui apaisent ou invitent le peuple à se calmer."
+    }
+  ],
+  "15:8:12": [
+    {
+      "fr": "ils avaient compris",
+      "heb": "הֵבִינוּ",
+      "tr": "hevinou",
+      "note": "Hébreu : Le verbe indique que les auditeurs ont saisi les paroles rendues intelligibles."
+    }
+  ],
+  "15:8:13": [
+    {
+      "fr": "pour entendre l'explication",
+      "heb": "וּלְהַשְׂכִּיל",
+      "tr": "oulehaskil",
+      "note": "Hébreu : La forme évoque le fait de porter attention ou d’approfondir la compréhension."
+    }
+  ],
+  "15:8:14": [
+    {
+      "fr": "sous des tentes",
+      "heb": "בַּסֻּכּוֹת",
+      "tr": "bassoukkot",
+      "note": "Hébreu : Le mot désigne des abris temporaires ou huttes, d’où le nom de la fête de Soukkot."
+    }
+  ],
+  "15:8:15": [
+    {
+      "fr": "comme il est écrit",
+      "heb": "כַּכָּתוּב",
+      "tr": "kakkatuv",
+      "note": "Hébreu : La formule rattache les consignes données au texte écrit qu’ils viennent de lire."
+    }
+  ],
+  "15:8:16": [
+    {
+      "fr": "ils se firent des tentes",
+      "heb": "וַיַּעֲשׂוּ לָהֶם סֻכּוֹת",
+      "tr": "vayya‘asou lahem soukkot",
+      "note": "Hébreu : La formulation met en évidence des abris que les gens fabriquent eux-mêmes."
+    }
+  ],
+  "15:8:17": [
+    {
+      "fr": "rien fait de pareil",
+      "heb": "לֹא עָשׂוּ",
+      "tr": "lo ‘asou",
+      "note": "Hébreu : La négation dit qu’ils n’avaient pas agi ainsi ; « de pareil » traduit la comparaison de la phrase."
+    }
+  ],
+  "15:8:18": [
+    {
+      "fr": "chaque jour",
+      "heb": "יוֹם בְּיוֹם",
+      "tr": "yom beyom",
+      "note": "Hébreu : Littéralement « jour après jour », pour une lecture répétée tout au long de la fête."
+    }
   ]
 }

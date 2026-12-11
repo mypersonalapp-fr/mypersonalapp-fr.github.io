@@ -26438,5 +26438,149 @@
       "tr": "lo youkhal limtso",
       "note": "Les mots expriment une incapacité à trouver ou à saisir. La répétition du verbe porte la conclusion."
     }
+  ],
+  "20:9:1": [
+    {
+      "fr": "dans la main de Dieu",
+      "heb": "בְּיַד הָאֱלֹהִים",
+      "tr": "beyad ha’elohim",
+      "note": "La « main » exprime la dépendance devant Dieu. Elle ne donne pas aux humains la maîtrise de leur avenir."
+    }
+  ],
+  "20:9:2": [
+    {
+      "fr": "même sort",
+      "heb": "מִקְרֶה אֶחָד",
+      "tr": "miqreh eḥad",
+      "note": "La formule désigne un événement commun. Les versets suivants désignent clairement la mort."
+    }
+  ],
+  "20:9:3": [
+    {
+      "fr": "plein de méchanceté",
+      "heb": "מָלֵא רָע",
+      "tr": "male ra‘",
+      "note": "Les mots disent que le cœur est plein de mal. Le verset nomme la conduite humaine en plus du sort qu’elle partage."
+    }
+  ],
+  "20:9:4": [
+    {
+      "fr": "de l'espérance",
+      "heb": "בִּטָּחוֹן",
+      "tr": "bittaḥon",
+      "note": "Le mot évoque la confiance ou l’espoir. Il suit la mention de ceux qui vivent."
+    }
+  ],
+  "20:9:5": [
+    {
+      "fr": "plus de salaire",
+      "heb": "שָׂכָר",
+      "tr": "sakhar",
+      "note": "Le nom signifie salaire, gain ou récompense. La négation le situe du côté des activités qui cessent."
+    }
+  ],
+  "20:9:6": [
+    {
+      "fr": "aucune part",
+      "heb": "חֵלֶק",
+      "tr": "ḥeleq",
+      "note": "Le terme désigne une part ou une portion. La phrase en prive les morts dans les activités sous le soleil."
+    }
+  ],
+  "20:9:7": [
+    {
+      "fr": "avec joie ton pain",
+      "heb": "בְּשִׂמְחָה לַחְמֶךָ",
+      "tr": "besimḥah laḥmekha",
+      "note": "Les mots rapprochent la joie et ton pain. Ils ancrent l’invitation dans un repas concret."
+    }
+  ],
+  "20:9:8": [
+    {
+      "fr": "l'huile",
+      "heb": "שֶׁמֶן",
+      "tr": "shemen",
+      "note": "Le terme désigne l’huile. Dans la scène elle est employée sur la tête, comme signe de soin et de réjouissance."
+    }
+  ],
+  "20:9:9": [
+    {
+      "fr": "ta part",
+      "heb": "חֶלְקְךָ",
+      "tr": "ḥelqekha",
+      "note": "Le suffixe veut dire « ta ». L’expression désigne ce qui est donné à goûter dans la vie, non un bien à retenir à tout prix."
+    }
+  ],
+  "20:9:10": [
+    {
+      "fr": "le séjour des morts",
+      "heb": "בִּשְׁאוֹל",
+      "tr": "bisheol",
+      "note": "Le nom Shéol désigne le séjour des morts. La préposition localise le contraste fait par Qohélet."
+    }
+  ],
+  "20:9:11": [
+    {
+      "fr": "du temps et des circonstances",
+      "heb": "עֵת וָפֶגַע",
+      "tr": "‘et vafega‘",
+      "note": "Les deux mots rapprochent le moment et l’événement qui survient. Le second met en relief ce qui arrive sans être maîtrisé."
+    }
+  ],
+  "20:9:12": [
+    {
+      "fr": "tout à coup",
+      "heb": "פִּתְאֹם",
+      "tr": "pit’om",
+      "note": "Cet adverbe signifie soudainement. Il précise ce que l’image veut faire ressentir."
+    }
+  ],
+  "20:9:13": [
+    {
+      "fr": "grande",
+      "heb": "וּגְדוֹלָה",
+      "tr": "ougedolah",
+      "note": "La forme féminine reprend la sagesse. Le maître dit qu’elle lui a paru importante."
+    }
+  ],
+  "20:9:14": [
+    {
+      "fr": "une petite ville",
+      "heb": "עִיר קְטַנָּה",
+      "tr": "‘ir qetannah",
+      "note": "L’adjectif qualifie la taille de la ville. Il contraste avec le terme « grand » associé au roi."
+    }
+  ],
+  "20:9:15": [
+    {
+      "fr": "un homme pauvre et sage",
+      "heb": "אִישׁ מִסְכֵּן חָכָם",
+      "tr": "ish misken ḥakham",
+      "note": "Les adjectifs associent pauvreté et sagesse à la même personne. Ils empêchent de confondre pauvreté et absence de discernement."
+    }
+  ],
+  "20:9:16": [
+    {
+      "fr": "ne sont pas écoutées",
+      "heb": "אֵינָם נִשְׁמָעִים",
+      "tr": "einam nishma‘im",
+      "note": "L’hébreu dit que ses paroles ne sont pas entendues. Le pluriel renvoie aux paroles de l’homme pauvre."
+    }
+  ],
+  "20:9:17": [
+    {
+      "fr": "tranquillement",
+      "heb": "בְּנַחַת",
+      "tr": "benaḥat",
+      "note": "Le terme signifie « dans le calme ». Il caractérise la situation dans laquelle les mots sont entendus."
+    }
+  ],
+  "20:9:18": [
+    {
+      "fr": "détruit beaucoup de bien",
+      "heb": "יְאַבֵּד טוֹבָה הַרְבֵּה",
+      "tr": "ye’abbed tovah harbeh",
+      "note": "L’expression désigne une perte de beaucoup de bien. Elle oppose un acteur singulier à l’ampleur de l’effet."
+    }
   ]
 }

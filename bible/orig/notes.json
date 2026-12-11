@@ -47286,5 +47286,165 @@
       "tr": "exarate",
       "note": "Grec : retirez, enlevez du milieu"
     }
+  ],
+  "45:6:1": [
+    {
+      "fr": "un différend",
+      "heb": "πρᾶγμα ἔχων",
+      "tr": "pragma echōn",
+      "note": "Grec : ayant une affaire en litige"
+    }
+  ],
+  "45:6:2": [
+    {
+      "fr": "les moindres jugements",
+      "heb": "κριτηρίων ἐλαχίστων",
+      "tr": "kritēriōn elachistōn",
+      "note": "Grec : des litiges les plus petits"
+    }
+  ],
+  "45:6:3": [
+    {
+      "fr": "les choses de cette vie",
+      "heb": "βιωτικά",
+      "tr": "biōtika",
+      "note": "Grec : les affaires de la vie quotidienne"
+    }
+  ],
+  "45:6:4": [
+    {
+      "fr": "vous prenez pour juges",
+      "heb": "καθίζετε",
+      "tr": "kathizete",
+      "note": "Grec : vous installez comme juges, ou installez-les selon la lecture"
+    }
+  ],
+  "45:6:5": [
+    {
+      "fr": "pas un seul homme sage",
+      "heb": "οὐδεὶς σοφὸς",
+      "tr": "oudeis sophos",
+      "note": "Grec : aucune personne sage"
+    }
+  ],
+  "45:6:6": [
+    {
+      "fr": "un frère plaide contre un frère",
+      "heb": "ἀδελφὸς μετὰ ἀδελφοῦ κρίνεται",
+      "tr": "adelphos meta adelphou krinetai",
+      "note": "Grec : un frère est en procès avec un frère"
+    }
+  ],
+  "45:6:7": [
+    {
+      "fr": "un défaut",
+      "heb": "ἥττημα",
+      "tr": "hēttēma",
+      "note": "Grec : défaite, perte"
+    }
+  ],
+  "45:6:8": [
+    {
+      "fr": "commettez l'injustice",
+      "heb": "ὑμεῖς ἀδικεῖτε",
+      "tr": "hymeis adikeite",
+      "note": "Grec : c’est vous qui faites du tort"
+    }
+  ],
+  "45:6:9": [
+    {
+      "fr": "ni les efféminés, ni les infâmes",
+      "heb": "μαλακοὶ",
+      "tr": "malakoi",
+      "note": "Grec : littéralement « mous » ; sens contextuel discuté"
+    }
+  ],
+  "45:6:10": [
+    {
+      "fr": "les cupides",
+      "heb": "πλεονέκται",
+      "tr": "pleonektai",
+      "note": "Grec : avides, qui veulent toujours davantage"
+    }
+  ],
+  "45:6:11": [
+    {
+      "fr": "vous avez été lavés",
+      "heb": "ἀπελούσασθε",
+      "tr": "apelousasthe",
+      "note": "Grec : vous vous êtes lavés, vous avez reçu un lavage"
+    }
+  ],
+  "45:6:12": [
+    {
+      "fr": "je ne me laisserai asservir",
+      "heb": "οὐκ ἐγὼ ἐξουσιασθήσομαι",
+      "tr": "ouk egō exousiasthēsomai",
+      "note": "Grec : moi, je ne serai pas dominé"
+    }
+  ],
+  "45:6:13": [
+    {
+      "fr": "le Seigneur pour le corps",
+      "heb": "ὁ κύριος τῷ σώματι",
+      "tr": "ho kyrios tō sōmati",
+      "note": "Grec : le Seigneur est pour le corps"
+    }
+  ],
+  "45:6:14": [
+    {
+      "fr": "nous ressuscitera",
+      "heb": "ἡμᾶς ἐξεγερεῖ",
+      "tr": "hēmas exegerei",
+      "note": "Grec : nous relèvera"
+    }
+  ],
+  "45:6:15": [
+    {
+      "fr": "des membres de Christ",
+      "heb": "μέλη Χριστοῦ",
+      "tr": "melē Christou",
+      "note": "Grec : membres du Christ"
+    }
+  ],
+  "45:6:16": [
+    {
+      "fr": "une seule chair",
+      "heb": "σάρκα μίαν",
+      "tr": "sarka mian",
+      "note": "Grec : une seule chair"
+    }
+  ],
+  "45:6:17": [
+    {
+      "fr": "un seul esprit",
+      "heb": "ἓν πνεῦμά",
+      "tr": "hen pneuma",
+      "note": "Grec : un seul esprit"
+    }
+  ],
+  "45:6:18": [
+    {
+      "fr": "Fuyez",
+      "heb": "φεύγετε",
+      "tr": "pheugete",
+      "note": "Grec : fuyez, détournez-vous"
+    }
+  ],
+  "45:6:19": [
+    {
+      "fr": "le temple du Saint-Esprit",
+      "heb": "ναὸς",
+      "tr": "naos",
+      "note": "Grec : sanctuaire, lieu de présence"
+    }
+  ],
+  "45:6:20": [
+    {
+      "fr": "rachetés",
+      "heb": "ἠγοράσθητε",
+      "tr": "ēgorasthēte",
+      "note": "Grec : vous avez été achetés, rachetés"
+    }
   ]
 }

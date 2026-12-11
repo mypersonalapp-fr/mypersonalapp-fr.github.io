@@ -26742,5 +26742,197 @@
       "tr": "‘of hashamayim",
       "note": "La formule désigne l’oiseau du ciel. C’est le messager imagé d’une parole qui dépasse la pièce."
     }
+  ],
+  "20:11:1": [
+    {
+      "fr": "ton pain",
+      "heb": "לַחְמְךָ",
+      "tr": "laḥmekha",
+      "note": "Le mot désigne le pain ou la nourriture, avec « ton ». C’est ce que le premier membre envoie sur les eaux."
+    }
+  ],
+  "20:11:2": [
+    {
+      "fr": "une part",
+      "heb": "חֵלֶק",
+      "tr": "ḥeleq",
+      "note": "Le terme signifie part ou portion. La suite élargit les destinataires ou les parts, sans fixer un maximum strict."
+    }
+  ],
+  "20:11:3": [
+    {
+      "fr": "les nuages",
+      "heb": "הֶעָבִים",
+      "tr": "he‘avim",
+      "note": "Le mot désigne les nuages. Le verset constate qu’ils répandent la pluie lorsqu’ils en sont chargés."
+    }
+  ],
+  "20:11:4": [
+    {
+      "fr": "ne sèmera point",
+      "heb": "לֹא יִזְרָע",
+      "tr": "lo yizra‘",
+      "note": "Les mots disent qu’il ne sèmera pas. La négation est le résultat mis en avant, pas une interdiction de semer."
+    }
+  ],
+  "20:11:5": [
+    {
+      "fr": "chemin du vent",
+      "heb": "דֶּרֶךְ הָרוּחַ",
+      "tr": "derekh harouaḥ",
+      "note": "Le nom rouaḥ peut désigner le vent, le souffle ou l’esprit. La Segond retient « vent » dans cette expression."
+    }
+  ],
+  "20:11:6": [
+    {
+      "fr": "ne laisse pas reposer ta main",
+      "heb": "אַל תַּנַּח יָדֶךָ",
+      "tr": "al tannaḥ yadekha",
+      "note": "L’expression invite à ne pas laisser retomber la main. Le contexte est celui d’une autre occasion d’agir."
+    }
+  ],
+  "20:11:7": [
+    {
+      "fr": "La lumière est douce",
+      "heb": "מָתוֹק הָאוֹר",
+      "tr": "matoq ha’or",
+      "note": "L’ordre hébreu dit « douce, la lumière ». Le terme de douceur, souvent lié au goût, accompagne ici la vue."
+    }
+  ],
+  "20:11:8": [
+    {
+      "fr": "aux jours de ténèbres",
+      "heb": "יְמֵי הַחֹשֶׁךְ",
+      "tr": "yemei haḥoshekh",
+      "note": "L’expression signifie les jours sombres. Elle rappelle la limite au milieu d’un appel réel à se réjouir."
+    }
+  ],
+  "20:11:9": [
+    {
+      "fr": "en jugement",
+      "heb": "בַּמִּשְׁפָּט",
+      "tr": "bammishpat",
+      "note": "Le terme désigne ici le jugement ou la mise en jugement. Il rappelle la responsabilité dans le même verset que la joie."
+    }
+  ],
+  "20:11:10": [
+    {
+      "fr": "la jeunesse",
+      "heb": "הַיַּלְדוּת",
+      "tr": "hayyaldout",
+      "note": "Le mot renvoie à la jeunesse. Le second terme du verset est souvent compris comme l’aube ou la vigueur de la vie."
+    }
+  ],
+  "20:12:1": [
+    {
+      "fr": "de ton créateur",
+      "heb": "בּוֹרְאֶיךָ",
+      "tr": "bore’ekha",
+      "note": "La forme est morphologiquement plurielle, mais désigne ici le Créateur dans le contexte. La Segond rend le sens au singulier."
+    }
+  ],
+  "20:12:2": [
+    {
+      "fr": "les nuages reviennent",
+      "heb": "וְשָׁבוּ הֶעָבִים",
+      "tr": "veshavou he‘avim",
+      "note": "Le verbe signifie qu’ils reviennent. Le verset souligne que ce retour se produit après la pluie."
+    }
+  ],
+  "20:12:3": [
+    {
+      "fr": "les gardiens de la maison",
+      "heb": "שֹׁמְרֵי הַבַּיִת",
+      "tr": "shomrei habbayit",
+      "note": "Les mots désignent ceux qui veillent sur la maison. Dans le poème, leurs tremblements donnent le premier signe du déclin."
+    }
+  ],
+  "20:12:4": [
+    {
+      "fr": "les deux battants de la porte",
+      "heb": "דְלָתַיִם",
+      "tr": "delatayim",
+      "note": "La forme est duale : deux battants ou une paire de portes. Le verset les montre fermés du côté de la rue."
+    }
+  ],
+  "20:12:5": [
+    {
+      "fr": "les pleureurs",
+      "heb": "הַסֹּפְדִים",
+      "tr": "hassofedim",
+      "note": "La forme désigne ceux qui se lamentent lors d’un deuil. Leur présence publique donne à la scène son cadre funéraire."
+    }
+  ],
+  "20:12:6": [
+    {
+      "fr": "le cordon d'argent",
+      "heb": "חֶבֶל הַכֶּסֶף",
+      "tr": "ḥevel hakkessef",
+      "note": "Les mots désignent un cordon d’argent. Le cordon est le premier d’une série d’objets que le poème montre en train de céder."
+    }
+  ],
+  "20:12:7": [
+    {
+      "fr": "et que l'esprit",
+      "heb": "וְהָרוּחַ",
+      "tr": "veharouaḥ",
+      "note": "Le nom rouaḥ signifie souffle, vent ou esprit. Le verbe « retourner » et le don de Dieu cadrent le sens ici."
+    }
+  ],
+  "20:12:8": [
+    {
+      "fr": "Vanité des vanités",
+      "heb": "הֲבֵל הֲבָלִים",
+      "tr": "havel havalim",
+      "note": "Le redoublement du mot « souffle » intensifie l’image. Il reprend le début du livre."
+    }
+  ],
+  "20:12:9": [
+    {
+      "fr": "un grand nombre de sentences",
+      "heb": "מְשָׁלִים הַרְבֵּה",
+      "tr": "meshalim harbeh",
+      "note": "Les mots signifient de nombreux proverbes ou sentences. Ils désignent ici le matériau que le maître a travaillé."
+    }
+  ],
+  "20:12:10": [
+    {
+      "fr": "paroles de vérité",
+      "heb": "דִּבְרֵי אֱמֶת",
+      "tr": "divrei emet",
+      "note": "Les deux mots désignent des paroles vraies. Ils répondent dans le verset à la recherche de mots bien choisis."
+    }
+  ],
+  "20:12:11": [
+    {
+      "fr": "un seul maître",
+      "heb": "מֵרֹעֶה אֶחָד",
+      "tr": "mero‘eh eḥad",
+      "note": "Les mots signifient « d’un seul berger ». La Segond traduit ici selon le rôle de celui qui transmet la sagesse."
+    }
+  ],
+  "20:12:12": [
+    {
+      "fr": "une fatigue pour le corps",
+      "heb": "יְגִעַת בָּשָׂר",
+      "tr": "yegi‘at bassar",
+      "note": "La formule signifie fatigue de la chair, donc fatigue corporelle. Elle décrit le coût d’un travail qu’on voudrait poursuivre sans limite."
+    }
+  ],
+  "20:12:13": [
+    {
+      "fr": "Crains Dieu",
+      "heb": "אֶת הָאֱלֹהִים יְרָא",
+      "tr": "et ha’elohim yera",
+      "note": "Le verbe est à l’impératif. Il exprime ici la révérence due à Dieu, jointe au fait de garder ses commandements."
+    }
+  ],
+  "20:12:14": [
+    {
+      "fr": "tout ce qui est caché",
+      "heb": "כָּל נֶעְלָם",
+      "tr": "kol ne‘lam",
+      "note": "Le participe désigne ce qui est caché ou non apparent. Le verset inclut explicitement le bien comme le mal."
+    }
   ]
 }

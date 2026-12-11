@@ -30470,5 +30470,413 @@
       "tr": "ḥesed",
       "note": "Hébreu biblique : le mot évoque la bonté fidèle ou la faveur manifestée. Esdras en attribue l’initiative à Dieu."
     }
+  ],
+  "14:8:1": [
+    {
+      "fr": "avec moi",
+      "heb": "עִמִּי",
+      "tr": "‘immi",
+      "note": "Le suffixe veut dire « avec moi ». Il établit le point de vue d’Esdras."
+    }
+  ],
+  "14:8:2": [
+    {
+      "fr": "des fils de David",
+      "heb": "מִבְּנֵי דָוִיד",
+      "tr": "mibbenei David",
+      "note": "La formule situe Hatthusch dans la descendance de David."
+    }
+  ],
+  "14:8:3": [
+    {
+      "fr": "enregistrés",
+      "heb": "הִתְיַחֵשׂ",
+      "tr": "hityaḥes",
+      "note": "Le verbe concerne l’inscription par appartenance familiale."
+    }
+  ],
+  "14:8:4": [
+    {
+      "fr": "fils de Zerachja",
+      "heb": "בֶּן זְרַחְיָה",
+      "tr": "ben Zeraḥyah",
+      "note": "Ben signifie fils ou descendant ; le nom suivant donne ici la filiation rapportée."
+    }
+  ],
+  "14:8:5": [
+    {
+      "fr": "fils de Jachaziel",
+      "heb": "בֶּן יַחֲזִיאֵל",
+      "tr": "ben Yaḥazi’el",
+      "note": "Les mots identifient cette personne par son père, sans prénom explicite dans cette forme du texte."
+    }
+  ],
+  "14:8:6": [
+    {
+      "fr": "Ebed",
+      "heb": "עֶבֶד",
+      "tr": "‘Eved",
+      "note": "La forme est utilisée ici comme nom propre du responsable, même si le mot courant signifie serviteur."
+    }
+  ],
+  "14:8:7": [
+    {
+      "fr": "Ésaïe",
+      "heb": "יְשַׁעְיָה",
+      "tr": "Yesha‘yah",
+      "note": "C’est le nom du responsable de cette ligne, précisé par sa filiation."
+    }
+  ],
+  "14:8:8": [
+    {
+      "fr": "Zebadia",
+      "heb": "זְבַדְיָה",
+      "tr": "Zevadyah",
+      "note": "Le nom identifie le responsable de la branche désignée dans cette notice."
+    }
+  ],
+  "14:8:9": [
+    {
+      "fr": "Abdias",
+      "heb": "עֹבַדְיָה",
+      "tr": "‘Ovadyah",
+      "note": "Le père nommé après lui est Jehiel, repère fourni pour ce responsable."
+    }
+  ],
+  "14:8:10": [
+    {
+      "fr": "Josiphia",
+      "heb": "יוֹסִפְיָה",
+      "tr": "Yosifyah",
+      "note": "Le nom donne le repère de filiation du responsable."
+    }
+  ],
+  "14:8:11": [
+    {
+      "fr": "fils de Bébaï",
+      "heb": "בֶּן בֵּבָי",
+      "tr": "ben Bevay",
+      "note": "Ben introduit ici le repère de filiation ajouté après Zacharie."
+    }
+  ],
+  "14:8:12": [
+    {
+      "fr": "Jochanan",
+      "heb": "יוֹחָנָן",
+      "tr": "Yoḥanan",
+      "note": "Le nom du responsable précède celui de son père, Hakkathan."
+    }
+  ],
+  "14:8:13": [
+    {
+      "fr": "les derniers",
+      "heb": "אַחֲרֹנִים",
+      "tr": "aḥaronim",
+      "note": "Le mot signifie derniers ou postérieurs. Sa portée reste locale à cette notice."
+    }
+  ],
+  "14:8:14": [
+    {
+      "fr": "avec eux",
+      "heb": "וְעִמּוֹ",
+      "tr": "ve‘immo",
+      "note": "La forme du texte hébreu reçu est au singulier « avec lui » ; la Segond rend ici le groupe à la suite des deux noms."
+    }
+  ],
+  "14:8:15": [
+    {
+      "fr": "je ne trouvai",
+      "heb": "לֹא מָצָאתִי",
+      "tr": "lo matsati",
+      "note": "Le verbe signifie trouver. La négation porte sur ce qu’Esdras constate dans le camp."
+    }
+  ],
+  "14:8:16": [
+    {
+      "fr": "les docteurs",
+      "heb": "מְבִינִים",
+      "tr": "mevinim",
+      "note": "Le participe exprime la capacité de comprendre ou discerner."
+    }
+  ],
+  "14:8:17": [
+    {
+      "fr": "des serviteurs",
+      "heb": "מְשָׁרְתִים",
+      "tr": "mesharetim",
+      "note": "Le participe désigne les personnes qui rendent un service, ici pour la maison de Dieu."
+    }
+  ],
+  "14:8:18": [
+    {
+      "fr": "homme de sens",
+      "heb": "אִישׁ שֶׂכֶל",
+      "tr": "ish sekhel",
+      "note": "La formule désigne une personne de discernement. Elle ne se réduit pas à son origine familiale."
+    }
+  ],
+  "14:8:19": [
+    {
+      "fr": "les fils de Merari",
+      "heb": "מִבְּנֵי מְרָרִי",
+      "tr": "mibbenei Merari",
+      "note": "La formule donne la branche lévitique associée à ce groupe."
+    }
+  ],
+  "14:8:20": [
+    {
+      "fr": "par leurs noms",
+      "heb": "בְשֵׁמוֹת",
+      "tr": "veshemot",
+      "note": "La forme signifie « par des noms » ; elle indique le mode d’enregistrement."
+    }
+  ],
+  "14:8:21": [
+    {
+      "fr": "un heureux voyage",
+      "heb": "דֶּרֶךְ יְשָׁרָה",
+      "tr": "derekh yesharah",
+      "note": "Les mots évoquent un chemin droit ou praticable. La prière le demande pour tout le groupe."
+    }
+  ],
+  "14:8:22": [
+    {
+      "fr": "J'aurais eu honte",
+      "heb": "בֹשְׁתִּי",
+      "tr": "voshti",
+      "note": "Le verbe exprime la honte ou la gêne. Il explique le raisonnement personnel d’Esdras."
+    }
+  ],
+  "14:8:23": [
+    {
+      "fr": "il nous exauça",
+      "heb": "וַיֵּעָתֵר לָנוּ",
+      "tr": "vayye‘ater lanou",
+      "note": "Le verbe exprime ici le fait de se laisser implorer ou d’exaucer."
+    }
+  ],
+  "14:8:24": [
+    {
+      "fr": "Je choisis",
+      "heb": "וָאַבְדִּילָה",
+      "tr": "va’avdilah",
+      "note": "Le verbe signifie mettre à part ou désigner pour une fonction."
+    }
+  ],
+  "14:8:25": [
+    {
+      "fr": "en offrande",
+      "heb": "תְּרוּמַת",
+      "tr": "teroumat",
+      "note": "Le nom signifie contribution ou offrande prélevée pour un usage déterminé."
+    }
+  ],
+  "14:8:26": [
+    {
+      "fr": "entre leurs mains",
+      "heb": "עַל יָדָם",
+      "tr": "‘al yadam",
+      "note": "Les mains représentent les personnes qui prennent en charge le poids mesuré."
+    }
+  ],
+  "14:8:27": [
+    {
+      "fr": "aussi précieux que l'or",
+      "heb": "חֲמוּדֹת כַּזָּהָב",
+      "tr": "ḥamoudot kazzahav",
+      "note": "Les mots disent que ces objets sont précieux ou désirables comme l’or."
+    }
+  ],
+  "14:8:28": [
+    {
+      "fr": "ces ustensiles sont des choses saintes",
+      "heb": "וְהַכֵּלִים קֹדֶשׁ",
+      "tr": "vehakkelim qodesh",
+      "note": "Les mots déclarent que les objets sont mis à part pour le culte."
+    }
+  ],
+  "14:8:29": [
+    {
+      "fr": "Soyez vigilants",
+      "heb": "שִׁקְדוּ",
+      "tr": "shiqdou",
+      "note": "L’impératif signifie veiller avec attention. Il précède le second ordre, garder."
+    }
+  ],
+  "14:8:30": [
+    {
+      "fr": "reçurent au poids",
+      "heb": "וְקִבְּלוּ",
+      "tr": "veqibbelou",
+      "note": "Le verbe signifie recevoir. Le nom du poids précise immédiatement leur mode de réception."
+    }
+  ],
+  "14:8:31": [
+    {
+      "fr": "nous préserva",
+      "heb": "וַיַּצִּילֵנוּ",
+      "tr": "vayyatsilenu",
+      "note": "Le verbe signifie délivrer ou préserver. Le sujet est Dieu dans leur récit."
+    }
+  ],
+  "14:8:32": [
+    {
+      "fr": "nous nous y reposâmes",
+      "heb": "וַנֵּשֶׁב",
+      "tr": "vanneshev",
+      "note": "Le verbe signifie s’asseoir, séjourner ou demeurer dans ce contexte."
+    }
+  ],
+  "14:8:33": [
+    {
+      "fr": "nous pesâmes",
+      "heb": "נִשְׁקַל",
+      "tr": "nishqal",
+      "note": "L’hébreu emploie la forme passive « fut pesé ». L’accent porte sur le contrôle effectué."
+    }
+  ],
+  "14:8:34": [
+    {
+      "fr": "par écrit",
+      "heb": "וַיִּכָּתֵב",
+      "tr": "vayyikkatev",
+      "note": "Le verbe signifie « et cela fut écrit ». La mesure devient un relevé conservable."
+    }
+  ],
+  "14:8:35": [
+    {
+      "fr": "pour tout Israël",
+      "heb": "עַל כָּל יִשְׂרָאֵל",
+      "tr": "‘al kol Yisra’el",
+      "note": "La formule élargit la portée de l’offrande à l’ensemble d’Israël."
+    }
+  ],
+  "14:8:36": [
+    {
+      "fr": "les ordres du roi",
+      "heb": "דָּתֵי הַמֶּלֶךְ",
+      "tr": "datei hammelekh",
+      "note": "Les mots désignent ici les directives du roi transmises aux autorités de la région."
+    }
+  ],
+  "14:9:1": [
+    {
+      "fr": "les chefs",
+      "heb": "הַשָּׂרִים",
+      "tr": "hassarim",
+      "note": "Le mot désigne les responsables qui présentent le rapport. Leur parole commence ici."
+    }
+  ],
+  "14:9:2": [
+    {
+      "fr": "la race sainte",
+      "heb": "זֶרַע הַקֹּדֶשׁ",
+      "tr": "zera‘ haqqodesh",
+      "note": "L’expression désigne la descendance mise à part dans le langage de l’alliance."
+    }
+  ],
+  "14:9:3": [
+    {
+      "fr": "désolé",
+      "heb": "מְשׁוֹמֵם",
+      "tr": "meshomem",
+      "note": "Le participe exprime une personne stupéfaite ou consternée. Il décrit l’état d’Esdras."
+    }
+  ],
+  "14:9:4": [
+    {
+      "fr": "l'offrande du soir",
+      "heb": "לְמִנְחַת הָעָרֶב",
+      "tr": "leminḥat ha‘arev",
+      "note": "La formule fixe le repère du soir auquel Esdras reste assis."
+    }
+  ],
+  "14:9:5": [
+    {
+      "fr": "j'étendis les mains",
+      "heb": "וָאֶפְרְשָׂה כַפַּי",
+      "tr": "va’efresah kappay",
+      "note": "Les mots disent qu’Esdras étend ses paumes. Le geste accompagne sa prière."
+    }
+  ],
+  "14:9:6": [
+    {
+      "fr": "nos iniquités",
+      "heb": "עֲוֺנֹתֵינוּ",
+      "tr": "‘avonoteinou",
+      "note": "Le pluriel porte le suffixe « nos ». Esdras parle comme membre du peuple."
+    }
+  ],
+  "14:9:7": [
+    {
+      "fr": "nos sacrificateurs",
+      "heb": "כֹהֲנֵינוּ",
+      "tr": "kohaneinou",
+      "note": "Le mot porte le suffixe « nos ». Les prêtres sont inclus avec le peuple et les rois."
+    }
+  ],
+  "14:9:8": [
+    {
+      "fr": "un abri",
+      "heb": "יָתֵד",
+      "tr": "yated",
+      "note": "Le mot désigne un piquet ou une cheville. Il figure ici un appui ferme mais limité."
+    }
+  ],
+  "14:9:9": [
+    {
+      "fr": "bienveillance",
+      "heb": "חֶסֶד",
+      "tr": "ḥesed",
+      "note": "Le terme désigne une bonté fidèle ou faveur. La prière l’attribue à Dieu dans les relations avec les rois."
+    }
+  ],
+  "14:9:10": [
+    {
+      "fr": "nous avons abandonné",
+      "heb": "עָזַבְנוּ",
+      "tr": "‘azavnou",
+      "note": "Le verbe signifie abandonner ou délaisser. Esdras l’emploie à la première personne du pluriel."
+    }
+  ],
+  "14:9:11": [
+    {
+      "fr": "leurs impuretés",
+      "heb": "בְּטֻמְאָתָם",
+      "tr": "betoum’atam",
+      "note": "Le terme désigne une souillure dans le langage rituel et moral du passage."
+    }
+  ],
+  "14:9:12": [
+    {
+      "fr": "en héritage",
+      "heb": "וְהוֹרַשְׁתֶּם",
+      "tr": "vehorashtem",
+      "note": "Le verbe indique transmettre en possession ou laisser en héritage. Il concerne le pays dans cette prière."
+    }
+  ],
+  "14:9:13": [
+    {
+      "fr": "ces réchappés",
+      "heb": "פְּלֵיטָה כָּזֹאת",
+      "tr": "peletah kazo’t",
+      "note": "La formule désigne un groupe préservé de cette manière, dans la lecture d’Esdras."
+    }
+  ],
+  "14:9:14": [
+    {
+      "fr": "ni reste ni réchappés",
+      "heb": "שְׁאֵרִית וּפְלֵיטָה",
+      "tr": "she’erit oufeletah",
+      "note": "Les deux noms évoquent un reste et des personnes échappées au désastre."
+    }
+  ],
+  "14:9:15": [
+    {
+      "fr": "tu es juste",
+      "heb": "צַדִּיק אַתָּה",
+      "tr": "tsaddiq attah",
+      "note": "La formule affirme « tu es juste ». Elle place le jugement devant Dieu plutôt que dans les seuls sentiments d’Esdras."
+    }
   ]
 }

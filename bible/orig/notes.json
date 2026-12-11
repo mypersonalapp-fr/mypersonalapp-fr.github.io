@@ -42078,5 +42078,293 @@
       "tr": "velo na‘azov",
       "note": "Hébreu : La formule signifie « et nous ne laisserons pas » ; elle résume l’engagement pour la maison de Dieu."
     }
+  ],
+  "15:11:1": [
+    {
+      "fr": "un sur dix",
+      "heb": "אֶחָד מִן הָעֲשָׂרָה",
+      "tr": "eḥad min ha‘asarah",
+      "note": "Hébreu : La proportion marque une répartition de la population entre Jérusalem et les autres villes."
+    }
+  ],
+  "15:11:2": [
+    {
+      "fr": "volontairement",
+      "heb": "הַמִּתְנַדְּבִים",
+      "tr": "hammitnaddevim",
+      "note": "Hébreu : Cette forme désigne ceux qui se proposent librement."
+    }
+  ],
+  "15:11:3": [
+    {
+      "fr": "les chefs de la province",
+      "heb": "רָאשֵׁי הַמְּדִינָה",
+      "tr": "rashê hammedinah",
+      "note": "Hébreu : Le terme situe les chefs dans la province administrée autour de Juda."
+    }
+  ],
+  "15:11:4": [
+    {
+      "fr": "des fils de Pérets",
+      "heb": "מִבְּנֵי פָרֶץ",
+      "tr": "mibbenê Farets",
+      "note": "Hébreu : La formule rattache Athaja à la lignée de Pérets."
+    }
+  ],
+  "15:11:5": [
+    {
+      "fr": "Maaséja",
+      "heb": "וּמַעֲשֵׂיָה",
+      "tr": "ouMa‘aseyah",
+      "note": "Hébreu : Le nom désigne le second chef de famille identifié dans cette partie de la liste de Juda."
+    }
+  ],
+  "15:11:6": [
+    {
+      "fr": "hommes vaillants",
+      "heb": "אַנְשֵׁי חָיִל",
+      "tr": "anshê ḥayil",
+      "note": "Hébreu : L’expression qualifie des hommes de valeur ou de capacité ; le contexte n’impose pas de la limiter au combat."
+    }
+  ],
+  "15:11:7": [
+    {
+      "fr": "Sallu",
+      "heb": "סַלֻּא",
+      "tr": "Sallou",
+      "note": "Hébreu : Le nom désigne un représentant des descendants de Benjamin, ici identifié par sa généalogie."
+    }
+  ],
+  "15:11:8": [
+    {
+      "fr": "et, après lui",
+      "heb": "וְאַחֲרָיו",
+      "tr": "veaḥarav",
+      "note": "Hébreu : La formule introduit les noms qui suivent Sallu, pas forcément des fils immédiats."
+    }
+  ],
+  "15:11:9": [
+    {
+      "fr": "était leur chef",
+      "heb": "פָּקִיד עֲלֵיהֶם",
+      "tr": "paqid ‘alêhem",
+      "note": "Hébreu : Le terme désigne un responsable chargé de superviser le groupe."
+    }
+  ],
+  "15:11:10": [
+    {
+      "fr": "Des sacrificateurs",
+      "heb": "מִן הַכֹּהֲנִים",
+      "tr": "min hakohanim",
+      "note": "Hébreu : La formule ouvre la liste des prêtres installés dans la ville."
+    }
+  ],
+  "15:11:11": [
+    {
+      "fr": "prince de la maison de Dieu",
+      "heb": "נְגִד בֵּית הָאֱלֹהִים",
+      "tr": "negid bet ha’Elohim",
+      "note": "Hébreu : Le titre indique une responsabilité de direction au temple, non la royauté sur Juda."
+    }
+  ],
+  "15:11:12": [
+    {
+      "fr": "occupés au service de la maison",
+      "heb": "עֹשֵׂי הַמְּלָאכָה לַבַּיִת",
+      "tr": "‘osê hammelakhah labbayit",
+      "note": "Hébreu : La formule désigne ceux qui réalisent le travail du sanctuaire."
+    }
+  ],
+  "15:11:13": [
+    {
+      "fr": "chefs des maisons paternelles",
+      "heb": "רָאשִׁים לְאָבוֹת",
+      "tr": "rashim le’avot",
+      "note": "Hébreu : L’expression désigne des chefs de lignées ou de maisons ancestrales."
+    }
+  ],
+  "15:11:14": [
+    {
+      "fr": "vaillants hommes",
+      "heb": "גִּבּוֹרֵי חַיִל",
+      "tr": "gibborê ḥayil",
+      "note": "Hébreu : L’expression évoque ici des hommes de valeur ou de capacité."
+    }
+  ],
+  "15:11:15": [
+    {
+      "fr": "Des Lévites",
+      "heb": "וּמִן הַלְוִיִּם",
+      "tr": "oumin haleviyyim",
+      "note": "Hébreu : Cette formule introduit une nouvelle rubrique de résidents liés au service du temple."
+    }
+  ],
+  "15:11:16": [
+    {
+      "fr": "des affaires extérieures",
+      "heb": "הַמְּלָאכָה הַחִיצֹנָה",
+      "tr": "hammelakhah haḥitsonah",
+      "note": "Hébreu : La formule désigne les activités extérieures liées au sanctuaire ; le verset ne détaille pas tous les travaux concernés."
+    }
+  ],
+  "15:11:17": [
+    {
+      "fr": "entonnait la louange",
+      "heb": "רֹאשׁ הַתְּחִלָּה",
+      "tr": "rosh hatteḥillah",
+      "note": "Hébreu : La formule indique celui qui prend la tête au début de la louange ou de l’action de grâce."
+    }
+  ],
+  "15:11:18": [
+    {
+      "fr": "la ville sainte",
+      "heb": "בְּעִיר הַקֹּדֶשׁ",
+      "tr": "be‘ir haqqodesh",
+      "note": "Hébreu : Cette formule désigne Jérusalem par son lien au sanctuaire et au culte."
+    }
+  ],
+  "15:11:19": [
+    {
+      "fr": "gardiens des portes",
+      "heb": "הַשֹּׁמְרִים בַּשְּׁעָרִים",
+      "tr": "hashshomerim bashshe‘arim",
+      "note": "Hébreu : L’expression précise la tâche des portiers : assurer la garde aux entrées."
+    }
+  ],
+  "15:11:20": [
+    {
+      "fr": "dans sa propriété",
+      "heb": "בְּנַחֲלָתוֹ",
+      "tr": "benaḥalato",
+      "note": "Hébreu : Le mot renvoie à la part de territoire ou au bien transmis à chacun."
+    }
+  ],
+  "15:11:21": [
+    {
+      "fr": "sur la colline",
+      "heb": "בָּעֹפֶל",
+      "tr": "ba‘ofel",
+      "note": "Hébreu : Le mot désigne l’Ophel, secteur en hauteur de Jérusalem."
+    }
+  ],
+  "15:11:22": [
+    {
+      "fr": "Uzzi",
+      "heb": "עֻזִּי",
+      "tr": "‘Ouzzi",
+      "note": "Hébreu : Le nom est celui du responsable des Lévites à Jérusalem dans ce passage."
+    }
+  ],
+  "15:11:23": [
+    {
+      "fr": "pour chaque jour",
+      "heb": "דְּבַר יוֹם בְּיוֹמוֹ",
+      "tr": "devar yom beyomo",
+      "note": "Hébreu : La formule indique une disposition au jour le jour ; le français l’explicite comme une allocation régulière."
+    }
+  ],
+  "15:11:24": [
+    {
+      "fr": "commissaire du roi",
+      "heb": "לְיַד הַמֶּלֶךְ",
+      "tr": "leyad hammelekh",
+      "note": "Hébreu : Littéralement « à la main du roi », pour quelqu’un au service ou auprès de lui."
+    }
+  ],
+  "15:11:25": [
+    {
+      "fr": "Dans les villages",
+      "heb": "הַחֲצֵרִים",
+      "tr": "haḥatserim",
+      "note": "Hébreu : Le mot désigne ici les villages ou hameaux associés aux terres."
+    }
+  ],
+  "15:11:26": [
+    {
+      "fr": "Beth-Paleth",
+      "heb": "וּבְבֵית פָּלֶט",
+      "tr": "ouveVet Palet",
+      "note": "Hébreu : Le terme désigne un lieu nommé Beth-Paleth dans la série des établissements de Juda."
+    }
+  ],
+  "15:11:27": [
+    {
+      "fr": "Beer-Schéba",
+      "heb": "וּבִבְאֵר שֶׁבַע",
+      "tr": "ouviv’er Sheva‘",
+      "note": "Hébreu : La formule situe une installation à Beer-Schéba et le verset mentionne aussi ses localités dépendantes."
+    }
+  ],
+  "15:11:28": [
+    {
+      "fr": "Mecona",
+      "heb": "וּבִמְכֹנָה",
+      "tr": "ouvimkhonah",
+      "note": "Hébreu : Nom de localité, présent ici avec Tsiklag et des lieux de son ressort."
+    }
+  ],
+  "15:11:29": [
+    {
+      "fr": "En-Rimmon",
+      "heb": "וּבְעֵין רִמּוֹן",
+      "tr": "ouve‘ên Rimmon",
+      "note": "Hébreu : C’est un toponyme ; son premier élément peut désigner une source."
+    }
+  ],
+  "15:11:30": [
+    {
+      "fr": "la vallée de Hinnom",
+      "heb": "גֵּיא הִנֹּם",
+      "tr": "gê Hinnom",
+      "note": "Hébreu : Le groupe désigne un vallon près de Jérusalem, ici la limite de la zone mentionnée."
+    }
+  ],
+  "15:11:31": [
+    {
+      "fr": "Les fils de Benjamin",
+      "heb": "וּבְנֵי בִנְיָמִן",
+      "tr": "ouvenê Binyamin",
+      "note": "Hébreu : La formule introduit ici les implantations du groupe de Benjamin hors de Jérusalem."
+    }
+  ],
+  "15:11:32": [
+    {
+      "fr": "Anathoth",
+      "heb": "עֲנָתוֹת",
+      "tr": "‘Anatot",
+      "note": "Hébreu : Nom d’un lieu de Benjamin, déjà présent dans le registre du retour."
+    }
+  ],
+  "15:11:33": [
+    {
+      "fr": "Rama",
+      "heb": "רָמָה",
+      "tr": "Ramah",
+      "note": "Hébreu : Le nom désigne une localité dans l’énumération des lieux de Benjamin."
+    }
+  ],
+  "15:11:34": [
+    {
+      "fr": "Hadid",
+      "heb": "חָדִיד",
+      "tr": "Ḥadid",
+      "note": "Hébreu : Nom d’une localité déjà citée dans le registre de Néhémie 7:37."
+    }
+  ],
+  "15:11:35": [
+    {
+      "fr": "la vallée des ouvriers",
+      "heb": "גֵּי הַחֲרָשִׁים",
+      "tr": "gê haḥarashim",
+      "note": "Hébreu : Le nom de lieu évoque une vallée d’artisans ou ouvriers qualifiés."
+    }
+  ],
+  "15:11:36": [
+    {
+      "fr": "aux divisions de Juda",
+      "heb": "מַחְלְקוֹת יְהוּדָה",
+      "tr": "maḥleqot Yehoudah",
+      "note": "Hébreu : Le terme indique des groupes ou sections ; une partie des Lévites associés à Juda est reliée ici à Benjamin."
+    }
   ]
 }

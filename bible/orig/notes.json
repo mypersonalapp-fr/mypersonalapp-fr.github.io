@@ -34214,5 +34214,245 @@
       "tr": "bitra‘ malka",
       "note": "Araméen biblique : Littéralement « à la porte du roi », lieu lié à la présence et au service de cour."
     }
+  ],
+  "26:3:1": [
+    {
+      "fr": "une statue d'or",
+      "heb": "צְלֵם דִּי דְהַב",
+      "tr": "tselem di dehav",
+      "note": "Araméen biblique : « Une image d’or », dont le roi fait une construction publique."
+    }
+  ],
+  "26:3:2": [
+    {
+      "fr": "fit convoquer",
+      "heb": "לְמִכְנַשׁ",
+      "tr": "lemikhnash",
+      "note": "Araméen biblique : « Pour rassembler » ; le verbe vise ici les représentants de l’administration."
+    }
+  ],
+  "26:3:3": [
+    {
+      "fr": "s'assemblèrent",
+      "heb": "מִתְכַּנְּשִׁין",
+      "tr": "mitkanneshin",
+      "note": "Araméen biblique : Le verbe reprend le rassemblement demandé au verset précédent."
+    }
+  ],
+  "26:3:4": [
+    {
+      "fr": "Un héraut",
+      "heb": "וְכָרוֹזָא",
+      "tr": "vekharozah",
+      "note": "Araméen biblique : Le terme désigne ici le proclamateur public qui porte l’ordre du roi."
+    }
+  ],
+  "26:3:5": [
+    {
+      "fr": "vous adorerez",
+      "heb": "וְתִסְגְּדוּן",
+      "tr": "vetisgedun",
+      "note": "Araméen biblique : Le verbe exprime la prosternation ou l’adoration, ici envers la statue."
+    }
+  ],
+  "26:3:6": [
+    {
+      "fr": "Quiconque",
+      "heb": "וּמַן דִּי",
+      "tr": "uman di",
+      "note": "Araméen biblique : Littéralement « et celui qui » ; la formule étend la menace à toute personne qui refuse."
+    }
+  ],
+  "26:3:7": [
+    {
+      "fr": "se prosternèrent",
+      "heb": "נָפְלִין",
+      "tr": "nafelin",
+      "note": "Araméen biblique : Littéralement « tombent » ; dans cette scène le geste est une prosternation."
+    }
+  ],
+  "26:3:8": [
+    {
+      "fr": "accusèrent les Juifs",
+      "heb": "וַאֲכַלוּ קַרְצֵיהוֹן",
+      "tr": "va’akhalu qartseihon",
+      "note": "Araméen biblique : Tournure idiomatique de dénonciation, sans idée de manger à prendre au sens littéral."
+    }
+  ],
+  "26:3:9": [
+    {
+      "fr": "vis éternellement",
+      "heb": "לְעָלְמִין חֱיִי",
+      "tr": "le‘almin ḥeyi",
+      "note": "Araméen biblique : Formule de salut adressée au roi ; elle n’annonce pas qu’il vivra sans fin."
+    }
+  ],
+  "26:3:10": [
+    {
+      "fr": "un ordre",
+      "heb": "טְּעֵם",
+      "tr": "te‘em",
+      "note": "Araméen biblique : Le mot prend ici le sens d’ordre ou de décret ; au chapitre 2:14, un emploi voisin évoque le discernement."
+    }
+  ],
+  "26:3:11": [
+    {
+      "fr": "serait jeté",
+      "heb": "יִתְרְמֵא",
+      "tr": "yitreme",
+      "note": "Araméen biblique : Forme passive : celui qui refuse doit être jeté, selon la sanction répétée."
+    }
+  ],
+  "26:3:12": [
+    {
+      "fr": "ils ne servent pas",
+      "heb": "לָא פָלְחִין",
+      "tr": "la falḥin",
+      "note": "Araméen biblique : Négation du service rendu ici aux dieux du roi."
+    }
+  ],
+  "26:3:13": [
+    {
+      "fr": "irrité et furieux",
+      "heb": "בִּרְגַז וַחֲמָה",
+      "tr": "birgaz vaḥamah",
+      "note": "Araméen biblique : L’association de deux termes souligne l’intensité de la colère."
+    }
+  ],
+  "26:3:14": [
+    {
+      "fr": "de propos délibéré",
+      "heb": "הַצְדָּא",
+      "tr": "hatsda",
+      "note": "Araméen biblique : Mot rare, compris comme une question sur le caractère réel ou intentionnel du refus."
+    }
+  ],
+  "26:3:15": [
+    {
+      "fr": "de ma main",
+      "heb": "מִן יְדָי",
+      "tr": "min yeday",
+      "note": "Araméen biblique : « De mes mains » exprime le pouvoir dont le roi se croit maître."
+    }
+  ],
+  "26:3:16": [
+    {
+      "fr": "Nous n'avons pas besoin",
+      "heb": "לָא חַשְׁחִין אֲנַחְנָה",
+      "tr": "la ḥashḥin anaḥnah",
+      "note": "Araméen biblique : « Nous n’avons pas besoin » ; tournure qui introduit une réponse brève."
+    }
+  ],
+  "26:3:17": [
+    {
+      "fr": "peut nous délivrer",
+      "heb": "יָכִל לְשֵׁיזָבוּתַנָא",
+      "tr": "yakhil leshezavutana",
+      "note": "Araméen biblique : La forme exprime la capacité de délivrer ; le verset suivant envisage un autre résultat."
+    }
+  ],
+  "26:3:18": [
+    {
+      "fr": "Sinon",
+      "heb": "וְהֵן לָא",
+      "tr": "vehen la",
+      "note": "Araméen biblique : « Et si non » ouvre explicitement l’hypothèse d’une absence de délivrance."
+    }
+  ],
+  "26:3:19": [
+    {
+      "fr": "il changea de visage",
+      "heb": "צְלֵם אַנְפּוֹהִי",
+      "tr": "tselem anpohi",
+      "note": "Araméen biblique : « L’image de son visage » ; le mot d’image fait écho à celui de la statue."
+    }
+  ],
+  "26:3:20": [
+    {
+      "fr": "de lier",
+      "heb": "לְכַפָּתָה",
+      "tr": "lekhappatah",
+      "note": "Araméen biblique : L’infinitif signifie « attacher » ; les trois seront vus sans liens au verset 25."
+    }
+  ],
+  "26:3:21": [
+    {
+      "fr": "leurs autres vêtements",
+      "heb": "וּלְבֻשֵׁיהוֹן",
+      "tr": "ulevusheihon",
+      "note": "Araméen biblique : Terme général pour « et leurs vêtements » ; les termes précédents désignent des pièces plus précises."
+    }
+  ],
+  "26:3:22": [
+    {
+      "fr": "l'ordre du roi",
+      "heb": "מִלַּת מַלְכָּא",
+      "tr": "millat malka",
+      "note": "Araméen biblique : « La parole du roi » désigne ici le commandement mis à exécution."
+    }
+  ],
+  "26:3:23": [
+    {
+      "fr": "tombèrent liés",
+      "heb": "מְכַפְּתִין",
+      "tr": "mekhappetin",
+      "note": "Araméen biblique : « Attachés » ; le texte le redit juste avant que le roi les voie libres de leurs liens."
+    }
+  ],
+  "26:3:24": [
+    {
+      "fr": "trois hommes liés",
+      "heb": "גֻבְרִין תְּלָתָא",
+      "tr": "guvrin telata",
+      "note": "Araméen biblique : « Trois hommes » ; le nombre est confirmé avant que le roi annonce en voir quatre."
+    }
+  ],
+  "26:3:25": [
+    {
+      "fr": "un fils des dieux",
+      "heb": "לְבַר אֱלָהִין",
+      "tr": "levar elahin",
+      "note": "Araméen biblique : « À un fils des dieux » ; comparaison formulée par le roi, qui parle d’un ange au verset 28."
+    }
+  ],
+  "26:3:26": [
+    {
+      "fr": "sortez et venez",
+      "heb": "פֻּקוּ וֶאֱתוֹ",
+      "tr": "puqu ve’eto",
+      "note": "Araméen biblique : Deux impératifs, « sortez et venez », remplacent le commandement de les punir."
+    }
+  ],
+  "26:3:27": [
+    {
+      "fr": "l'odeur du feu",
+      "heb": "וְרֵיחַ נוּר",
+      "tr": "vereaḥ nur",
+      "note": "Araméen biblique : « Et l’odeur du feu », dernier détail du constat des témoins."
+    }
+  ],
+  "26:3:28": [
+    {
+      "fr": "a envoyé son ange",
+      "heb": "שְׁלַח מַלְאֲכֵהּ",
+      "tr": "shelaḥ mal’akheh",
+      "note": "Araméen biblique : « Il a envoyé son messager/ange » : vocabulaire utilisé par le roi dans sa louange."
+    }
+  ],
+  "26:3:29": [
+    {
+      "fr": "l'ordre que je donne",
+      "heb": "שִׂים טְעֵם",
+      "tr": "sim te‘em",
+      "note": "Araméen biblique : Formule de mise en place d’un décret ; son auteur est le roi, non le narrateur parlant au nom de Dieu."
+    }
+  ],
+  "26:3:30": [
+    {
+      "fr": "fit prospérer",
+      "heb": "הַצְלַח",
+      "tr": "hatslaḥ",
+      "note": "Araméen biblique : Le roi les fait « réussir/prospérer » dans la province ; le verset n’en précise pas les modalités."
+    }
   ]
 }

@@ -32590,5 +32590,317 @@
       "tr": "apekdechomenois",
       "note": "Le participe exprime une attente orientée et confiante. Elle est ici dirigée vers le Christ."
     }
+  ],
+  "57:10:1": [
+    {
+      "fr": "une ombre",
+      "heb": "Σκιάν",
+      "tr": "skian",
+      "note": "Le mot désigne l’ombre ou l’esquisse, distinguée de la pleine représentation."
+    }
+  ],
+  "57:10:2": [
+    {
+      "fr": "conscience",
+      "heb": "συνείδησιν",
+      "tr": "syneidēsin",
+      "note": "Le nom désigne la conscience. L’auteur interroge la persistance du poids de la faute."
+    }
+  ],
+  "57:10:3": [
+    {
+      "fr": "le souvenir",
+      "heb": "ἀνάμνησις",
+      "tr": "anamnēsis",
+      "note": "Le nom signifie souvenir ou rappel. Il est lié au retour annuel du rite."
+    }
+  ],
+  "57:10:4": [
+    {
+      "fr": "ôte",
+      "heb": "ἀφαιρεῖν",
+      "tr": "aphairein",
+      "note": "Le verbe signifie enlever ou ôter. Son objet dans la phrase est le péché."
+    }
+  ],
+  "57:10:5": [
+    {
+      "fr": "un corps",
+      "heb": "σῶμα",
+      "tr": "sōma",
+      "note": "Le terme désigne le corps. Dans cette citation grecque, il donne une forme concrète à la disponibilité."
+    }
+  ],
+  "57:10:6": [
+    {
+      "fr": "Tu n'as agréé",
+      "heb": "εὐδόκησας",
+      "tr": "eudokēsas",
+      "note": "Le verbe signifie prendre plaisir ou approuver. Il est nié dans la citation."
+    }
+  ],
+  "57:10:7": [
+    {
+      "fr": "ta volonté",
+      "heb": "τὸ θέλημά σου",
+      "tr": "to thelēma sou",
+      "note": "Le nom désigne la volonté de Dieu, à laquelle le « je viens » donne une réponse."
+    }
+  ],
+  "57:10:8": [
+    {
+      "fr": "selon la loi",
+      "heb": "κατὰ νόμον",
+      "tr": "kata nomon",
+      "note": "La formule indique la norme selon laquelle les offrandes sont présentées."
+    }
+  ],
+  "57:10:9": [
+    {
+      "fr": "Il abolit",
+      "heb": "ἀναιρεῖ",
+      "tr": "anairei",
+      "note": "Le verbe signifie enlever ou supprimer. Son objet se déduit des deux paroles citées."
+    }
+  ],
+  "57:10:10": [
+    {
+      "fr": "nous sommes sanctifiés",
+      "heb": "ἡγιασμένοι",
+      "tr": "hēgiasmenoi",
+      "note": "Le participe décrit des personnes mises à part pour Dieu. Le verset nomme la source de cet état."
+    }
+  ],
+  "57:10:11": [
+    {
+      "fr": "fait chaque jour le service",
+      "heb": "λειτουργῶν",
+      "tr": "leitourgōn",
+      "note": "Le participe désigne l’action de rendre un service cultuel, ici au quotidien."
+    }
+  ],
+  "57:10:12": [
+    {
+      "fr": "s'est assis",
+      "heb": "ἐκάθισεν",
+      "tr": "ekathisen",
+      "note": "Le verbe marque sa prise de place après l’offrande unique."
+    }
+  ],
+  "57:10:13": [
+    {
+      "fr": "attendant",
+      "heb": "ἐκδεχόμενος",
+      "tr": "ekdechomenos",
+      "note": "Le participe signifie attendre. Il joint le présent du règne au terme encore attendu."
+    }
+  ],
+  "57:10:14": [
+    {
+      "fr": "il a amené à la perfection",
+      "heb": "τετελείωκεν",
+      "tr": "teteleiōken",
+      "note": "Le parfait indique un acte conduit à son but, dont l’effet demeure."
+    }
+  ],
+  "57:10:15": [
+    {
+      "fr": "nous atteste",
+      "heb": "μαρτυρεῖ",
+      "tr": "martyrei",
+      "note": "Le verbe signifie rendre témoignage ou attester. L’Esprit est le sujet."
+    }
+  ],
+  "57:10:16": [
+    {
+      "fr": "je les écrirai",
+      "heb": "ἐπιγράψω",
+      "tr": "epigraphō",
+      "note": "Le verbe signifie inscrire. Le cœur et la pensée donnent son cadre à cette inscription."
+    }
+  ],
+  "57:10:17": [
+    {
+      "fr": "leurs iniquités",
+      "heb": "ἀνομιῶν",
+      "tr": "anomiōn",
+      "note": "Le nom pluriel désigne des transgressions. La promesse les inclut en même temps que les péchés."
+    }
+  ],
+  "57:10:18": [
+    {
+      "fr": "pardon",
+      "heb": "ἄφεσις",
+      "tr": "aphesis",
+      "note": "Le nom évoque la remise ou la libération d’une faute."
+    }
+  ],
+  "57:10:19": [
+    {
+      "fr": "une libre entrée",
+      "heb": "εἴσοδον",
+      "tr": "eisodon",
+      "note": "Le mot désigne l’entrée ou l’accès. La confiance requise est indiquée par le terme précédent."
+    }
+  ],
+  "57:10:20": [
+    {
+      "fr": "la route nouvelle",
+      "heb": "ὁδὸν πρόσφατον",
+      "tr": "hodon prosphaton",
+      "note": "Les mots désignent un chemin nouveau ou récemment ouvert, dit vivant dans la suite."
+    }
+  ],
+  "57:10:21": [
+    {
+      "fr": "sur la maison",
+      "heb": "ἐπὶ τὸν οἶκον",
+      "tr": "epi ton oikon",
+      "note": "La formule indique sa charge à l’égard de la maison de Dieu."
+    }
+  ],
+  "57:10:22": [
+    {
+      "fr": "un coeur sincère",
+      "heb": "ἀληθινῆς καρδίας",
+      "tr": "alēthinēs kardias",
+      "note": "La formule qualifie le cœur de vrai ou authentique, non de sans faute."
+    }
+  ],
+  "57:10:23": [
+    {
+      "fr": "celui qui a fait la promesse",
+      "heb": "ὁ ἐπαγγειλάμενος",
+      "tr": "ho epangeilamenos",
+      "note": "Le participe désigne celui qui s’est engagé par sa promesse ; il est qualifié de fidèle."
+    }
+  ],
+  "57:10:24": [
+    {
+      "fr": "les uns sur les autres",
+      "heb": "ἀλλήλους",
+      "tr": "allēlous",
+      "note": "Le pronom réciproque signifie les uns les autres. L’attention ne va pas à sens unique."
+    }
+  ],
+  "57:10:25": [
+    {
+      "fr": "notre assemblée",
+      "heb": "ἐπισυναγωγήν",
+      "tr": "episynagōgēn",
+      "note": "Le mot désigne le fait de se rassembler. Il est associé au soutien mutuel."
+    }
+  ],
+  "57:10:26": [
+    {
+      "fr": "volontairement",
+      "heb": "Ἑκουσίως",
+      "tr": "hekousiōs",
+      "note": "L’adverbe signifie de son plein gré ou délibérément. Le contexte précise la portée de l’avertissement."
+    }
+  ],
+  "57:10:27": [
+    {
+      "fr": "du jugement",
+      "heb": "κρίσεως",
+      "tr": "kriseōs",
+      "note": "Le mot désigne le jugement. Ici l’auteur en décrit l’attente, non son calendrier."
+    }
+  ],
+  "57:10:28": [
+    {
+      "fr": "témoins",
+      "heb": "μάρτυσιν",
+      "tr": "martysin",
+      "note": "Le mot désigne les personnes qui attestent des faits. Le contexte situe leur fonction dans la procédure."
+    }
+  ],
+  "57:10:29": [
+    {
+      "fr": "aura outragé",
+      "heb": "ἐνυβρίσας",
+      "tr": "enybrisas",
+      "note": "Le participe signifie avoir traité avec insulte ou mépris. Il qualifie l’attitude envers l’Esprit."
+    }
+  ],
+  "57:10:30": [
+    {
+      "fr": "la vengeance",
+      "heb": "ἐκδίκησις",
+      "tr": "ekdikēsis",
+      "note": "Le mot désigne la rétribution ou vengeance. Le « à moi » la rapporte à Dieu."
+    }
+  ],
+  "57:10:31": [
+    {
+      "fr": "entre les mains",
+      "heb": "εἰς χεῖρας",
+      "tr": "eis cheiras",
+      "note": "La formule signifie tomber entre les mains. Elle figure ici la responsabilité devant Dieu."
+    }
+  ],
+  "57:10:32": [
+    {
+      "fr": "vous avez soutenu",
+      "heb": "ὑπεμείνατε",
+      "tr": "hypemeinate",
+      "note": "Le verbe signifie avoir enduré ou être demeuré sous une épreuve."
+    }
+  ],
+  "57:10:33": [
+    {
+      "fr": "vous associant",
+      "heb": "κοινωνοί",
+      "tr": "koinōnoi",
+      "note": "Ce nom désigne des partenaires. La solidarité est distinguée de l’exposition subie soi-même."
+    }
+  ],
+  "57:10:34": [
+    {
+      "fr": "vous avez eu de la compassion",
+      "heb": "συνεπαθήσατε",
+      "tr": "synepathēsate",
+      "note": "Le verbe signifie éprouver avec quelqu’un ou compatir. Il se traduit ici par une solidarité concrète."
+    }
+  ],
+  "57:10:35": [
+    {
+      "fr": "votre assurance",
+      "heb": "παρρησίαν",
+      "tr": "parrēsian",
+      "note": "Le mot signifie assurance ou liberté de tenir sa parole et de s’approcher de Dieu."
+    }
+  ],
+  "57:10:36": [
+    {
+      "fr": "persévérance",
+      "heb": "ὑπομονῆς",
+      "tr": "hypomonēs",
+      "note": "Le nom signifie tenir dans la durée sous une charge ou une attente."
+    }
+  ],
+  "57:10:37": [
+    {
+      "fr": "celui qui doit venir",
+      "heb": "ὁ ἐρχόμενος",
+      "tr": "ho erchomenos",
+      "note": "Le participe signifie « celui qui vient ». La phrase insiste sur la fiabilité de cette venue."
+    }
+  ],
+  "57:10:38": [
+    {
+      "fr": "par la foi",
+      "heb": "ἐκ πίστεως",
+      "tr": "ek pisteōs",
+      "note": "La formule exprime « à partir de la foi » ou « par la foi », comme manière de vivre."
+    }
+  ],
+  "57:10:39": [
+    {
+      "fr": "ceux qui se retirent",
+      "heb": "ὑποστολῆς",
+      "tr": "hypostolēs",
+      "note": "Le nom désigne un recul ou retrait. L’auteur refuse de définir ainsi le groupe auquel il s’adresse."
+    }
   ]
 }

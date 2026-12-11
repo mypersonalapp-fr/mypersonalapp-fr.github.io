@@ -40430,5 +40430,157 @@
       "tr": "begadênou",
       "note": "Hébreu : Le terme signifie « nos vêtements » ; il indique que Néhémie et les siens restent prêts."
     }
+  ],
+  "15:5:1": [
+    {
+      "fr": "de grandes plaintes",
+      "heb": "צַעֲקַת",
+      "tr": "tsa‘aqat",
+      "note": "Hébreu : Le mot évoque le cri de détresse, plus fort qu’une simple plainte de mécontentement."
+    }
+  ],
+  "15:5:2": [
+    {
+      "fr": "afin que nous mangions",
+      "heb": "וְנֹאכְלָה",
+      "tr": "veno’khelah",
+      "note": "Hébreu : Ce verbe exprime le but immédiat : manger, avec pour enjeu de rester en vie."
+    }
+  ],
+  "15:5:3": [
+    {
+      "fr": "Nous engageons",
+      "heb": "עֹרְבִים",
+      "tr": "‘orevim",
+      "note": "Hébreu : Ici, le verbe signifie donner des biens en garantie afin d’obtenir du grain."
+    }
+  ],
+  "15:5:4": [
+    {
+      "fr": "Nous avons emprunté",
+      "heb": "לָוִינוּ",
+      "tr": "lavinou",
+      "note": "Hébreu : Le verbe indique qu’ils ont contracté un emprunt, ici pour acquitter le tribut royal."
+    }
+  ],
+  "15:5:5": [
+    {
+      "fr": "nous sommes sans force",
+      "heb": "וְאֵין לְאֵל יָדֵנוּ",
+      "tr": "ve’ên le’el yadenou",
+      "note": "Hébreu : L’expression indique qu’ils n’ont pas le pouvoir d’empêcher ce qui arrive."
+    }
+  ],
+  "15:5:6": [
+    {
+      "fr": "j'entendis",
+      "heb": "שָׁמַעְתִּי",
+      "tr": "shama‘ti",
+      "note": "Hébreu : Le verbe signifie « j’ai entendu » ; la colère suit l’écoute du témoignage."
+    }
+  ],
+  "15:5:7": [
+    {
+      "fr": "Je résolus",
+      "heb": "וַיִּמָּלֵךְ לִבִּי עָלַי",
+      "tr": "vayyimmalekh libbi ‘alay",
+      "note": "Hébreu : L’expression évoque une délibération intérieure : Néhémie prend conseil en lui-même."
+    }
+  ],
+  "15:5:8": [
+    {
+      "fr": "Ils se turent",
+      "heb": "וַיַּחֲרִישׁוּ",
+      "tr": "vayyaḥarishou",
+      "note": "Hébreu : Le verbe décrit leur silence face à la contradiction soulevée."
+    }
+  ],
+  "15:5:9": [
+    {
+      "fr": "la crainte de notre Dieu",
+      "heb": "בְּיִרְאַת אֱלֹהֵינוּ",
+      "tr": "beyir’at Elohênou",
+      "note": "Hébreu : La « crainte » désigne ici le respect de Dieu qui doit orienter la conduite."
+    }
+  ],
+  "15:5:10": [
+    {
+      "fr": "Abandonnons",
+      "heb": "נַעַזְבָה",
+      "tr": "na‘azvah",
+      "note": "Hébreu : Cette forme exprime un appel à renoncer à la créance ou à l’exaction visée dans la phrase."
+    }
+  ],
+  "15:5:11": [
+    {
+      "fr": "aujourd'hui",
+      "heb": "כְּהַיּוֹם",
+      "tr": "kehayyom",
+      "note": "Hébreu : Cette expression marque l’immédiateté de la restitution exigée."
+    }
+  ],
+  "15:5:12": [
+    {
+      "fr": "Nous les rendrons",
+      "heb": "נָשִׁיב",
+      "tr": "nashiv",
+      "note": "Hébreu : Le verbe signifie « nous rendrons », la promesse centrale des créanciers."
+    }
+  ],
+  "15:5:13": [
+    {
+      "fr": "je secouai",
+      "heb": "נָעַרְתִּי",
+      "tr": "na‘arti",
+      "note": "Hébreu : Le verbe décrit le geste de secouer un pan ou le pli du vêtement."
+    }
+  ],
+  "15:5:14": [
+    {
+      "fr": "des revenus du gouverneur",
+      "heb": "לֶחֶם הַפֶּחָה",
+      "tr": "leḥem happeḥah",
+      "note": "Hébreu : Littéralement « pain du gouverneur » : la provision liée à cette fonction."
+    }
+  ],
+  "15:5:15": [
+    {
+      "fr": "accablaient",
+      "heb": "הִכְבִּידוּ",
+      "tr": "hikhbidou",
+      "note": "Hébreu : Le verbe signifie « rendre lourd », image employée ici pour les charges imposées au peuple."
+    }
+  ],
+  "15:5:16": [
+    {
+      "fr": "aucun champ",
+      "heb": "וְשָׂדֶה",
+      "tr": "vesadeh",
+      "note": "Hébreu : Le mot signifie « et un champ » ; la négation de la phrase porte sur l’achat."
+    }
+  ],
+  "15:5:17": [
+    {
+      "fr": "à ma table",
+      "heb": "שֻׁלְחָנִי",
+      "tr": "shoulḥani",
+      "note": "Hébreu : Le suffixe indique la table de Néhémie lui-même, où il reçoit des convives."
+    }
+  ],
+  "15:5:18": [
+    {
+      "fr": "étaient à la charge",
+      "heb": "כָבְדָה",
+      "tr": "kavedah",
+      "note": "Hébreu : Le verbe dit que le travail ou la charge était lourd pour le peuple."
+    }
+  ],
+  "15:5:19": [
+    {
+      "fr": "favorablement",
+      "heb": "לְטוֹבָה",
+      "tr": "letovah",
+      "note": "Hébreu : Le mot indique le bien ou une disposition favorable dans la prière de Néhémie."
+    }
   ]
 }

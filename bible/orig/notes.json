@@ -40734,5 +40734,589 @@
       "tr": "leyar’eni",
       "note": "Hébreu : L’expression précise le but des lettres de Tobija : effrayer Néhémie."
     }
+  ],
+  "15:7:1": [
+    {
+      "fr": "portiers",
+      "heb": "הַשּׁוֹעֲרִים",
+      "tr": "hashsho‘arim",
+      "note": "Hébreu : Le mot désigne les gardiens des portes."
+    }
+  ],
+  "15:7:2": [
+    {
+      "fr": "sa fidélité",
+      "heb": "אֱמֶת",
+      "tr": "’emet",
+      "note": "Hébreu : Dans « homme de vérité », ce mot décrit une personne fiable et digne de confiance."
+    }
+  ],
+  "15:7:3": [
+    {
+      "fr": "chacun à son poste",
+      "heb": "אִישׁ בְּמִשְׁמָרוֹ",
+      "tr": "’ish bemishmaro",
+      "note": "Hébreu : La formule indique une responsabilité attribuée à chaque personne."
+    }
+  ],
+  "15:7:4": [
+    {
+      "fr": "spacieuse",
+      "heb": "רַחֲבַת יָדַיִם",
+      "tr": "raḥavat yadayim",
+      "note": "Hébreu : L’expression désigne un espace très étendu."
+    }
+  ],
+  "15:7:5": [
+    {
+      "fr": "registre généalogique",
+      "heb": "סֵפֶר הַיַּחַשׂ",
+      "tr": "sefer hayyaḥas",
+      "note": "Hébreu : L’expression désigne un document qui répertorie les appartenances familiales."
+    }
+  ],
+  "15:7:6": [
+    {
+      "fr": "de l'exil",
+      "heb": "מִשְּׁבִי",
+      "tr": "mishshevi",
+      "note": "Hébreu : L’expression indique une sortie de la captivité ou de l’exil."
+    }
+  ],
+  "15:7:7": [
+    {
+      "fr": "Zorobabel",
+      "heb": "זְרֻבָּבֶל",
+      "tr": "Zerubbavel",
+      "note": "Hébreu : Zorobabel est nommé parmi les figures du premier retour de l’exil."
+    }
+  ],
+  "15:7:8": [
+    {
+      "fr": "Pareosch",
+      "heb": "פַרְעֹשׁ",
+      "tr": "Far‘osh",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Pareosch."
+    }
+  ],
+  "15:7:9": [
+    {
+      "fr": "Schephathia",
+      "heb": "שְׁפַטְיָה",
+      "tr": "Shefatya",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Schephathia."
+    }
+  ],
+  "15:7:10": [
+    {
+      "fr": "Arach",
+      "heb": "אָרַח",
+      "tr": "Araḥ",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Arach."
+    }
+  ],
+  "15:7:11": [
+    {
+      "fr": "Pachath-Moab",
+      "heb": "פַחַת מוֹאָב",
+      "tr": "Paḥat Moav",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Pachath-Moab."
+    }
+  ],
+  "15:7:12": [
+    {
+      "fr": "Elam",
+      "heb": "עֵילָם",
+      "tr": "‘Elam",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Elam."
+    }
+  ],
+  "15:7:13": [
+    {
+      "fr": "Zatthu",
+      "heb": "זַתּוּא",
+      "tr": "Zattou",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Zatthu."
+    }
+  ],
+  "15:7:14": [
+    {
+      "fr": "Zaccaï",
+      "heb": "זַכָּי",
+      "tr": "Zakkay",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Zaccaï."
+    }
+  ],
+  "15:7:15": [
+    {
+      "fr": "Binnuï",
+      "heb": "בִנּוּי",
+      "tr": "Binnouy",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Binnuï."
+    }
+  ],
+  "15:7:16": [
+    {
+      "fr": "Bébaï",
+      "heb": "בֵבָי",
+      "tr": "Bevay",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Bébaï."
+    }
+  ],
+  "15:7:17": [
+    {
+      "fr": "Azgad",
+      "heb": "עַזְגָּד",
+      "tr": "‘Azgad",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Azgad."
+    }
+  ],
+  "15:7:18": [
+    {
+      "fr": "Adonikam",
+      "heb": "אֲדֹנִיקָם",
+      "tr": "Adoniqam",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Adonikam."
+    }
+  ],
+  "15:7:19": [
+    {
+      "fr": "Bigvaï",
+      "heb": "בִגְוָי",
+      "tr": "Vigvay",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Bigvaï."
+    }
+  ],
+  "15:7:20": [
+    {
+      "fr": "Adin",
+      "heb": "עָדִין",
+      "tr": "‘Adin",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Adin."
+    }
+  ],
+  "15:7:21": [
+    {
+      "fr": "Ather",
+      "heb": "אָטֵר",
+      "tr": "Ater",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Ather."
+    }
+  ],
+  "15:7:22": [
+    {
+      "fr": "Haschum",
+      "heb": "חָשֻׁם",
+      "tr": "Ḥashoum",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Haschum."
+    }
+  ],
+  "15:7:23": [
+    {
+      "fr": "Betsaï",
+      "heb": "בֵצָי",
+      "tr": "Vetsay",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Betsaï."
+    }
+  ],
+  "15:7:24": [
+    {
+      "fr": "Hariph",
+      "heb": "חָרִיף",
+      "tr": "Ḥarif",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Hariph."
+    }
+  ],
+  "15:7:25": [
+    {
+      "fr": "Gabaon",
+      "heb": "גִבְעוֹן",
+      "tr": "Giv‘on",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Gabaon."
+    }
+  ],
+  "15:7:26": [
+    {
+      "fr": "Bethléhem",
+      "heb": "בֵית לֶחֶם",
+      "tr": "Bet Leḥem",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Bethléhem."
+    }
+  ],
+  "15:7:27": [
+    {
+      "fr": "Anathoth",
+      "heb": "עֲנָתוֹת",
+      "tr": "‘Anatot",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Anathoth."
+    }
+  ],
+  "15:7:28": [
+    {
+      "fr": "Beth-Azmaveth",
+      "heb": "בֵית עַזְמָוֶת",
+      "tr": "Bet ‘Azmavet",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Beth-Azmaveth."
+    }
+  ],
+  "15:7:29": [
+    {
+      "fr": "Kirjath-Jearim",
+      "heb": "קִרְיַת יְעָרִים",
+      "tr": "Qiryat Ye‘arim",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Kirjath-Jearim."
+    }
+  ],
+  "15:7:30": [
+    {
+      "fr": "Rama",
+      "heb": "הָרָמָה",
+      "tr": "haramah",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Rama."
+    }
+  ],
+  "15:7:31": [
+    {
+      "fr": "Micmas",
+      "heb": "מִכְמָס",
+      "tr": "Mikhmas",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Micmas."
+    }
+  ],
+  "15:7:32": [
+    {
+      "fr": "Béthel",
+      "heb": "בֵית אֵל",
+      "tr": "Bet El",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Béthel."
+    }
+  ],
+  "15:7:33": [
+    {
+      "fr": "l'autre Nebo",
+      "heb": "נְבוֹ אַחֵר",
+      "tr": "Nevo aḥer",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Nebo."
+    }
+  ],
+  "15:7:34": [
+    {
+      "fr": "l'autre Elam",
+      "heb": "עֵילָם אַחֵר",
+      "tr": "‘Elam aḥer",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Elam."
+    }
+  ],
+  "15:7:35": [
+    {
+      "fr": "Harim",
+      "heb": "חָרִם",
+      "tr": "Ḥarim",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Harim."
+    }
+  ],
+  "15:7:36": [
+    {
+      "fr": "Jéricho",
+      "heb": "יְרֵחוֹ",
+      "tr": "Yeriḥo",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Jéricho."
+    }
+  ],
+  "15:7:37": [
+    {
+      "fr": "Lod",
+      "heb": "לֹד",
+      "tr": "Lod",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Lod."
+    }
+  ],
+  "15:7:38": [
+    {
+      "fr": "Senaa",
+      "heb": "סְנָאָה",
+      "tr": "Sena’ah",
+      "note": "Hébreu : Nom du groupe recensé dans cette ligne : Senaa."
+    }
+  ],
+  "15:7:39": [
+    {
+      "fr": "Sacrificateurs",
+      "heb": "הַכֹּהֲנִים",
+      "tr": "hakohanim",
+      "note": "Hébreu : Les sacrificateurs sont les prêtres chargés d’un service au sanctuaire."
+    }
+  ],
+  "15:7:40": [
+    {
+      "fr": "Immer",
+      "heb": "אִמֵּר",
+      "tr": "Immer",
+      "note": "Hébreu : Nom d’un groupe sacerdotal, à distinguer du lieu homonyme en 7:61."
+    }
+  ],
+  "15:7:41": [
+    {
+      "fr": "Paschhur",
+      "heb": "פַשְׁחוּר",
+      "tr": "Pashḥour",
+      "note": "Hébreu : Le nom désigne ici une autre lignée de prêtres."
+    }
+  ],
+  "15:7:42": [
+    {
+      "fr": "Harim",
+      "heb": "חָרִם",
+      "tr": "Ḥarim",
+      "note": "Hébreu : Le même nom figure en 7:35, ici sous la rubrique sacerdotale."
+    }
+  ],
+  "15:7:43": [
+    {
+      "fr": "Lévites",
+      "heb": "הַלְוִיִּם",
+      "tr": "halviyyim",
+      "note": "Hébreu : Le terme désigne les Lévites, dont plusieurs services sont distingués du sacerdoce dans cette liste."
+    }
+  ],
+  "15:7:44": [
+    {
+      "fr": "Chantres",
+      "heb": "הַמְשֹׁרְרִים",
+      "tr": "hameshorerim",
+      "note": "Hébreu : Les chantres sont des personnes chargées du chant."
+    }
+  ],
+  "15:7:45": [
+    {
+      "fr": "Portiers",
+      "heb": "הַשֹּׁעֲרִים",
+      "tr": "hashsho‘arim",
+      "note": "Hébreu : Le mot désigne ceux qui ont la charge des portes ou des accès."
+    }
+  ],
+  "15:7:46": [
+    {
+      "fr": "Néthiniens",
+      "heb": "הַנְּתִינִים",
+      "tr": "hannetinim",
+      "note": "Hébreu : Ce nom désigne un groupe de serviteurs rattachés au temple."
+    }
+  ],
+  "15:7:47": [
+    {
+      "fr": "Kéros",
+      "heb": "קֵירֹס",
+      "tr": "Qeros",
+      "note": "Hébreu : Nom de la première des trois familles de cette ligne."
+    }
+  ],
+  "15:7:48": [
+    {
+      "fr": "Lebana",
+      "heb": "לְבָנָה",
+      "tr": "Levanah",
+      "note": "Hébreu : Nom d’une famille des Néthiniens, ici avec Hagaba et Salmaï."
+    }
+  ],
+  "15:7:49": [
+    {
+      "fr": "Hanan",
+      "heb": "חָנָן",
+      "tr": "Ḥanan",
+      "note": "Hébreu : Le nom désigne ici une famille du service du temple, voisine de Guiddel et Gachar."
+    }
+  ],
+  "15:7:50": [
+    {
+      "fr": "Reaja",
+      "heb": "רְאָיָה",
+      "tr": "Re’ayah",
+      "note": "Hébreu : Nom transmis ici avec Retsin et Nekoda dans la rubrique des Néthiniens."
+    }
+  ],
+  "15:7:51": [
+    {
+      "fr": "Gazzam",
+      "heb": "גַזָּם",
+      "tr": "Gazzam",
+      "note": "Hébreu : Nom de famille dans le groupe des Néthiniens, avec Uzza et Paséach."
+    }
+  ],
+  "15:7:52": [
+    {
+      "fr": "Mehunim",
+      "heb": "מְעוּנִים",
+      "tr": "Me‘ounim",
+      "note": "Hébreu : Nom désignant un groupe recensé dans la section des serviteurs du temple."
+    }
+  ],
+  "15:7:53": [
+    {
+      "fr": "Bakbuk",
+      "heb": "בַקְבּוּק",
+      "tr": "Baqbouq",
+      "note": "Hébreu : Nom d’une famille des Néthiniens, donné avec Hakupha et Harhur."
+    }
+  ],
+  "15:7:54": [
+    {
+      "fr": "Mehida",
+      "heb": "מְחִידָא",
+      "tr": "Meḥida",
+      "note": "Hébreu : Nom de l’une des trois familles citées dans cette entrée des Néthiniens."
+    }
+  ],
+  "15:7:55": [
+    {
+      "fr": "Sisera",
+      "heb": "סִיסְרָא",
+      "tr": "Sisera",
+      "note": "Hébreu : Nom présent ici dans une liste familiale ; son lien avec d’autres personnages de ce nom n’est pas établi."
+    }
+  ],
+  "15:7:56": [
+    {
+      "fr": "Hathipha",
+      "heb": "חֲטִיפָא",
+      "tr": "Ḥatifa",
+      "note": "Hébreu : Nom qui clôt la suite des familles des Néthiniens."
+    }
+  ],
+  "15:7:57": [
+    {
+      "fr": "serviteurs de Salomon",
+      "heb": "עַבְדֵי שְׁלֹמֹה",
+      "tr": "‘avdê Shelomoh",
+      "note": "Hébreu : L’expression désigne des serviteurs rattachés au souvenir de Salomon ; le registre compte leurs descendants."
+    }
+  ],
+  "15:7:58": [
+    {
+      "fr": "Darkon",
+      "heb": "דַרְקוֹן",
+      "tr": "Darqon",
+      "note": "Hébreu : Nom d’une lignée recensée parmi les descendants des serviteurs de Salomon."
+    }
+  ],
+  "15:7:59": [
+    {
+      "fr": "Amon",
+      "heb": "אָמוֹן",
+      "tr": "Amon",
+      "note": "Hébreu : Nom de la dernière lignée de cette rubrique, sans identification avec un roi homonyme."
+    }
+  ],
+  "15:7:60": [
+    {
+      "fr": "trois cent quatre-vingt-douze",
+      "heb": "שְׁלֹשׁ מֵאוֹת תִּשְׁעִים וּשְׁנָיִם",
+      "tr": "shelosh me’ot tish‘im oushnayim",
+      "note": "Hébreu : Le nombre donne un total partagé entre les deux groupes de serviteurs."
+    }
+  ],
+  "15:7:61": [
+    {
+      "fr": "leur maison paternelle",
+      "heb": "בֵּית אֲבוֹתָם",
+      "tr": "bet avotam",
+      "note": "Hébreu : L’expression désigne ici la lignée ou la maison ancestrale à attester."
+    }
+  ],
+  "15:7:62": [
+    {
+      "fr": "six cent quarante-deux",
+      "heb": "שֵׁשׁ מֵאוֹת וְאַרְבָּעִים וּשְׁנָיִם",
+      "tr": "shesh me’ot ve’arba‘im oushnayim",
+      "note": "Hébreu : Le nombre est commun aux trois familles nommées dans ce verset."
+    }
+  ],
+  "15:7:63": [
+    {
+      "fr": "Barzillaï",
+      "heb": "בַרְזִלַּי",
+      "tr": "Barzillay",
+      "note": "Hébreu : Le nom est porté par le Galaadite et repris par la famille qui lui est liée par mariage."
+    }
+  ],
+  "15:7:64": [
+    {
+      "fr": "titres généalogiques",
+      "heb": "כְתָבָם הַמִּתְיַחְשִׂים",
+      "tr": "khetavam hammityaḥesim",
+      "note": "Hébreu : La formule renvoie à leur inscription écrite dans le registre des lignées."
+    }
+  ],
+  "15:7:65": [
+    {
+      "fr": "l'urim et le thummim",
+      "heb": "לְאוּרִים וְתוּמִּים",
+      "tr": "le’ourim vetoummim",
+      "note": "Hébreu : Ces termes désignent un moyen ancien de consultation sacerdotale dont le fonctionnement exact n’est pas décrit ici."
+    }
+  ],
+  "15:7:66": [
+    {
+      "fr": "L'assemblée tout entière",
+      "heb": "כָּל הַקָּהָל כְּאֶחָד",
+      "tr": "kol haqqahal ke’eḥad",
+      "note": "Hébreu : La formule considère l’assemblée en un seul ensemble."
+    }
+  ],
+  "15:7:67": [
+    {
+      "fr": "chantres et chanteuses",
+      "heb": "מְשֹׁרֲרִים וּמְשֹׁרֲרוֹת",
+      "tr": "meshorarim oumeshorarot",
+      "note": "Hébreu : Deux formes, masculine et féminine, nomment des chanteurs et des chanteuses ; ils ne sont pas explicitement identifiés aux chantres d’Asaph."
+    }
+  ],
+  "15:7:68": [
+    {
+      "fr": "chevaux",
+      "heb": "סוּסֵיהֶם",
+      "tr": "sousêhem",
+      "note": "Hébreu : Ce demi-verset de la Segond est absent de Néhémie dans l’édition WLC et de l’hébreu de l’appli. Le mot indiqué vient du parallèle d’Esdras 2:66, où il signifie « leurs chevaux ». "
+    }
+  ],
+  "15:7:69": [
+    {
+      "fr": "chameaux",
+      "heb": "גְּמַלִּים",
+      "tr": "gemallim",
+      "note": "Hébreu : Le terme signifie « chameaux ». Ce verset Segond 7:69 correspond à WLC 7:68."
+    }
+  ],
+  "15:7:70": [
+    {
+      "fr": "pour l'oeuvre",
+      "heb": "לַמְּלָאכָה",
+      "tr": "lammelakhah",
+      "note": "Hébreu : L’expression désigne le travail auquel les dons sont destinés ; Segond 7:70 correspond à WLC 7:69."
+    }
+  ],
+  "15:7:71": [
+    {
+      "fr": "au trésor de l'oeuvre",
+      "heb": "לְאוֹצַר הַמְּלָאכָה",
+      "tr": "le’otsar hammelakhah",
+      "note": "Hébreu : Il s’agit des réserves destinées à l’ouvrage. Segond 7:71 correspond à WLC 7:70."
+    }
+  ],
+  "15:7:72": [
+    {
+      "fr": "Le reste du peuple",
+      "heb": "שְׁאֵרִית הָעָם",
+      "tr": "she’erit ha‘am",
+      "note": "Hébreu : L’expression distingue les autres membres du peuple des chefs déjà nommés ; Segond 7:72 correspond à WLC 7:71."
+    }
+  ],
+  "15:7:73": [
+    {
+      "fr": "dans leurs villes",
+      "heb": "בְּעָרֵיהֶם",
+      "tr": "be‘arêhem",
+      "note": "Hébreu : Le possessif rattache les personnes à leurs différentes villes ; Segond 7:73 correspond à WLC 7:72."
+    }
   ]
 }

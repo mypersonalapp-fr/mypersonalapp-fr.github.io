@@ -37278,5 +37278,277 @@
       "tr": "Amēn",
       "note": "Grec (SBLGNT) : Acclamation par laquelle on s’associe à ce qui vient d’être dit."
     }
+  ],
+  "65:6:1": [
+    {
+      "fr": "un des sept sceaux",
+      "heb": "σφραγίδων",
+      "tr": "sphragidōn",
+      "note": "Grec (SBLGNT) : Génitif pluriel de « sceau » ; l’Agneau commence à ouvrir le livre fermé au chapitre 5."
+    }
+  ],
+  "65:6:2": [
+    {
+      "fr": "une couronne lui fut donnée",
+      "heb": "ἐδόθη αὐτῷ στέφανος",
+      "tr": "edothē autō stephanos",
+      "note": "Grec (SBLGNT) : « Une couronne lui fut donnée » ; le passif met une limite à son indépendance."
+    }
+  ],
+  "65:6:3": [
+    {
+      "fr": "le second sceau",
+      "heb": "σφραγῖδα τὴν δευτέραν",
+      "tr": "sphragida tēn deuteran",
+      "note": "Grec (SBLGNT) : La numérotation inscrit ce nouvel appel dans la même séquence."
+    }
+  ],
+  "65:6:4": [
+    {
+      "fr": "d'enlever la paix",
+      "heb": "λαβεῖν τὴν εἰρήνην",
+      "tr": "labein tēn eirēnēn",
+      "note": "Grec (SBLGNT) : Littéralement « prendre la paix » ; la suite décrit la conséquence pour les humains."
+    }
+  ],
+  "65:6:5": [
+    {
+      "fr": "une balance",
+      "heb": "ζυγὸν",
+      "tr": "zygon",
+      "note": "Grec (SBLGNT) : Ici une balance de pesée, éclairée par le prix des rations au verset suivant."
+    }
+  ],
+  "65:6:6": [
+    {
+      "fr": "Une mesure de blé",
+      "heb": "Χοῖνιξ σίτου",
+      "tr": "choinix sitou",
+      "note": "Grec (SBLGNT) : Une choinix est une mesure de grain ; le denier peut correspondre à un salaire de journée, cf. Matthieu 20:2."
+    }
+  ],
+  "65:6:7": [
+    {
+      "fr": "le quatrième sceau",
+      "heb": "σφραγῖδα τὴν τετάρτην",
+      "tr": "sphragida tēn tetartēn",
+      "note": "Grec (SBLGNT) : Le quatrième appel clôt la série des quatre chevaux ; le cinquième change de scène."
+    }
+  ],
+  "65:6:8": [
+    {
+      "fr": "d'une couleur pâle",
+      "heb": "χλωρός",
+      "tr": "chlōros",
+      "note": "Grec (SBLGNT) : Couleur verdâtre ou blême ; la suite nomme explicitement le cavalier : la Mort."
+    }
+  ],
+  "65:6:9": [
+    {
+      "fr": "sous l'autel",
+      "heb": "ὑποκάτω τοῦ θυσιαστηρίου",
+      "tr": "hypokatō tou thysiastēriou",
+      "note": "Grec (SBLGNT) : « Sous l’autel » ; l’image évoque un lieu où le sang versé n’est pas oublié."
+    }
+  ],
+  "65:6:10": [
+    {
+      "fr": "Jusques à quand",
+      "heb": "Ἕως πότε",
+      "tr": "heōs pote",
+      "note": "Grec (SBLGNT) : Question de durée ; elle ouvre une plainte adressée directement à Dieu."
+    }
+  ],
+  "65:6:11": [
+    {
+      "fr": "Une robe blanche",
+      "heb": "στολὴ λευκή",
+      "tr": "stolē leukē",
+      "note": "Grec (SBLGNT) : Vêtement de reconnaissance donné individuellement, avant le dénouement demandé."
+    }
+  ],
+  "65:6:12": [
+    {
+      "fr": "comme du sang",
+      "heb": "ὡς αἷμα",
+      "tr": "hōs haima",
+      "note": "Grec (SBLGNT) : Comparaison visuelle, comme celle du soleil avec le sac de crin."
+    }
+  ],
+  "65:6:13": [
+    {
+      "fr": "ses figues vertes",
+      "heb": "ὀλύνθους",
+      "tr": "olynthous",
+      "note": "Grec (SBLGNT) : Nom de figues non mûres ; leur chute illustre le mouvement des étoiles dans l’image."
+    }
+  ],
+  "65:6:14": [
+    {
+      "fr": "un livre qu'on roule",
+      "heb": "βιβλίον ἑλισσόμενον",
+      "tr": "biblion helissomenon",
+      "note": "Grec (SBLGNT) : Il s’agit ici d’un rouleau en train d’être enroulé ; le « comme » marque la comparaison."
+    }
+  ],
+  "65:6:15": [
+    {
+      "fr": "les esclaves et les hommes libres",
+      "heb": "δοῦλος καὶ ἐλεύθερος",
+      "tr": "doulos kai eleutheros",
+      "note": "Grec (SBLGNT) : Le couple de statuts complète une liste qui traverse toute la société."
+    }
+  ],
+  "65:6:16": [
+    {
+      "fr": "la colère de l'agneau",
+      "heb": "τῆς ὀργῆς τοῦ ἀρνίου",
+      "tr": "tēs orgēs tou arniou",
+      "note": "Grec (SBLGNT) : Expression paradoxale : l’Agneau qui a été blessé est aussi celui dont le jugement est redouté."
+    }
+  ],
+  "65:6:17": [
+    {
+      "fr": "qui peut subsister",
+      "heb": "τίς δύναται σταθῆναι",
+      "tr": "tis dynatai stathēnai",
+      "note": "Grec (SBLGNT) : « Qui est capable de tenir debout ? » ; le SBLGNT lit juste avant « leur colère », avec le trône et l’Agneau en arrière-plan."
+    }
+  ],
+  "65:7:1": [
+    {
+      "fr": "ils retenaient",
+      "heb": "κρατοῦντας",
+      "tr": "kratountas",
+      "note": "Grec (SBLGNT) : Participe de « retenir fermement » ; les vents n’agissent pas librement."
+    }
+  ],
+  "65:7:2": [
+    {
+      "fr": "le sceau du Dieu vivant",
+      "heb": "σφραγῖδα θεοῦ ζῶντος",
+      "tr": "sphragida theou zōntos",
+      "note": "Grec (SBLGNT) : Signe d’appartenance porté par l’ange ; il ne s’agit pas des sceaux fermant le livre."
+    }
+  ],
+  "65:7:3": [
+    {
+      "fr": "le front",
+      "heb": "τῶν μετώπων",
+      "tr": "tōn metōpōn",
+      "note": "Grec (SBLGNT) : Les fronts ; emplacement visible du signe dans l’image, à rapprocher d’Ézéchiel 9:4."
+    }
+  ],
+  "65:7:4": [
+    {
+      "fr": "de toutes les tribus",
+      "heb": "ἐκ πάσης φυλῆς",
+      "tr": "ek pasēs phylēs",
+      "note": "Grec (SBLGNT) : « De chaque tribu » ; le décompte entend représenter Israël par ses tribus."
+    }
+  ],
+  "65:7:5": [
+    {
+      "fr": "de la tribu de Juda",
+      "heb": "ἐκ φυλῆς Ἰούδα",
+      "tr": "ek phylēs Iouda",
+      "note": "Grec (SBLGNT) : Juda ouvre la liste, même si Ruben est premier fils dans le récit de la Genèse."
+    }
+  ],
+  "65:7:6": [
+    {
+      "fr": "de la tribu de Manassé",
+      "heb": "ἐκ φυλῆς Μανασσῆ",
+      "tr": "ek phylēs Manassē",
+      "note": "Grec (SBLGNT) : Manassé, fils de Joseph, compte ici comme tribu distincte."
+    }
+  ],
+  "65:7:7": [
+    {
+      "fr": "de la tribu de Lévi",
+      "heb": "ἐκ φυλῆς Λευὶ",
+      "tr": "ek phylēs Leui",
+      "note": "Grec (SBLGNT) : Lévi est compté comme les autres, même si certaines listes de territoire le traitent différemment."
+    }
+  ],
+  "65:7:8": [
+    {
+      "fr": "marqués du sceau",
+      "heb": "ἐσφραγισμένοι",
+      "tr": "esphragismenoi",
+      "note": "Grec (SBLGNT) : Participe exprimant un état : ceux qui ont reçu le sceau restent identifiés par lui."
+    }
+  ],
+  "65:7:9": [
+    {
+      "fr": "que personne ne pouvait compter",
+      "heb": "οὐδεὶς ἐδύνατο",
+      "tr": "oudeis edynato",
+      "note": "Grec (SBLGNT) : « Personne n’était capable » de compter la foule ; Jean voit maintenant ce qui déborde le décompte."
+    }
+  ],
+  "65:7:10": [
+    {
+      "fr": "Le salut",
+      "heb": "Ἡ σωτηρία",
+      "tr": "hē sōtēria",
+      "note": "Grec (SBLGNT) : Le terme désigne ici la délivrance attribuée à Dieu et à l’Agneau."
+    }
+  ],
+  "65:7:11": [
+    {
+      "fr": "ils adorèrent Dieu",
+      "heb": "προσεκύνησαν τῷ θεῷ",
+      "tr": "prosekynēsan tō theō",
+      "note": "Grec (SBLGNT) : Prosternation adressée à Dieu ; les anges entourent la scène sans en être le centre."
+    }
+  ],
+  "65:7:12": [
+    {
+      "fr": "l'action de grâces",
+      "heb": "εὐχαριστία",
+      "tr": "eucharistia",
+      "note": "Grec (SBLGNT) : « Reconnaissance » ou « remerciement », dans la liste des sept expressions de louange."
+    }
+  ],
+  "65:7:13": [
+    {
+      "fr": "d'où sont-ils venus",
+      "heb": "πόθεν ἦλθον",
+      "tr": "pothen ēlthon",
+      "note": "Grec (SBLGNT) : Question d’origine : l’ancien invite Jean à chercher d’où vient la foule."
+    }
+  ],
+  "65:7:14": [
+    {
+      "fr": "de la grande tribulation",
+      "heb": "ἐκ τῆς θλίψεως",
+      "tr": "ek tēs thlipseōs",
+      "note": "Grec (SBLGNT) : « Hors de l’épreuve » ; ils en viennent, ce qui ne signifie pas qu’ils l’ont évitée."
+    }
+  ],
+  "65:7:15": [
+    {
+      "fr": "dressera sa tente",
+      "heb": "σκηνώσει",
+      "tr": "skēnōsei",
+      "note": "Grec (SBLGNT) : Futur du verbe « camper, habiter sous une tente » ; il évoque une présence qui abrite."
+    }
+  ],
+  "65:7:16": [
+    {
+      "fr": "ils n'auront plus faim",
+      "heb": "οὐ πεινάσουσιν ἔτι",
+      "tr": "ou peinasousin eti",
+      "note": "Grec (SBLGNT) : Négation du besoin futur dans la scène ; le verset reprend les images d’Ésaïe 49:10."
+    }
+  ],
+  "65:7:17": [
+    {
+      "fr": "les paîtra",
+      "heb": "ποιμανεῖ αὐτούς",
+      "tr": "poimanei autous",
+      "note": "Grec (SBLGNT) : « Il les conduira comme un berger » ; le sujet est l’Agneau."
+    }
   ]
 }

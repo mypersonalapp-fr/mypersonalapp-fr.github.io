@@ -55,5 +55,357 @@
       "ch": "En Luc 1:3–4, le soin apporté à un récit encourage à distinguer ce que sa source permet d’établir et ce qu’on ne sait pas.",
       "auj": "Si deux chiffres ne concordent pas, puis-je montrer l’écart sans inventer une correction qui le ferait disparaître ?"
     }
+  },
+  "2": {
+    "1": {
+      "c": "Pourquoi le retour débouche-t-il sur « chacun dans sa ville » ? La fin de l’exil ne signifie pas seulement quitter Babylone : des personnes retrouvent une adresse et rebâtissent une vie locale. La liste qui suit situe ce retour en Juda.",
+      "ch": "En Actes 2:5–11, des communautés venues d’adresses différentes gardent une histoire propre au moment où elles entendent la même annonce.",
+      "auj": "Dans un déménagement ou un nouveau départ, quel lien local aiderait concrètement quelqu’un à reprendre pied ?"
+    },
+    "2": {
+      "c": "Pourquoi dire « avec Zorobabel » et donner encore dix noms ? La conduite du retour est partagée ; le texte ne prétend pas que chaque personne mentionnée a le même rôle. Les noms de Néhémie et Mardochée ne suffisent pas à les identifier aux personnages d’autres livres.",
+      "ch": "En Actes 13:1–3, plusieurs personnes sont aussi nommées autour d’un départ et d’un envoi.",
+      "auj": "Dans un projet collectif, quels noms faudrait-il retenir en plus de celui du responsable le plus visible ?"
+    },
+    "3": {
+      "c": "Pourquoi donner à la fois un nom et un chiffre pour Pareosch ? Le nombre indique l’ampleur du retour de ce groupe ; le nom empêche de le fondre dans un total anonyme. La ligne ne dit pas que ce groupe a plus de mérite que les autres.",
+      "ch": "En Romains 16, Paul nomme des personnes plutôt que résumer le travail collectif par un chiffre.",
+      "auj": "À quel nom puis-je rattacher une contribution que je décris d’ordinaire par un total ?"
+    },
+    "4": {
+      "c": "Pourquoi conserver Schephathia à côté d’un groupe plus nombreux ? Le décompte varie, mais le registre accorde à chaque groupe une ligne identifiable. La taille ne décide pas à elle seule de ce qui mérite d’être retenu.",
+      "ch": "En 1 Corinthiens 12:22, ce qui paraît moins fort n’est pas dispensable pour autant.",
+      "auj": "Quel petit groupe devrait figurer dans le bilan que nous préparons au lieu de rester noyé dans le total ?"
+    },
+    "5": {
+      "c": "Pourquoi le chiffre d’Arach peut-il différer de celui de Néhémie 7:10 ? Les deux listes gardent le nom mais transmettent des nombres différents. Les registres ou la transmission des chiffres peuvent expliquer l’écart ; le texte ne permet pas de choisir une cause certaine.",
+      "ch": "Le soin d’examiner les sources est aussi affirmé en Luc 1:3–4.",
+      "auj": "Avant de corriger un chiffre ancien, puis-je noter les deux valeurs et dire exactement ce que je ne sais pas ?"
+    },
+    "6": {
+      "c": "Pourquoi ajouter Josué et Joab sous Pachath-Moab ? La ligne ne désigne pas seulement un groupe large, elle précise les branches qu’elle compte. Un nom commun peut demander un deuxième repère pour être compris.",
+      "ch": "En Jean 14:22, une précision distingue Judas, le disciple, d’un homonyme mieux connu.",
+      "auj": "Quel sous-groupe risque d’être confondu avec un autre si je ne précise que le nom de l’ensemble ?"
+    },
+    "7": {
+      "c": "Comment reconnaître cet Élam alors qu’un autre figure au verset 31 ? Le registre conservera deux lignes et dira « l’autre Élam », même si les effectifs transmis sont identiques. Un nom et un nombre semblables ne font pas forcément un doublon.",
+      "ch": "Luc 6:15–16 emploie des précisions pour différencier des personnes de même nom.",
+      "auj": "Si deux entrées paraissent identiques, quel deuxième renseignement devrais-je vérifier avant de les fusionner ?"
+    },
+    "8": {
+      "c": "Pourquoi conserver le chiffre exact de Zatthu au lieu d’en donner une estimation ? La forme de la ligne est celle d’un registre, pas d’un palmarès de réussite. Sa précision permet à la mémoire de rester attachée à un groupe nommé.",
+      "ch": "En Luc 1:3, l’écriture ordonnée sert la lecture des personnes qui viennent après.",
+      "auj": "Dans une liste que je transmets, quel chiffre exact compte vraiment et lequel ne devrait pas être pris pour un jugement de valeur ?"
+    },
+    "9": {
+      "c": "Qu’est-ce que l’inscription de Zaccaï nous apprend, et qu’ignore-t-on encore ? Elle indique le groupe et le nombre donné, mais pas le motif de chaque départ ni l’emploi de chacun. Respecter le registre, c’est ne pas lui faire raconter ce qu’il ne dit pas.",
+      "ch": "En 1 Corinthiens 4:5, Paul distingue ce qu’on peut constater des intentions cachées.",
+      "auj": "Sur une décision de groupe, quel fait puis-je rapporter sans lui attribuer un motif qui n’a pas été exprimé ?"
+    },
+    "10": {
+      "c": "Pourquoi le même groupe peut-il être nommé Bani ici et Binnui en Néhémie 7:15 ? Les listes parallèles transmettent des formes voisines mais différentes. Il faut relever la variation plutôt que créer sans preuve deux retours distincts ou effacer une lecture.",
+      "ch": "En Luc 1:1–4, plusieurs récits précèdent le travail de mise en ordre de l’auteur.",
+      "auj": "Quand un nom est orthographié autrement, puis-je comparer le contexte avant d’en tirer une conclusion ?"
+    },
+    "11": {
+      "c": "Pourquoi Bébaï figure-t-il ici puis de nouveau dans un autre départ en Esdras 8:11 ? Le retour n’est pas tout entier contenu dans une seule caravane. Le même nom familial peut relier des étapes distinctes sans désigner les mêmes personnes.",
+      "ch": "En Actes 18:18–23, le récit distingue les étapes d’un déplacement plutôt que fondre les voyages en un seul.",
+      "auj": "Pour un projet repris plus tard, puis-je distinguer clairement les personnes et les dates de chaque étape ?"
+    },
+    "12": {
+      "c": "Pourquoi le total d’Azgad ne suffit-il pas à raconter le retour ? Esdras 8:12 nommera à nouveau des gens de cette famille, dans une notice distincte. Un groupe peut s’inscrire dans la durée et non dans une seule ligne de compte.",
+      "ch": "En 1 Corinthiens 3:6–8, des contributions à différents moments ne valent pas une seule action indifférenciée.",
+      "auj": "Dans un projet long, quelles étapes dois-je documenter pour ne pas effacer l’apport tardif de certaines personnes ?"
+    },
+    "13": {
+      "c": "Le nombre donné pour Adonikam est-il un code ? Dans cette phrase, il compte un groupe identifié dans un inventaire de retour. Le contexte ne lui donne pas le rôle symbolique que le même nombre a dans une autre œuvre, comme l’Apocalypse.",
+      "ch": "Apocalypse 13:18 annonce explicitement une énigme : c’est justement un contexte différent de cette liste.",
+      "auj": "Quand deux passages contiennent le même nombre, ai-je vérifié leur genre et ce que chacun en fait ?"
+    },
+    "14": {
+      "c": "Pourquoi reconnaître le nom Bigvaï deux fois dans le chapitre ? Le verset 2 le donne parmi les responsables ; ici il désigne un groupe familial. Le registre ne permet pas de déduire tous les liens précis entre la personne et la famille.",
+      "ch": "En Romains 16:10–11, une personne et une maison peuvent être distinguées dans les salutations.",
+      "auj": "Est-ce que je confonds parfois le nom d’un responsable avec toute l’équipe qui l’entoure ?"
+    },
+    "15": {
+      "c": "Pourquoi préserver le nom Adin même si le verset ne raconte aucun exploit ? Il documente une présence dans ce retour. Le registre n’exige pas un acte exceptionnel pour nommer un groupe.",
+      "ch": "En Marc 12:41–44, Jésus prête attention à une participation que le regard public pouvait presque manquer.",
+      "auj": "Quelle contribution ordinaire mérite d’être reconnue sans être rendue héroïque ?"
+    },
+    "16": {
+      "c": "Pourquoi ajouter Ézéchias à la ligne d’Ather ? La précision assigne cette entrée à une branche. Elle aide à ne pas la confondre avec l’Ather de la liste des portiers, sans permettre d’identifier l’Ézéchias au roi du même nom.",
+      "ch": "En Luc 3, les repères de génération précisent une continuité ; ils n’autorisent pas à confondre des homonymes.",
+      "auj": "Quel lien précis puis-je documenter au lieu de supposer qu’un nom familier suffit ?"
+    },
+    "17": {
+      "c": "Qu’est-ce qui changerait si Betsaï était perdu dans le total ? Le nombre global resterait disponible, mais on perdrait un nom de groupe. Ces lignes conservent une mémoire que n’offre pas une addition.",
+      "ch": "En Philippiens 4:2–3, Paul garde des noms concrets dans une mémoire du travail commun.",
+      "auj": "Quel collectif doit être nommé dans mon compte rendu, même si sa contribution ne change pas le résultat global ?"
+    },
+    "18": {
+      "c": "Pourquoi ne pas corriger d’office Jora en Hariph ? Néhémie 7:24 donne Hariph dans une ligne de même effectif. Esdras et Néhémie ne transmettent pas le même nom ici ; l’équivalence reste un rapprochement, non une correction certaine.",
+      "ch": "En Luc 1:3–4, mettre un récit en ordre demande de garder la distinction entre enquête et assurance forcée.",
+      "auj": "Dans des sources divergentes, puis-je préserver la trace de chaque forme avant de choisir comment les rapprocher ?"
+    },
+    "19": {
+      "c": "Pourquoi la ligne de Haschum ne dit-elle pas encore où ces personnes se sont fixées ? Le registre identifie ce groupe par un nom familial et un nombre, pas par son adresse finale. La distinction compte lorsque les versets suivants passent à des noms de lieux.",
+      "ch": "Actes 18:2 distingue l’origine d’Aquilas et les lieux où il s’est ensuite établi.",
+      "auj": "Dans mes notes, puis-je séparer origine familiale et lieu où la personne vit aujourd’hui ?"
+    },
+    "20": {
+      "c": "Pourquoi Guibbar marque-t-il une ligne qu’il faut lire prudemment ? Néhémie 7:25 donne Gabaon avec le même effectif. Le rapprochement est possible, mais Esdras écrit Guibbar ; ne substituons pas l’un à l’autre sans le signaler.",
+      "ch": "En Actes 17:11, la vérification distingue ce qu’un texte dit de ce qu’on lui associe.",
+      "auj": "Quel mot de ma source dois-je conserver même si un autre document m’offre une identification séduisante ?"
+    },
+    "21": {
+      "c": "Pourquoi commencer à entendre des noms de villes ? Bethléhem situe un groupe par un lieu, après une série de groupes familiaux. Le texte enregistre ici des revenants, pas une prédiction sur ce que leur ville deviendra.",
+      "ch": "Matthieu 2:1 nommera plus tard Bethléhem comme lieu de naissance de Jésus. Le lien tient au lieu, mais l’objet des récits est différent.",
+      "auj": "Quelle histoire existait dans un lieu avant l’événement pour lequel je le connais surtout ?"
+    },
+    "22": {
+      "c": "Pourquoi dire « les gens de Nethopha » plutôt que « les fils de » ? L’expression identifie des personnes par leur lien à un lieu. Leur parenté n’est pas affirmée dans ce verset.",
+      "ch": "En Actes 2:9–11, les noms de lieux identifient aussi des provenances sans faire de tous les auditeurs une même famille.",
+      "auj": "Quand je parle des habitants d’un lieu, puis-je éviter de leur supposer une histoire familiale unique ?"
+    },
+    "23": {
+      "c": "Pourquoi Anathoth apparaît-il comme lieu habité et pas seulement comme nom biblique ? Des personnes réelles sont comptées sous ce repère. Jérémie 1:1 nous fait connaître Anathoth autrement, mais ne permet pas de déduire le métier de ces revenants.",
+      "ch": "En Marc 6:1–3, Jésus revient dans un lieu où les habitants connaissent des attaches concrètes, et non seulement un nom sur une carte.",
+      "auj": "Quel lieu dont je parle par habitude pourrais-je mieux comprendre en écoutant l’histoire de ses habitants ?"
+    },
+    "24": {
+      "c": "Pourquoi noter un groupe de quarante-deux entre de plus grands effectifs ? Azmaveth a sa ligne même si son effectif est modeste. Cette précision ne nous dit pas le rôle de chacun, mais elle évite de les confondre avec un groupe voisin.",
+      "ch": "En Luc 12:32, le petit nombre ne signifie pas l’absence de considération.",
+      "auj": "Dans un bilan, quelle petite participation mérite sa propre ligne au lieu d’une catégorie « autres » ?"
+    },
+    "25": {
+      "c": "Pourquoi trois noms de lieux partagent-ils un seul chiffre ? La ligne donne un total commun pour Kirjath-Arim, Kephira et Beéroth, pas trois sous-totaux. On ne peut pas répartir ce chiffre entre les lieux sans information supplémentaire.",
+      "ch": "En 2 Corinthiens 8:21, bien rendre compte implique de ne pas afficher une précision qu’on n’a pas.",
+      "auj": "Si j’ai un total commun, puis-je dire franchement que je ne connais pas la part de chaque lieu ?"
+    },
+    "26": {
+      "c": "Pourquoi lire Rama et Guéba ensemble sans les prendre pour le même lieu ? Le registre les rassemble pour un nombre commun tout en gardant les deux noms. Le regroupement est une manière de compter, pas une fusion de leurs histoires.",
+      "ch": "En Actes 15:23, plusieurs régions peuvent être nommées dans une même adresse sans perdre leur distinction.",
+      "auj": "Dans un document commun, comment garder visibles les unités regroupées ?"
+    },
+    "27": {
+      "c": "Pourquoi employer « les gens de » pour Micmas ? Comme pour les entrées de Nethopha et d’Anathoth, le lien indiqué est celui avec un lieu. Le texte ne donne pas les noms personnels de ses habitants.",
+      "ch": "En Actes 2:10, une origine géographique suffit aussi à situer des gens sans raconter toute leur histoire.",
+      "auj": "Dans un dossier d’accueil, quelle donnée minimale suffit pour orienter une personne sans exiger toute son histoire ?"
+    },
+    "28": {
+      "c": "Pourquoi le récit nomme-t-il Béthel et Aï sous le même nombre ? Le registre les associe pour cette entrée, mais les garde comme deux lieux. Des lecteurs peuvent connaître d’autres récits bibliques sur ces villes ; ici ce sont des repères de retour.",
+      "ch": "En Luc 10:1, des localités sont aussi prises au sérieux comme lieux où se trouvent des personnes, pas comme de simples symboles.",
+      "auj": "Puis-je distinguer ce que la réputation ancienne d’un lieu me fait imaginer de ce qu’on y vit aujourd’hui ?"
+    },
+    "29": {
+      "c": "Le nom Nebo permet-il d’identifier toute l’histoire de ce groupe ? Non : il est un repère dans cette liste. Le verset ne relie pas ses habitants au mont de Deutéronome 34 ni à une pratique religieuse particulière.",
+      "ch": "En Jean 1:46–49, le nom d’un lieu ne suffit pas à juger ceux qui en viennent.",
+      "auj": "Quel préjugé géographique puis-je laisser de côté lorsque je rencontre une personne pour la première fois ?"
+    },
+    "30": {
+      "c": "Pourquoi garder Magbisch alors que le nom manque dans la liste parallèle de Néhémie ? Une différence d’inventaire ne nous dit pas, à elle seule, pourquoi la ligne n’est pas reprise. Ce verset conserve une notice propre à Esdras.",
+      "ch": "En Luc 1:1–4, l’existence de plusieurs récits incite à les consulter sans effacer leur apport distinct.",
+      "auj": "Si une source préserve un détail absent ailleurs, comment puis-je le transmettre avec sa provenance ?"
+    },
+    "31": {
+      "c": "Pourquoi le registre précise-t-il « l’autre Élam » malgré les mêmes nombres qu’en 2:7 ? La précision dans le nom est l’indice disponible pour distinguer les deux lignes. Le texte ne donne pas de second identifiant pour expliquer le chiffre identique.",
+      "ch": "En Jean 14:22, une précision explicite évite qu’un seul prénom ne décide d’une identité.",
+      "auj": "Dans une liste, quel qualificatif utile puis-je préserver pour éviter de joindre deux entrées qui se ressemblent ?"
+    },
+    "32": {
+      "c": "Pourquoi ne pas confondre cette ligne de Harim avec celle des prêtres en 2:39 ? Le nom est identique, mais le cadre diffère : la seconde entrée appartient au groupe sacerdotal. Rien n’autorise à additionner les deux comme une seule famille sans distinction.",
+      "ch": "En 1 Corinthiens 12:4–6, un même cadre collectif peut contenir des services distincts.",
+      "auj": "Avant de rapprocher deux entrées du même nom, ai-je regardé sous quelle responsabilité elles sont enregistrées ?"
+    },
+    "33": {
+      "c": "Pourquoi les trois lieux Lod, Hadid et Ono sont-ils nommés avant un seul effectif ? Les noms constituent le détail disponible, tandis que le chiffre porte sur l’ensemble de la ligne. Le lecteur ne peut pas en déduire le nombre de chacun.",
+      "ch": "En Actes 15:23, plusieurs lieux sont nommés distinctement dans un même cadre d’adresse.",
+      "auj": "Quel détail puis-je maintenir dans un relevé de groupe tout en reconnaissant la limite des chiffres disponibles ?"
+    },
+    "34": {
+      "c": "Pourquoi lire Jéricho comme lieu ordinaire de retour ici ? La ville connue pour d’autres récits est une adresse de personnes comptées, non un symbole à plaquer sur elles. Son nom ouvre une histoire d’habitants plutôt qu’un nouvel épisode de conquête.",
+      "ch": "En Luc 19:1–10, le même lieu est le cadre de la rencontre de Jésus avec une personne précise.",
+      "auj": "Où puis-je remplacer une image toute faite d’un quartier par l’écoute de ceux qui y vivent ?"
+    },
+    "35": {
+      "c": "Pourquoi le groupe de Senaa, très nombreux, se trouve-t-il à la fin de cette série ? Le registre n’est pas classé par effectifs décroissants. Ce grand nombre ferme la série avant le passage aux fonctions du temple, sans constituer un classement de valeur.",
+      "ch": "En 1 Corinthiens 12:18–21, l’utilité des membres n’est pas déterminée par une seule mesure.",
+      "auj": "Dans un bilan, est-ce que l’ordre choisi pourrait donner à tort l’impression d’un palmarès ?"
+    },
+    "36": {
+      "c": "Pourquoi ouvrir une rubrique pour les prêtres ? Jedaeja et la maison de Josué figurent dans une catégorie liée à un service précis. Ce classement ne donne pas une valeur humaine supérieure aux prêtres ; il indique la fonction documentée.",
+      "ch": "En 1 Corinthiens 12:4–6, distinguer les services n’oblige pas à classer la valeur des personnes.",
+      "auj": "Dans un projet collectif, comment nommer clairement une responsabilité sans en faire un privilège général ?"
+    },
+    "37": {
+      "c": "Pourquoi compter à part les fils d’Immer ? Le registre distingue les maisons sacerdotales à l’intérieur même du service des prêtres. Il ne décrit pas l’activité de chaque membre.",
+      "ch": "En Luc 1:5 et 1:8, l’appartenance de Zacharie à un groupe sacerdotal situe le cadre de son service.",
+      "auj": "Avant d’attribuer une tâche à une équipe entière, puis-je préciser qui en porte réellement la charge ?"
+    },
+    "38": {
+      "c": "Que permet de savoir l’effectif de Paschhur ? Il indique l’importance du groupe dans la liste des prêtres, pas le nombre de personnes présentes simultanément à une cérémonie. Une inscription et le détail du travail restent deux choses distinctes.",
+      "ch": "En Luc 1:8–9, un groupe sacerdotal et le choix d’un prêtre pour un acte précis sont distingués.",
+      "auj": "Dans un effectif inscrit, qui est réellement disponible pour la tâche et qui ne l’est pas ?"
+    },
+    "39": {
+      "c": "Pourquoi le Harim de cette ligne n’est-il pas automatiquement le Harim du verset 32 ? Cette ligne appartient à la rubrique des prêtres. La fonction donne un repère de distinction au-delà du nom partagé.",
+      "ch": "En Romains 12:4–6, les fonctions restent distinguées au sein d’un même corps.",
+      "auj": "Est-ce que mon document permet de distinguer deux personnes de même nom qui exercent des rôles différents ?"
+    },
+    "40": {
+      "c": "Pourquoi ouvrir une rubrique pour les Lévites après celle des prêtres ? Le registre les distingue dans l’organisation du retour. Il ne suffit donc pas d’appeler indistinctement « prêtres » tous ceux qui servent autour du temple.",
+      "ch": "En 1 Corinthiens 12:5, la diversité des services est reconnue devant le même Seigneur.",
+      "auj": "Quel rôle de soutien puis-je nommer avec son intitulé réel plutôt que l’absorber dans celui du responsable le plus visible ?"
+    },
+    "41": {
+      "c": "Pourquoi les chantres ont-ils leur propre ligne ? Le chant est un service repérable dans la communauté restaurée, pas un décor ajouté à la fin. La famille d’Asaph est nommée sans que chacun de ses chants soit décrit.",
+      "ch": "En Colossiens 3:16, le chant fait partie de la manière dont la communauté s’enseigne et s’encourage.",
+      "auj": "Qui prépare le chant ou la musique, et comment reconnaître concrètement ce travail qui s’entend sans toujours se voir ?"
+    },
+    "42": {
+      "c": "Pourquoi compter ceux qui gardent les portes ? Le retour doit aussi restaurer des fonctions de seuil et d’accès. Les familles des portiers sont nommées, puis leur nombre est donné ensemble.",
+      "ch": "En Romains 12:13, l’hospitalité est une responsabilité concrète, pas un supplément sans importance.",
+      "auj": "Qui accueille ou oriente les personnes à l’entrée, et de quoi cette équipe a-t-elle besoin pour bien le faire ?"
+    },
+    "43": {
+      "c": "Qui sont les Néthiniens qui ouvrent une nouvelle liste ? Le registre les identifie comme un groupe affecté au service du temple. Il donne les familles, mais ne permet pas de reconstituer la tâche précise de Tsicha, Hasupha ou Thabbaoth.",
+      "ch": "En 1 Corinthiens 12:22–24, les membres moins prestigieux sont néanmoins nécessaires.",
+      "auj": "Quels travaux réguliers devrais-je identifier avant de remercier seulement ceux qui sont au premier plan ?"
+    },
+    "44": {
+      "c": "Pourquoi redire « les fils de » devant Kéros, Siaha et Padon ? Les trois familles ne deviennent pas anonymes dans la rubrique des Néthiniens. Le verset conserve leur distinction sans inventer des différences de rang.",
+      "ch": "En Romains 16, les salutations retiennent des noms au sein d’un travail commun.",
+      "auj": "Dans une équipe de soutien, puis-je nommer les personnes que l’on remercie souvent sous un seul intitulé ?"
+    },
+    "45": {
+      "c": "Pourquoi un Akkub est-il nommé ici après un autre parmi les portiers ? Le même nom ne suffit pas à identifier un même groupe. La rubrique des Néthiniens fournit le repère à ne pas perdre.",
+      "ch": "En Jean 14:22, une précision évite de confondre deux personnes de même nom.",
+      "auj": "Si deux inscriptions se ressemblent, quel repère de rôle dois-je vérifier avant de les confondre ?"
+    },
+    "46": {
+      "c": "Pourquoi ne pas déduire une parenté de la proximité entre Hagab et Hagaba ? Leurs noms se ressemblent, mais Esdras les présente en deux entrées distinctes. Le registre ne fournit pas le lien qui permettrait de les réunir.",
+      "ch": "En Actes 17:11, vérifier une affirmation demande de distinguer la ressemblance et la preuve.",
+      "auj": "Quel rapprochement que je tiens pour acquis repose surtout sur une ressemblance de nom ?"
+    },
+    "47": {
+      "c": "Pourquoi garder les trois noms de Guiddel, Gachar et Reaja sans raconter leur histoire ? Le document sert ici à reconnaître des familles dans le groupe de service. Il ne nous autorise pas à compléter leur biographie par des suppositions.",
+      "ch": "En 1 Corinthiens 4:5, les intentions cachées ne relèvent pas de notre seule lecture des apparences.",
+      "auj": "Quand j’ai peu d’informations sur quelqu’un, puis-je le nommer sans inventer ce qui l’a motivé ?"
+    },
+    "48": {
+      "c": "Pourquoi le nom Nekoda doit-il être lu avec sa catégorie ? Cette ligne appartient aux serviteurs du temple ; le même nom revient en 2:60 pour une autre série de familles. Aucun lien sûr entre les deux n’est précisé.",
+      "ch": "En Luc 6:15–16, un contexte distinct aide à différencier des noms semblables.",
+      "auj": "Quel titre de section devrais-je préserver avec un nom lorsque je partage seulement un extrait ?"
+    },
+    "49": {
+      "c": "Pourquoi les fils d’Uzza, de Paséach et de Bésaï ne sont-ils pas réduits à un seul nom ? Le service est commun, mais la provenance familiale reste distincte. La ligne ne crée pas une hiérarchie entre les trois.",
+      "ch": "En 1 Corinthiens 12:18–20, les membres distincts font partie d’un même ensemble.",
+      "auj": "Quand plusieurs familles ou équipes assurent le même service, comment garder la trace de chacune ?"
+    },
+    "50": {
+      "c": "Pourquoi les formes des noms de cette ligne ne se ressemblent-elles pas toutes dans les éditions ? Certains noms propres rares ont des graphies ou lectures différentes. Ici Asna, Mehunim et Nephusim identifient les familles telles que la Segond les présente.",
+      "ch": "Luc 1:3–4 encourage le travail d’examen avant une présentation assurée.",
+      "auj": "Si mon registre contient une graphie ancienne différente, puis-je noter la variante à côté du nom connu ?"
+    },
+    "51": {
+      "c": "Pourquoi ne pas tirer un portrait de Bakbuk, Hakupha et Harhur de leur nom seul ? Le verset les inscrit comme familles, sans dire à quoi elles ressemblaient ni comment chacune servait. Un nom rare ne fait pas une biographie.",
+      "ch": "En Jean 1:46–49, Jésus déjoue un jugement fait à partir d’une seule étiquette d’origine.",
+      "auj": "Qu’est-ce que j’ai supposé d’une personne à partir de son nom avant de réellement la connaître ?"
+    },
+    "52": {
+      "c": "Pourquoi Harscha n’est-il pas nécessairement lié à Thel-Harscha au verset 59 ? Ici le nom est celui d’une famille sous la rubrique des Néthiniens ; ensuite il entre dans un nom de lieu. Un élément commun ne suffit pas à créer un lien certain.",
+      "ch": "Actes 18:2 distingue lieu d’origine, résidence et identité personnelle.",
+      "auj": "Quand deux noms se recoupent, puis-je vérifier s’il s’agit d’une personne, d’une famille ou d’un lieu ?"
+    },
+    "53": {
+      "c": "Pourquoi ne pas identifier ce Sisera au personnage du livre des Juges ? Il s’agit ici du nom d’une famille de serviteurs du temple, dans une autre époque et un autre contexte. Le verset n’établit aucun lien avec le chef militaire du récit ancien.",
+      "ch": "En Jean 14:22, un nom connu ne suffit pas à identifier la personne dont le texte parle.",
+      "auj": "Quel nom familier ai-je reconnu si vite que je n’ai pas vérifié ce que la source dit de lui ?"
+    },
+    "54": {
+      "c": "Pourquoi Netsiach et Hathipha sont-ils encore nommés avant de changer de rubrique ? La fin de la liste conserve ses derniers groupes au lieu de sauter directement au total ou au service suivant. La place finale n’est pas une moindre importance.",
+      "ch": "En Matthieu 20:16, Jésus remet en question la valeur qu’on déduit du rang premier ou dernier.",
+      "auj": "Qui se trouve en fin d’une liste et risque d’être oublié lors des remerciements ?"
+    },
+    "55": {
+      "c": "Pourquoi une rubrique liée à Salomon subsiste-t-elle après l’exil ? Le registre préserve une désignation de service héritée. Il ne dit pas que chacune de ces personnes a vécu à l’époque de Salomon, ni que tout statut ancien doit être maintenu.",
+      "ch": "En Luc 22:26–27, Jésus place le service avant le prestige d’un titre.",
+      "auj": "Quel ancien intitulé de fonction devrais-je expliquer plutôt que supposer qu’il décrit encore chaque tâche ?"
+    },
+    "56": {
+      "c": "Pourquoi Guiddel apparaît-il aussi dans la liste précédente ? Le nom est conservé dans deux rubriques. Le registre ne donne pas de preuve que les familles soient une seule et même entrée ni qu’une erreur doive être corrigée.",
+      "ch": "En Romains 12:4, l’appartenance commune n’efface pas la distinction entre fonctions.",
+      "auj": "Dans quel tableau un nom seul ne suffit-il pas pour retrouver le bon rôle ?"
+    },
+    "57": {
+      "c": "Pourquoi cette dernière ligne distingue-t-elle quatre groupes avant de les totaliser ? Elle garde plus de détail que le chiffre global qui suivra. Elle conserve notamment un long nom composé sans en expliquer l’origine.",
+      "ch": "En Romains 16, des noms diversement connus restent attachés à des salutations concrètes.",
+      "auj": "Dans un résumé, quelles identités vaut-il la peine de conserver dans le détail, même si elles allongent la liste ?"
+    },
+    "58": {
+      "c": "Pourquoi donner un seul total pour deux rubriques nommées séparément ? Le nombre porte sur les Néthiniens et les descendants des serviteurs de Salomon ensemble. Le texte ne donne pas dans ce verset une part distincte pour chaque groupe.",
+      "ch": "En 2 Corinthiens 8:21, la clarté d’un compte implique de dire ce que couvre réellement son total.",
+      "auj": "Si je communique un total commun, quelles catégories faut-il indiquer pour éviter qu’on le lise comme un sous-total ?"
+    },
+    "59": {
+      "c": "Pourquoi le texte enregistre-t-il les personnes qui ne peuvent pas prouver leur ascendance ? On connaît leur parcours de retour, mais la preuve réclamée dans ce contexte n’est pas disponible. Le registre ne les efface pas et ne conclut pas qu’elles auraient menti. Le mot « race » de la Segond désigne ici la descendance.",
+      "ch": "En Éphésiens 2:19, l’accueil en Christ ne dépend pas d’un dossier d’origine. Ce contraste n’efface pas le contexte administratif d’Esdras.",
+      "auj": "Comment puis-je distinguer une pièce manquante de l’histoire et de la dignité de la personne qui la présente ?"
+    },
+    "60": {
+      "c": "Pourquoi les trois familles ont-elles un nombre si leur ascendance reste non démontrée ? Delaja, Tobija et Nekoda sont inscrits et comptés. Être retenu dans la mémoire du retour n’équivaut pas à disposer des preuves demandées pour toutes les fonctions.",
+      "ch": "En Luc 10:33, le Samaritain répond à la personne devant lui sans attendre un dossier d’appartenance.",
+      "auj": "Quel service d’accueil puis-je offrir même si une procédure de vérification doit encore suivre son cours ?"
+    },
+    "61": {
+      "c": "Pourquoi expliquer le nom de Barzillaï par un mariage ? Le texte indique qu’un homme a pris le nom de la famille de sa femme. Le verset montre comment un nom porté peut différer d’un repère généalogique, sans jeter de soupçon sur cette union.",
+      "ch": "En Matthieu 1:5–6, des femmes sont nommées et comptent dans la présentation d’une lignée.",
+      "auj": "Quand un nom de famille a changé, quel contexte respectueux puis-je noter au lieu d’en tirer un jugement ?"
+    },
+    "62": {
+      "c": "Qu’est-ce qui est refusé quand les titres ne sont pas trouvés ? Le passage suspend une fonction sacerdotale précise. Il ne dit pas que les personnes sont sans dignité ni qu’elles doivent être effacées du retour.",
+      "ch": "En Hébreux 7:14–16, le sacerdoce de Jésus obéit à un autre principe ; pour le lecteur chrétien, ce registre ne devient pas un test de valeur spirituelle.",
+      "auj": "Dans une vérification d’éligibilité, comment expliquer la limite d’un rôle sans transformer le refus en rejet de la personne ?"
+    },
+    "63": {
+      "c": "Pourquoi dire « jusqu’à ce que » plutôt que prétendre l’affaire définitivement résolue ? Le gouverneur maintient une restriction sur la nourriture sacrée dans l’attente d’un discernement sacerdotal. L’Urim et le Thummim appartiennent au culte ancien ; le récit ne donne pas un mode d’emploi pour les reproduire.",
+      "ch": "En Jacques 1:5, la demande de sagesse ne suppose pas de fabriquer une certitude que personne n’a reçue.",
+      "auj": "Quelle décision puis-je laisser ouverte en disant clairement quelle vérification ou quel avis j’attends ?"
+    },
+    "64": {
+      "c": "Pourquoi donner un total d’assemblée qui ne se reconstitue pas simplement à partir de tous les chiffres précédents ? Le verset transmet le total du rassemblement. Le registre ne fournit pas une méthode certaine pour expliquer toutes les différences d’addition. Il ne faut pas faire disparaître cet écart en changeant les chiffres.",
+      "ch": "En Luc 1:3–4, le soin apporté à un récit encourage à distinguer le résultat établi de l’explication encore inconnue.",
+      "auj": "Si un total ne se réconcilie pas avec ses lignes, puis-je publier les deux et indiquer les limites du calcul ?"
+    },
+    "65": {
+      "c": "Qui n’est pas compris dans le total qui précède ? Le registre distingue les personnes en servitude et mentionne aussi des chanteurs et des chanteuses. Les premiers ne sont pas des salariés libres ; nommer le statut ancien ne revient pas à l’approuver. Cette mention du chant n’est pas nécessairement le même registre que celui des fils d’Asaph.",
+      "ch": "En Philémon 16, Paul demande de recevoir Onésime comme un frère bien-aimé, au-delà d’un statut d’esclave.",
+      "auj": "Dans nos chiffres, quels travailleurs sont comptés à part ou rendus invisibles par leur statut ?"
+    },
+    "66": {
+      "c": "Pourquoi compter des chevaux et des mulets juste après les personnes ? Le registre s’intéresse aussi à ce qui rend le déplacement possible. Il n’indique pas ici à quel trajet précis chaque animal a servi.",
+      "ch": "En Luc 10:34, la monture est un moyen concret de porter secours, et non un détail sans importance.",
+      "auj": "Pour un déplacement collectif, ai-je vérifié le transport réel plutôt que seulement compter les personnes attendues ?"
+    },
+    "67": {
+      "c": "Pourquoi continuer l’inventaire par les chameaux et les ânes ? Les moyens de charge et de déplacement font partie du retour, même s’ils n’ont pas la visibilité des responsables. Le passage ne donne pas la charge portée par chaque espèce.",
+      "ch": "En Galates 6:2, porter une charge est l’image d’une responsabilité partagée ; ici la charge est d’abord matérielle.",
+      "auj": "Quel matériel ou véhicule manque pour qu’un projet déjà décidé puisse commencer sans épuiser ses participants ?"
+    },
+    "68": {
+      "c": "Pourquoi offrir pour rétablir la maison « sur le lieu où elle avait été » ? Les arrivants ne financent pas une construction sans mémoire. Le lieu ancien donne un repère à la continuité qu’ils veulent retrouver. L’offrande est volontaire et le texte dit que plusieurs chefs y participent.",
+      "ch": "En Jean 2:19–22, Jésus reprend autrement l’image du temple ; cette lecture ne retire pas son lieu au projet des revenants.",
+      "auj": "Dans une reconstruction, quel repère précieux faut-il garder et quelle tâche nouvelle faut-il financer concrètement ?"
+    },
+    "69": {
+      "c": "Pourquoi préciser « selon leurs moyens » et compter aussi des tuniques ? Le don est proportionné aux ressources et ne se limite pas à l’or et à l’argent. Les vêtements indiquent des besoins matériels du service à venir. Un même projet peut recevoir des biens de natures différentes.",
+      "ch": "En 2 Corinthiens 8:12–13, le don est accueilli selon ce que la personne a, sans lui imposer la détresse.",
+      "auj": "Quel objet ou service utile puis-je offrir à ma mesure plutôt que me sentir obligé de donner la même somme qu’une autre personne ?"
+    },
+    "70": {
+      "c": "Pourquoi finir par les villes plutôt que par un chiffre ? L’objet du retour n’est pas seulement de compter ou de collecter : les personnes s’installent et reprennent une vie locale. La fin répond à « chacun dans sa ville » au verset 1.",
+      "ch": "En Actes 2:46, la vie communautaire se construit aussi dans les maisons et pas seulement dans un lieu central.",
+      "auj": "Après un grand lancement, quel suivi local aidera les personnes à s’installer réellement dans la durée ?"
+    }
   }
 }

@@ -29078,5 +29078,565 @@
       "tr": "he‘alot haggolah",
       "note": "La formule évoque la remontée de la communauté exilée. Elle associe le transport des biens au retour des personnes."
     }
+  ],
+  "14:2:1": [
+    {
+      "fr": "chacun dans sa ville",
+      "heb": "אִישׁ לְעִירוֹ",
+      "tr": "ish le‘iro",
+      "note": "Littéralement « chacun vers sa ville ». La destination est précise, au-delà du retour en général."
+    }
+  ],
+  "14:2:2": [
+    {
+      "fr": "avec Zorobabel",
+      "heb": "עִם זְרֻבָּבֶל",
+      "tr": "‘im Zerouvavel",
+      "note": "La préposition signifie « avec ». Le premier nom ouvre une liste de responsables."
+    }
+  ],
+  "14:2:3": [
+    {
+      "fr": "Pareosch",
+      "heb": "פַרְעֹשׁ",
+      "tr": "Par‘osh",
+      "note": "C’est le nom sous lequel le groupe familial est inscrit."
+    }
+  ],
+  "14:2:4": [
+    {
+      "fr": "Schephathia",
+      "heb": "שְׁפַטְיָה",
+      "tr": "Shefatya",
+      "note": "L’hébreu donne le nom de famille rendu par Schephathia dans la Segond."
+    }
+  ],
+  "14:2:5": [
+    {
+      "fr": "Arach",
+      "heb": "אָרַח",
+      "tr": "Araḥ",
+      "note": "Le nom identifie le groupe dans les deux listes. Ce n’est pas le nom qui varie ici."
+    }
+  ],
+  "14:2:6": [
+    {
+      "fr": "Pachath-Moab",
+      "heb": "פַחַת מוֹאָב",
+      "tr": "Paḥat Moav",
+      "note": "Les deux mots forment le nom d’un groupe enregistré. Le verset nomme ensuite deux branches."
+    }
+  ],
+  "14:2:7": [
+    {
+      "fr": "Elam",
+      "heb": "עֵילָם",
+      "tr": "‘Elam",
+      "note": "Ce nom revient au verset 31 avec une précision qui distingue l’autre groupe."
+    }
+  ],
+  "14:2:8": [
+    {
+      "fr": "Zatthu",
+      "heb": "זַתּוּא",
+      "tr": "Zattou",
+      "note": "Ce nom de groupe est transcrit Zatthu dans la Segond."
+    }
+  ],
+  "14:2:9": [
+    {
+      "fr": "Zaccaï",
+      "heb": "זַכָּי",
+      "tr": "Zakkay",
+      "note": "C’est ici un nom de groupe familial, non une description de son caractère."
+    }
+  ],
+  "14:2:10": [
+    {
+      "fr": "Bani",
+      "heb": "בָנִי",
+      "tr": "Bani",
+      "note": "Cette forme est celle d’Esdras 2:10. La comparaison avec Néhémie appartient à une autre liste."
+    }
+  ],
+  "14:2:11": [
+    {
+      "fr": "Bébaï",
+      "heb": "בֵבָי",
+      "tr": "Bevay",
+      "note": "Le nom de la famille reparaît au chapitre 8 dans un autre groupe de départ."
+    }
+  ],
+  "14:2:12": [
+    {
+      "fr": "Azgad",
+      "heb": "עַזְגָּד",
+      "tr": "‘Azgad",
+      "note": "C’est le nom du groupe. Esdras 8:12 l’utilisera dans un autre registre."
+    }
+  ],
+  "14:2:13": [
+    {
+      "fr": "Adonikam",
+      "heb": "אֲדֹנִיקָם",
+      "tr": "Adoniqam",
+      "note": "Le nom détermine à quel groupe le chiffre de la ligne est rattaché."
+    }
+  ],
+  "14:2:14": [
+    {
+      "fr": "Bigvaï",
+      "heb": "בִגְוָי",
+      "tr": "Vigvay",
+      "note": "Le nom se retrouve au verset 2. Ici il vient après « fils de »."
+    }
+  ],
+  "14:2:15": [
+    {
+      "fr": "Adin",
+      "heb": "עָדִין",
+      "tr": "‘Adin",
+      "note": "Ce nom désigne la famille inscrite ; le texte ne donne pas une biographie."
+    }
+  ],
+  "14:2:16": [
+    {
+      "fr": "Ather",
+      "heb": "אָטֵר",
+      "tr": "Ater",
+      "note": "Ce nom est suivi d’un repère de famille spécifique dans ce verset."
+    }
+  ],
+  "14:2:17": [
+    {
+      "fr": "Betsaï",
+      "heb": "בֵצָי",
+      "tr": "Vetsay",
+      "note": "La Segond transcrit ainsi le nom attaché à cet effectif."
+    }
+  ],
+  "14:2:18": [
+    {
+      "fr": "Jora",
+      "heb": "יוֹרָה",
+      "tr": "Yorah",
+      "note": "Esdras donne Yorah ; le passage parallèle de Néhémie présente un autre nom."
+    }
+  ],
+  "14:2:19": [
+    {
+      "fr": "Haschum",
+      "heb": "חָשֻׁם",
+      "tr": "Ḥashoum",
+      "note": "Le mot fonctionne dans cette phrase comme nom du groupe compté."
+    }
+  ],
+  "14:2:20": [
+    {
+      "fr": "Guibbar",
+      "heb": "גִבָּר",
+      "tr": "Gibbar",
+      "note": "La forme est Gibbar dans ce registre. La ligne parallèle peut être rapprochée sans être identique."
+    }
+  ],
+  "14:2:21": [
+    {
+      "fr": "Bethléhem",
+      "heb": "בֵית לָחֶם",
+      "tr": "Beit Leḥem",
+      "note": "Les deux mots forment le toponyme Bethléhem. Il est ici un repère de provenance ou d’appartenance."
+    }
+  ],
+  "14:2:22": [
+    {
+      "fr": "les gens de Nethopha",
+      "heb": "אַנְשֵׁי נְטֹפָה",
+      "tr": "anshei Netofah",
+      "note": "La tournure signifie « les gens de Netofa ». Elle se distingue de « les fils de »."
+    }
+  ],
+  "14:2:23": [
+    {
+      "fr": "Anathoth",
+      "heb": "עֲנָתוֹת",
+      "tr": "‘Anatot",
+      "note": "Le nom est ici un toponyme associé à un groupe du retour."
+    }
+  ],
+  "14:2:24": [
+    {
+      "fr": "Azmaveth",
+      "heb": "עַזְמָוֶת",
+      "tr": "‘Azmavet",
+      "note": "Ce nom identifie le groupe. La formulation « fils de » ne suffit pas à préciser ici la nature de tous leurs liens."
+    }
+  ],
+  "14:2:25": [
+    {
+      "fr": "de Kephira",
+      "heb": "כְּפִירָה",
+      "tr": "Kefirah",
+      "note": "Le nom est le deuxième des trois lieux associés au même effectif."
+    }
+  ],
+  "14:2:26": [
+    {
+      "fr": "Rama",
+      "heb": "הָרָמָה",
+      "tr": "haRamah",
+      "note": "Le lieu est nommé avec l’article hébreu avant Guéba."
+    }
+  ],
+  "14:2:27": [
+    {
+      "fr": "Micmas",
+      "heb": "מִכְמָס",
+      "tr": "Mikhmas",
+      "note": "Le toponyme suit « les gens de » dans ce registre."
+    }
+  ],
+  "14:2:28": [
+    {
+      "fr": "Béthel",
+      "heb": "בֵית אֵל",
+      "tr": "Beit El",
+      "note": "Le toponyme signifie littéralement « maison de Dieu ». Son sens de nom propre prime dans cette ligne."
+    }
+  ],
+  "14:2:29": [
+    {
+      "fr": "Nebo",
+      "heb": "נְבוֹ",
+      "tr": "Nevo",
+      "note": "La Segond transcrit ce nom Nebo ; le verset ne précise pas davantage son identification."
+    }
+  ],
+  "14:2:30": [
+    {
+      "fr": "Magbisch",
+      "heb": "מַגְבִּישׁ",
+      "tr": "Magbish",
+      "note": "Le nom est attesté dans cette ligne ; le passage n’en fournit pas de localisation certaine."
+    }
+  ],
+  "14:2:31": [
+    {
+      "fr": "l'autre Elam",
+      "heb": "עֵילָם אַחֵר",
+      "tr": "‘Elam aḥer",
+      "note": "L’adjectif aḥer signifie « autre ». Il est l’indice de distinction fourni par le registre."
+    }
+  ],
+  "14:2:32": [
+    {
+      "fr": "Harim",
+      "heb": "חָרִם",
+      "tr": "Ḥarim",
+      "note": "Le même nom paraît au verset 39 dans une autre catégorie du registre."
+    }
+  ],
+  "14:2:33": [
+    {
+      "fr": "Hadid",
+      "heb": "חָדִיד",
+      "tr": "Ḥadid",
+      "note": "Ce nom est placé entre Lod et Ono dans l’entrée groupée."
+    }
+  ],
+  "14:2:34": [
+    {
+      "fr": "Jéricho",
+      "heb": "יְרֵחוֹ",
+      "tr": "Yereḥo",
+      "note": "Le nom de la ville situe l’entrée ; le verset ne donne pas de récit individuel."
+    }
+  ],
+  "14:2:35": [
+    {
+      "fr": "Senaa",
+      "heb": "סְנָאָה",
+      "tr": "Sena’ah",
+      "note": "Le nom clôt cette série d’entrées avant la rubrique des prêtres."
+    }
+  ],
+  "14:2:36": [
+    {
+      "fr": "Sacrificateurs",
+      "heb": "הַכֹּהֲנִים",
+      "tr": "hakkohanim",
+      "note": "Le mot désigne les prêtres chargés du culte."
+    }
+  ],
+  "14:2:37": [
+    {
+      "fr": "Immer",
+      "heb": "אִמֵּר",
+      "tr": "Immer",
+      "note": "C’est le nom de la maison sacerdotale recensée."
+    }
+  ],
+  "14:2:38": [
+    {
+      "fr": "Paschhur",
+      "heb": "פַשְׁחוּר",
+      "tr": "Pashḥour",
+      "note": "Le nom identifie l’une des quatre maisons sacerdotales nommées dans cette série."
+    }
+  ],
+  "14:2:39": [
+    {
+      "fr": "Harim",
+      "heb": "חָרִם",
+      "tr": "Ḥarim",
+      "note": "Le nom est identique à celui du verset 32, mais la rubrique est différente."
+    }
+  ],
+  "14:2:40": [
+    {
+      "fr": "Lévites",
+      "heb": "הַלְוִיִּם",
+      "tr": "haleviyyim",
+      "note": "Le mot désigne les Lévites. Ils sont ici recensés à part des prêtres."
+    }
+  ],
+  "14:2:41": [
+    {
+      "fr": "Chantres",
+      "heb": "הַמְשֹׁרְרִים",
+      "tr": "hameshorerim",
+      "note": "Le participe pluriel désigne les personnes qui chantent. Le registre nomme ensuite la famille d’Asaph."
+    }
+  ],
+  "14:2:42": [
+    {
+      "fr": "des portiers",
+      "heb": "הַשֹּׁעֲרִים",
+      "tr": "hashsho‘arim",
+      "note": "Le mot désigne les portiers ou gardiens des portes. Six groupes sont enregistrés dans la ligne."
+    }
+  ],
+  "14:2:43": [
+    {
+      "fr": "Néthiniens",
+      "heb": "הַנְּתִינִים",
+      "tr": "hannetinim",
+      "note": "Le terme désigne ce groupe de serviteurs du temple. Il évoque ceux qui ont été assignés à un service."
+    }
+  ],
+  "14:2:44": [
+    {
+      "fr": "Kéros",
+      "heb": "קֵרֹס",
+      "tr": "Qeros",
+      "note": "Le nom ouvre cette série de trois familles dans la rubrique des Néthiniens."
+    }
+  ],
+  "14:2:45": [
+    {
+      "fr": "Akkub",
+      "heb": "עַקּוּב",
+      "tr": "‘Aqqouv",
+      "note": "Le nom revient au verset 42 dans la rubrique des portiers."
+    }
+  ],
+  "14:2:46": [
+    {
+      "fr": "Hagab",
+      "heb": "חָגָב",
+      "tr": "Ḥagav",
+      "note": "Le nom se distingue de Hagaba, écrit à la ligne précédente."
+    }
+  ],
+  "14:2:47": [
+    {
+      "fr": "Reaja",
+      "heb": "רְאָיָה",
+      "tr": "Re’ayah",
+      "note": "Le nom clôt cette ligne dans le groupe des Néthiniens."
+    }
+  ],
+  "14:2:48": [
+    {
+      "fr": "Nekoda",
+      "heb": "נְקוֹדָא",
+      "tr": "Neqoda",
+      "note": "Cette forme est aussi présente en 2:60, dans un autre cadre."
+    }
+  ],
+  "14:2:49": [
+    {
+      "fr": "Paséach",
+      "heb": "פָסֵחַ",
+      "tr": "Faseaḥ",
+      "note": "Le nom occupe la deuxième place de la ligne. Le verset ne décrit pas de tâche propre à cette famille."
+    }
+  ],
+  "14:2:50": [
+    {
+      "fr": "Asna",
+      "heb": "אַסְנָה",
+      "tr": "Asnah",
+      "note": "Ce premier nom est le repère retenu ici. D’autres noms de la ligne présentent des variantes de lecture."
+    }
+  ],
+  "14:2:51": [
+    {
+      "fr": "Bakbuk",
+      "heb": "בַקְבּוּק",
+      "tr": "Vaqbouq",
+      "note": "La forme est employée comme nom propre à la tête de cette ligne."
+    }
+  ],
+  "14:2:52": [
+    {
+      "fr": "Harscha",
+      "heb": "חַרְשָׁא",
+      "tr": "Ḥarsha",
+      "note": "Ce mot fonctionne ici comme nom de famille, dans la dernière position de la ligne."
+    }
+  ],
+  "14:2:53": [
+    {
+      "fr": "Sisera",
+      "heb": "סִיסְרָא",
+      "tr": "Sisra",
+      "note": "C’est le nom inscrit sous cette rubrique ; le verset ajoute Barkos et Thamach dans la même ligne."
+    }
+  ],
+  "14:2:54": [
+    {
+      "fr": "Hathipha",
+      "heb": "חֲטִיפָא",
+      "tr": "Ḥatifa",
+      "note": "Ce nom clôt la série des familles des Néthiniens."
+    }
+  ],
+  "14:2:55": [
+    {
+      "fr": "serviteurs de Salomon",
+      "heb": "עַבְדֵי שְׁלֹמֹה",
+      "tr": "‘avdei Shelomo",
+      "note": "Les mots signifient serviteurs de Salomon. La rubrique parle des descendants de ce groupe."
+    }
+  ],
+  "14:2:56": [
+    {
+      "fr": "Guiddel",
+      "heb": "גִדֵּל",
+      "tr": "Giddel",
+      "note": "Le nom repris du verset 47 est ici placé dans la rubrique des serviteurs de Salomon."
+    }
+  ],
+  "14:2:57": [
+    {
+      "fr": "d'Ami",
+      "heb": "אָמִי",
+      "tr": "Ami",
+      "note": "Ce nom termine la liste des familles rattachées aux serviteurs de Salomon."
+    }
+  ],
+  "14:2:58": [
+    {
+      "fr": "Total des Néthiniens",
+      "heb": "כָּל הַנְּתִינִים",
+      "tr": "kol hannetinim",
+      "note": "Kol signifie « tout » ou « l’ensemble de ». Le total inclut aussi le deuxième groupe énoncé ensuite."
+    }
+  ],
+  "14:2:59": [
+    {
+      "fr": "leur maison paternelle",
+      "heb": "בֵּית אֲבוֹתָם",
+      "tr": "beit avotam",
+      "note": "La formule signifie la maison de leurs pères, un repère de filiation."
+    }
+  ],
+  "14:2:60": [
+    {
+      "fr": "Tobija",
+      "heb": "טוֹבִיָּה",
+      "tr": "Toviyyah",
+      "note": "Le nom occupe la deuxième place du groupe compté dans cette ligne."
+    }
+  ],
+  "14:2:61": [
+    {
+      "fr": "appelé de leur nom",
+      "heb": "וַיִּקָּרֵא עַל שְׁמָם",
+      "tr": "vayyiqqare ‘al shemam",
+      "note": "La formulation rattache le nom porté à la famille nommée dans le récit."
+    }
+  ],
+  "14:2:62": [
+    {
+      "fr": "du sacerdoce",
+      "heb": "מִן הַכְּהֻנָּה",
+      "tr": "min hakkehounnah",
+      "note": "Le mot kehounnah désigne la fonction sacerdotale. C’est la fonction dont il est question."
+    }
+  ],
+  "14:2:63": [
+    {
+      "fr": "l'urim et le thummim",
+      "heb": "לְאוּרִים וּלְתֻמִּים",
+      "tr": "le’ourim ouletoummim",
+      "note": "Ces noms désignent des moyens anciens de consultation sacerdotale, dont le fonctionnement exact reste incertain."
+    }
+  ],
+  "14:2:64": [
+    {
+      "fr": "L'assemblée tout entière",
+      "heb": "כָּל הַקָּהָל",
+      "tr": "kol haqqahal",
+      "note": "Le mot qahal désigne l’assemblée. La formule donne le périmètre du total qui suit."
+    }
+  ],
+  "14:2:65": [
+    {
+      "fr": "chantres et chanteuses",
+      "heb": "מְשֹׁרְרִים וּמְשֹׁרְרוֹת",
+      "tr": "meshorerim oumeshorerot",
+      "note": "Les formes masculine et féminine désignent explicitement des gens qui chantent."
+    }
+  ],
+  "14:2:66": [
+    {
+      "fr": "mulets",
+      "heb": "פִּרְדֵיהֶם",
+      "tr": "pirdeihem",
+      "note": "Le terme signifie « leurs mulets » ; le suffixe marque le lien avec le groupe recensé."
+    }
+  ],
+  "14:2:67": [
+    {
+      "fr": "chameaux",
+      "heb": "גְּמַלֵּיהֶם",
+      "tr": "gemalleihem",
+      "note": "Le possessif dit « leurs chameaux ». Les ânes sont comptés ensuite dans cette ligne."
+    }
+  ],
+  "14:2:68": [
+    {
+      "fr": "des offrandes volontaires",
+      "heb": "הִתְנַדְּבוּ",
+      "tr": "hitnaddevou",
+      "note": "Le verbe signifie se porter volontaire ou offrir de plein gré."
+    }
+  ],
+  "14:2:69": [
+    {
+      "fr": "selon leurs moyens",
+      "heb": "כְּכֹחָם",
+      "tr": "kekhoḥam",
+      "note": "La forme signifie « selon leur force » ou leur capacité. Elle qualifie la manière de donner."
+    }
+  ],
+  "14:2:70": [
+    {
+      "fr": "dans leurs villes",
+      "heb": "בְּעָרֵיהֶם",
+      "tr": "be‘areihem",
+      "note": "Le possessif signifie « leurs ». La formule de résidence est répétée dans le verset."
+    }
   ]
 }

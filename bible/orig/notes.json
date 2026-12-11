@@ -36510,5 +36510,397 @@
       "tr": "legoralekha",
       "note": "Hébreu : « Pour ton lot », la part qui revient à Daniel, et non une conquête qu’il doit mener."
     }
+  ],
+  "65:1:1": [
+    {
+      "fr": "Révélation",
+      "heb": "Ἀποκάλυψις",
+      "tr": "apokalypsis",
+      "note": "Grec (SBLGNT) : Dévoilement : le titre indique que quelque chose est rendu visible, non que tout doit rester énigmatique."
+    }
+  ],
+  "65:1:2": [
+    {
+      "fr": "a attesté",
+      "heb": "ἐμαρτύρησεν",
+      "tr": "emartyrēsen",
+      "note": "Grec (SBLGNT) : Verbe du témoignage : Jean rapporte ce dont il se présente comme témoin."
+    }
+  ],
+  "65:1:3": [
+    {
+      "fr": "qui gardent",
+      "heb": "τηροῦντες",
+      "tr": "tērountes",
+      "note": "Grec (SBLGNT) : Participe signifiant garder, tenir ou observer ce qui a été reçu."
+    }
+  ],
+  "65:1:4": [
+    {
+      "fr": "aux sept Églises",
+      "heb": "ἑπτὰ ἐκκλησίαις",
+      "tr": "hepta ekklēsiais",
+      "note": "Grec (SBLGNT) : Le mot désigne des assemblées concrètes ; « Asie » réfère ici à une région de l’Empire romain."
+    }
+  ],
+  "65:1:5": [
+    {
+      "fr": "qui nous a délivrés",
+      "heb": "λύσαντι",
+      "tr": "lysanti",
+      "note": "Grec (SBLGNT) : Le SBLGNT lit un verbe signifiant délier ou libérer. Des manuscrits lisent « laver », d’où la différence entre certaines traductions."
+    }
+  ],
+  "65:1:6": [
+    {
+      "fr": "un royaume",
+      "heb": "βασιλείαν",
+      "tr": "basileian",
+      "note": "Grec (SBLGNT) : Nom singulier : Jésus fait des croyants un royaume, puis les qualifie de prêtres."
+    }
+  ],
+  "65:1:7": [
+    {
+      "fr": "avec les nuées",
+      "heb": "μετὰ τῶν νεφελῶν",
+      "tr": "meta tōn nephelōn",
+      "note": "Grec (SBLGNT) : Expression de venue avec les nuées, en écho à la figure de Daniel 7:13."
+    }
+  ],
+  "65:1:8": [
+    {
+      "fr": "l'alpha et l'oméga",
+      "heb": "τὸ Ἄλφα καὶ τὸ Ὦ",
+      "tr": "to Alpha kai to Ō",
+      "note": "Grec (SBLGNT) : Première et dernière lettres de l’alphabet grec : l’image embrasse toute la durée."
+    }
+  ],
+  "65:1:9": [
+    {
+      "fr": "qui ai part avec vous",
+      "heb": "συγκοινωνὸς",
+      "tr": "synkoinōnos",
+      "note": "Grec (SBLGNT) : Une personne qui partage une réalité avec d’autres, plutôt qu’un observateur extérieur."
+    }
+  ],
+  "65:1:10": [
+    {
+      "fr": "au jour du Seigneur",
+      "heb": "κυριακῇ ἡμέρᾳ",
+      "tr": "kyriakē hēmera",
+      "note": "Grec (SBLGNT) : « Jour appartenant au Seigneur », compris couramment comme le dimanche ; le verset n’en donne pas le numéro du jour."
+    }
+  ],
+  "65:1:11": [
+    {
+      "fr": "écris-le dans un livre",
+      "heb": "γράψον εἰς βιβλίον",
+      "tr": "grapson eis biblion",
+      "note": "Grec (SBLGNT) : Impératif d’écrire dans un rouleau ou un livre, destiné à être envoyé."
+    }
+  ],
+  "65:1:12": [
+    {
+      "fr": "sept chandeliers",
+      "heb": "ἑπτὰ λυχνίας",
+      "tr": "hepta lychnias",
+      "note": "Grec (SBLGNT) : Porte-lampes ; le verset 20 donnera leur sens dans la vision."
+    }
+  ],
+  "65:1:13": [
+    {
+      "fr": "au milieu",
+      "heb": "ἐν μέσῳ",
+      "tr": "en mesō",
+      "note": "Grec (SBLGNT) : Expression spatiale : la figure se trouve au milieu des porte-lampes."
+    }
+  ],
+  "65:1:14": [
+    {
+      "fr": "blancs",
+      "heb": "λευκαὶ",
+      "tr": "leukai",
+      "note": "Grec (SBLGNT) : Adjectif au féminin pluriel, accordé avec les cheveux ; suivent les comparaisons de laine et de neige."
+    }
+  ],
+  "65:1:15": [
+    {
+      "fr": "comme le bruit de grandes eaux",
+      "heb": "ὑδάτων πολλῶν",
+      "tr": "hydatōn pollōn",
+      "note": "Grec (SBLGNT) : « De nombreuses eaux », comparaison employée pour la force de la voix."
+    }
+  ],
+  "65:1:16": [
+    {
+      "fr": "De sa bouche",
+      "heb": "ἐκ τοῦ στόματος",
+      "tr": "ek tou stomatos",
+      "note": "Grec (SBLGNT) : « Hors de la bouche » précise l’origine de l’image de l’épée."
+    }
+  ],
+  "65:1:17": [
+    {
+      "fr": "Ne crains point",
+      "heb": "Μὴ φοβοῦ",
+      "tr": "mē phobou",
+      "note": "Grec (SBLGNT) : Impératif négatif adressé à Jean déjà tombé, et non jugement de sa peur."
+    }
+  ],
+  "65:1:18": [
+    {
+      "fr": "les clefs",
+      "heb": "κλεῖς",
+      "tr": "kleis",
+      "note": "Grec (SBLGNT) : Image d’autorité ; ici les clés sont celles de la mort et du séjour des morts."
+    }
+  ],
+  "65:1:19": [
+    {
+      "fr": "Écris donc",
+      "heb": "γράψον οὖν",
+      "tr": "grapson oun",
+      "note": "Grec (SBLGNT) : « Écris donc », le lien logique rattache la mission à ce que le Vivant vient de dire."
+    }
+  ],
+  "65:1:20": [
+    {
+      "fr": "les anges des sept Églises",
+      "heb": "ἄγγελοι",
+      "tr": "angeloi",
+      "note": "Grec (SBLGNT) : Le mot peut signifier anges ou messagers. Le texte identifie les étoiles à eux sans préciser leur statut."
+    }
+  ],
+  "65:2:1": [
+    {
+      "fr": "celui qui marche",
+      "heb": "ὁ περιπατῶν",
+      "tr": "ho peripatōn",
+      "note": "Grec (SBLGNT) : Participe décrivant celui qui marche parmi les lampes."
+    }
+  ],
+  "65:2:2": [
+    {
+      "fr": "tu as éprouvé",
+      "heb": "ἐπείρασας",
+      "tr": "epeirasas",
+      "note": "Grec (SBLGNT) : « Tu as mis à l’épreuve », ici des prétentions à l’autorité apostolique."
+    }
+  ],
+  "65:2:3": [
+    {
+      "fr": "à cause de mon nom",
+      "heb": "διὰ τὸ ὄνομά μου",
+      "tr": "dia to onoma mou",
+      "note": "Grec (SBLGNT) : Motif de ce que la communauté a porté : le nom de Jésus."
+    }
+  ],
+  "65:2:4": [
+    {
+      "fr": "ton premier amour",
+      "heb": "τὴν πρώτην",
+      "tr": "tēn prōtēn",
+      "note": "Grec (SBLGNT) : « Le premier » qualifie l’amour dans le verset ; le texte n’en précise pas un seul objet exclusif."
+    }
+  ],
+  "65:2:5": [
+    {
+      "fr": "repens-toi",
+      "heb": "μετανόησον",
+      "tr": "metanoēson",
+      "note": "Grec (SBLGNT) : Impératif qui appelle à se réorienter ; il est suivi d’une action à pratiquer."
+    }
+  ],
+  "65:2:6": [
+    {
+      "fr": "les oeuvres des Nicolaïtes",
+      "heb": "τὰ ἔργα",
+      "tr": "ta erga",
+      "note": "Grec (SBLGNT) : « Les actes » : le verset nomme ici ce qu’il condamne, sans décrire précisément le groupe."
+    }
+  ],
+  "65:2:7": [
+    {
+      "fr": "l'arbre de vie",
+      "heb": "τοῦ ξύλου τῆς ζωῆς",
+      "tr": "tou xylou tēs zōēs",
+      "note": "Grec (SBLGNT) : Image de l’arbre de Genèse 2–3 ; elle reviendra dans la vision finale."
+    }
+  ],
+  "65:2:8": [
+    {
+      "fr": "qui est revenu à la vie",
+      "heb": "ἔζησεν",
+      "tr": "ezēsen",
+      "note": "Grec (SBLGNT) : Aoriste de « vivre » ; le contraste avec la mort donne ici le sens de revenir à la vie."
+    }
+  ],
+  "65:2:9": [
+    {
+      "fr": "bien que tu sois riche",
+      "heb": "πλούσιος εἶ",
+      "tr": "plousios ei",
+      "note": "Grec (SBLGNT) : « Tu es riche », en contraste avec la pauvreté matérielle que le Christ vient de reconnaître."
+    }
+  ],
+  "65:2:10": [
+    {
+      "fr": "la couronne de vie",
+      "heb": "στέφανον τῆς ζωῆς",
+      "tr": "stephanon tēs zōēs",
+      "note": "Grec (SBLGNT) : Couronne de victoire ou d’honneur ; ici la vie est ce que le Christ promet."
+    }
+  ],
+  "65:2:11": [
+    {
+      "fr": "la seconde mort",
+      "heb": "θανάτου τοῦ δευτέρου",
+      "tr": "thanatou tou deuterou",
+      "note": "Grec (SBLGNT) : Expression reprise et explicitée dans la vision finale (Apocalypse 20:14)."
+    }
+  ],
+  "65:2:12": [
+    {
+      "fr": "à deux tranchants",
+      "heb": "δίστομον",
+      "tr": "distomon",
+      "note": "Grec (SBLGNT) : Littéralement « à deux bouches », adjectif de ce qui coupe des deux côtés."
+    }
+  ],
+  "65:2:13": [
+    {
+      "fr": "mon témoin fidèle",
+      "heb": "ὁ μάρτυς μου",
+      "tr": "ho martys mou",
+      "note": "Grec (SBLGNT) : « Mon témoin » ; le titre « fidèle » rapproche Antipas du titre donné à Jésus en 1:5."
+    }
+  ],
+  "65:2:14": [
+    {
+      "fr": "une pierre d'achoppement",
+      "heb": "σκάνδαλον",
+      "tr": "skandalon",
+      "note": "Grec (SBLGNT) : Obstacle qui fait tomber ; image appliquée ici au conseil attribué à Balaam."
+    }
+  ],
+  "65:2:15": [
+    {
+      "fr": "attachés pareillement",
+      "heb": "κρατοῦντας",
+      "tr": "kratountas",
+      "note": "Grec (SBLGNT) : Participe de « tenir fermement », employé ici pour un enseignement reçu."
+    }
+  ],
+  "65:2:16": [
+    {
+      "fr": "avec l'épée de ma bouche",
+      "heb": "τοῦ στόματός μου",
+      "tr": "tou stomatos mou",
+      "note": "Grec (SBLGNT) : « De ma bouche » : l’image prolonge 1:16 et identifie celui qui prononce le jugement."
+    }
+  ],
+  "65:2:17": [
+    {
+      "fr": "un nom nouveau",
+      "heb": "ὄνομα καινὸν",
+      "tr": "onoma kainon",
+      "note": "Grec (SBLGNT) : Nom neuf ou renouvelé ; la fonction exacte du caillou blanc reste discutée."
+    }
+  ],
+  "65:2:18": [
+    {
+      "fr": "le Fils de Dieu",
+      "heb": "ὁ υἱὸς τοῦ θεοῦ",
+      "tr": "ho huios tou theou",
+      "note": "Grec (SBLGNT) : Titre explicite de celui qui parle, avec les images visuelles de 1:14–15."
+    }
+  ],
+  "65:2:19": [
+    {
+      "fr": "ton fidèle service",
+      "heb": "διακονίαν",
+      "tr": "diakonian",
+      "note": "Grec (SBLGNT) : « Service » ; un élément distinct de l’amour, de la foi et de la constance."
+    }
+  ],
+  "65:2:20": [
+    {
+      "fr": "tu laisses",
+      "heb": "ἀφεῖς",
+      "tr": "apheis",
+      "note": "Grec (SBLGNT) : Verbe au sens de laisser faire ; le premier reproche vise aussi la communauté qui tolère."
+    }
+  ],
+  "65:2:21": [
+    {
+      "fr": "Je lui ai donné du temps",
+      "heb": "ἔδωκα αὐτῇ χρόνον",
+      "tr": "edōka autē chronon",
+      "note": "Grec (SBLGNT) : Un temps lui a été donné : le délai est présenté comme une possibilité de changer."
+    }
+  ],
+  "65:2:22": [
+    {
+      "fr": "à moins qu'ils ne se repentent",
+      "heb": "ἐὰν μὴ μετανοήσωσιν",
+      "tr": "ean mē metanoēsōsin",
+      "note": "Grec (SBLGNT) : Condition qui garde ouverte une réorientation pour ceux qui participent aux actes."
+    }
+  ],
+  "65:2:23": [
+    {
+      "fr": "les reins et les coeurs",
+      "heb": "νεφροὺς καὶ καρδίας",
+      "tr": "nephrous kai kardias",
+      "note": "Grec (SBLGNT) : Expression biblique pour la vie intérieure et les intentions, en écho à Jérémie 17:10."
+    }
+  ],
+  "65:2:24": [
+    {
+      "fr": "d'autre fardeau",
+      "heb": "ἄλλο βάρος",
+      "tr": "allo baros",
+      "note": "Grec (SBLGNT) : « Un autre poids » : le Christ refuse une obligation supplémentaire aux autres membres de Thyatire."
+    }
+  ],
+  "65:2:25": [
+    {
+      "fr": "retenez-le",
+      "heb": "κρατήσατε",
+      "tr": "kratēsate",
+      "note": "Grec (SBLGNT) : Impératif de « tenir fermement », appliqué ici à ce qu’ils ont déjà."
+    }
+  ],
+  "65:2:26": [
+    {
+      "fr": "qui gardera jusqu'à la fin",
+      "heb": "τηρῶν ἄχρι τέλους",
+      "tr": "tērōn achri telous",
+      "note": "Grec (SBLGNT) : Participe décrivant le fait de garder jusqu’au terme ; c’est le passage même qui définit la victoire."
+    }
+  ],
+  "65:2:27": [
+    {
+      "fr": "Il les paîtra",
+      "heb": "ποιμανεῖ",
+      "tr": "poimanei",
+      "note": "Grec (SBLGNT) : Futur de « faire paître, gouverner en berger » ; le verset reprend l’image du Psaume 2:9."
+    }
+  ],
+  "65:2:28": [
+    {
+      "fr": "l'étoile du matin",
+      "heb": "τὸν ἀστέρα τὸν πρωϊνόν",
+      "tr": "ton astera ton prōinon",
+      "note": "Grec (SBLGNT) : Image de l’astre qui annonce le matin ; reprise en Apocalypse 22:16."
+    }
+  ],
+  "65:2:29": [
+    {
+      "fr": "Que celui qui a des oreilles entende",
+      "heb": "ἀκουσάτω",
+      "tr": "akousatō",
+      "note": "Grec (SBLGNT) : Impératif : « qu’il écoute ». La formule vise l’accueil du message."
+    }
   ]
 }

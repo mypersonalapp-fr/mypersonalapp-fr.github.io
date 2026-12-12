@@ -1539,6 +1539,12 @@
       "heb": "אָנֹכִי אֱלֹהֵי אַבְרָהָם אָבִיךָ",
       "tr": "anokhi Elohey Avraham avikha",
       "note": "Isaac a dû creuser plusieurs puits, que les Philistins lui ont disputés. La nuit, Dieu se présente comme le Dieu de son père, et il lui renouvelle la promesse. La foi reçue des parents devient personnelle : Isaac bâtit lui-même un autel (verset 25)."
+    },
+    {
+      "fr": "ne crains point",
+      "heb": "אַל תִּירָא",
+      "tr": "al tira",
+      "note": "Hébreu : ne crains pas"
     }
   ],
   "0:27:36": [
@@ -53031,6 +53037,278 @@
       "heb": "הִשָּׁבְעָה לִּי כַּיּוֹם",
       "tr": "hishshave‘ah li kayyom",
       "note": "Hébreu : jure-le-moi aujourd’hui"
+    }
+  ],
+  "0:26:1": [
+    {
+      "fr": "la première famine",
+      "heb": "הָרָעָב הָרִאשׁוֹן",
+      "tr": "hara‘av harishon",
+      "note": "Hébreu : la famine précédente"
+    }
+  ],
+  "0:26:2": [
+    {
+      "fr": "Ne descends pas en Égypte",
+      "heb": "אַל תֵּרֵד מִצְרָיְמָה",
+      "tr": "al tered Mitsraymah",
+      "note": "Hébreu : ne descends pas en Égypte"
+    }
+  ],
+  "0:26:3": [
+    {
+      "fr": "je serai avec toi",
+      "heb": "וְאֶהְיֶה עִמְּךָ",
+      "tr": "we’ehyeh ‘immekha",
+      "note": "Hébreu : et je serai avec toi"
+    }
+  ],
+  "0:26:4": [
+    {
+      "fr": "comme les étoiles du ciel",
+      "heb": "כְּכוֹכְבֵי הַשָּׁמַיִם",
+      "tr": "kekhokhevei hashamayim",
+      "note": "Hébreu : comme les étoiles du ciel"
+    }
+  ],
+  "0:26:5": [
+    {
+      "fr": "Abraham a obéi à ma voix",
+      "heb": "שָׁמַע אַבְרָהָם בְּקֹלִי",
+      "tr": "shama‘ Avraham beqoli",
+      "note": "Hébreu : Abraham a écouté ma voix"
+    }
+  ],
+  "0:26:6": [
+    {
+      "fr": "Isaac resta à Guérar",
+      "heb": "וַיֵּשֶׁב יִצְחָק בִּגְרָר",
+      "tr": "wayyeshev Yitschaq biGrar",
+      "note": "Hébreu : Isaac habita à Guérar"
+    }
+  ],
+  "0:26:7": [
+    {
+      "fr": "C'est ma soeur",
+      "heb": "אֲחֹתִי הִוא",
+      "tr": "achoti hi",
+      "note": "Hébreu : elle est ma sœur"
+    }
+  ],
+  "0:26:8": [
+    {
+      "fr": "plaisantait avec Rebecca",
+      "heb": "מְצַחֵק אֵת רִבְקָה",
+      "tr": "metsacheq et Rivqah",
+      "note": "Hébreu : jouait, riait avec Rebecca ; échange intime selon le contexte"
+    }
+  ],
+  "0:26:9": [
+    {
+      "fr": "de peur de mourir",
+      "heb": "פֶּן אָמוּת",
+      "tr": "pen amut",
+      "note": "Hébreu : de peur que je meure"
+    }
+  ],
+  "0:26:10": [
+    {
+      "fr": "tu nous aurais rendus coupables",
+      "heb": "וְהֵבֵאתָ עָלֵינוּ אָשָׁם",
+      "tr": "weheveta ‘alenu asham",
+      "note": "Hébreu : tu aurais fait venir sur nous une culpabilité"
+    }
+  ],
+  "0:26:11": [
+    {
+      "fr": "cette ordonnance",
+      "heb": "וַיְצַו אֲבִימֶלֶךְ",
+      "tr": "wayetsaw Avimelekh",
+      "note": "Hébreu : Abimélec donna ordre"
+    }
+  ],
+  "0:26:12": [
+    {
+      "fr": "le centuple",
+      "heb": "מֵאָה שְׁעָרִים",
+      "tr": "me’ah she‘arim",
+      "note": "Hébreu : cent mesures, un rendement au centuple"
+    }
+  ],
+  "0:26:13": [
+    {
+      "fr": "s'enrichissant de plus en plus",
+      "heb": "הָלוֹךְ וְגָדֵל",
+      "tr": "halokh wegadel",
+      "note": "Hébreu : allant en grandissant"
+    }
+  ],
+  "0:26:14": [
+    {
+      "fr": "lui portèrent envie",
+      "heb": "וַיְקַנְאוּ אֹתוֹ",
+      "tr": "wayqane’u oto",
+      "note": "Hébreu : ils l’envièrent, deviennent jaloux de lui"
+    }
+  ],
+  "0:26:15": [
+    {
+      "fr": "les remplirent de poussière",
+      "heb": "וַיְמַלְאוּם עָפָר",
+      "tr": "waymall’um ‘afar",
+      "note": "Hébreu : ils les remplirent de terre"
+    }
+  ],
+  "0:26:16": [
+    {
+      "fr": "Va-t-en de chez nous",
+      "heb": "לֵךְ מֵעִמָּנוּ",
+      "tr": "lekh me‘immanu",
+      "note": "Hébreu : éloigne-toi de nous"
+    }
+  ],
+  "0:26:17": [
+    {
+      "fr": "dans la vallée de Guérar",
+      "heb": "בְּנַחַל גְּרָר",
+      "tr": "benachal Gerar",
+      "note": "Hébreu : dans la vallée, le cours d’eau de Guérar"
+    }
+  ],
+  "0:26:18": [
+    {
+      "fr": "les mêmes noms",
+      "heb": "שֵׁמוֹת כַּשֵּׁמֹת",
+      "tr": "shemot kashemot",
+      "note": "Hébreu : des noms comme les anciens noms"
+    }
+  ],
+  "0:26:19": [
+    {
+      "fr": "un puits d'eau vive",
+      "heb": "בְּאֵר מַיִם חַיִּים",
+      "tr": "be’er mayim chayyim",
+      "note": "Hébreu : puits d’eau jaillissante ou courante"
+    }
+  ],
+  "0:26:20": [
+    {
+      "fr": "L'eau est à nous",
+      "heb": "לָנוּ הַמָּיִם",
+      "tr": "lanu hammayim",
+      "note": "Hébreu : l’eau est à nous"
+    }
+  ],
+  "0:26:21": [
+    {
+      "fr": "Sitna",
+      "heb": "שִׂטְנָה",
+      "tr": "sitnah",
+      "note": "Hébreu : opposition, accusation, nom du puits"
+    }
+  ],
+  "0:26:22": [
+    {
+      "fr": "mis au large",
+      "heb": "הִרְחִיב יְהוָה לָנוּ",
+      "tr": "hirchiv YHWH lanu",
+      "note": "Hébreu : l’Éternel a fait de la place pour nous"
+    }
+  ],
+  "0:26:23": [
+    {
+      "fr": "remonta de là",
+      "heb": "וַיַּעַל מִשָּׁם",
+      "tr": "wayya‘al mishsham",
+      "note": "Hébreu : il monta de là"
+    }
+  ],
+  "0:26:25": [
+    {
+      "fr": "y dressa sa tente",
+      "heb": "וַיֶּט שָׁם אָהֳלוֹ",
+      "tr": "wayyet sham oholo",
+      "note": "Hébreu : il dressa là sa tente"
+    }
+  ],
+  "0:26:26": [
+    {
+      "fr": "vint de Guérar",
+      "heb": "הָלַךְ אֵלָיו מִגְּרָר",
+      "tr": "halakh elaw migGerar",
+      "note": "Hébreu : il alla vers lui depuis Guérar"
+    }
+  ],
+  "0:26:27": [
+    {
+      "fr": "vous m'avez renvoyé",
+      "heb": "וַתְּשַׁלְּחוּנִי",
+      "tr": "watteshallechuni",
+      "note": "Hébreu : vous m’avez fait partir"
+    }
+  ],
+  "0:26:28": [
+    {
+      "fr": "Nous voyons",
+      "heb": "רָאוֹ רָאִינוּ",
+      "tr": "ra’o ra’inu",
+      "note": "Hébreu : nous avons bien vu"
+    }
+  ],
+  "0:26:29": [
+    {
+      "fr": "nous t'avons laissé partir en paix",
+      "heb": "וַנְּשַׁלֵּחֲךָ בְּשָׁלוֹם",
+      "tr": "wanneshallecha beshalom",
+      "note": "Hébreu : nous t’avons renvoyé en paix"
+    }
+  ],
+  "0:26:30": [
+    {
+      "fr": "un festin",
+      "heb": "מִשְׁתֶּה",
+      "tr": "mishteh",
+      "note": "Hébreu : un repas de fête"
+    }
+  ],
+  "0:26:31": [
+    {
+      "fr": "se lièrent l'un à l'autre",
+      "heb": "וַיִּשָּׁבְעוּ אִישׁ לְאָחִיו",
+      "tr": "wayyishshave‘u ish le’achiw",
+      "note": "Hébreu : ils jurèrent l’un à l’autre"
+    }
+  ],
+  "0:26:32": [
+    {
+      "fr": "Nous avons trouvé de l'eau",
+      "heb": "מָצָאנוּ מָיִם",
+      "tr": "matsa’nu mayim",
+      "note": "Hébreu : nous avons trouvé de l’eau"
+    }
+  ],
+  "0:26:33": [
+    {
+      "fr": "Schiba",
+      "heb": "שִׁבְעָה",
+      "tr": "Shiv‘ah",
+      "note": "Hébreu : Schiba, associé à sept et au serment"
+    }
+  ],
+  "0:26:34": [
+    {
+      "fr": "âgé de quarante ans",
+      "heb": "בֶּן אַרְבָּעִים שָׁנָה",
+      "tr": "ben arba‘im shanah",
+      "note": "Hébreu : âgé de quarante ans"
+    }
+  ],
+  "0:26:35": [
+    {
+      "fr": "un sujet d'amertume",
+      "heb": "מֹרַת רוּחַ",
+      "tr": "morat ruach",
+      "note": "Hébreu : amertume d’esprit, cause de peine"
     }
   ]
 }

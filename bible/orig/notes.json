@@ -1117,6 +1117,12 @@
       "heb": "אֵל עֶלְיוֹן",
       "tr": "El Elyon",
       "note": "Premier emploi de ce nom de Dieu : le Très-Haut, « maître du ciel et de la terre » (verset 19). Abram reconnaît en Melchisédek un serviteur du même Dieu que lui."
+    },
+    {
+      "fr": "du pain et du vin",
+      "heb": "לֶחֶם וָיָיִן",
+      "tr": "lechem wayayin",
+      "note": "Hébreu : pain et vin"
     }
   ],
   "0:14:20": [
@@ -1125,6 +1131,12 @@
       "heb": "מַעֲשֵׂר מִכֹּל",
       "tr": "ma'aser mikkol",
       "note": "Première dîme de la Bible, quatre siècles avant la loi de Moïse. Abram reconnaît par ce dixième que sa victoire vient de Dieu. Juste après, il refuse tout cadeau du roi de Sodome : « afin que tu ne dises pas : J'ai enrichi Abram » (14:23)."
+    },
+    {
+      "fr": "la dîme de tout",
+      "heb": "מַעֲשֵׂר מִכֹּל",
+      "tr": "ma‘aser mikkol",
+      "note": "Hébreu : un dixième de tout"
     }
   ],
   "0:15:1": [
@@ -1139,6 +1151,12 @@
       "heb": "אָנֹכִי מָגֵן לָךְ שְׂכָרְךָ הַרְבֵּה מְאֹד",
       "tr": "anokhi magen lakh sekharekha harbeh me'od",
       "note": "Abram vient de refuser les richesses de Sodome. Dieu lui répond : je suis moi-même ta protection et ta récompense, et elle est « très grande ». Le plus grand don de Dieu, c'est lui-même."
+    },
+    {
+      "fr": "ton bouclier",
+      "heb": "מָגֵן לָךְ",
+      "tr": "magen lakh",
+      "note": "Hébreu : un bouclier pour toi"
     }
   ],
   "0:15:6": [
@@ -1153,6 +1171,12 @@
       "heb": "וַיַּחְשְׁבֶהָ לּוֹ צְדָקָה",
       "tr": "wayyahshevehah lo tsedaqah",
       "note": "Hashav est un mot de comptabilité : compter, porter au crédit de quelqu'un. Abram n'a encore rien fait, il n'est pas encore circoncis, et Dieu le déclare juste à cause de sa foi. Paul fonde sur ce verset tout l'Évangile de la justification par la foi (Romains 4:3 ; Galates 3:6)."
+    },
+    {
+      "fr": "le lui imputa à justice",
+      "heb": "וַיַּחְשְׁבֶהָ לּוֹ צְדָקָה",
+      "tr": "wayyachsheveha lo tsedaqah",
+      "note": "Hébreu : il le lui compta comme justice"
     }
   ],
   "0:15:17": [
@@ -1161,6 +1185,12 @@
       "heb": "תַנּוּר עָשָׁן וְלַפִּיד אֵשׁ",
       "tr": "tannour ashan welappid esh",
       "note": "Pour conclure une alliance, on coupait des animaux en deux et les deux partenaires passaient entre les morceaux, en disant : « qu'il m'arrive la même chose si je ne tiens pas ma parole » (Jérémie 34:18). Ici, seul Dieu passe, sous la forme du feu, pendant qu'Abram dort. Dieu s'engage seul : l'alliance repose entièrement sur sa fidélité."
+    },
+    {
+      "fr": "une fournaise fumante",
+      "heb": "תַנּוּר עָשָׁן",
+      "tr": "tannur ‘ashan",
+      "note": "Hébreu : un four fumant"
     }
   ],
   "0:16:13": [
@@ -50239,6 +50269,326 @@
       "heb": "וַיִּבֶן שָׁם מִזְבֵּחַ",
       "tr": "wayyiven sham mizbeach",
       "note": "Hébreu : il construisit là un autel"
+    }
+  ],
+  "0:14:1": [
+    {
+      "fr": "Dans le temps",
+      "heb": "בִּימֵי",
+      "tr": "bimey",
+      "note": "Hébreu : aux jours de"
+    }
+  ],
+  "0:14:2": [
+    {
+      "fr": "firent la guerre",
+      "heb": "עָשׂוּ מִלְחָמָה",
+      "tr": "‘asu milchamah",
+      "note": "Hébreu : firent la guerre"
+    }
+  ],
+  "0:14:3": [
+    {
+      "fr": "s'assemblèrent",
+      "heb": "חָבְרוּ",
+      "tr": "chaveru",
+      "note": "Hébreu : se sont joints"
+    }
+  ],
+  "0:14:4": [
+    {
+      "fr": "s'étaient révoltés",
+      "heb": "מָרָדוּ",
+      "tr": "maradu",
+      "note": "Hébreu : se sont rebellés"
+    }
+  ],
+  "0:14:5": [
+    {
+      "fr": "les rois qui étaient avec lui",
+      "heb": "וְהַמְּלָכִים אֲשֶׁר אִתּוֹ",
+      "tr": "wehamelakhim asher itto",
+      "note": "Hébreu : et les rois avec lui"
+    }
+  ],
+  "0:14:6": [
+    {
+      "fr": "près du désert",
+      "heb": "עַל הַמִּדְבָּר",
+      "tr": "‘al hammidbar",
+      "note": "Hébreu : au bord du désert"
+    }
+  ],
+  "0:14:7": [
+    {
+      "fr": "En-Mischpath",
+      "heb": "עֵין מִשְׁפָּט",
+      "tr": "‘En Mishpat",
+      "note": "Hébreu : source du jugement, nom de lieu"
+    }
+  ],
+  "0:14:8": [
+    {
+      "fr": "dans la vallée de Siddim",
+      "heb": "בְּעֵמֶק הַשִּׂדִּים",
+      "tr": "be‘emeq hassiddim",
+      "note": "Hébreu : dans la vallée de Siddim"
+    }
+  ],
+  "0:14:9": [
+    {
+      "fr": "quatre rois contre cinq",
+      "heb": "אַרְבָּעָה מְלָכִים אֶת הַחֲמִשָּׁה",
+      "tr": "arba‘ah melakhim et hachamishshah",
+      "note": "Hébreu : quatre rois contre les cinq"
+    }
+  ],
+  "0:14:10": [
+    {
+      "fr": "prirent la fuite",
+      "heb": "וַיָּנֻסוּ",
+      "tr": "wayyanusu",
+      "note": "Hébreu : ils s’enfuirent"
+    }
+  ],
+  "0:14:11": [
+    {
+      "fr": "toutes leurs provisions",
+      "heb": "וְאֶת כָּל אָכְלָם",
+      "tr": "we’et kol okhlam",
+      "note": "Hébreu : et toute leur nourriture"
+    }
+  ],
+  "0:14:12": [
+    {
+      "fr": "Lot, fils du frère d'Abram",
+      "heb": "בֶּן אֲחִי אַבְרָם",
+      "tr": "ben achi Avram",
+      "note": "Hébreu : fils du frère d’Abram"
+    }
+  ],
+  "0:14:13": [
+    {
+      "fr": "Un fuyard",
+      "heb": "הַפָּלִיט",
+      "tr": "happalit",
+      "note": "Hébreu : le rescapé"
+    }
+  ],
+  "0:14:14": [
+    {
+      "fr": "avait été fait prisonnier",
+      "heb": "נִשְׁבָּה",
+      "tr": "nishbah",
+      "note": "Hébreu : a été capturé"
+    }
+  ],
+  "0:14:15": [
+    {
+      "fr": "lui et ses serviteurs",
+      "heb": "הוּא וַעֲבָדָיו",
+      "tr": "hu wa‘avadaw",
+      "note": "Hébreu : lui et ses serviteurs"
+    }
+  ],
+  "0:14:16": [
+    {
+      "fr": "ainsi que les femmes et le peuple",
+      "heb": "וְגַם אֶת הַנָּשִׁים וְאֶת הָעָם",
+      "tr": "wegam et hannashim we’et ha‘am",
+      "note": "Hébreu : et aussi les femmes et le peuple"
+    }
+  ],
+  "0:14:17": [
+    {
+      "fr": "la vallée du roi",
+      "heb": "עֵמֶק הַמֶּלֶךְ",
+      "tr": "‘emeq hammelekh",
+      "note": "Hébreu : vallée du roi"
+    }
+  ],
+  "0:14:19": [
+    {
+      "fr": "par le Dieu Très-Haut",
+      "heb": "לְאֵל עֶלְיוֹן",
+      "tr": "le’El ‘Elyon",
+      "note": "Hébreu : Dieu Très-Haut"
+    }
+  ],
+  "0:14:21": [
+    {
+      "fr": "Donne-moi les personnes",
+      "heb": "תֶּן לִי הַנֶּפֶשׁ",
+      "tr": "ten li hannefesh",
+      "note": "Hébreu : donne-moi les personnes"
+    }
+  ],
+  "0:14:22": [
+    {
+      "fr": "Je lève la main",
+      "heb": "הֲרִימֹתִי יָדִי",
+      "tr": "harimoti yadi",
+      "note": "Hébreu : j’ai levé ma main, geste de serment"
+    }
+  ],
+  "0:14:23": [
+    {
+      "fr": "J'ai enrichi Abram",
+      "heb": "אֲנִי הֶעֱשַׁרְתִּי אֶת אַבְרָם",
+      "tr": "ani he‘esharti et Avram",
+      "note": "Hébreu : c’est moi qui ai enrichi Abram"
+    }
+  ],
+  "0:14:24": [
+    {
+      "fr": "ils prendront leur part",
+      "heb": "יִקְחוּ חֶלְקָם",
+      "tr": "yiqchu chelqam",
+      "note": "Hébreu : ils prendront leur part"
+    }
+  ],
+  "0:15:2": [
+    {
+      "fr": "sans enfants",
+      "heb": "עֲרִירִי",
+      "tr": "‘ariri",
+      "note": "Hébreu : sans descendance"
+    }
+  ],
+  "0:15:3": [
+    {
+      "fr": "celui qui est né dans ma maison",
+      "heb": "בֶן בֵּיתִי",
+      "tr": "ven beiti",
+      "note": "Hébreu : un membre de ma maison"
+    }
+  ],
+  "0:15:4": [
+    {
+      "fr": "qui sortira de tes entrailles",
+      "heb": "יֵצֵא מִמֵּעֶיךָ",
+      "tr": "yetse mimme‘ekha",
+      "note": "Hébreu : sortira de ton propre corps"
+    }
+  ],
+  "0:15:5": [
+    {
+      "fr": "compte les étoiles",
+      "heb": "וּסְפֹר הַכּוֹכָבִים",
+      "tr": "usefor hakkokhavim",
+      "note": "Hébreu : et compte les étoiles"
+    }
+  ],
+  "0:15:7": [
+    {
+      "fr": "fait sortir d'Ur",
+      "heb": "הוֹצֵאתִיךָ מֵאוּר",
+      "tr": "hotsetikha me’Ur",
+      "note": "Hébreu : je t’ai fait sortir d’Ur"
+    }
+  ],
+  "0:15:8": [
+    {
+      "fr": "à quoi connaîtrai-je",
+      "heb": "בַּמָּה אֵדַע",
+      "tr": "bammah eda‘",
+      "note": "Hébreu : à quoi saurai-je ?"
+    }
+  ],
+  "0:15:9": [
+    {
+      "fr": "une tourterelle et une jeune colombe",
+      "heb": "וְתֹר וְגוֹזָל",
+      "tr": "wetor wegozal",
+      "note": "Hébreu : une tourterelle et un jeune oiseau"
+    }
+  ],
+  "0:15:10": [
+    {
+      "fr": "les coupa par le milieu",
+      "heb": "וַיְבַתֵּר אֹתָם בַּתָּוֶךְ",
+      "tr": "wayevatter otam battavekh",
+      "note": "Hébreu : il les divisa au milieu"
+    }
+  ],
+  "0:15:11": [
+    {
+      "fr": "les chassa",
+      "heb": "וַיַּשֵּׁב אֹתָם",
+      "tr": "wayyashev otam",
+      "note": "Hébreu : il les fit repartir"
+    }
+  ],
+  "0:15:12": [
+    {
+      "fr": "un profond sommeil",
+      "heb": "וְתַרְדֵּמָה",
+      "tr": "wetardemah",
+      "note": "Hébreu : sommeil profond"
+    }
+  ],
+  "0:15:13": [
+    {
+      "fr": "seront étrangers",
+      "heb": "גֵר יִהְיֶה זַרְעֲךָ",
+      "tr": "ger yihyeh zar‘akha",
+      "note": "Hébreu : ta descendance sera résidente étrangère"
+    }
+  ],
+  "0:15:14": [
+    {
+      "fr": "je jugerai",
+      "heb": "דָּן אָנֹכִי",
+      "tr": "dan anokhi",
+      "note": "Hébreu : c’est moi qui jugerai"
+    }
+  ],
+  "0:15:15": [
+    {
+      "fr": "en paix",
+      "heb": "בְּשָׁלוֹם",
+      "tr": "beshalom",
+      "note": "Hébreu : en paix, dans le bien-être"
+    }
+  ],
+  "0:15:16": [
+    {
+      "fr": "n'est pas encore à son comble",
+      "heb": "לֹא שָׁלֵם",
+      "tr": "lo shalem",
+      "note": "Hébreu : n’est pas encore entière"
+    }
+  ],
+  "0:15:18": [
+    {
+      "fr": "fit alliance",
+      "heb": "כָּרַת",
+      "tr": "karat",
+      "note": "Hébreu : coupa, conclut dans l’expression « couper une alliance »"
+    }
+  ],
+  "0:15:19": [
+    {
+      "fr": "des Kéniens",
+      "heb": "הַקֵּינִי",
+      "tr": "haqeyni",
+      "note": "Hébreu : le Kénien, le peuple des Kéniens"
+    }
+  ],
+  "0:15:20": [
+    {
+      "fr": "des Phéréziens",
+      "heb": "הַפְּרִזִּי",
+      "tr": "happerizzi",
+      "note": "Hébreu : le Phérézien, le peuple des Phéréziens"
+    }
+  ],
+  "0:15:21": [
+    {
+      "fr": "des Jébusiens",
+      "heb": "הַיְבוּסִי",
+      "tr": "hayevusi",
+      "note": "Hébreu : le Jébusien, le peuple des Jébusiens"
     }
   ]
 }

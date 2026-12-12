@@ -1345,6 +1345,12 @@
       "heb": "פָּקַד",
       "tr": "paqad",
       "note": "Paqad veut dire visiter, intervenir en faveur de quelqu'un. « L'Éternel visita Sara comme il l'avait dit. » Le verset dit deux fois que Dieu agit « comme il l'avait dit » : la naissance d'Isaac est l'accomplissement exact d'une parole."
+    },
+    {
+      "fr": "accomplit pour Sara",
+      "heb": "וַיַּעַשׂ יְהוָה לְשָׂרָה",
+      "tr": "wayya‘as YHWH leSarah",
+      "note": "Hébreu : l’Éternel agit pour Sara"
     }
   ],
   "0:21:6": [
@@ -1353,6 +1359,12 @@
       "heb": "צְחֹק עָשָׂה לִי אֱלֹהִים",
       "tr": "tsehoq asah li Elohim",
       "note": "Sara avait ri d'incrédulité (18:12) ; maintenant elle rit de joie, et tous ceux qui l'apprendront riront avec elle. Le nom d'Isaac, « il rit », garde la trace de ce passage du doute à la joie."
+    },
+    {
+      "fr": "un sujet de rire",
+      "heb": "צְחֹק",
+      "tr": "tsechoq",
+      "note": "Hébreu : rire"
     }
   ],
   "0:21:33": [
@@ -1361,6 +1373,12 @@
       "heb": "אֵל עוֹלָם",
       "tr": "El Olam",
       "note": "Abraham invoque Dieu sous ce nom à Beer-Schéba, après avoir planté un tamaris, un arbre qui vit très longtemps. Olam désigne une durée sans limite visible : le Dieu qui ne change pas d'une génération à l'autre (Ésaïe 40:28)."
+    },
+    {
+      "fr": "Dieu de l'éternité",
+      "heb": "אֵל עוֹלָם",
+      "tr": "El ‘Olam",
+      "note": "Hébreu : Dieu éternel"
     }
   ],
   "0:22:1": [
@@ -1375,6 +1393,12 @@
       "heb": "הִנֵּנִי",
       "tr": "hinneni",
       "note": "Abraham répond trois fois « Me voici » dans ce chapitre : à Dieu (verset 1), à Isaac (verset 7), à l'ange (verset 11). C'est la réponse de la disponibilité totale."
+    },
+    {
+      "fr": "mit Abraham à l'épreuve",
+      "heb": "נִסָּה אֶת אַבְרָהָם",
+      "tr": "nissah et Avraham",
+      "note": "Hébreu : mit Abraham à l’épreuve"
     }
   ],
   "0:22:2": [
@@ -1389,6 +1413,12 @@
       "heb": "אֶרֶץ הַמֹּרִיָּה",
       "tr": "erets hammoriyyah",
       "note": "Le mont Morija est l'endroit où Salomon bâtira le temple (2 Chroniques 3:1), à Jérusalem, tout près du lieu où Jésus sera crucifié."
+    },
+    {
+      "fr": "celui que tu aimes",
+      "heb": "אֲשֶׁר אָהַבְתָּ",
+      "tr": "asher ahavta",
+      "note": "Hébreu : que tu aimes"
     }
   ],
   "0:22:8": [
@@ -1397,6 +1427,12 @@
       "heb": "אֱלֹהִים יִרְאֶה־לּוֹ הַשֶּׂה",
       "tr": "Elohim yir'eh lo hasseh",
       "note": "Littéralement « Dieu verra pour lui-même l'agneau ». Abraham ne sait pas comment, mais il croit. Hébreux dit qu'il pensait « que Dieu est puissant, même pour ressusciter les morts » (Hébreux 11:19). Jean-Baptiste montrera Jésus : « Voici l'Agneau de Dieu » (Jean 1:29)."
+    },
+    {
+      "fr": "Dieu se pourvoira",
+      "heb": "אֱלֹהִים יִרְאֶה לּוֹ",
+      "tr": "Elohim yir’eh lo",
+      "note": "Hébreu : Dieu verra pour lui, pourvoira"
     }
   ],
   "0:22:14": [
@@ -1405,6 +1441,12 @@
       "heb": "יְהוָה יִרְאֶה",
       "tr": "YHWH Yir'eh",
       "note": "Le nom que donne Abraham au lieu reprend le verbe « voir » : Dieu voit le besoin, et il y pourvoit. La phrase ajoute : « À la montagne de l'Éternel il sera pourvu » (ou « il se fera voir ») : sur cette même montagne, Dieu fournira un jour le sacrifice parfait."
+    },
+    {
+      "fr": "Jehova-Jiré",
+      "heb": "יְהוָה יִרְאֶה",
+      "tr": "YHWH yir’eh",
+      "note": "Hébreu : l’Éternel verra ou pourvoira"
     }
   ],
   "0:22:18": [
@@ -1413,6 +1455,12 @@
       "heb": "עֵקֶב אֲשֶׁר שָׁמַעְתָּ בְּקֹלִי",
       "tr": "eqev asher shama'ta beqoli",
       "note": "Shama veut dire à la fois écouter et obéir. Dieu confirme par un serment (« je le jure par moi-même », verset 16) la promesse que toutes les nations seront bénies dans la postérité d'Abraham. La foi d'Abraham s'est montrée par l'obéissance (Jacques 2:21-23)."
+    },
+    {
+      "fr": "seront bénies en ta postérité",
+      "heb": "וְהִתְבָּרֲכוּ בְזַרְעֲךָ",
+      "tr": "wehitbarekhu vezar‘akha",
+      "note": "Hébreu : se béniront par ta descendance, ou seront bénies en elle"
     }
   ],
   "0:24:12": [
@@ -51481,6 +51529,550 @@
       "heb": "בֶּן עַמִּי",
       "tr": "Ben ‘Ammi",
       "note": "Hébreu : fils de mon peuple ou de mon parent"
+    }
+  ],
+  "0:20:1": [
+    {
+      "fr": "fit un séjour à Guérar",
+      "heb": "וַיָּגָר בִּגְרָר",
+      "tr": "wayyagar biGrar",
+      "note": "Hébreu : il séjourna en étranger à Guérar"
+    }
+  ],
+  "0:20:2": [
+    {
+      "fr": "C'est ma soeur",
+      "heb": "אֲחֹתִי הִוא",
+      "tr": "achoti hi",
+      "note": "Hébreu : elle est ma sœur"
+    }
+  ],
+  "0:20:3": [
+    {
+      "fr": "car elle a un mari",
+      "heb": "וְהִוא בְּעֻלַת בָּעַל",
+      "tr": "wehi be‘ulat ba‘al",
+      "note": "Hébreu : elle est une femme mariée"
+    }
+  ],
+  "0:20:4": [
+    {
+      "fr": "une nation juste",
+      "heb": "הֲגוֹי גַּם צַדִּיק",
+      "tr": "hagoy gam tsaddiq",
+      "note": "Hébreu : même une nation juste ?"
+    }
+  ],
+  "0:20:5": [
+    {
+      "fr": "avec un coeur pur",
+      "heb": "בְּתָם לְבָבִי",
+      "tr": "betom levavi",
+      "note": "Hébreu : dans l’intégrité de mon cœur"
+    }
+  ],
+  "0:20:6": [
+    {
+      "fr": "t'ai-je empêché",
+      "heb": "וָאֶחְשֹׂךְ",
+      "tr": "wa’echsokh",
+      "note": "Hébreu : et je t’ai retenu, empêché"
+    }
+  ],
+  "0:20:7": [
+    {
+      "fr": "il priera pour toi",
+      "heb": "וְיִתְפַּלֵּל בַּעַדְךָ",
+      "tr": "weyitpallel ba‘adekha",
+      "note": "Hébreu : il intercédera pour toi"
+    }
+  ],
+  "0:20:8": [
+    {
+      "fr": "leur rapporta",
+      "heb": "וַיְדַבֵּר",
+      "tr": "wayedabber",
+      "note": "Hébreu : il parla, rapporta"
+    }
+  ],
+  "0:20:9": [
+    {
+      "fr": "Qu'est-ce que tu nous as fait",
+      "heb": "מֶה עָשִׂיתָ לָּנוּ",
+      "tr": "meh ‘asita lanu",
+      "note": "Hébreu : qu’as-tu fait à notre égard ?"
+    }
+  ],
+  "0:20:10": [
+    {
+      "fr": "Quelle intention avais-tu",
+      "heb": "מָה רָאִיתָ",
+      "tr": "mah ra’ita",
+      "note": "Hébreu : qu’as-tu vu, qu’avais-tu en vue ?"
+    }
+  ],
+  "0:20:11": [
+    {
+      "fr": "aucune crainte de Dieu",
+      "heb": "אֵין יִרְאַת אֱלֹהִים",
+      "tr": "en yir’at Elohim",
+      "note": "Hébreu : il n’y a pas de crainte de Dieu"
+    }
+  ],
+  "0:20:12": [
+    {
+      "fr": "elle est ma soeur",
+      "heb": "אֲחֹתִי בַת אָבִי",
+      "tr": "achoti vat avi",
+      "note": "Hébreu : ma sœur, fille de mon père"
+    }
+  ],
+  "0:20:13": [
+    {
+      "fr": "la grâce que tu me feras",
+      "heb": "חַסְדֵּךְ",
+      "tr": "chasdekh",
+      "note": "Hébreu : ta faveur, ta loyauté envers moi"
+    }
+  ],
+  "0:20:14": [
+    {
+      "fr": "il lui rendit Sara",
+      "heb": "וַיָּשֶׁב לוֹ אֵת שָׂרָה",
+      "tr": "wayyashev lo et Sarah",
+      "note": "Hébreu : il lui rendit Sara"
+    }
+  ],
+  "0:20:15": [
+    {
+      "fr": "demeure où il te plaira",
+      "heb": "בַּטּוֹב בְּעֵינֶיךָ שֵׁב",
+      "tr": "battov be‘enekha shev",
+      "note": "Hébreu : installe-toi là où cela te paraît bon"
+    }
+  ],
+  "0:20:16": [
+    {
+      "fr": "un voile sur les yeux",
+      "heb": "כְּסוּת עֵינַיִם",
+      "tr": "kesut ‘enayim",
+      "note": "Hébreu : couverture des yeux, expression difficile"
+    }
+  ],
+  "0:20:17": [
+    {
+      "fr": "Abraham pria Dieu",
+      "heb": "וַיִּתְפַּלֵּל אַבְרָהָם",
+      "tr": "wayyitpallel Avraham",
+      "note": "Hébreu : Abraham pria, intercéda"
+    }
+  ],
+  "0:20:18": [
+    {
+      "fr": "avait frappé de stérilité",
+      "heb": "עָצֹר עָצַר",
+      "tr": "‘atsor ‘atsar",
+      "note": "Hébreu : avait complètement fermé, retenu"
+    }
+  ],
+  "0:21:2": [
+    {
+      "fr": "au temps fixé",
+      "heb": "לַמּוֹעֵד",
+      "tr": "lammo‘ed",
+      "note": "Hébreu : au temps fixé, au rendez-vous"
+    }
+  ],
+  "0:21:3": [
+    {
+      "fr": "le nom d'Isaac",
+      "heb": "יִצְחָק",
+      "tr": "Yitschaq",
+      "note": "Hébreu : Isaac, « il rit »"
+    }
+  ],
+  "0:21:4": [
+    {
+      "fr": "âgé de huit jours",
+      "heb": "בֶּן שְׁמֹנַת יָמִים",
+      "tr": "ben shemonat yamim",
+      "note": "Hébreu : âgé de huit jours"
+    }
+  ],
+  "0:21:5": [
+    {
+      "fr": "âgé de cent ans",
+      "heb": "בֶּן מְאַת שָׁנָה",
+      "tr": "ben me’at shanah",
+      "note": "Hébreu : âgé de cent ans"
+    }
+  ],
+  "0:21:7": [
+    {
+      "fr": "Cependant je lui ai enfanté",
+      "heb": "כִּי יָלַדְתִּי בֵן",
+      "tr": "ki yaladti ven",
+      "note": "Hébreu : car j’ai donné naissance à un fils"
+    }
+  ],
+  "0:21:8": [
+    {
+      "fr": "fut sevré",
+      "heb": "וַיִּגָּמַל",
+      "tr": "wayyiggamal",
+      "note": "Hébreu : il fut sevré"
+    }
+  ],
+  "0:21:9": [
+    {
+      "fr": "vit rire",
+      "heb": "מְצַחֵק",
+      "tr": "metsacheq",
+      "note": "Hébreu : riant, jouant ou se moquant"
+    }
+  ],
+  "0:21:10": [
+    {
+      "fr": "n'héritera pas",
+      "heb": "לֹא יִירַשׁ",
+      "tr": "lo yirash",
+      "note": "Hébreu : il n’héritera pas"
+    }
+  ],
+  "0:21:11": [
+    {
+      "fr": "à cause de son fils",
+      "heb": "עַל אוֹדֹת בְּנוֹ",
+      "tr": "‘al odot beno",
+      "note": "Hébreu : au sujet de son fils"
+    }
+  ],
+  "0:21:12": [
+    {
+      "fr": "c'est d'Isaac",
+      "heb": "בְיִצְחָק יִקָּרֵא לְךָ זָרַע",
+      "tr": "veYitschaq yiqqare lekha zara‘",
+      "note": "Hébreu : en Isaac sera appelée pour toi une descendance"
+    }
+  ],
+  "0:21:13": [
+    {
+      "fr": "il est ta postérité",
+      "heb": "זַרְעֲךָ הוּא",
+      "tr": "zar‘akha hu",
+      "note": "Hébreu : il est ta descendance"
+    }
+  ],
+  "0:21:14": [
+    {
+      "fr": "s'égara",
+      "heb": "וַתֵּתַע",
+      "tr": "watteta‘",
+      "note": "Hébreu : elle erra, s’égara"
+    }
+  ],
+  "0:21:15": [
+    {
+      "fr": "l'eau de l'outre fut épuisée",
+      "heb": "וַיִּכְלוּ הַמַּיִם מִן הַחֵמֶת",
+      "tr": "wayyikhlu hammayim min hachemet",
+      "note": "Hébreu : l’eau s’épuisa dans l’outre"
+    }
+  ],
+  "0:21:16": [
+    {
+      "fr": "éleva la voix et pleura",
+      "heb": "וַתִּשָּׂא אֶת קֹלָהּ וַתֵּבְךְּ",
+      "tr": "wattissa et qolah wattevk",
+      "note": "Hébreu : elle éleva sa voix et pleura"
+    }
+  ],
+  "0:21:17": [
+    {
+      "fr": "Dieu entendit la voix de l'enfant",
+      "heb": "וַיִּשְׁמַע אֱלֹהִים אֶת קוֹל הַנַּעַר",
+      "tr": "wayyishma‘ Elohim et qol hanna‘ar",
+      "note": "Hébreu : Dieu entendit la voix du garçon"
+    }
+  ],
+  "0:21:18": [
+    {
+      "fr": "saisis-le de ta main",
+      "heb": "וְהַחֲזִיקִי אֶת יָדֵךְ בּוֹ",
+      "tr": "wehachaziqi et yadekh bo",
+      "note": "Hébreu : tiens-le fermement de ta main"
+    }
+  ],
+  "0:21:19": [
+    {
+      "fr": "elle vit un puits d'eau",
+      "heb": "וַתֵּרֶא בְּאֵר מָיִם",
+      "tr": "wattere be’er mayim",
+      "note": "Hébreu : elle vit un puits d’eau"
+    }
+  ],
+  "0:21:20": [
+    {
+      "fr": "Dieu fut avec l'enfant",
+      "heb": "וַיְהִי אֱלֹהִים אֶת הַנַּעַר",
+      "tr": "wayhi Elohim et hanna‘ar",
+      "note": "Hébreu : Dieu fut avec le garçon"
+    }
+  ],
+  "0:21:21": [
+    {
+      "fr": "du pays d'Égypte",
+      "heb": "מֵאֶרֶץ מִצְרָיִם",
+      "tr": "me’erets Mitsrayim",
+      "note": "Hébreu : du pays d’Égypte"
+    }
+  ],
+  "0:21:22": [
+    {
+      "fr": "Dieu est avec toi",
+      "heb": "אֱלֹהִים עִמְּךָ",
+      "tr": "Elohim ‘immekha",
+      "note": "Hébreu : Dieu est avec toi"
+    }
+  ],
+  "0:21:23": [
+    {
+      "fr": "la même bienveillance",
+      "heb": "כַּחֶסֶד",
+      "tr": "kachessed",
+      "note": "Hébreu : selon la bienveillance fidèle"
+    }
+  ],
+  "0:21:24": [
+    {
+      "fr": "Je le jurerai",
+      "heb": "אָנֹכִי אִשָּׁבֵעַ",
+      "tr": "anokhi ishshavea‘",
+      "note": "Hébreu : moi, je le jurerai"
+    }
+  ],
+  "0:21:25": [
+    {
+      "fr": "d'un puits d'eau",
+      "heb": "בְּאֵר הַמַּיִם",
+      "tr": "be’er hammayim",
+      "note": "Hébreu : le puits d’eau"
+    }
+  ],
+  "0:21:26": [
+    {
+      "fr": "je ne l'apprends qu'aujourd'hui",
+      "heb": "לֹא שָׁמַעְתִּי בִּלְתִּי הַיּוֹם",
+      "tr": "lo shama‘ti bilti hayyom",
+      "note": "Hébreu : je ne l’ai pas entendu avant aujourd’hui"
+    }
+  ],
+  "0:21:27": [
+    {
+      "fr": "ils firent tous deux alliance",
+      "heb": "וַיִּכְרְתוּ שְׁנֵיהֶם בְּרִית",
+      "tr": "wayyikhretu sheneihem berit",
+      "note": "Hébreu : ils conclurent une alliance tous les deux"
+    }
+  ],
+  "0:21:28": [
+    {
+      "fr": "mit à part",
+      "heb": "לְבַדְּהֶן",
+      "tr": "levaddehen",
+      "note": "Hébreu : séparément, seules"
+    }
+  ],
+  "0:21:29": [
+    {
+      "fr": "Qu'est-ce que ces sept jeunes brebis",
+      "heb": "מָה הֵנָּה שֶׁבַע כְּבָשֹׂת",
+      "tr": "mah hennah sheva‘ kevasot",
+      "note": "Hébreu : que sont ces sept jeunes brebis ?"
+    }
+  ],
+  "0:21:30": [
+    {
+      "fr": "de témoignage",
+      "heb": "לְעֵדָה",
+      "tr": "le‘edah",
+      "note": "Hébreu : comme témoignage"
+    }
+  ],
+  "0:21:31": [
+    {
+      "fr": "Beer-Schéba",
+      "heb": "בְּאֵר שָׁבַע",
+      "tr": "Be’er Shava‘",
+      "note": "Hébreu : puits associé à « sept » et au serment"
+    }
+  ],
+  "0:21:32": [
+    {
+      "fr": "Ils firent donc alliance",
+      "heb": "וַיִּכְרְתוּ בְרִית",
+      "tr": "wayyikhretu verit",
+      "note": "Hébreu : ils conclurent un accord"
+    }
+  ],
+  "0:21:34": [
+    {
+      "fr": "séjourna longtemps",
+      "heb": "וַיָּגָר",
+      "tr": "wayyagar",
+      "note": "Hébreu : il séjourna en étranger"
+    }
+  ],
+  "0:22:3": [
+    {
+      "fr": "et partit",
+      "heb": "וַיָּקָם וַיֵּלֶךְ",
+      "tr": "wayyaqam wayyelekh",
+      "note": "Hébreu : il se leva et partit"
+    }
+  ],
+  "0:22:4": [
+    {
+      "fr": "vit le lieu de loin",
+      "heb": "וַיַּרְא אֶת הַמָּקוֹם מֵרָחֹק",
+      "tr": "wayyar et hammaqom merachoq",
+      "note": "Hébreu : il vit le lieu de loin"
+    }
+  ],
+  "0:22:5": [
+    {
+      "fr": "nous reviendrons",
+      "heb": "וְנָשׁוּבָה",
+      "tr": "wenashuvah",
+      "note": "Hébreu : et nous reviendrons"
+    }
+  ],
+  "0:22:6": [
+    {
+      "fr": "tous deux ensemble",
+      "heb": "שְׁנֵיהֶם יַחְדָּו",
+      "tr": "sheneihem yachdaw",
+      "note": "Hébreu : eux deux ensemble"
+    }
+  ],
+  "0:22:7": [
+    {
+      "fr": "où est l'agneau",
+      "heb": "וְאַיֵּה הַשֶּׂה",
+      "tr": "we’ayyeh hasseh",
+      "note": "Hébreu : et où est le petit bétail ?"
+    }
+  ],
+  "0:22:9": [
+    {
+      "fr": "Il lia son fils Isaac",
+      "heb": "וַיַּעֲקֹד אֶת יִצְחָק",
+      "tr": "wayya‘aqod et Yitschaq",
+      "note": "Hébreu : il lia Isaac"
+    }
+  ],
+  "0:22:10": [
+    {
+      "fr": "étendit la main",
+      "heb": "וַיִּשְׁלַח אַבְרָהָם אֶת יָדוֹ",
+      "tr": "wayyishlach Avraham et yado",
+      "note": "Hébreu : Abraham étendit la main"
+    }
+  ],
+  "0:22:11": [
+    {
+      "fr": "Me voici",
+      "heb": "הִנֵּנִי",
+      "tr": "hinneni",
+      "note": "Hébreu : me voici"
+    }
+  ],
+  "0:22:12": [
+    {
+      "fr": "ne lui fais rien",
+      "heb": "וְאַל תַּעַשׂ לוֹ מְאוּמָּה",
+      "tr": "we’al ta‘as lo me’ummah",
+      "note": "Hébreu : et ne lui fais aucun mal"
+    }
+  ],
+  "0:22:13": [
+    {
+      "fr": "à la place de son fils",
+      "heb": "תַּחַת בְּנוֹ",
+      "tr": "tachat beno",
+      "note": "Hébreu : au lieu de son fils"
+    }
+  ],
+  "0:22:15": [
+    {
+      "fr": "une seconde fois",
+      "heb": "שֵׁנִית",
+      "tr": "shenit",
+      "note": "Hébreu : une deuxième fois"
+    }
+  ],
+  "0:22:16": [
+    {
+      "fr": "Je le jure par moi-même",
+      "heb": "בִּי נִשְׁבַּעְתִּי",
+      "tr": "bi nishba‘ti",
+      "note": "Hébreu : par moi-même j’ai juré"
+    }
+  ],
+  "0:22:17": [
+    {
+      "fr": "comme les étoiles du ciel",
+      "heb": "כְּכוֹכְבֵי הַשָּׁמַיִם",
+      "tr": "kekhokhevei hashamayim",
+      "note": "Hébreu : comme les étoiles du ciel"
+    }
+  ],
+  "0:22:19": [
+    {
+      "fr": "s'en allèrent ensemble",
+      "heb": "וַיֵּלְכוּ יַחְדָּו",
+      "tr": "wayyelekhu yachdaw",
+      "note": "Hébreu : ils s’en allèrent ensemble"
+    }
+  ],
+  "0:22:20": [
+    {
+      "fr": "Milca a aussi enfanté",
+      "heb": "יָלְדָה מִלְכָּה גַם הִוא",
+      "tr": "yaledah Milkah gam hi",
+      "note": "Hébreu : Milca elle aussi a enfanté"
+    }
+  ],
+  "0:22:21": [
+    {
+      "fr": "son premier-né",
+      "heb": "בְּכֹרוֹ",
+      "tr": "bekhoro",
+      "note": "Hébreu : son premier-né"
+    }
+  ],
+  "0:22:22": [
+    {
+      "fr": "Bethuel",
+      "heb": "בְּתוּאֵל",
+      "tr": "Betu’el",
+      "note": "Hébreu : Bethuel, nom propre"
+    }
+  ],
+  "0:22:23": [
+    {
+      "fr": "Rebecca",
+      "heb": "רִבְקָה",
+      "tr": "Rivqah",
+      "note": "Hébreu : Rebecca, nom propre"
+    }
+  ],
+  "0:22:24": [
+    {
+      "fr": "nommée Réuma",
+      "heb": "וּשְׁמָהּ רְאוּמָה",
+      "tr": "ushemah Re’umah",
+      "note": "Hébreu : et son nom était Réuma"
     }
   ]
 }

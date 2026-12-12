@@ -1721,6 +1721,12 @@
       "heb": "הָסִרוּ אֶת־אֱלֹהֵי הַנֵּכָר",
       "tr": "hasirou et elohey hannekhar",
       "note": "Avant de remonter à Béthel, le lieu de sa première rencontre avec Dieu, Jacob demande à sa famille d'enlever les idoles, de se purifier et de changer de vêtements. Revenir à Dieu commence par se débarrasser de ce qui a pris sa place. Josué reprendra les mêmes mots (Josué 24:23)."
+    },
+    {
+      "fr": "les dieux étrangers",
+      "heb": "אֱלֹהֵי הַנֵּכָר",
+      "tr": "elohê hannékhar",
+      "note": "Hébreu : les dieux étrangers"
     }
   ],
   "0:35:11": [
@@ -1729,6 +1735,12 @@
       "heb": "אֲנִי אֵל שַׁדַּי",
       "tr": "ani El Shaddaï",
       "note": "À Béthel, Dieu confirme le nom d'Israël et répète à Jacob la promesse faite à Abraham, avec le même nom, El Shaddaï (17:1) : sois fécond, une nation et des rois sortiront de toi. La promesse passe de génération en génération."
+    },
+    {
+      "fr": "le Dieu tout-puissant",
+      "heb": "אֵל שַׁדַּי",
+      "tr": "El Shaddaï",
+      "note": "Hébreu : El Shaddaï, traditionnellement Dieu tout-puissant"
     }
   ],
   "0:37:3": [
@@ -55307,6 +55319,470 @@
       "heb": "אֵל אֱלֹהֵי יִשְׂרָאֵל",
       "tr": "El Elohê Yisra’él",
       "note": "Hébreu : Dieu, le Dieu d’Israël"
+    }
+  ],
+  "0:34:1": [
+    {
+      "fr": "sortit pour voir",
+      "heb": "לִרְאוֹת",
+      "tr": "lir’ot",
+      "note": "Hébreu : pour voir, rencontrer"
+    }
+  ],
+  "0:34:2": [
+    {
+      "fr": "la déshonora",
+      "heb": "וַיְעַנֶּהָ",
+      "tr": "vaye‘anneha",
+      "note": "Hébreu : il lui fit violence, il l’humilia"
+    }
+  ],
+  "0:34:3": [
+    {
+      "fr": "parler à son coeur",
+      "heb": "עַל לֵב הַנַּעֲרָ",
+      "tr": "al lev hanna‘ara",
+      "note": "Hébreu : au cœur de la jeune fille"
+    }
+  ],
+  "0:34:4": [
+    {
+      "fr": "Donne-moi",
+      "heb": "קַח לִי",
+      "tr": "qaḥ li",
+      "note": "Hébreu : prends pour moi"
+    }
+  ],
+  "0:34:5": [
+    {
+      "fr": "garda le silence",
+      "heb": "וְהֶחֱרִשׁ",
+      "tr": "veheḥerish",
+      "note": "Hébreu : et il garda le silence"
+    }
+  ],
+  "0:34:6": [
+    {
+      "fr": "pour lui parler",
+      "heb": "לְדַבֵּר אִתּוֹ",
+      "tr": "ledabber itto",
+      "note": "Hébreu : pour parler avec lui"
+    }
+  ],
+  "0:34:7": [
+    {
+      "fr": "une infamie",
+      "heb": "נְבָלָה",
+      "tr": "nevala",
+      "note": "Hébreu : acte honteux, infamie"
+    }
+  ],
+  "0:34:8": [
+    {
+      "fr": "votre fille",
+      "heb": "בְּבִתְּכֶם",
+      "tr": "bevitkhem",
+      "note": "Hébreu : pour votre fille"
+    }
+  ],
+  "0:34:9": [
+    {
+      "fr": "Alliez-vous avec nous",
+      "heb": "וְהִתְחַתְּנוּ אֹתָנוּ",
+      "tr": "vehithattenou otanou",
+      "note": "Hébreu : et alliez-vous à nous par mariage"
+    }
+  ],
+  "0:34:10": [
+    {
+      "fr": "acquérir des propriétés",
+      "heb": "וְהֵאָחֲזוּ בָּהּ",
+      "tr": "vehé’aḥazou bah",
+      "note": "Hébreu : et prenez possession dans le pays"
+    }
+  ],
+  "0:34:11": [
+    {
+      "fr": "à vos yeux",
+      "heb": "בְּעֵינֵיכֶם",
+      "tr": "be‘ênêkhem",
+      "note": "Hébreu : à vos yeux"
+    }
+  ],
+  "0:34:12": [
+    {
+      "fr": "une forte dot",
+      "heb": "מֹהַר וּמַתָּן",
+      "tr": "mohar oumattan",
+      "note": "Hébreu : prix matrimonial et présent"
+    }
+  ],
+  "0:34:13": [
+    {
+      "fr": "avec ruse",
+      "heb": "בְּמִרְמָה",
+      "tr": "bemirma",
+      "note": "Hébreu : avec tromperie"
+    }
+  ],
+  "0:34:14": [
+    {
+      "fr": "un opprobre pour nous",
+      "heb": "חֶרְפָּה הִוא לָנוּ",
+      "tr": "ḥerpa hi lanou",
+      "note": "Hébreu : c’est une honte pour nous"
+    }
+  ],
+  "0:34:15": [
+    {
+      "fr": "comme nous",
+      "heb": "כָמֹנוּ",
+      "tr": "khamonou",
+      "note": "Hébreu : comme nous"
+    }
+  ],
+  "0:34:16": [
+    {
+      "fr": "un seul peuple",
+      "heb": "לְעַם אֶחָד",
+      "tr": "le‘am eḥad",
+      "note": "Hébreu : pour devenir un seul peuple"
+    }
+  ],
+  "0:34:17": [
+    {
+      "fr": "nous nous en irons",
+      "heb": "וְהָלָכְנוּ",
+      "tr": "vehalakhnou",
+      "note": "Hébreu : et nous partirons"
+    }
+  ],
+  "0:34:18": [
+    {
+      "fr": "eurent l'assentiment",
+      "heb": "וַיִּיטְבוּ דִבְרֵיהֶם",
+      "tr": "vayyitevou divrêhem",
+      "note": "Hébreu : leurs paroles plurent"
+    }
+  ],
+  "0:34:19": [
+    {
+      "fr": "Il était considéré",
+      "heb": "נִכְבָּד",
+      "tr": "nikhbad",
+      "note": "Hébreu : honoré, considéré"
+    }
+  ],
+  "0:34:20": [
+    {
+      "fr": "la porte de leur ville",
+      "heb": "שַׁעַר עִירָם",
+      "tr": "sha‘ar iram",
+      "note": "Hébreu : la porte de leur ville"
+    }
+  ],
+  "0:34:21": [
+    {
+      "fr": "paisibles à notre égard",
+      "heb": "שְׁלֵמִים",
+      "tr": "shelémim",
+      "note": "Hébreu : en paix, bien disposés"
+    }
+  ],
+  "0:34:22": [
+    {
+      "fr": "comme ils sont eux-mêmes circoncis",
+      "heb": "כַּאֲשֶׁר הֵם נִמֹּלִים",
+      "tr": "ka’asher hem nimmolim",
+      "note": "Hébreu : comme ils sont circoncis"
+    }
+  ],
+  "0:34:23": [
+    {
+      "fr": "ne seront-ils pas à nous",
+      "heb": "הֲלוֹא לָנוּ הֵם",
+      "tr": "halo lanou hem",
+      "note": "Hébreu : ne sont-ils pas à nous ?"
+    }
+  ],
+  "0:34:24": [
+    {
+      "fr": "écoutèrent Hamor et Sichem",
+      "heb": "וַיִּשְׁמְעוּ",
+      "tr": "vayyishme‘ou",
+      "note": "Hébreu : et ils écoutèrent, obéirent"
+    }
+  ],
+  "0:34:25": [
+    {
+      "fr": "frères de Dina",
+      "heb": "אֲחֵי דִינָה",
+      "tr": "aḥê Dina",
+      "note": "Hébreu : frères de Dina"
+    }
+  ],
+  "0:34:26": [
+    {
+      "fr": "de la maison de Sichem",
+      "heb": "מִבֵּית שְׁכֶם",
+      "tr": "mibbêt Shekhem",
+      "note": "Hébreu : hors de la maison de Sichem"
+    }
+  ],
+  "0:34:27": [
+    {
+      "fr": "pillèrent la ville",
+      "heb": "וַיָּבֹזּוּ הָעִיר",
+      "tr": "vayyavozzou ha‘ir",
+      "note": "Hébreu : et ils pillèrent la ville"
+    }
+  ],
+  "0:34:28": [
+    {
+      "fr": "dans les champs",
+      "heb": "בַּשָּׂדֶה",
+      "tr": "bassadé",
+      "note": "Hébreu : dans le champ, à la campagne"
+    }
+  ],
+  "0:34:29": [
+    {
+      "fr": "leurs enfants et leurs femmes",
+      "heb": "טַפָּם",
+      "tr": "tappam",
+      "note": "Hébreu : leurs petits, leurs enfants"
+    }
+  ],
+  "0:34:30": [
+    {
+      "fr": "Vous me troublez",
+      "heb": "עֲכַרְתֶּם אֹתִי",
+      "tr": "akhartem oti",
+      "note": "Hébreu : vous m’avez attiré le malheur"
+    }
+  ],
+  "0:34:31": [
+    {
+      "fr": "notre soeur",
+      "heb": "אֲחוֹתֵנוּ",
+      "tr": "aḥotênou",
+      "note": "Hébreu : notre sœur"
+    }
+  ],
+  "0:35:1": [
+    {
+      "fr": "monte à Béthel",
+      "heb": "עֲלֵה בֵית אֵל",
+      "tr": "alé Vêt El",
+      "note": "Hébreu : monte à Béthel"
+    }
+  ],
+  "0:35:3": [
+    {
+      "fr": "dans le jour de ma détresse",
+      "heb": "בְּיוֹם צָרָתִי",
+      "tr": "beyom tsarati",
+      "note": "Hébreu : au jour de ma détresse"
+    }
+  ],
+  "0:35:4": [
+    {
+      "fr": "les enfouit",
+      "heb": "וַיִּטְמֹן",
+      "tr": "vayyitmon",
+      "note": "Hébreu : et il enfouit"
+    }
+  ],
+  "0:35:5": [
+    {
+      "fr": "ne poursuivit point",
+      "heb": "וְלֹא רָדְפוּ",
+      "tr": "velo radefou",
+      "note": "Hébreu : et ils ne poursuivirent pas"
+    }
+  ],
+  "0:35:6": [
+    {
+      "fr": "lui et tous ceux",
+      "heb": "וְכָל הָעָם אֲשֶׁר עִמּוֹ",
+      "tr": "vekhol ha‘am asher immo",
+      "note": "Hébreu : et tout le groupe avec lui"
+    }
+  ],
+  "0:35:7": [
+    {
+      "fr": "El-Béthel",
+      "heb": "אֵל בֵּית אֵל",
+      "tr": "El Bêt El",
+      "note": "Hébreu : Dieu de Béthel"
+    }
+  ],
+  "0:35:8": [
+    {
+      "fr": "chêne des pleurs",
+      "heb": "אַלּוֹן בָּכוּת",
+      "tr": "Allon Bakhout",
+      "note": "Hébreu : chêne des pleurs"
+    }
+  ],
+  "0:35:9": [
+    {
+      "fr": "apparut encore",
+      "heb": "וַיֵּרָא",
+      "tr": "vayyéra",
+      "note": "Hébreu : et il apparut"
+    }
+  ],
+  "0:35:10": [
+    {
+      "fr": "ton nom sera Israël",
+      "heb": "יִשְׂרָאֵל יִהְיֶה שְׁמֶךָ",
+      "tr": "Yisra’el yihyé shemekha",
+      "note": "Hébreu : Israël sera ton nom"
+    }
+  ],
+  "0:35:12": [
+    {
+      "fr": "je donnerai ce pays",
+      "heb": "אֶתֵּן אֶת הָאָרֶץ",
+      "tr": "etten et ha’arets",
+      "note": "Hébreu : je donnerai le pays"
+    }
+  ],
+  "0:35:13": [
+    {
+      "fr": "Dieu s'éleva",
+      "heb": "וַיַּעַל",
+      "tr": "vayya‘al",
+      "note": "Hébreu : et il monta, s’éleva"
+    }
+  ],
+  "0:35:14": [
+    {
+      "fr": "un monument de pierres",
+      "heb": "מַצֶּבֶת אָבֶן",
+      "tr": "matsevet aven",
+      "note": "Hébreu : pierre dressée"
+    }
+  ],
+  "0:35:15": [
+    {
+      "fr": "Béthel",
+      "heb": "בֵּית אֵל",
+      "tr": "Bêt El",
+      "note": "Hébreu : maison de Dieu"
+    }
+  ],
+  "0:35:16": [
+    {
+      "fr": "un accouchement pénible",
+      "heb": "וַתְּקַשׁ בְּלִדְתָּהּ",
+      "tr": "vatteqash belidtah",
+      "note": "Hébreu : son accouchement fut difficile"
+    }
+  ],
+  "0:35:17": [
+    {
+      "fr": "la sage-femme",
+      "heb": "הַמְיַלֶּדֶת",
+      "tr": "hamyallédet",
+      "note": "Hébreu : la sage-femme"
+    }
+  ],
+  "0:35:18": [
+    {
+      "fr": "Ben-Oni",
+      "heb": "בֶּן אוֹנִי",
+      "tr": "Ben Oni",
+      "note": "Hébreu : fils de ma douleur selon le contexte"
+    }
+  ],
+  "0:35:19": [
+    {
+      "fr": "sur le chemin d'Éphrata",
+      "heb": "בְּדֶרֶךְ אֶפְרָתָה",
+      "tr": "bedérekh Efrata",
+      "note": "Hébreu : sur le chemin d’Éphrata"
+    }
+  ],
+  "0:35:20": [
+    {
+      "fr": "sur son sépulcre",
+      "heb": "עַל קְבֻרָתָהּ",
+      "tr": "al qevouratah",
+      "note": "Hébreu : sur sa sépulture"
+    }
+  ],
+  "0:35:21": [
+    {
+      "fr": "Israël partit",
+      "heb": "וַיִּסַּע יִשְׂרָאֵל",
+      "tr": "vayyissa Yisra’el",
+      "note": "Hébreu : et Israël partit"
+    }
+  ],
+  "0:35:22": [
+    {
+      "fr": "Et Israël l'apprit",
+      "heb": "וַיִּשְׁמַע יִשְׂרָאֵל",
+      "tr": "vayyishma Yisra’el",
+      "note": "Hébreu : et Israël l’apprit"
+    }
+  ],
+  "0:35:23": [
+    {
+      "fr": "premier-né de Jacob",
+      "heb": "בְּכוֹר יַעֲקֹב",
+      "tr": "bekhor Ya‘aqov",
+      "note": "Hébreu : premier-né de Jacob"
+    }
+  ],
+  "0:35:24": [
+    {
+      "fr": "Joseph et Benjamin",
+      "heb": "יוֹסֵף וּבִנְיָמִן",
+      "tr": "Yosef ouvinyamin",
+      "note": "Hébreu : Joseph et Benjamin"
+    }
+  ],
+  "0:35:25": [
+    {
+      "fr": "servante de Rachel",
+      "heb": "שִׁפְחַת רָחֵל",
+      "tr": "shifḥat Raḥel",
+      "note": "Hébreu : servante de Rachel"
+    }
+  ],
+  "0:35:26": [
+    {
+      "fr": "Fils de Zilpa",
+      "heb": "וּבְנֵי זִלְפָּה",
+      "tr": "ouvenê Zilpa",
+      "note": "Hébreu : et les fils de Zilpa"
+    }
+  ],
+  "0:35:27": [
+    {
+      "fr": "où avaient séjourné",
+      "heb": "גָּר שָׁם",
+      "tr": "gar sham",
+      "note": "Hébreu : habita là en séjour"
+    }
+  ],
+  "0:35:28": [
+    {
+      "fr": "Les jours d'Isaac",
+      "heb": "יְמֵי יִצְחָק",
+      "tr": "yemê Yitsḥaq",
+      "note": "Hébreu : les jours d’Isaac"
+    }
+  ],
+  "0:35:29": [
+    {
+      "fr": "Ésaü et Jacob",
+      "heb": "עֵשָׂו וְיַעֲקֹב",
+      "tr": "Esav veya‘aqov",
+      "note": "Hébreu : Ésaü et Jacob"
     }
   ]
 }

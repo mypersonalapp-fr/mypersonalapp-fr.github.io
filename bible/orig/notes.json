@@ -1609,6 +1609,12 @@
       "heb": "וְלָמָּה רִמִּיתָנִי",
       "tr": "welammah rimmitani",
       "note": "Le trompeur est trompé. Jacob avait profité de la cécité de son père pour se faire passer pour l'aîné ; Laban profite de la nuit pour lui donner l'aînée Léa à la place de Rachel. Le verbe rimmah (tromper) est de la même famille que le mot employé par Isaac à propos de Jacob : « ton frère est venu avec ruse » (27:35)."
+    },
+    {
+      "fr": "Pourquoi m'as-tu trompé",
+      "heb": "וְלָמָּה רִמִּיתָנִי",
+      "tr": "welammah rimmitani",
+      "note": "Hébreu : et pourquoi m’as-tu trompé ?"
     }
   ],
   "0:29:35": [
@@ -1617,6 +1623,12 @@
       "heb": "יְהוּדָה … אוֹדֶה",
       "tr": "Yehoudah… odeh",
       "note": "Léa, la moins aimée, nomme ses premiers fils en espérant l'amour de son mari. Au quatrième, elle change : « Cette fois, je louerai l'Éternel. » Juda veut dire « louange ». C'est de la tribu de Juda que viendront David et Jésus, « le lion de la tribu de Juda » (Apocalypse 5:5). Dieu a vu la femme délaissée (verset 31)."
+    },
+    {
+      "fr": "je louerai l'Éternel",
+      "heb": "אוֹדֶה אֶת יְהוָה",
+      "tr": "odeh et YHWH",
+      "note": "Hébreu : je rendrai grâce à l’Éternel"
     }
   ],
   "0:31:42": [
@@ -53845,6 +53857,270 @@
       "heb": "עַשֵּׂר אֲעַשְּׂרֶנּוּ לָךְ",
       "tr": "‘asser a‘asserennu lakh",
       "note": "Hébreu : j’en prélèverai assurément le dixième pour toi"
+    }
+  ],
+  "0:29:1": [
+    {
+      "fr": "se mit en marche",
+      "heb": "וַיִּשָּׂא יַעֲקֹב רַגְלָיו",
+      "tr": "wayyissa Ya‘aqov raglaw",
+      "note": "Hébreu : Jacob leva les pieds, se mit en route"
+    }
+  ],
+  "0:29:2": [
+    {
+      "fr": "la pierre",
+      "heb": "וְהָאֶבֶן",
+      "tr": "weha’even",
+      "note": "Hébreu : et la pierre"
+    }
+  ],
+  "0:29:3": [
+    {
+      "fr": "Tous les troupeaux se rassemblaient",
+      "heb": "וְנֶאֶסְפוּ שָׁמָּה כָל הָעֲדָרִים",
+      "tr": "wene’esfu shammah khol ha‘adarim",
+      "note": "Hébreu : tous les troupeaux se réunissaient là"
+    }
+  ],
+  "0:29:4": [
+    {
+      "fr": "Nous sommes de Charan",
+      "heb": "מֵחָרָן אֲנָחְנוּ",
+      "tr": "meCharan anachnu",
+      "note": "Hébreu : nous sommes de Charan"
+    }
+  ],
+  "0:29:5": [
+    {
+      "fr": "Connaissez-vous Laban",
+      "heb": "הַיְדַעְתֶּם אֶת לָבָן",
+      "tr": "hayeda‘tem et Lavan",
+      "note": "Hébreu : connaissez-vous Laban ?"
+    }
+  ],
+  "0:29:6": [
+    {
+      "fr": "Il est en bonne santé",
+      "heb": "שָׁלוֹם",
+      "tr": "shalom",
+      "note": "Hébreu : paix, bien-être"
+    }
+  ],
+  "0:29:7": [
+    {
+      "fr": "il est encore grand jour",
+      "heb": "עוֹד הַיּוֹם גָּדוֹל",
+      "tr": "‘od hayyom gadol",
+      "note": "Hébreu : il reste beaucoup de jour"
+    }
+  ],
+  "0:29:8": [
+    {
+      "fr": "Nous ne le pouvons pas",
+      "heb": "לֹא נוּכַל",
+      "tr": "lo nukhal",
+      "note": "Hébreu : nous ne pouvons pas"
+    }
+  ],
+  "0:29:9": [
+    {
+      "fr": "elle était bergère",
+      "heb": "כִּי רֹעָה הִוא",
+      "tr": "ki ro‘ah hi",
+      "note": "Hébreu : car elle était bergère"
+    }
+  ],
+  "0:29:10": [
+    {
+      "fr": "frère de sa mère",
+      "heb": "אֲחִי אִמּוֹ",
+      "tr": "achi immo",
+      "note": "Hébreu : frère de sa mère"
+    }
+  ],
+  "0:29:11": [
+    {
+      "fr": "éleva la voix et pleura",
+      "heb": "וַיִּשָּׂא אֶת קֹלוֹ וַיֵּבְךְּ",
+      "tr": "wayyissa et qolo wayyevk",
+      "note": "Hébreu : il éleva sa voix et pleura"
+    }
+  ],
+  "0:29:12": [
+    {
+      "fr": "fils de Rebecca",
+      "heb": "בֶן רִבְקָה",
+      "tr": "ven Rivqah",
+      "note": "Hébreu : fils de Rebecca"
+    }
+  ],
+  "0:29:13": [
+    {
+      "fr": "il le fit venir dans sa maison",
+      "heb": "וַיְבִיאֵהוּ אֶל בֵּיתוֹ",
+      "tr": "wayvi’ehu el beito",
+      "note": "Hébreu : il le fit entrer dans sa maison"
+    }
+  ],
+  "0:29:14": [
+    {
+      "fr": "mon os et ma chair",
+      "heb": "עַצְמִי וּבְשָׂרִי",
+      "tr": "‘atsmi uvesari",
+      "note": "Hébreu : mon os et ma chair"
+    }
+  ],
+  "0:29:15": [
+    {
+      "fr": "quel sera ton salaire",
+      "heb": "מַה מַּשְׂכֻּרְתֶּךָ",
+      "tr": "mah maskhuretekha",
+      "note": "Hébreu : quel sera ton salaire ?"
+    }
+  ],
+  "0:29:16": [
+    {
+      "fr": "deux filles",
+      "heb": "שְׁתֵּי בָנוֹת",
+      "tr": "shetei vanot",
+      "note": "Hébreu : deux filles"
+    }
+  ],
+  "0:29:17": [
+    {
+      "fr": "les yeux délicats",
+      "heb": "וְעֵינֵי לֵאָה רַכּוֹת",
+      "tr": "we‘enei Leah rakkot",
+      "note": "Hébreu : les yeux de Léa étaient doux, tendres ou fragiles"
+    }
+  ],
+  "0:29:18": [
+    {
+      "fr": "Jacob aimait Rachel",
+      "heb": "וַיֶּאֱהַב יַעֲקֹב אֶת רָחֵל",
+      "tr": "wayye’ehav Ya‘aqov et Rachel",
+      "note": "Hébreu : Jacob aimait Rachel"
+    }
+  ],
+  "0:29:19": [
+    {
+      "fr": "Reste chez moi",
+      "heb": "שְׁבָה עִמָּדִי",
+      "tr": "shevah ‘immadi",
+      "note": "Hébreu : demeure avec moi"
+    }
+  ],
+  "0:29:20": [
+    {
+      "fr": "comme quelques jours",
+      "heb": "כְּיָמִים אֲחָדִים",
+      "tr": "keyamim achadim",
+      "note": "Hébreu : comme quelques jours"
+    }
+  ],
+  "0:29:21": [
+    {
+      "fr": "mon temps est accompli",
+      "heb": "מָלְאוּ יָמָי",
+      "tr": "male’u yamay",
+      "note": "Hébreu : mes jours sont remplis"
+    }
+  ],
+  "0:29:22": [
+    {
+      "fr": "fit un festin",
+      "heb": "וַיַּעַשׂ מִשְׁתֶּה",
+      "tr": "wayya‘as mishteh",
+      "note": "Hébreu : il prépara un repas de fête"
+    }
+  ],
+  "0:29:23": [
+    {
+      "fr": "il prit Léa",
+      "heb": "וַיִּקַּח אֶת לֵאָה",
+      "tr": "wayyiqqach et Leah",
+      "note": "Hébreu : il prit Léa"
+    }
+  ],
+  "0:29:24": [
+    {
+      "fr": "Zilpa, sa servante",
+      "heb": "זִלְפָּה שִׁפְחָתוֹ",
+      "tr": "Zilpah shifchato",
+      "note": "Hébreu : Zilpa, sa servante asservie"
+    }
+  ],
+  "0:29:26": [
+    {
+      "fr": "la cadette avant l'aînée",
+      "heb": "הַצְּעִירָה לִפְנֵי הַבְּכִירָה",
+      "tr": "hatse‘irah lifnei habbekhirah",
+      "note": "Hébreu : la plus jeune avant la première-née"
+    }
+  ],
+  "0:29:27": [
+    {
+      "fr": "Achève la semaine",
+      "heb": "מַלֵּא שְׁבֻעַ זֹאת",
+      "tr": "malle shevu‘a zot",
+      "note": "Hébreu : achève la semaine de celle-ci"
+    }
+  ],
+  "0:29:28": [
+    {
+      "fr": "il acheva la semaine",
+      "heb": "וַיְמַלֵּא שְׁבֻעַ זֹאת",
+      "tr": "waymalle shevu‘a zot",
+      "note": "Hébreu : il termina la semaine de celle-ci"
+    }
+  ],
+  "0:29:29": [
+    {
+      "fr": "Bilha, sa servante",
+      "heb": "בִּלְהָה שִׁפְחָתוֹ",
+      "tr": "Bilhah shifchato",
+      "note": "Hébreu : Bilha, sa servante asservie"
+    }
+  ],
+  "0:29:30": [
+    {
+      "fr": "aimait plus que Léa",
+      "heb": "מִלֵּאָה",
+      "tr": "milleah",
+      "note": "Hébreu : davantage que Léa, dans la comparaison"
+    }
+  ],
+  "0:29:31": [
+    {
+      "fr": "Léa n'était pas aimée",
+      "heb": "שְׂנוּאָה לֵאָה",
+      "tr": "senu’ah Leah",
+      "note": "Hébreu : Léa était haïe, ou délaissée selon la comparaison du v.30"
+    }
+  ],
+  "0:29:32": [
+    {
+      "fr": "a vu mon humiliation",
+      "heb": "רָאָה יְהוָה בְּעָנְיִי",
+      "tr": "ra’ah YHWH be‘onyi",
+      "note": "Hébreu : l’Éternel a regardé mon affliction"
+    }
+  ],
+  "0:29:33": [
+    {
+      "fr": "L'Éternel a entendu",
+      "heb": "שָׁמַע יְהוָה",
+      "tr": "shama‘ YHWH",
+      "note": "Hébreu : l’Éternel a entendu"
+    }
+  ],
+  "0:29:34": [
+    {
+      "fr": "s'attachera à moi",
+      "heb": "יִלָּוֶה אִישִׁי אֵלַי",
+      "tr": "yillaweh ishi elay",
+      "note": "Hébreu : mon mari se joindra à moi"
     }
   ]
 }

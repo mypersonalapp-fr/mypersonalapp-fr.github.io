@@ -1819,6 +1819,12 @@
       "heb": "בִּלְעָדָי",
       "tr": "bil'aday",
       "note": "Un seul mot hébreu : « Pas moi ! ». Devant le roi le plus puissant du monde, après des années de prison injuste, Joseph refuse toute gloire personnelle. « C'est Dieu qui donnera une réponse favorable. » Dieu élève celui qui s'abaisse (1 Pierre 5:6)."
+    },
+    {
+      "fr": "Ce n'est pas moi",
+      "heb": "בִּלְעָדָי",
+      "tr": "bil‘aday",
+      "note": "Hébreu : sans moi, cela ne vient pas de moi"
     }
   ],
   "0:41:38": [
@@ -1827,6 +1833,12 @@
       "heb": "אֲשֶׁר רוּחַ אֱלֹהִים בּוֹ",
       "tr": "asher rouach Elohim bo",
       "note": "C'est un roi païen qui reconnaît que l'Esprit de Dieu est en Joseph. La sagesse de Joseph n'est pas une habileté humaine : elle vient de Dieu, et même les non-croyants le voient."
+    },
+    {
+      "fr": "l'esprit de Dieu",
+      "heb": "רוּחַ אֱלֹהִים",
+      "tr": "rouaḥ Elohim",
+      "note": "Hébreu : esprit de Dieu, ou esprit divin selon la manière d’entendre Pharaon"
     }
   ],
   "0:41:52": [
@@ -1835,6 +1847,12 @@
       "heb": "אֶפְרָיִם … הִפְרַנִי",
       "tr": "Efrayim… hifrani",
       "note": "Joseph nomme ses fils d'après ce que Dieu a fait. Manassé : « Dieu m'a fait oublier toutes mes peines » (verset 51). Éphraïm : « Dieu m'a rendu fécond dans le pays de mon affliction ». Il ne dit pas « hors de mon affliction », mais « dans » : Dieu fait porter du fruit au cœur même de l'épreuve."
+    },
+    {
+      "fr": "le pays de mon affliction",
+      "heb": "בְּאֶרֶץ עָנְיִי",
+      "tr": "be’erets onyi",
+      "note": "Hébreu : dans le pays de mon affliction"
     }
   ],
   "0:42:21": [
@@ -57013,6 +57031,438 @@
       "heb": "וַיִּשְׁכָּחֵהוּ",
       "tr": "vayyishkaḥéhou",
       "note": "Hébreu : et il l’oublia"
+    }
+  ],
+  "0:41:1": [
+    {
+      "fr": "Au bout de deux ans",
+      "heb": "מִקֵּץ שְׁנָתַיִם",
+      "tr": "miqqêts shenatayim",
+      "note": "Hébreu : au terme de deux ans"
+    }
+  ],
+  "0:41:2": [
+    {
+      "fr": "hors du fleuve",
+      "heb": "מִן הַיְאֹר",
+      "tr": "min haye’or",
+      "note": "Hébreu : du Nil"
+    }
+  ],
+  "0:41:3": [
+    {
+      "fr": "Sept autres vaches",
+      "heb": "שֶׁבַע פָּרוֹת אֲחֵרוֹת",
+      "tr": "sheva parot aḥerot",
+      "note": "Hébreu : sept autres vaches"
+    }
+  ],
+  "0:41:4": [
+    {
+      "fr": "mangèrent les sept vaches",
+      "heb": "וַתֹּאכַלְנָה",
+      "tr": "vatto’khalna",
+      "note": "Hébreu : et elles mangèrent"
+    }
+  ],
+  "0:41:5": [
+    {
+      "fr": "un second songe",
+      "heb": "שֵׁנִית",
+      "tr": "shenit",
+      "note": "Hébreu : une seconde fois"
+    }
+  ],
+  "0:41:6": [
+    {
+      "fr": "vent d'orient",
+      "heb": "קָדִים",
+      "tr": "qadim",
+      "note": "Hébreu : vent d’est"
+    }
+  ],
+  "0:41:7": [
+    {
+      "fr": "Voilà le songe",
+      "heb": "וְהִנֵּה חֲלוֹם",
+      "tr": "vehiné ḥalom",
+      "note": "Hébreu : et voici, c’était un rêve"
+    }
+  ],
+  "0:41:8": [
+    {
+      "fr": "l'esprit agité",
+      "heb": "וַתִּפָּעֶם רוּחוֹ",
+      "tr": "vattippa‘em rouḥo",
+      "note": "Hébreu : et son esprit fut troublé"
+    }
+  ],
+  "0:41:9": [
+    {
+      "fr": "ma faute",
+      "heb": "חֲטָאַי",
+      "tr": "ḥata’ay",
+      "note": "Hébreu : mes fautes"
+    }
+  ],
+  "0:41:10": [
+    {
+      "fr": "m'avait fait mettre en prison",
+      "heb": "בְּמִשְׁמַר",
+      "tr": "bemishmar",
+      "note": "Hébreu : en détention"
+    }
+  ],
+  "0:41:11": [
+    {
+      "fr": "dans une même nuit",
+      "heb": "בְּלַיְלָה אֶחָד",
+      "tr": "belayla eḥad",
+      "note": "Hébreu : en une seule nuit"
+    }
+  ],
+  "0:41:12": [
+    {
+      "fr": "un jeune Hébreu",
+      "heb": "נַעַר עִבְרִי",
+      "tr": "na‘ar ivri",
+      "note": "Hébreu : jeune homme hébreu"
+    }
+  ],
+  "0:41:13": [
+    {
+      "fr": "Les choses sont arrivées",
+      "heb": "כֵּן הָיָה",
+      "tr": "ken haya",
+      "note": "Hébreu : il en fut ainsi"
+    }
+  ],
+  "0:41:14": [
+    {
+      "fr": "en hâte de prison",
+      "heb": "מִן הַבּוֹר",
+      "tr": "min habbor",
+      "note": "Hébreu : hors de la fosse, ici la prison"
+    }
+  ],
+  "0:41:15": [
+    {
+      "fr": "j'ai appris",
+      "heb": "שָׁמַעְתִּי עָלֶיךָ",
+      "tr": "shama‘ti alékha",
+      "note": "Hébreu : j’ai entendu parler de toi"
+    }
+  ],
+  "0:41:17": [
+    {
+      "fr": "sur le bord du fleuve",
+      "heb": "עַל שְׂפַת הַיְאֹר",
+      "tr": "al sefat haye’or",
+      "note": "Hébreu : sur la rive du Nil"
+    }
+  ],
+  "0:41:18": [
+    {
+      "fr": "belles d'apparence",
+      "heb": "וִיפֹת תֹּאַר",
+      "tr": "vifot to’ar",
+      "note": "Hébreu : et belles de forme"
+    }
+  ],
+  "0:41:19": [
+    {
+      "fr": "tout le pays d'Égypte",
+      "heb": "בְּכָל אֶרֶץ מִצְרַיִם",
+      "tr": "bekhol erets Mitsrayim",
+      "note": "Hébreu : dans tout le pays d’Égypte"
+    }
+  ],
+  "0:41:20": [
+    {
+      "fr": "les sept premières vaches",
+      "heb": "שֶׁבַע הַפָּרוֹת הָרִאשֹׁנוֹת",
+      "tr": "sheva happarot harishonot",
+      "note": "Hébreu : les sept premières vaches"
+    }
+  ],
+  "0:41:21": [
+    {
+      "fr": "comme auparavant",
+      "heb": "כַּאֲשֶׁר בַּתְּחִלָּה",
+      "tr": "ka’asher batteḥilla",
+      "note": "Hébreu : comme au commencement"
+    }
+  ],
+  "0:41:22": [
+    {
+      "fr": "sur une même tige",
+      "heb": "בְּקָנֶה אֶחָד",
+      "tr": "beqanê eḥad",
+      "note": "Hébreu : sur une tige unique"
+    }
+  ],
+  "0:41:23": [
+    {
+      "fr": "sept épis vides",
+      "heb": "שֶׁבַע שִׁבֳּלִים",
+      "tr": "sheva shibbolim",
+      "note": "Hébreu : sept épis"
+    }
+  ],
+  "0:41:24": [
+    {
+      "fr": "personne ne m'a donné l'explication",
+      "heb": "וְאֵין מַגִּיד לִי",
+      "tr": "ve’ên maggid li",
+      "note": "Hébreu : et personne ne me l’annonce"
+    }
+  ],
+  "0:41:25": [
+    {
+      "fr": "une seule chose",
+      "heb": "אֶחָד הוּא",
+      "tr": "eḥad hou",
+      "note": "Hébreu : c’est une seule chose"
+    }
+  ],
+  "0:41:26": [
+    {
+      "fr": "sept années",
+      "heb": "שֶׁבַע שָׁנִים",
+      "tr": "sheva shanim",
+      "note": "Hébreu : sept années"
+    }
+  ],
+  "0:41:27": [
+    {
+      "fr": "sept années de famine",
+      "heb": "שֶׁבַע שְׁנֵי רָעָב",
+      "tr": "sheva shenê ra‘av",
+      "note": "Hébreu : sept années de famine"
+    }
+  ],
+  "0:41:28": [
+    {
+      "fr": "Dieu a fait connaître",
+      "heb": "הֶרְאָה",
+      "tr": "her’a",
+      "note": "Hébreu : il a fait voir"
+    }
+  ],
+  "0:41:29": [
+    {
+      "fr": "grande abondance",
+      "heb": "שָׂבָע גָּדוֹל",
+      "tr": "sava gadol",
+      "note": "Hébreu : grande satiété, abondance"
+    }
+  ],
+  "0:41:30": [
+    {
+      "fr": "la famine consumera le pays",
+      "heb": "וְכִלָּה הָרָעָב אֶת הָאָרֶץ",
+      "tr": "vekhilla hara‘av et ha’arets",
+      "note": "Hébreu : et la famine épuisera le pays"
+    }
+  ],
+  "0:41:31": [
+    {
+      "fr": "si forte",
+      "heb": "כָבֵד הוּא מְאֹד",
+      "tr": "khaved hou me’od",
+      "note": "Hébreu : elle sera très lourde"
+    }
+  ],
+  "0:41:32": [
+    {
+      "fr": "une seconde fois",
+      "heb": "פַּעֲמָיִם",
+      "tr": "pa‘amayim",
+      "note": "Hébreu : deux fois"
+    }
+  ],
+  "0:41:33": [
+    {
+      "fr": "un homme intelligent et sage",
+      "heb": "אִישׁ נָבוֹן וְחָכָם",
+      "tr": "ish navon veḥakham",
+      "note": "Hébreu : homme perspicace et sage"
+    }
+  ],
+  "0:41:34": [
+    {
+      "fr": "un cinquième",
+      "heb": "וְחִמֵּשׁ",
+      "tr": "veḥimmésh",
+      "note": "Hébreu : qu’il prélève un cinquième, interprétation usuelle"
+    }
+  ],
+  "0:41:35": [
+    {
+      "fr": "dans les villes",
+      "heb": "בֶּעָרִים",
+      "tr": "be‘arim",
+      "note": "Hébreu : dans les villes"
+    }
+  ],
+  "0:41:36": [
+    {
+      "fr": "en réserve pour le pays",
+      "heb": "לְפִקָּדוֹן לָאָרֶץ",
+      "tr": "lefiqqadon la’arets",
+      "note": "Hébreu : comme réserve pour le pays"
+    }
+  ],
+  "0:41:37": [
+    {
+      "fr": "plurent à Pharaon",
+      "heb": "בְּעֵינֵי פַרְעֹה",
+      "tr": "be‘ênê Par‘o",
+      "note": "Hébreu : aux yeux de Pharaon"
+    }
+  ],
+  "0:41:39": [
+    {
+      "fr": "aussi intelligent et aussi sage que toi",
+      "heb": "וְחָכָם כָּמוֹךָ",
+      "tr": "veḥakham kamokha",
+      "note": "Hébreu : et sage comme toi"
+    }
+  ],
+  "0:41:40": [
+    {
+      "fr": "Le trône seul",
+      "heb": "רַק הַכִּסֵּא",
+      "tr": "raq hakkissé",
+      "note": "Hébreu : seulement le trône"
+    }
+  ],
+  "0:41:41": [
+    {
+      "fr": "tout le pays d'Égypte",
+      "heb": "כָּל אֶרֶץ מִצְרָיִם",
+      "tr": "kol erets Mitsrayim",
+      "note": "Hébreu : tout le pays d’Égypte"
+    }
+  ],
+  "0:41:42": [
+    {
+      "fr": "son anneau",
+      "heb": "טַבַּעְתּוֹ",
+      "tr": "tabba‘to",
+      "note": "Hébreu : son anneau-sceau"
+    }
+  ],
+  "0:41:43": [
+    {
+      "fr": "A genoux",
+      "heb": "אַבְרֵךְ",
+      "tr": "avrékh",
+      "note": "Hébreu : cri de proclamation, sens exact discuté"
+    }
+  ],
+  "0:41:44": [
+    {
+      "fr": "sans toi personne",
+      "heb": "וּבִלְעָדֶיךָ",
+      "tr": "ouvil‘adékha",
+      "note": "Hébreu : et sans toi"
+    }
+  ],
+  "0:41:45": [
+    {
+      "fr": "Tsaphnath-Paenéach",
+      "heb": "צָפְנַת פַּעְנֵחַ",
+      "tr": "Tsafnat Pa‘néaḥ",
+      "note": "Hébreu : nom égyptien de Joseph, sens discuté"
+    }
+  ],
+  "0:41:46": [
+    {
+      "fr": "trente ans",
+      "heb": "שְׁלֹשִׁים שָׁנָה",
+      "tr": "sheloshim shana",
+      "note": "Hébreu : trente ans"
+    }
+  ],
+  "0:41:47": [
+    {
+      "fr": "rapporta abondamment",
+      "heb": "לִקְמָצִים",
+      "tr": "liqematsim",
+      "note": "Hébreu : par poignées, en quantité abondante"
+    }
+  ],
+  "0:41:48": [
+    {
+      "fr": "les productions des champs d'alentour",
+      "heb": "אֹכֶל שְׂדֵה הָעִיר",
+      "tr": "okhel sedé ha‘ir",
+      "note": "Hébreu : nourriture des champs de la ville"
+    }
+  ],
+  "0:41:49": [
+    {
+      "fr": "comme le sable de la mer",
+      "heb": "כְּחוֹל הַיָּם",
+      "tr": "keḥol hayyam",
+      "note": "Hébreu : comme le sable de la mer"
+    }
+  ],
+  "0:41:50": [
+    {
+      "fr": "avant les années de famine",
+      "heb": "בְּטֶרֶם תָּבוֹא",
+      "tr": "beterem tavo",
+      "note": "Hébreu : avant qu’arrive"
+    }
+  ],
+  "0:41:51": [
+    {
+      "fr": "m'a fait oublier",
+      "heb": "נַשַּׁנִי",
+      "tr": "nashshani",
+      "note": "Hébreu : m’a fait oublier"
+    }
+  ],
+  "0:41:53": [
+    {
+      "fr": "s'écoulèrent",
+      "heb": "וַתִּכְלֶינָה",
+      "tr": "vattikhleyna",
+      "note": "Hébreu : et elles arrivèrent à leur fin"
+    }
+  ],
+  "0:41:54": [
+    {
+      "fr": "il y avait du pain",
+      "heb": "הָיָה לָחֶם",
+      "tr": "haya laḥem",
+      "note": "Hébreu : il y avait du pain"
+    }
+  ],
+  "0:41:55": [
+    {
+      "fr": "le peuple cria",
+      "heb": "וַיִּצְעַק הָעָם",
+      "tr": "vayyits‘aq ha‘am",
+      "note": "Hébreu : et le peuple cria"
+    }
+  ],
+  "0:41:56": [
+    {
+      "fr": "vendit du blé",
+      "heb": "וַיִּשְׁבֹּר לְמִצְרַיִם",
+      "tr": "vayyishbor leMitsrayim",
+      "note": "Hébreu : et il vendit du grain à l’Égypte"
+    }
+  ],
+  "0:41:57": [
+    {
+      "fr": "pour acheter du blé auprès de Joseph",
+      "heb": "לִשְׁבֹּר אֶל יוֹסֵף",
+      "tr": "lishbor el Yosef",
+      "note": "Hébreu : pour acheter du grain auprès de Joseph"
     }
   ]
 }

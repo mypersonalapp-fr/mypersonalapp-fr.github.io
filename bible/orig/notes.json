@@ -1651,6 +1651,12 @@
       "heb": "קָטֹנְתִּי מִכֹּל הַחֲסָדִים",
       "tr": "qatonti mikkol hahasadim",
       "note": "Littéralement « je suis trop petit pour toutes les bontés (hasadim) et pour toute la fidélité ». Jacob, qui a passé sa vie à obtenir par la ruse, prie pour la première fois avec humilité, avant de rencontrer Ésaü. Il reconnaît qu'il était parti avec un simple bâton et qu'il revient avec deux camps : tout est grâce."
+    },
+    {
+      "fr": "mon bâton",
+      "heb": "בְמַקְלִי",
+      "tr": "vemaqli",
+      "note": "Hébreu : avec mon bâton"
     }
   ],
   "0:32:24": [
@@ -1659,6 +1665,12 @@
       "heb": "וַיֵּאָבֵק אִישׁ עִמּוֹ",
       "tr": "wayye'avek ish immo",
       "note": "Le verbe avaq (lutter) sonne comme Yabboq, le nom du torrent, et comme Ya'aqov, Jacob. Jacob, qui a toujours lutté contre les hommes, lutte maintenant avec Dieu lui-même. Osée dit qu'« il lutta avec l'ange, il fut vainqueur, il pleura et lui adressa des supplications » (Osée 12:5)."
+    },
+    {
+      "fr": "un homme",
+      "heb": "אִישׁ",
+      "tr": "ish",
+      "note": "Hébreu : homme, quelqu’un"
     }
   ],
   "0:32:26": [
@@ -1667,6 +1679,12 @@
       "heb": "לֹא אֲשַׁלֵּחֲךָ כִּי אִם־בֵּרַכְתָּנִי",
       "tr": "lo ashallehakha ki im berakhtani",
       "note": "Jacob a la hanche démise, il ne peut plus lutter, il ne peut plus que s'accrocher. Celui qui avait volé la bénédiction la demande maintenant directement à Dieu. La victoire de Jacob est une faiblesse qui s'agrippe à Dieu."
+    },
+    {
+      "fr": "tu ne m'aies béni",
+      "heb": "בֵּרַכְתָּנִי",
+      "tr": "berakhtani",
+      "note": "Hébreu : tu m’as béni"
     }
   ],
   "0:32:28": [
@@ -1675,6 +1693,12 @@
       "heb": "יִשְׂרָאֵל",
       "tr": "Yisra'el",
       "note": "Avant de le bénir, l'homme demande : « Quel est ton nom ? » Jacob doit dire « Jacob », le supplanteur : c'est un aveu. Alors il reçoit un nom nouveau : Israël, expliqué comme « tu as lutté avec Dieu (sarita im Elohim) et avec des hommes, et tu as été vainqueur ». Le peuple entier portera ce nom."
+    },
+    {
+      "fr": "tu as lutté",
+      "heb": "שָׂרִיתָ",
+      "tr": "sarita",
+      "note": "Hébreu : tu as lutté, tenu dans la lutte"
     }
   ],
   "0:33:10": [
@@ -1683,6 +1707,12 @@
       "heb": "רָאִיתִי פָנֶיךָ כִּרְאֹת פְּנֵי אֱלֹהִים",
       "tr": "ra'iti faneykha kir'ot peney Elohim",
       "note": "Le lendemain de Peniel, Ésaü court à la rencontre de Jacob, l'embrasse et pleure. Jacob relie les deux rencontres : la face réconciliée de son frère lui rappelle la face de Dieu. La réconciliation avec Dieu ouvre la réconciliation avec le frère (Matthieu 5:23-24)."
+    },
+    {
+      "fr": "la face de Dieu",
+      "heb": "פְּנֵי אֱלֹהִים",
+      "tr": "penê Elohim",
+      "note": "Hébreu : la face de Dieu"
     }
   ],
   "0:35:2": [
@@ -1857,6 +1887,12 @@
       "heb": "פְּנִיאֵל … רָאִיתִי אֱלֹהִים פָּנִים אֶל־פָּנִים",
       "tr": "Peni'el… ra'iti Elohim panim el panim",
       "note": "Peniel veut dire « face de Dieu ». Jacob reconnaît que c'est Dieu qu'il a rencontré, et que sa vie a été épargnée. Le soleil se lève sur lui, et il boite (verset 32) : il gardera toute sa vie la marque de cette rencontre."
+    },
+    {
+      "fr": "face à face",
+      "heb": "פָּנִים אֶל פָּנִים",
+      "tr": "panim el panim",
+      "note": "Hébreu : visage contre visage, face à face"
     }
   ],
   "0:48:16": [
@@ -54903,6 +54939,374 @@
       "heb": "וַיְבָרֶךְ אֶתְהֶם",
       "tr": "vayvarekh ethem",
       "note": "Hébreu : et il les bénit"
+    }
+  ],
+  "0:32:1": [
+    {
+      "fr": "des anges de Dieu",
+      "heb": "מַלְאֲכֵי אֱלֹהִים",
+      "tr": "mal’akhê Elohim",
+      "note": "Hébreu : messagers de Dieu"
+    }
+  ],
+  "0:32:2": [
+    {
+      "fr": "Mahanaïm",
+      "heb": "מַחֲנָיִם",
+      "tr": "maḥanayim",
+      "note": "Hébreu : deux camps, nom de lieu"
+    }
+  ],
+  "0:32:3": [
+    {
+      "fr": "des messagers",
+      "heb": "מַלְאָכִים",
+      "tr": "mal’akhim",
+      "note": "Hébreu : messagers"
+    }
+  ],
+  "0:32:4": [
+    {
+      "fr": "ton serviteur Jacob",
+      "heb": "עַבְדְּךָ יַעֲקֹב",
+      "tr": "avdekha Ya‘aqov",
+      "note": "Hébreu : ton serviteur Jacob"
+    }
+  ],
+  "0:32:5": [
+    {
+      "fr": "trouver grâce",
+      "heb": "לִמְצֹא חֵן",
+      "tr": "limtso ḥen",
+      "note": "Hébreu : trouver faveur"
+    }
+  ],
+  "0:32:6": [
+    {
+      "fr": "à ta rencontre",
+      "heb": "לִקְרָאתְךָ",
+      "tr": "liqratkha",
+      "note": "Hébreu : à ta rencontre"
+    }
+  ],
+  "0:32:7": [
+    {
+      "fr": "saisi d'angoisse",
+      "heb": "וַיֵּצֶר לוֹ",
+      "tr": "vayyétser lo",
+      "note": "Hébreu : il fut dans la détresse"
+    }
+  ],
+  "0:32:8": [
+    {
+      "fr": "pourra se sauver",
+      "heb": "לִפְלֵיטָה",
+      "tr": "liflêta",
+      "note": "Hébreu : pour rescapée, pour échapper"
+    }
+  ],
+  "0:32:9": [
+    {
+      "fr": "Retourne dans ton pays",
+      "heb": "שׁוּב לְאַרְצְךָ",
+      "tr": "shouv le’artsekha",
+      "note": "Hébreu : reviens dans ton pays"
+    }
+  ],
+  "0:32:11": [
+    {
+      "fr": "Délivre-moi",
+      "heb": "הַצִּילֵנִי נָא",
+      "tr": "hatsiléni na",
+      "note": "Hébreu : délivre-moi, je t’en prie"
+    }
+  ],
+  "0:32:12": [
+    {
+      "fr": "le sable de la mer",
+      "heb": "כְּחוֹל הַיָּם",
+      "tr": "keḥol hayyam",
+      "note": "Hébreu : comme le sable de la mer"
+    }
+  ],
+  "0:32:13": [
+    {
+      "fr": "un présent",
+      "heb": "מִנְחָה",
+      "tr": "minḥa",
+      "note": "Hébreu : présent, offrande selon le contexte"
+    }
+  ],
+  "0:32:14": [
+    {
+      "fr": "deux cents chèvres",
+      "heb": "עִזִּים מָאתַיִם",
+      "tr": "izzim matayim",
+      "note": "Hébreu : deux cents chèvres"
+    }
+  ],
+  "0:32:15": [
+    {
+      "fr": "avec leurs petits",
+      "heb": "וּבְנֵיהֶם",
+      "tr": "ouvenêhem",
+      "note": "Hébreu : et leurs petits"
+    }
+  ],
+  "0:32:16": [
+    {
+      "fr": "un intervalle",
+      "heb": "וְרֶוַח",
+      "tr": "verévaḥ",
+      "note": "Hébreu : et un espace"
+    }
+  ],
+  "0:32:17": [
+    {
+      "fr": "A qui es-tu",
+      "heb": "לְמִי אַתָּה",
+      "tr": "lemi atta",
+      "note": "Hébreu : à qui appartiens-tu ?"
+    }
+  ],
+  "0:32:18": [
+    {
+      "fr": "il vient lui-même",
+      "heb": "הוּא אַחֲרֵינוּ",
+      "tr": "hou aḥarênou",
+      "note": "Hébreu : il est derrière nous"
+    }
+  ],
+  "0:32:19": [
+    {
+      "fr": "le même ordre",
+      "heb": "כַּדָּבָר הַזֶּה",
+      "tr": "kaddavar hazzé",
+      "note": "Hébreu : selon cette même parole"
+    }
+  ],
+  "0:32:20": [
+    {
+      "fr": "peut-être",
+      "heb": "אוּלַי",
+      "tr": "oulay",
+      "note": "Hébreu : peut-être"
+    }
+  ],
+  "0:32:21": [
+    {
+      "fr": "passa devant lui",
+      "heb": "וַתַּעֲבֹר הַמִּנְחָה",
+      "tr": "vatta’avor hamminḥa",
+      "note": "Hébreu : le présent passa"
+    }
+  ],
+  "0:32:22": [
+    {
+      "fr": "le gué de Jabbok",
+      "heb": "מַעֲבַר יַבֹּק",
+      "tr": "ma‘avar Yabboq",
+      "note": "Hébreu : passage à gué du Jabbok"
+    }
+  ],
+  "0:32:23": [
+    {
+      "fr": "tout ce qui lui appartenait",
+      "heb": "אֲשֶׁר לוֹ",
+      "tr": "asher lo",
+      "note": "Hébreu : ce qui était à lui"
+    }
+  ],
+  "0:32:25": [
+    {
+      "fr": "la hanche",
+      "heb": "יְרֵכוֹ",
+      "tr": "yerekho",
+      "note": "Hébreu : sa hanche, sa cuisse"
+    }
+  ],
+  "0:32:27": [
+    {
+      "fr": "Quel est ton nom",
+      "heb": "מַה שְּׁמֶךָ",
+      "tr": "ma shemekha",
+      "note": "Hébreu : quel est ton nom ?"
+    }
+  ],
+  "0:32:29": [
+    {
+      "fr": "il le bénit là",
+      "heb": "וַיְבָרֶךְ אֹתוֹ שָׁם",
+      "tr": "vayvarekh oto sham",
+      "note": "Hébreu : et il le bénit là"
+    }
+  ],
+  "0:32:31": [
+    {
+      "fr": "boitait",
+      "heb": "צֹלֵעַ",
+      "tr": "tsoléa‘",
+      "note": "Hébreu : boitant"
+    }
+  ],
+  "0:32:32": [
+    {
+      "fr": "le tendon",
+      "heb": "גִּיד הַנָּשֶׁה",
+      "tr": "gid hannashé",
+      "note": "Hébreu : tendon ou nerf de la hanche"
+    }
+  ],
+  "0:33:1": [
+    {
+      "fr": "Ésaü arrivait",
+      "heb": "עֵשָׂו בָּא",
+      "tr": "Esav ba",
+      "note": "Hébreu : Ésaü arrivait"
+    }
+  ],
+  "0:33:2": [
+    {
+      "fr": "en tête",
+      "heb": "רִאשֹׁנָה",
+      "tr": "rishona",
+      "note": "Hébreu : en premier"
+    }
+  ],
+  "0:33:3": [
+    {
+      "fr": "Lui-même passa devant eux",
+      "heb": "וְהוּא עָבַר לִפְנֵיהֶם",
+      "tr": "vehou avar lifnêhem",
+      "note": "Hébreu : et lui passa devant eux"
+    }
+  ],
+  "0:33:4": [
+    {
+      "fr": "ils pleurèrent",
+      "heb": "וַיִּבְכּוּ",
+      "tr": "vayyivkou",
+      "note": "Hébreu : et ils pleurèrent"
+    }
+  ],
+  "0:33:5": [
+    {
+      "fr": "Dieu a accordés",
+      "heb": "חָנַן אֱלֹהִים",
+      "tr": "ḥanan Elohim",
+      "note": "Hébreu : Dieu a fait grâce"
+    }
+  ],
+  "0:33:6": [
+    {
+      "fr": "elles et leurs enfants",
+      "heb": "הֵנָּה וְיַלְדֵיהֶן",
+      "tr": "henna veyaldêhen",
+      "note": "Hébreu : elles-mêmes et leurs enfants"
+    }
+  ],
+  "0:33:7": [
+    {
+      "fr": "Léa et ses enfants",
+      "heb": "לֵאָה וִילָדֶיהָ",
+      "tr": "Lé’a viladêha",
+      "note": "Hébreu : Léa et ses enfants"
+    }
+  ],
+  "0:33:8": [
+    {
+      "fr": "tout ce camp",
+      "heb": "כָּל הַמַּחֲנֶה הַזֶּה",
+      "tr": "kol hammaḥané hazzé",
+      "note": "Hébreu : tout ce camp-ci"
+    }
+  ],
+  "0:33:9": [
+    {
+      "fr": "garde ce qui est à toi",
+      "heb": "יְהִי לְךָ אֲשֶׁר לָךְ",
+      "tr": "yehi lekha asher lakh",
+      "note": "Hébreu : que ce qui est à toi reste à toi"
+    }
+  ],
+  "0:33:11": [
+    {
+      "fr": "mon présent",
+      "heb": "בִּרְכָתִי",
+      "tr": "birkhati",
+      "note": "Hébreu : ma bénédiction, ici mon cadeau"
+    }
+  ],
+  "0:33:12": [
+    {
+      "fr": "mettons-nous en route",
+      "heb": "נִסְעָה וְנֵלֵכָה",
+      "tr": "nis‘a venélékha",
+      "note": "Hébreu : partons et allons"
+    }
+  ],
+  "0:33:13": [
+    {
+      "fr": "les enfants sont délicats",
+      "heb": "הַיְלָדִים רַכִּים",
+      "tr": "hayeladim rakkim",
+      "note": "Hébreu : les enfants sont fragiles, tendres"
+    }
+  ],
+  "0:33:14": [
+    {
+      "fr": "au pas des enfants",
+      "heb": "וּלְרֶגֶל הַיְלָדִים",
+      "tr": "ouleréguel hayeladim",
+      "note": "Hébreu : et au pas des enfants"
+    }
+  ],
+  "0:33:15": [
+    {
+      "fr": "Pourquoi cela",
+      "heb": "לָמָּה זֶּה",
+      "tr": "lamma zé",
+      "note": "Hébreu : pourquoi cela ?"
+    }
+  ],
+  "0:33:16": [
+    {
+      "fr": "le chemin de Séir",
+      "heb": "שֵׂעִירָה",
+      "tr": "Se‘ira",
+      "note": "Hébreu : en direction de Séir"
+    }
+  ],
+  "0:33:17": [
+    {
+      "fr": "des cabanes",
+      "heb": "סֻכֹּת",
+      "tr": "soukkot",
+      "note": "Hébreu : abris, huttes"
+    }
+  ],
+  "0:33:18": [
+    {
+      "fr": "heureusement",
+      "heb": "שָׁלֵם",
+      "tr": "shalem",
+      "note": "Hébreu : entier, sain et sauf ; aussi lu comme nom de lieu"
+    }
+  ],
+  "0:33:19": [
+    {
+      "fr": "cent kesita",
+      "heb": "בְּמֵאָה קְשִׂיטָה",
+      "tr": "beme’a qesita",
+      "note": "Hébreu : pour cent kesitas, ancienne unité de valeur"
+    }
+  ],
+  "0:33:20": [
+    {
+      "fr": "El-Elohé-Israël",
+      "heb": "אֵל אֱלֹהֵי יִשְׂרָאֵל",
+      "tr": "El Elohê Yisra’él",
+      "note": "Hébreu : Dieu, le Dieu d’Israël"
     }
   ]
 }

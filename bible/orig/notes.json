@@ -1007,6 +1007,12 @@
       "heb": "לֶךְ־לְךָ",
       "tr": "lekh lekha",
       "note": "Littéralement « va pour toi » ou « va vers toi-même ». Dieu demande à Abram de quitter trois choses, de la plus large à la plus intime : son pays, sa parenté, la maison de son père. Et la destination n'est pas donnée : « le pays que je te montrerai ». La foi part sans savoir où elle va (Hébreux 11:8)."
+    },
+    {
+      "fr": "Va-t-en",
+      "heb": "לֶךְ לְךָ",
+      "tr": "lekh lekha",
+      "note": "Hébreu : va, pars pour toi"
     }
   ],
   "0:12:2": [
@@ -1021,6 +1027,12 @@
       "heb": "וֶהְיֵה בְּרָכָה",
       "tr": "weheyeh berakhah",
       "note": "Littéralement « sois bénédiction ». Abram n'est pas béni seulement pour lui-même : il devient un canal de bénédiction pour les autres. Le mot « bénir » revient cinq fois dans les versets 2-3, en face des cinq malédictions de Genèse 1-11."
+    },
+    {
+      "fr": "source de bénédiction",
+      "heb": "וֶהְיֵה בְּרָכָה",
+      "tr": "wehyeh berakhah",
+      "note": "Hébreu : sois une bénédiction"
     }
   ],
   "0:12:3": [
@@ -1029,6 +1041,12 @@
       "heb": "וְנִבְרְכוּ בְךָ כֹּל מִשְׁפְּחֹת הָאֲדָמָה",
       "tr": "wenivrekhou vekha kol mishpehot ha'adamah",
       "note": "Le but de l'appel d'Abram est universel : toutes les familles du sol (adamah, le mot de la création d'Adam). Paul appelle cette promesse « l'Évangile annoncé d'avance à Abraham » (Galates 3:8) : elle s'accomplit en Christ, descendant d'Abraham, par qui les nations reçoivent la bénédiction."
+    },
+    {
+      "fr": "seront bénies en toi",
+      "heb": "וְנִבְרְכוּ בְךָ",
+      "tr": "wenivrekhu vekha",
+      "note": "Hébreu : seront bénies en toi, ou se béniront par toi"
     }
   ],
   "0:12:7": [
@@ -1037,6 +1055,12 @@
       "heb": "וַיֵּרָא … וַיִּבֶן שָׁם מִזְבֵּחַ",
       "tr": "wayyera… wayyiven sham mizbeah",
       "note": "Dieu « se fait voir » (wayyera) et Abram répond en bâtissant un autel. Partout où il passe, Abram marque le pays non par des villes, mais par des autels : sa possession du pays commence par l'adoration."
+    },
+    {
+      "fr": "ta postérité",
+      "heb": "לְזַרְעֲךָ",
+      "tr": "lezar‘akha",
+      "note": "Hébreu : à ta semence, ta descendance"
     }
   ],
   "0:12:10": [
@@ -1045,6 +1069,12 @@
       "heb": "רָעָב … מִצְרַיְמָה",
       "tr": "ra'av… Mitsraymah",
       "note": "Juste après la promesse, l'épreuve : une famine dans le pays promis. Abram descend en Égypte sans que le texte dise qu'il a consulté Dieu, et il y mentira sur sa femme (versets 11-13). La foi d'Abram est réelle, mais elle n'est pas encore mûre."
+    },
+    {
+      "fr": "pour y séjourner",
+      "heb": "לָגוּר שָׁם",
+      "tr": "lagur sham",
+      "note": "Hébreu : pour y résider comme étranger"
     }
   ],
   "0:13:9": [
@@ -1053,6 +1083,12 @@
       "heb": "הֲלֹא כָל־הָאָרֶץ לְפָנֶיךָ",
       "tr": "halo khol ha'arets lefaneykha",
       "note": "Abram, l'aîné et le porteur de la promesse, laisse son neveu choisir le premier. Celui qui sait que Dieu lui a promis le pays n'a pas besoin de se battre pour l'obtenir. Juste après, Dieu lui dit : « Lève les yeux… tout le pays que tu vois, je le donnerai à toi » (13:14-15)."
+    },
+    {
+      "fr": "Sépare-toi donc de moi",
+      "heb": "הִפָּרֶד נָא מֵעָלָי",
+      "tr": "hippared na me‘alay",
+      "note": "Hébreu : sépare-toi, je te prie, d’avec moi"
     }
   ],
   "0:13:10": [
@@ -1061,6 +1097,12 @@
       "heb": "כְּגַן־יְהוָה",
       "tr": "kegan YHWH",
       "note": "Lot choisit selon ce qu'il voit : la plaine bien arrosée, belle comme Éden. Mais le texte ajoute aussitôt : « avant que l'Éternel eût détruit Sodome ». Ce qui paraît un paradis peut être un piège. Lot « dressa ses tentes jusqu'à Sodome » (13:12) : un pas après l'autre vers le péché."
+    },
+    {
+      "fr": "leva les yeux",
+      "heb": "וַיִּשָּׂא לוֹט אֶת עֵינָיו",
+      "tr": "wayyissa Lot et ‘enaw",
+      "note": "Hébreu : Lot leva ses yeux"
     }
   ],
   "0:14:18": [
@@ -49949,6 +49991,254 @@
       "heb": "μετὰ πάντων ὑμῶν",
       "tr": "meta pantōn hymōn",
       "note": "Grec : avec vous tous"
+    }
+  ],
+  "0:12:4": [
+    {
+      "fr": "Abram partit",
+      "heb": "וַיֵּלֶךְ אַבְרָם",
+      "tr": "wayyelekh Avram",
+      "note": "Hébreu : Abram se mit en route"
+    }
+  ],
+  "0:12:5": [
+    {
+      "fr": "ils arrivèrent",
+      "heb": "וַיָּבֹאוּ",
+      "tr": "wayyavo’u",
+      "note": "Hébreu : ils arrivèrent, entrèrent"
+    }
+  ],
+  "0:12:6": [
+    {
+      "fr": "Sichem",
+      "heb": "שְׁכֶם",
+      "tr": "Shekhem",
+      "note": "Hébreu : Sichem, nom de lieu"
+    }
+  ],
+  "0:12:8": [
+    {
+      "fr": "il invoqua",
+      "heb": "וַיִּקְרָא",
+      "tr": "wayyiqra’",
+      "note": "Hébreu : il appela, invoqua"
+    }
+  ],
+  "0:12:9": [
+    {
+      "fr": "continua ses marches",
+      "heb": "הָלוֹךְ וְנָסוֹעַ",
+      "tr": "halokh wenasoa‘",
+      "note": "Hébreu : allant de déplacement en déplacement"
+    }
+  ],
+  "0:12:11": [
+    {
+      "fr": "belle de figure",
+      "heb": "יְפַת מַרְאֶה",
+      "tr": "yefat mar’eh",
+      "note": "Hébreu : belle d’apparence"
+    }
+  ],
+  "0:12:12": [
+    {
+      "fr": "ils me tueront",
+      "heb": "וְהָרְגוּ אֹתִי",
+      "tr": "weharegu oti",
+      "note": "Hébreu : ils me tueront"
+    }
+  ],
+  "0:12:13": [
+    {
+      "fr": "à cause de toi",
+      "heb": "בַעֲבוּרֵךְ",
+      "tr": "va‘avurekh",
+      "note": "Hébreu : à cause de toi, par ton entremise"
+    }
+  ],
+  "0:12:14": [
+    {
+      "fr": "fort belle",
+      "heb": "יָפָה הִוא מְאֹד",
+      "tr": "yafah hi me’od",
+      "note": "Hébreu : elle est très belle"
+    }
+  ],
+  "0:12:15": [
+    {
+      "fr": "fut emmenée",
+      "heb": "וַתֻּקַּח",
+      "tr": "wattuqqach",
+      "note": "Hébreu : elle fut prise"
+    }
+  ],
+  "0:12:16": [
+    {
+      "fr": "Il traita bien Abram",
+      "heb": "הֵיטִיב",
+      "tr": "heitiv",
+      "note": "Hébreu : il a bien traité, avantagé"
+    }
+  ],
+  "0:12:17": [
+    {
+      "fr": "au sujet de Saraï",
+      "heb": "עַל דְּבַר שָׂרַי",
+      "tr": "‘al devar Saray",
+      "note": "Hébreu : à cause de l’affaire de Saraï"
+    }
+  ],
+  "0:12:18": [
+    {
+      "fr": "Pourquoi ne m'as-tu pas déclaré",
+      "heb": "לָמָּה לֹא הִגַּדְתָּ לִּי",
+      "tr": "lammah lo higgadta li",
+      "note": "Hébreu : pourquoi ne m’as-tu rien déclaré ?"
+    }
+  ],
+  "0:12:19": [
+    {
+      "fr": "prends-la, et va-t-en",
+      "heb": "קַח וָלֵךְ",
+      "tr": "qach walekh",
+      "note": "Hébreu : prends et va"
+    }
+  ],
+  "0:12:20": [
+    {
+      "fr": "de le renvoyer",
+      "heb": "וַיְשַׁלְּחוּ אֹתוֹ",
+      "tr": "wayshallechu oto",
+      "note": "Hébreu : ils le renvoyèrent"
+    }
+  ],
+  "0:13:1": [
+    {
+      "fr": "Abram remonta",
+      "heb": "וַיַּעַל אַבְרָם",
+      "tr": "wayya‘al Avram",
+      "note": "Hébreu : Abram monta, remonta"
+    }
+  ],
+  "0:13:2": [
+    {
+      "fr": "très riche",
+      "heb": "כָּבֵד מְאֹד",
+      "tr": "kaved me’od",
+      "note": "Hébreu : très lourd, très riche en biens"
+    }
+  ],
+  "0:13:3": [
+    {
+      "fr": "au commencement",
+      "heb": "בַּתְּחִלָּה",
+      "tr": "battechillah",
+      "note": "Hébreu : au commencement"
+    }
+  ],
+  "0:13:4": [
+    {
+      "fr": "invoqua le nom",
+      "heb": "וַיִּקְרָא",
+      "tr": "wayyiqra’",
+      "note": "Hébreu : il appela, invoqua"
+    }
+  ],
+  "0:13:5": [
+    {
+      "fr": "avait aussi",
+      "heb": "וְגַם לְלוֹט",
+      "tr": "wegam leLot",
+      "note": "Hébreu : et Lot aussi avait"
+    }
+  ],
+  "0:13:6": [
+    {
+      "fr": "ne pouvaient demeurer ensemble",
+      "heb": "וְלֹא יָכְלוּ לָשֶׁבֶת יַחְדָּו",
+      "tr": "welo yakhelu lashevet yachdaw",
+      "note": "Hébreu : ils ne pouvaient habiter ensemble"
+    }
+  ],
+  "0:13:7": [
+    {
+      "fr": "Il y eut querelle",
+      "heb": "וַיְהִי רִיב",
+      "tr": "wayhi riv",
+      "note": "Hébreu : il y eut un conflit"
+    }
+  ],
+  "0:13:8": [
+    {
+      "fr": "nous sommes frères",
+      "heb": "אַחִים אֲנָחְנוּ",
+      "tr": "achim anachnu",
+      "note": "Hébreu : nous sommes frères, des proches"
+    }
+  ],
+  "0:13:11": [
+    {
+      "fr": "choisit pour lui",
+      "heb": "וַיִּבְחַר לוֹ",
+      "tr": "wayyivchar lo",
+      "note": "Hébreu : il choisit pour lui-même"
+    }
+  ],
+  "0:13:12": [
+    {
+      "fr": "jusqu'à Sodome",
+      "heb": "עַד סְדֹם",
+      "tr": "‘ad Sedom",
+      "note": "Hébreu : jusqu’à Sodome"
+    }
+  ],
+  "0:13:13": [
+    {
+      "fr": "grands pécheurs",
+      "heb": "וְחַטָּאִים",
+      "tr": "wechatta’im",
+      "note": "Hébreu : et pécheurs"
+    }
+  ],
+  "0:13:14": [
+    {
+      "fr": "Lève les yeux",
+      "heb": "שָׂא נָא עֵינֶיךָ",
+      "tr": "sa na ‘enekha",
+      "note": "Hébreu : lève, je te prie, tes yeux"
+    }
+  ],
+  "0:13:15": [
+    {
+      "fr": "pour toujours",
+      "heb": "עַד עוֹלָם",
+      "tr": "‘ad ‘olam",
+      "note": "Hébreu : pour une durée durable, à toujours"
+    }
+  ],
+  "0:13:16": [
+    {
+      "fr": "comme la poussière de la terre",
+      "heb": "כַּעֲפַר הָאָרֶץ",
+      "tr": "ka‘afar ha’arets",
+      "note": "Hébreu : comme la poussière de la terre"
+    }
+  ],
+  "0:13:17": [
+    {
+      "fr": "parcours le pays",
+      "heb": "הִתְהַלֵּךְ בָּאָרֶץ",
+      "tr": "hithallekh ba’arets",
+      "note": "Hébreu : marche dans le pays"
+    }
+  ],
+  "0:13:18": [
+    {
+      "fr": "il bâtit là un autel",
+      "heb": "וַיִּבֶן שָׁם מִזְבֵּחַ",
+      "tr": "wayyiven sham mizbeach",
+      "note": "Hébreu : il construisit là un autel"
     }
   ]
 }

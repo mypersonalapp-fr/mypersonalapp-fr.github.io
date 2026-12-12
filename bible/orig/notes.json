@@ -61362,5 +61362,517 @@
       "tr": "gam bappa'am hazzot",
       "note": "Hébreu : « Cette fois-ci aussi. » (Texte hébreu : Exode 8:28.)"
     }
+  ],
+  "1:9:1": [
+    {
+      "fr": "le Dieu des Hébreux",
+      "heb": "אֱלֹהֵי הָעִבְרִים",
+      "tr": "elohei ha'ivrim",
+      "note": "Hébreu : « Dieu des Hébreux », nom donné devant le roi."
+    }
+  ],
+  "1:9:2": [
+    {
+      "fr": "tu le retiens encore",
+      "heb": "מַחֲזִיק בָּם",
+      "tr": "maḥaziq bam",
+      "note": "Hébreu : « Tu les tiens fermement. »"
+    }
+  ],
+  "1:9:3": [
+    {
+      "fr": "une mortalité très grande",
+      "heb": "דֶּבֶר כָּבֵד מְאֹד",
+      "tr": "dever kaved me'od",
+      "note": "Hébreu : « Une peste très sévère », ici annoncée pour le bétail."
+    }
+  ],
+  "1:9:4": [
+    {
+      "fr": "distinguera",
+      "heb": "וְהִפְלָה",
+      "tr": "vehiflah",
+      "note": "Hébreu : « Et il distinguera. »"
+    }
+  ],
+  "1:9:5": [
+    {
+      "fr": "fixa le temps",
+      "heb": "מוֹעֵד",
+      "tr": "mo'ed",
+      "note": "Hébreu : « Moment désigné », une échéance annoncée."
+    }
+  ],
+  "1:9:6": [
+    {
+      "fr": "Tous les troupeaux des Égyptiens",
+      "heb": "כֹּל מִקְנֵה מִצְרָיִם",
+      "tr": "kol miqneh Mitsrayim",
+      "note": "Hébreu : « Tout le bétail d’Égypte. »"
+    }
+  ],
+  "1:9:7": [
+    {
+      "fr": "Pharaon s'informa",
+      "heb": "וַיִּשְׁלַח פַּרְעֹה",
+      "tr": "vayyishlaḥ par'oh",
+      "note": "Hébreu : « Pharaon envoya [des gens] », pour s’informer."
+    }
+  ],
+  "1:9:8": [
+    {
+      "fr": "sous les yeux de Pharaon",
+      "heb": "לְעֵינֵי פַרְעֹה",
+      "tr": "le'einei par'oh",
+      "note": "Hébreu : « Aux yeux de Pharaon », c’est-à-dire en sa présence."
+    }
+  ],
+  "1:9:9": [
+    {
+      "fr": "des ulcères",
+      "heb": "לִשְׁחִין",
+      "tr": "lishḥin",
+      "note": "Hébreu : « En inflammation / ulcères », sans diagnostic moderne précis."
+    }
+  ],
+  "1:9:10": [
+    {
+      "fr": "sur les hommes et sur les animaux",
+      "heb": "בָּאָדָם וּבַבְּהֵמָה",
+      "tr": "ba'adam uvabbehemah",
+      "note": "Hébreu : « Sur les humains et sur les bêtes. »"
+    }
+  ],
+  "1:9:11": [
+    {
+      "fr": "ne purent paraître",
+      "heb": "וְלֹא יָכְלוּ",
+      "tr": "velo yakhlu",
+      "note": "Hébreu : « Ils ne purent pas », suivi de « se tenir devant Moïse »."
+    }
+  ],
+  "1:9:12": [
+    {
+      "fr": "L'Éternel endurcit",
+      "heb": "וַיְחַזֵּק יְהוָה",
+      "tr": "vayeḥazzeq YHWH",
+      "note": "Hébreu : « YHWH affermit / endurcit », ici le cœur du roi."
+    }
+  ],
+  "1:9:13": [
+    {
+      "fr": "Laisse aller mon peuple",
+      "heb": "שַׁלַּח אֶת עַמִּי",
+      "tr": "shallaḥ et ammi",
+      "note": "Hébreu : « Laisse partir mon peuple. »"
+    }
+  ],
+  "1:9:14": [
+    {
+      "fr": "contre ton coeur",
+      "heb": "אֶל לִבְּךָ",
+      "tr": "el libbekha",
+      "note": "Hébreu : « Vers ton cœur », le roi étant personnellement visé."
+    }
+  ],
+  "1:9:15": [
+    {
+      "fr": "tu aurais disparu",
+      "heb": "וַתִּכָּחֵד מִן הָאָרֶץ",
+      "tr": "vattikkaḥed min ha'arets",
+      "note": "Hébreu : « Et tu aurais été retranché de la terre », dans le raisonnement hypothétique du verset."
+    }
+  ],
+  "1:9:16": [
+    {
+      "fr": "je t'ai laissé subsister",
+      "heb": "הֶעֱמַדְתִּיךָ",
+      "tr": "he'emadtikha",
+      "note": "Hébreu : « Je t’ai fait tenir / maintenu debout. »"
+    }
+  ],
+  "1:9:17": [
+    {
+      "fr": "tu t'élèves encore",
+      "heb": "מִסְתּוֹלֵל בְּעַמִּי",
+      "tr": "mistolel be'ammi",
+      "note": "Hébreu : « Tu te dresses contre mon peuple » ; le verbe rare est compris ici comme une attitude d’opposition ou de domination."
+    }
+  ],
+  "1:9:18": [
+    {
+      "fr": "une grêle tellement forte",
+      "heb": "בָּרָד כָּבֵד מְאֹד",
+      "tr": "barad kaved me'od",
+      "note": "Hébreu : « Une grêle extrêmement lourde / sévère. »"
+    }
+  ],
+  "1:9:19": [
+    {
+      "fr": "mettre en sûreté",
+      "heb": "הָעֵז",
+      "tr": "ha'ez",
+      "note": "Hébreu : « Fais mettre à l’abri. »"
+    }
+  ],
+  "1:9:20": [
+    {
+      "fr": "craignirent la parole",
+      "heb": "הַיָּרֵא אֶת דְּבַר יְהוָה",
+      "tr": "hayyare et devar YHWH",
+      "note": "Hébreu : « Celui qui craignait la parole de YHWH », au singulier distributif."
+    }
+  ],
+  "1:9:21": [
+    {
+      "fr": "ne prirent point à coeur",
+      "heb": "לֹא שָׂם לִבּוֹ",
+      "tr": "lo sam libbo",
+      "note": "Hébreu : « Il n’a pas appliqué son cœur », il n’a pas prêté attention."
+    }
+  ],
+  "1:9:22": [
+    {
+      "fr": "les herbes des champs",
+      "heb": "עֵשֶׂב הַשָּׂדֶה",
+      "tr": "esev hassadeh",
+      "note": "Hébreu : « La végétation du champ. »"
+    }
+  ],
+  "1:9:23": [
+    {
+      "fr": "l'Éternel envoya",
+      "heb": "וַיהוָה נָתַן",
+      "tr": "vaYHWH natan",
+      "note": "Hébreu : « Et YHWH donna », au sujet du tonnerre et de la grêle."
+    }
+  ],
+  "1:9:24": [
+    {
+      "fr": "le feu se mêlait",
+      "heb": "וְאֵשׁ מִתְלַקַּחַת",
+      "tr": "ve'esh mitlaqqaḥat",
+      "note": "Hébreu : « Et du feu qui flamboie » ; le texte décrit la scène avec la grêle."
+    }
+  ],
+  "1:9:25": [
+    {
+      "fr": "dans les champs",
+      "heb": "בַּשָּׂדֶה",
+      "tr": "bassadeh",
+      "note": "Hébreu : « Dans les champs », lieu d’exposition déjà nommé en 9:19."
+    }
+  ],
+  "1:9:26": [
+    {
+      "fr": "seulement dans le pays de Gosen",
+      "heb": "רַק בְּאֶרֶץ גֹּשֶׁן",
+      "tr": "raq be'erets Goshen",
+      "note": "Hébreu : « Seulement au pays de Gosen », avec une exception géographique."
+    }
+  ],
+  "1:9:27": [
+    {
+      "fr": "Cette fois, j'ai péché",
+      "heb": "חָטָאתִי הַפָּעַם",
+      "tr": "ḥatati happa'am",
+      "note": "Hébreu : « J’ai péché cette fois. »"
+    }
+  ],
+  "1:9:28": [
+    {
+      "fr": "je vous laisserai aller",
+      "heb": "וַאֲשַׁלְּחָה אֶתְכֶם",
+      "tr": "va'ashalleḥah etkhem",
+      "note": "Hébreu : « Et je vous laisserai partir. »"
+    }
+  ],
+  "1:9:29": [
+    {
+      "fr": "la terre est à l'Éternel",
+      "heb": "לַיהוָה הָאָרֶץ",
+      "tr": "laYHWH ha'arets",
+      "note": "Hébreu : « À YHWH est la terre. »"
+    }
+  ],
+  "1:9:30": [
+    {
+      "fr": "ne craindrez pas encore",
+      "heb": "טֶרֶם תִּירְאוּן",
+      "tr": "terem tira'un",
+      "note": "Hébreu : « Vous ne craindrez pas encore », crainte au sens de prendre Dieu au sérieux."
+    }
+  ],
+  "1:9:31": [
+    {
+      "fr": "l'orge était en épis",
+      "heb": "הַשְּׂעֹרָה אָבִיב",
+      "tr": "hasse'orah aviv",
+      "note": "Hébreu : « L’orge était en épis », à un stade où elle est exposée."
+    }
+  ],
+  "1:9:32": [
+    {
+      "fr": "parce qu'ils sont tardifs",
+      "heb": "כִּי אֲפִילֹת הֵנָּה",
+      "tr": "ki afilot hennah",
+      "note": "Hébreu : « Car elles sont tardives », au sujet des deux cultures."
+    }
+  ],
+  "1:9:33": [
+    {
+      "fr": "il leva ses mains",
+      "heb": "וַיִּפְרֹשׂ כַּפָּיו",
+      "tr": "vayyifros kappav",
+      "note": "Hébreu : « Il étendit les paumes de ses mains », geste de prière."
+    }
+  ],
+  "1:9:34": [
+    {
+      "fr": "continua de pécher",
+      "heb": "וַיֹּסֶף לַחֲטֹא",
+      "tr": "vayyosef laḥato",
+      "note": "Hébreu : « Et il ajouta à pécher », c’est-à-dire qu’il recommença."
+    }
+  ],
+  "1:9:35": [
+    {
+      "fr": "ne laissa point aller",
+      "heb": "וְלֹא שִׁלַּח",
+      "tr": "velo shillaḥ",
+      "note": "Hébreu : « Et il ne laissa pas partir. »"
+    }
+  ],
+  "1:10:1": [
+    {
+      "fr": "j'ai endurci son coeur",
+      "heb": "אֲנִי הִכְבַּדְתִּי אֶת לִבּוֹ",
+      "tr": "ani hikhbadti et libbo",
+      "note": "Hébreu : « Moi, j’ai alourdi son cœur. »"
+    }
+  ],
+  "1:10:2": [
+    {
+      "fr": "à ton fils et au fils de ton fils",
+      "heb": "בִנְךָ וּבֶן בִּנְךָ",
+      "tr": "vinkha uven binkha",
+      "note": "Hébreu : « Ton fils et le fils de ton fils », deux générations nommées."
+    }
+  ],
+  "1:10:3": [
+    {
+      "fr": "refuseras-tu de t'humilier",
+      "heb": "מֵאַנְתָּ לֵעָנֹת",
+      "tr": "me'anta le'anot",
+      "note": "Hébreu : « As-tu refusé de t’humilier », devant celui qui parle."
+    }
+  ],
+  "1:10:4": [
+    {
+      "fr": "des sauterelles",
+      "heb": "אַרְבֶּה",
+      "tr": "arbeh",
+      "note": "Hébreu : « Sauterelle », ici employé collectivement pour l’essaim."
+    }
+  ],
+  "1:10:5": [
+    {
+      "fr": "ce que vous a laissé la grêle",
+      "heb": "מִן הַבָּרָד",
+      "tr": "min habbarad",
+      "note": "Hébreu : « De la grêle », ici ce que ses dégâts ont épargné."
+    }
+  ],
+  "1:10:6": [
+    {
+      "fr": "Moïse se retira",
+      "heb": "וַיִּפֶן וַיֵּצֵא",
+      "tr": "vayyifen vayyetse",
+      "note": "Hébreu : « Il se tourna et sortit. »"
+    }
+  ],
+  "1:10:7": [
+    {
+      "fr": "l'Égypte périt",
+      "heb": "אָבְדָה מִצְרָיִם",
+      "tr": "avedah Mitsrayim",
+      "note": "Hébreu : « L’Égypte est perdue / ruinée », cri d’alarme des serviteurs."
+    }
+  ],
+  "1:10:8": [
+    {
+      "fr": "Qui sont ceux qui iront",
+      "heb": "מִי וָמִי הַהֹלְכִים",
+      "tr": "mi vami haholekhim",
+      "note": "Hébreu : « Qui et qui sont ceux qui partent ? », insistance sur les personnes admises."
+    }
+  ],
+  "1:10:9": [
+    {
+      "fr": "nos enfants et nos vieillards",
+      "heb": "בִּנְעָרֵינוּ וּבִזְקֵנֵינוּ",
+      "tr": "bin'arenu uvizqenenu",
+      "note": "Hébreu : « Avec nos jeunes et avec nos anciens. »"
+    }
+  ],
+  "1:10:10": [
+    {
+      "fr": "vous et vos enfants",
+      "heb": "אֶתְכֶם וְאֶת טַפְּכֶם",
+      "tr": "etkhem ve'et tappekhem",
+      "note": "Hébreu : « Vous et vos petits / personnes à charge. »"
+    }
+  ],
+  "1:10:11": [
+    {
+      "fr": "vous les hommes",
+      "heb": "הַגְּבָרִים",
+      "tr": "haggevarim",
+      "note": "Hébreu : « Les hommes », ici le groupe que Pharaon seul veut autoriser."
+    }
+  ],
+  "1:10:12": [
+    {
+      "fr": "tout ce que la grêle a laissé",
+      "heb": "כָּל אֲשֶׁר הִשְׁאִיר הַבָּרָד",
+      "tr": "kol asher hish'ir habbarad",
+      "note": "Hébreu : « Tout ce que la grêle a laissé. »"
+    }
+  ],
+  "1:10:13": [
+    {
+      "fr": "un vent d'orient",
+      "heb": "רוּחַ קָדִים",
+      "tr": "ruaḥ qadim",
+      "note": "Hébreu : « Un vent de l’est. »"
+    }
+  ],
+  "1:10:14": [
+    {
+      "fr": "en si grande quantité",
+      "heb": "כָּבֵד מְאֹד",
+      "tr": "kaved me'od",
+      "note": "Hébreu : « Très lourd / très sévère », ici la densité de l’essaim."
+    }
+  ],
+  "1:10:15": [
+    {
+      "fr": "il ne resta aucune verdure",
+      "heb": "וְלֹא נוֹתַר כָּל יֶרֶק",
+      "tr": "velo notar kol yereq",
+      "note": "Hébreu : « Il ne resta rien de vert. »"
+    }
+  ],
+  "1:10:16": [
+    {
+      "fr": "contre vous",
+      "heb": "וְלָכֶם",
+      "tr": "velakhem",
+      "note": "Hébreu : « Et envers vous », les deux frères étant interpellés."
+    }
+  ],
+  "1:10:17": [
+    {
+      "fr": "pardonne mon péché",
+      "heb": "שָׂא נָא חַטָּאתִי",
+      "tr": "sa na ḥattati",
+      "note": "Hébreu : Littéralement « enlève / porte, je t’en prie, ma faute », une demande de pardon."
+    }
+  ],
+  "1:10:18": [
+    {
+      "fr": "il pria l'Éternel",
+      "heb": "וַיֶּעְתַּר אֶל יְהוָה",
+      "tr": "vayye'tar el YHWH",
+      "note": "Hébreu : « Il supplia YHWH. »"
+    }
+  ],
+  "1:10:19": [
+    {
+      "fr": "la mer Rouge",
+      "heb": "יָמָּה סּוּף",
+      "tr": "yammah suf",
+      "note": "Hébreu : « Vers Yam Souf », souvent rendu « mer des Roseaux » ou traditionnellement « mer Rouge »."
+    }
+  ],
+  "1:10:20": [
+    {
+      "fr": "ne laissa point aller",
+      "heb": "וְלֹא שִׁלַּח",
+      "tr": "velo shillaḥ",
+      "note": "Hébreu : « Et il ne laissa pas partir. »"
+    }
+  ],
+  "1:10:21": [
+    {
+      "fr": "et que l'on puisse les toucher",
+      "heb": "וְיָמֵשׁ חֹשֶׁךְ",
+      "tr": "veyamesh ḥoshekh",
+      "note": "Hébreu : Formule difficile, souvent comprise comme « des ténèbres que l’on peut palper »."
+    }
+  ],
+  "1:10:22": [
+    {
+      "fr": "d'épaisses ténèbres",
+      "heb": "חֹשֶׁךְ אֲפֵלָה",
+      "tr": "ḥoshekh afelah",
+      "note": "Hébreu : « Obscurité profonde », deux mots qui renforcent l’intensité."
+    }
+  ],
+  "1:10:23": [
+    {
+      "fr": "il y avait de la lumière",
+      "heb": "הָיָה אוֹר",
+      "tr": "hayah or",
+      "note": "Hébreu : « Il y avait de la lumière. »"
+    }
+  ],
+  "1:10:24": [
+    {
+      "fr": "vos enfants pourront aller",
+      "heb": "טַפְּכֶם יֵלֵךְ עִמָּכֶם",
+      "tr": "tappekhem yelekh immakhem",
+      "note": "Hébreu : « Vos petits iront avec vous. »"
+    }
+  ],
+  "1:10:25": [
+    {
+      "fr": "les sacrifices et les holocaustes",
+      "heb": "זְבָחִים וְעֹלוֹת",
+      "tr": "zevaḥim ve'olot",
+      "note": "Hébreu : « Sacrifices et offrandes entièrement brûlées » ; ici « holocauste » a ce sens rituel antique."
+    }
+  ],
+  "1:10:26": [
+    {
+      "fr": "pas un ongle",
+      "heb": "לֹא תִשָּׁאֵר פַּרְסָה",
+      "tr": "lo tisha'er parsah",
+      "note": "Hébreu : « Il ne restera pas un sabot. »"
+    }
+  ],
+  "1:10:27": [
+    {
+      "fr": "ne voulut point",
+      "heb": "וְלֹא אָבָה",
+      "tr": "velo avah",
+      "note": "Hébreu : « Et il n’a pas voulu », refus exprimé comme une volonté."
+    }
+  ],
+  "1:10:28": [
+    {
+      "fr": "tu mourras",
+      "heb": "תָּמוּת",
+      "tr": "tamut",
+      "note": "Hébreu : « Tu mourras », menace faite par Pharaon à Moïse."
+    }
+  ],
+  "1:10:29": [
+    {
+      "fr": "je ne paraîtrai plus",
+      "heb": "לֹא אֹסִף עוֹד רְאוֹת פָּנֶיךָ",
+      "tr": "lo osif od re'ot panekha",
+      "note": "Hébreu : « Je ne recommencerai plus à voir ton visage », être reçu en sa présence."
+    }
   ]
 }

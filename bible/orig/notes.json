@@ -1637,6 +1637,12 @@
       "heb": "וּפַחַד יִצְחָק",
       "tr": "oufahad Yitshaq",
       "note": "Jacob appelle Dieu « le Dieu d'Abraham et la Crainte (ou la Terreur) d'Isaac », c'est-à-dire le Dieu que son père Isaac craignait. Il reconnaît que c'est Dieu qui l'a protégé des injustices de Laban pendant vingt ans."
+    },
+    {
+      "fr": "ma souffrance",
+      "heb": "עָנְיִי",
+      "tr": "onyi",
+      "note": "Hébreu : ma souffrance, mon oppression"
     }
   ],
   "0:32:10": [
@@ -54465,6 +54471,438 @@
       "heb": "וַיִּפְרֹץ הָאִישׁ מְאֹד מְאֹד",
       "tr": "wayyifrots ha’ish me’od me’od",
       "note": "Hébreu : l’homme s’accrut très fortement"
+    }
+  ],
+  "0:31:1": [
+    {
+      "fr": "les propos",
+      "heb": "דִּבְרֵי",
+      "tr": "divrê",
+      "note": "Hébreu : paroles de"
+    }
+  ],
+  "0:31:2": [
+    {
+      "fr": "le visage",
+      "heb": "פְּנֵי לָבָן",
+      "tr": "penê Lavan",
+      "note": "Hébreu : visage de Laban"
+    }
+  ],
+  "0:31:3": [
+    {
+      "fr": "Retourne",
+      "heb": "שׁוּב",
+      "tr": "shouv",
+      "note": "Hébreu : reviens"
+    }
+  ],
+  "0:31:4": [
+    {
+      "fr": "aux champs",
+      "heb": "הַשָּׂדֶה",
+      "tr": "hassadé",
+      "note": "Hébreu : vers le champ"
+    }
+  ],
+  "0:31:5": [
+    {
+      "fr": "Dieu de mon père",
+      "heb": "וֵאלֹהֵי אָבִי",
+      "tr": "vé-Elohê avi",
+      "note": "Hébreu : et le Dieu de mon père"
+    }
+  ],
+  "0:31:6": [
+    {
+      "fr": "de tout mon pouvoir",
+      "heb": "בְּכָל כֹּחִי",
+      "tr": "bekhol koḥi",
+      "note": "Hébreu : de toute ma force"
+    }
+  ],
+  "0:31:7": [
+    {
+      "fr": "mon salaire",
+      "heb": "מַשְׂכֻּרְתִּי",
+      "tr": "maskurti",
+      "note": "Hébreu : mon salaire"
+    }
+  ],
+  "0:31:8": [
+    {
+      "fr": "ton salaire",
+      "heb": "שְׂכָרֶךָ",
+      "tr": "sekharékha",
+      "note": "Hébreu : ton salaire"
+    }
+  ],
+  "0:31:9": [
+    {
+      "fr": "me l'a donné",
+      "heb": "וַיִּתֶּן לִי",
+      "tr": "vayyitten li",
+      "note": "Hébreu : et il m’a donné"
+    }
+  ],
+  "0:31:10": [
+    {
+      "fr": "en songe",
+      "heb": "בַּחֲלוֹם",
+      "tr": "baḥalom",
+      "note": "Hébreu : dans le rêve"
+    }
+  ],
+  "0:31:11": [
+    {
+      "fr": "Me voici",
+      "heb": "הִנֵּנִי",
+      "tr": "hinneni",
+      "note": "Hébreu : me voici"
+    }
+  ],
+  "0:31:12": [
+    {
+      "fr": "j'ai vu",
+      "heb": "רָאִיתִי",
+      "tr": "raïti",
+      "note": "Hébreu : j’ai vu"
+    }
+  ],
+  "0:31:13": [
+    {
+      "fr": "pays de ta naissance",
+      "heb": "מוֹלַדְתֶּךָ",
+      "tr": "moladtekha",
+      "note": "Hébreu : ton lieu d’origine"
+    }
+  ],
+  "0:31:14": [
+    {
+      "fr": "une part",
+      "heb": "חֵלֶק",
+      "tr": "ḥéleq",
+      "note": "Hébreu : part, portion"
+    }
+  ],
+  "0:31:15": [
+    {
+      "fr": "des étrangères",
+      "heb": "נָכְרִיּוֹת",
+      "tr": "nokhriyyot",
+      "note": "Hébreu : étrangères"
+    }
+  ],
+  "0:31:16": [
+    {
+      "fr": "à nos enfants",
+      "heb": "וּלְבָנֵינוּ",
+      "tr": "oulevanênou",
+      "note": "Hébreu : et à nos enfants"
+    }
+  ],
+  "0:31:17": [
+    {
+      "fr": "les chameaux",
+      "heb": "הַגְּמַלִּים",
+      "tr": "haggemallim",
+      "note": "Hébreu : les chameaux"
+    }
+  ],
+  "0:31:18": [
+    {
+      "fr": "qui lui appartenait",
+      "heb": "קִנְיָנוֹ",
+      "tr": "qinyano",
+      "note": "Hébreu : son bien acquis"
+    }
+  ],
+  "0:31:19": [
+    {
+      "fr": "les théraphim",
+      "heb": "הַתְּרָפִים",
+      "tr": "hatterafim",
+      "note": "Hébreu : les figurines cultuelles domestiques"
+    }
+  ],
+  "0:31:20": [
+    {
+      "fr": "ne l'avertissant pas",
+      "heb": "הִגִּיד לוֹ",
+      "tr": "higgid lo",
+      "note": "Hébreu : lui dire, lui annoncer"
+    }
+  ],
+  "0:31:21": [
+    {
+      "fr": "traversa le fleuve",
+      "heb": "הַנָּהָר",
+      "tr": "hannahar",
+      "note": "Hébreu : le fleuve"
+    }
+  ],
+  "0:31:22": [
+    {
+      "fr": "on annonça",
+      "heb": "וַיֻּגַּד",
+      "tr": "vayyouggad",
+      "note": "Hébreu : et il fut annoncé"
+    }
+  ],
+  "0:31:23": [
+    {
+      "fr": "le poursuivit",
+      "heb": "וַיִּרְדֹּף",
+      "tr": "vayyirdof",
+      "note": "Hébreu : et il poursuivit"
+    }
+  ],
+  "0:31:24": [
+    {
+      "fr": "Garde-toi",
+      "heb": "הִשָּׁמֶר לְךָ",
+      "tr": "hishamer lekha",
+      "note": "Hébreu : prends garde à toi"
+    }
+  ],
+  "0:31:25": [
+    {
+      "fr": "sa tente",
+      "heb": "אָהֳלוֹ",
+      "tr": "oholo",
+      "note": "Hébreu : sa tente"
+    }
+  ],
+  "0:31:26": [
+    {
+      "fr": "mes filles",
+      "heb": "בְּנֹתַי",
+      "tr": "benotay",
+      "note": "Hébreu : mes filles"
+    }
+  ],
+  "0:31:27": [
+    {
+      "fr": "des chants",
+      "heb": "וּבְשִׁרִים",
+      "tr": "ouveshirim",
+      "note": "Hébreu : et avec des chants"
+    }
+  ],
+  "0:31:28": [
+    {
+      "fr": "d'embrasser",
+      "heb": "לְנַשֵּׁק",
+      "tr": "lenashsheq",
+      "note": "Hébreu : embrasser"
+    }
+  ],
+  "0:31:29": [
+    {
+      "fr": "Ma main",
+      "heb": "יָדִי",
+      "tr": "yadi",
+      "note": "Hébreu : ma main"
+    }
+  ],
+  "0:31:30": [
+    {
+      "fr": "mes dieux",
+      "heb": "אֱלֹהָי",
+      "tr": "elohay",
+      "note": "Hébreu : mes dieux"
+    }
+  ],
+  "0:31:31": [
+    {
+      "fr": "J'avais de la crainte",
+      "heb": "יָרֵאתִי",
+      "tr": "yaréti",
+      "note": "Hébreu : j’ai eu peur"
+    }
+  ],
+  "0:31:32": [
+    {
+      "fr": "ne savait pas",
+      "heb": "וְלֹא יָדַע",
+      "tr": "velo yada",
+      "note": "Hébreu : et il ne savait pas"
+    }
+  ],
+  "0:31:33": [
+    {
+      "fr": "il ne trouva rien",
+      "heb": "וְלֹא מָצָא",
+      "tr": "velo matsa",
+      "note": "Hébreu : et il ne trouva pas"
+    }
+  ],
+  "0:31:34": [
+    {
+      "fr": "s'était assise",
+      "heb": "וַתֵּשֶׁב עֲלֵיהֶם",
+      "tr": "vattéshev alêhem",
+      "note": "Hébreu : et elle s’assit sur eux"
+    }
+  ],
+  "0:31:35": [
+    {
+      "fr": "ordinaire aux femmes",
+      "heb": "דֶרֶךְ נָשִׁים",
+      "tr": "dérekh nashim",
+      "note": "Hébreu : usage des femmes, ici les règles"
+    }
+  ],
+  "0:31:36": [
+    {
+      "fr": "Quel est mon crime",
+      "heb": "מַה פִּשְׁעִי",
+      "tr": "ma pish‘i",
+      "note": "Hébreu : quelle est ma faute grave ?"
+    }
+  ],
+  "0:31:37": [
+    {
+      "fr": "entre nous deux",
+      "heb": "בֵּין שְׁנֵינוּ",
+      "tr": "bên shenênou",
+      "note": "Hébreu : entre nous deux"
+    }
+  ],
+  "0:31:38": [
+    {
+      "fr": "vingt ans",
+      "heb": "עֶשְׂרִים שָׁנָה",
+      "tr": "esrim shana",
+      "note": "Hébreu : vingt ans"
+    }
+  ],
+  "0:31:39": [
+    {
+      "fr": "payé le dommage",
+      "heb": "אֲחַטֶּנָּה",
+      "tr": "aḥattenna",
+      "note": "Hébreu : j’en portais la perte"
+    }
+  ],
+  "0:31:40": [
+    {
+      "fr": "le sommeil",
+      "heb": "שְׁנָתִי",
+      "tr": "shenati",
+      "note": "Hébreu : mon sommeil"
+    }
+  ],
+  "0:31:41": [
+    {
+      "fr": "six ans",
+      "heb": "וְשֵׁשׁ שָׁנִים",
+      "tr": "veshésh shanim",
+      "note": "Hébreu : six années"
+    }
+  ],
+  "0:31:43": [
+    {
+      "fr": "est à moi",
+      "heb": "לִי הוּא",
+      "tr": "li hou",
+      "note": "Hébreu : il est à moi"
+    }
+  ],
+  "0:31:44": [
+    {
+      "fr": "faisons alliance",
+      "heb": "נִכְרְתָה בְרִית",
+      "tr": "nikhreta verit",
+      "note": "Hébreu : concluons une alliance"
+    }
+  ],
+  "0:31:45": [
+    {
+      "fr": "pour monument",
+      "heb": "מַצֵּבָה",
+      "tr": "matseva",
+      "note": "Hébreu : pierre dressée"
+    }
+  ],
+  "0:31:46": [
+    {
+      "fr": "Ramassez des pierres",
+      "heb": "אֲבָנִים",
+      "tr": "avanim",
+      "note": "Hébreu : pierres"
+    }
+  ],
+  "0:31:47": [
+    {
+      "fr": "Jegar-Sahadutha",
+      "heb": "יְגַר שָׂהֲדוּתָא",
+      "tr": "yegar sahadouta",
+      "note": "Araméen : tas du témoignage, en araméen"
+    }
+  ],
+  "0:31:48": [
+    {
+      "fr": "Galed",
+      "heb": "גַּלְעֵד",
+      "tr": "gal‘ed",
+      "note": "Hébreu : tas du témoignage"
+    }
+  ],
+  "0:31:49": [
+    {
+      "fr": "veille sur toi et sur moi",
+      "heb": "יִצֶף",
+      "tr": "yitsef",
+      "note": "Hébreu : qu’il veille, qu’il observe"
+    }
+  ],
+  "0:31:50": [
+    {
+      "fr": "maltraites",
+      "heb": "תְּעַנֶּה",
+      "tr": "te‘anné",
+      "note": "Hébreu : tu affliges, tu maltraites"
+    }
+  ],
+  "0:31:51": [
+    {
+      "fr": "ce monument",
+      "heb": "הַמַּצֵּבָה",
+      "tr": "hammatseva",
+      "note": "Hébreu : la pierre dressée"
+    }
+  ],
+  "0:31:52": [
+    {
+      "fr": "pour agir méchamment",
+      "heb": "לְרָעָה",
+      "tr": "lera‘a",
+      "note": "Hébreu : dans l’intention de nuire"
+    }
+  ],
+  "0:31:53": [
+    {
+      "fr": "craignait Isaac",
+      "heb": "בְּפַחַד אָבִיו יִצְחָק",
+      "tr": "befaḥad aviv Yitsḥaq",
+      "note": "Hébreu : par la Crainte de son père Isaac"
+    }
+  ],
+  "0:31:54": [
+    {
+      "fr": "à manger",
+      "heb": "לֶאֱכָל לָחֶם",
+      "tr": "le’ekhol leḥem",
+      "note": "Hébreu : manger du pain, prendre un repas"
+    }
+  ],
+  "0:31:55": [
+    {
+      "fr": "et les bénit",
+      "heb": "וַיְבָרֶךְ אֶתְהֶם",
+      "tr": "vayvarekh ethem",
+      "note": "Hébreu : et il les bénit"
     }
   ]
 }

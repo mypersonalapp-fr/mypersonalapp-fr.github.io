@@ -1749,6 +1749,12 @@
       "heb": "כְּתֹנֶת פַּסִּים",
       "tr": "ketonet passim",
       "note": "L'expression est rare : elle désigne peut-être une tunique longue, à manches, descendant jusqu'aux chevilles. On la retrouve pour la fille du roi David (2 Samuel 13:18). Ce n'était pas un vêtement de travail, mais celui d'un fils privilégié, et c'est le signe visible de la préférence de Jacob qui nourrit la haine des frères."
+    },
+    {
+      "fr": "tunique de plusieurs couleurs",
+      "heb": "כְּתֹנֶת פַּסִּים",
+      "tr": "ketonet passim",
+      "note": "Hébreu : tunique distinctive, probablement longue ou ornée"
     }
   ],
   "0:37:28": [
@@ -1757,6 +1763,12 @@
       "heb": "בְּעֶשְׂרִים כָּסֶף",
       "tr": "be'esrim kesef",
       "note": "Joseph est vendu par ses frères pour vingt pièces d'argent, le prix d'un jeune esclave. Plus tard, Judas livrera Jésus pour trente pièces d'argent (Matthieu 26:15). Dans les deux cas, celui qui est vendu par les siens deviendra leur sauveur."
+    },
+    {
+      "fr": "vingt sicles d'argent",
+      "heb": "בְּעֶשְׂרִים כָּסֶף",
+      "tr": "be‘esrim kasef",
+      "note": "Hébreu : pour vingt unités d’argent"
     }
   ],
   "0:38:26": [
@@ -56127,6 +56139,278 @@
       "heb": "לְמֹשְׁבֹתָם",
       "tr": "lemoshvotam",
       "note": "Hébreu : selon leurs lieux d’habitation"
+    }
+  ],
+  "0:37:1": [
+    {
+      "fr": "où avait séjourné son père",
+      "heb": "מְגוּרֵי אָבִיו",
+      "tr": "megourê aviv",
+      "note": "Hébreu : séjours de son père"
+    }
+  ],
+  "0:37:2": [
+    {
+      "fr": "leurs mauvais propos",
+      "heb": "דִּבָּתָם רָעָה",
+      "tr": "dibbatam ra‘a",
+      "note": "Hébreu : mauvais rapport à leur sujet"
+    }
+  ],
+  "0:37:4": [
+    {
+      "fr": "avec amitié",
+      "heb": "לְשָׁלֹם",
+      "tr": "leshalom",
+      "note": "Hébreu : en paix, pour le bien"
+    }
+  ],
+  "0:37:5": [
+    {
+      "fr": "un songe",
+      "heb": "חֲלוֹם",
+      "tr": "ḥalom",
+      "note": "Hébreu : songe"
+    }
+  ],
+  "0:37:6": [
+    {
+      "fr": "Écoutez donc",
+      "heb": "שִׁמְעוּ נָא",
+      "tr": "shim‘ou na",
+      "note": "Hébreu : écoutez, je vous prie"
+    }
+  ],
+  "0:37:7": [
+    {
+      "fr": "ma gerbe",
+      "heb": "אֲלֻמָּתִי",
+      "tr": "aloummati",
+      "note": "Hébreu : ma gerbe"
+    }
+  ],
+  "0:37:8": [
+    {
+      "fr": "tu nous gouverneras",
+      "heb": "תִּמְשֹׁל בָּנוּ",
+      "tr": "timshol banou",
+      "note": "Hébreu : tu domineras sur nous"
+    }
+  ],
+  "0:37:9": [
+    {
+      "fr": "onze étoiles",
+      "heb": "וְאַחַד עָשָׂר כּוֹכָבִים",
+      "tr": "ve’aḥad asar kokhavim",
+      "note": "Hébreu : onze étoiles"
+    }
+  ],
+  "0:37:10": [
+    {
+      "fr": "Son père le réprimanda",
+      "heb": "וַיִּגְעַר בּוֹ אָבִיו",
+      "tr": "vayyig‘ar bo aviv",
+      "note": "Hébreu : et son père le réprimanda"
+    }
+  ],
+  "0:37:11": [
+    {
+      "fr": "garda le souvenir",
+      "heb": "שָׁמַר אֶת הַדָּבָר",
+      "tr": "shamar et haddavar",
+      "note": "Hébreu : garda la parole, la chose"
+    }
+  ],
+  "0:37:12": [
+    {
+      "fr": "à Sichem",
+      "heb": "בִּשְׁכֶם",
+      "tr": "bishekhem",
+      "note": "Hébreu : à Sichem"
+    }
+  ],
+  "0:37:13": [
+    {
+      "fr": "Me voici",
+      "heb": "הִנֵּנִי",
+      "tr": "hinneni",
+      "note": "Hébreu : me voici"
+    }
+  ],
+  "0:37:14": [
+    {
+      "fr": "en bonne santé",
+      "heb": "שְׁלוֹם אַחֶיךָ",
+      "tr": "shelom aḥékha",
+      "note": "Hébreu : le bien-être de tes frères"
+    }
+  ],
+  "0:37:15": [
+    {
+      "fr": "Que cherches-tu",
+      "heb": "מַה תְּבַקֵּשׁ",
+      "tr": "ma tevaqqesh",
+      "note": "Hébreu : que cherches-tu ?"
+    }
+  ],
+  "0:37:16": [
+    {
+      "fr": "Je cherche mes frères",
+      "heb": "אֶת אַחַי",
+      "tr": "et aḥay",
+      "note": "Hébreu : mes frères, comme objet du verbe chercher"
+    }
+  ],
+  "0:37:17": [
+    {
+      "fr": "je les ai entendus dire",
+      "heb": "שָׁמַעְתִּי אֹמְרִים",
+      "tr": "shama‘ti omerim",
+      "note": "Hébreu : j’ai entendu dire"
+    }
+  ],
+  "0:37:18": [
+    {
+      "fr": "avant qu'il fût près d'eux",
+      "heb": "וּבְטֶרֶם יִקְרַב",
+      "tr": "ouveterem yiqrav",
+      "note": "Hébreu : et avant qu’il s’approche"
+    }
+  ],
+  "0:37:19": [
+    {
+      "fr": "le faiseur de songes",
+      "heb": "בַּעַל הַחֲלֹמוֹת",
+      "tr": "ba‘al haḥalomot",
+      "note": "Hébreu : maître des rêves, surnom moqueur"
+    }
+  ],
+  "0:37:20": [
+    {
+      "fr": "ce que deviendront ses songes",
+      "heb": "מַה יִּהְיוּ חֲלֹמֹתָיו",
+      "tr": "ma yihyou ḥalomotav",
+      "note": "Hébreu : ce que deviendront ses rêves"
+    }
+  ],
+  "0:37:21": [
+    {
+      "fr": "Ne lui ôtons pas la vie",
+      "heb": "לֹא נַכֶּנּוּ נָפֶשׁ",
+      "tr": "lo nakkénnou nafesh",
+      "note": "Hébreu : ne le frappons pas à mort"
+    }
+  ],
+  "0:37:22": [
+    {
+      "fr": "pour le faire retourner vers son père",
+      "heb": "לַהֲשִׁיבוֹ אֶל אָבִיו",
+      "tr": "lahashivo el aviv",
+      "note": "Hébreu : pour le ramener à son père"
+    }
+  ],
+  "0:37:23": [
+    {
+      "fr": "ils le dépouillèrent",
+      "heb": "וַיַּפְשִׁיטוּ",
+      "tr": "vayyafshitou",
+      "note": "Hébreu : et ils dépouillèrent"
+    }
+  ],
+  "0:37:24": [
+    {
+      "fr": "Cette citerne était vide",
+      "heb": "וְהַבּוֹר רֵק",
+      "tr": "vehabbor rêq",
+      "note": "Hébreu : et la citerne était vide"
+    }
+  ],
+  "0:37:25": [
+    {
+      "fr": "pour manger",
+      "heb": "לֶאֱכָל לֶחֶם",
+      "tr": "le’ekhol leḥem",
+      "note": "Hébreu : pour manger du pain, prendre un repas"
+    }
+  ],
+  "0:37:26": [
+    {
+      "fr": "Que gagnerons-nous",
+      "heb": "מַה בֶּצַע",
+      "tr": "ma betsa‘",
+      "note": "Hébreu : quel profit ?"
+    }
+  ],
+  "0:37:27": [
+    {
+      "fr": "notre frère, notre chair",
+      "heb": "אָחִינוּ בְשָׂרֵנוּ",
+      "tr": "aḥinou vesarênou",
+      "note": "Hébreu : notre frère, notre chair"
+    }
+  ],
+  "0:37:29": [
+    {
+      "fr": "déchira ses vêtements",
+      "heb": "וַיִּקְרַע אֶת בְּגָדָיו",
+      "tr": "vayyiqra et begadav",
+      "note": "Hébreu : et il déchira ses vêtements"
+    }
+  ],
+  "0:37:30": [
+    {
+      "fr": "L'enfant n'y est plus",
+      "heb": "הַיֶּלֶד אֵינֶנּוּ",
+      "tr": "hayyéled ênennou",
+      "note": "Hébreu : le garçon n’est plus là"
+    }
+  ],
+  "0:37:31": [
+    {
+      "fr": "la tunique de Joseph",
+      "heb": "כְּתֹנֶת יוֹסֵף",
+      "tr": "ketonet Yosef",
+      "note": "Hébreu : tunique de Joseph"
+    }
+  ],
+  "0:37:32": [
+    {
+      "fr": "ton fils",
+      "heb": "בִּנְךָ",
+      "tr": "binkha",
+      "note": "Hébreu : ton fils"
+    }
+  ],
+  "0:37:33": [
+    {
+      "fr": "la reconnut",
+      "heb": "וַיַּכִּירָהּ",
+      "tr": "vayyakkirah",
+      "note": "Hébreu : et il la reconnut"
+    }
+  ],
+  "0:37:34": [
+    {
+      "fr": "le deuil de son fils",
+      "heb": "וַיִּתְאַבֵּל עַל בְּנוֹ",
+      "tr": "vayyit’abbél al beno",
+      "note": "Hébreu : et il prit le deuil de son fils"
+    }
+  ],
+  "0:37:35": [
+    {
+      "fr": "au séjour des morts",
+      "heb": "שְׁאֹלָה",
+      "tr": "she’ola",
+      "note": "Hébreu : vers le Shéol, séjour des morts"
+    }
+  ],
+  "0:37:36": [
+    {
+      "fr": "à Potiphar",
+      "heb": "לְפוֹטִיפַר",
+      "tr": "leFotifar",
+      "note": "Hébreu : à Potiphar"
     }
   ]
 }

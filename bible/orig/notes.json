@@ -1979,6 +1979,12 @@
       "heb": "וְאַתֶּם חֲשַׁבְתֶּם עָלַי רָעָה אֱלֹהִים חֲשָׁבָהּ לְטֹבָה",
       "tr": "we'attem hashavtem alay ra'ah Elohim hashavah letovah",
       "note": "Le même verbe hashav (penser, projeter) est employé pour les frères et pour Dieu : eux ont projeté le mal, Dieu a projeté le bien dans le même événement. Ce verset résume toute l'histoire de Joseph et annonce la croix : le plus grand mal des hommes, Dieu en a fait le salut (Actes 2:23 ; Romains 8:28)."
+    },
+    {
+      "fr": "Dieu l'a changé en bien",
+      "heb": "אֱלֹהִים חֲשָׁבָהּ לְטֹבָה",
+      "tr": "Elohim ḥashavah letova",
+      "note": "Hébreu : Dieu l’a destiné au bien"
     }
   ],
   "0:50:24": [
@@ -1987,6 +1993,12 @@
       "heb": "פָּקֹד יִפְקֹד אֱלֹהִים אֶתְכֶם",
       "tr": "paqod yifqod Elohim etkhem",
       "note": "Littéralement « visiter, il vous visitera » : la répétition marque la certitude. Joseph meurt en Égypte, mais il croit à la promesse et demande qu'on emporte ses os dans le pays promis (verset 25). Moïse le fera (Exode 13:19). Hébreux cite cette foi de Joseph (Hébreux 11:22). La Genèse se termine par une espérance, pas par une fin."
+    },
+    {
+      "fr": "Dieu vous visitera",
+      "heb": "פָּקֹד יִפְקֹד",
+      "tr": "paqod yifqod",
+      "note": "Hébreu : il s’occupera certainement de vous"
     }
   ],
   "0:32:30": [
@@ -59477,6 +59489,198 @@
       "heb": "וַיֵּאָסֶף אֶל עַמָּיו",
       "tr": "vayyé’asef el ammav",
       "note": "Hébreu : et il fut recueilli auprès des siens"
+    }
+  ],
+  "0:50:1": [
+    {
+      "fr": "pleura sur lui",
+      "heb": "וַיֵּבְךְּ עָלָיו",
+      "tr": "vayyêvkh alav",
+      "note": "Hébreu : et il pleura sur lui"
+    }
+  ],
+  "0:50:2": [
+    {
+      "fr": "aux médecins",
+      "heb": "הָרֹפְאִים",
+      "tr": "harofe’im",
+      "note": "Hébreu : les médecins"
+    }
+  ],
+  "0:50:3": [
+    {
+      "fr": "le pleurèrent soixante-dix jours",
+      "heb": "שִׁבְעִים יוֹם",
+      "tr": "shiv‘im yom",
+      "note": "Hébreu : soixante-dix jours"
+    }
+  ],
+  "0:50:4": [
+    {
+      "fr": "rapportez, je vous prie",
+      "heb": "דַּבְּרוּ נָא",
+      "tr": "dabberou na",
+      "note": "Hébreu : parlez, je vous prie"
+    }
+  ],
+  "0:50:5": [
+    {
+      "fr": "et je reviendrai",
+      "heb": "וְאָשׁוּבָה",
+      "tr": "ve’ashouva",
+      "note": "Hébreu : et je reviendrai"
+    }
+  ],
+  "0:50:6": [
+    {
+      "fr": "comme il te l'a fait jurer",
+      "heb": "כַּאֲשֶׁר הִשְׁבִּיעֶךָ",
+      "tr": "ka’asher hishbi‘ékha",
+      "note": "Hébreu : comme il t’a fait jurer"
+    }
+  ],
+  "0:50:7": [
+    {
+      "fr": "anciens de sa maison",
+      "heb": "זִקְנֵי בֵיתוֹ",
+      "tr": "ziqnê véto",
+      "note": "Hébreu : anciens de sa maison"
+    }
+  ],
+  "0:50:8": [
+    {
+      "fr": "dans le pays de Gosen",
+      "heb": "בְּאֶרֶץ גֹּשֶׁן",
+      "tr": "be’erets Goshen",
+      "note": "Hébreu : dans le pays de Gosen"
+    }
+  ],
+  "0:50:9": [
+    {
+      "fr": "le cortège était très nombreux",
+      "heb": "הַמַּחֲנֶה כָּבֵד מְאֹד",
+      "tr": "hammaḥané kaved me’od",
+      "note": "Hébreu : le cortège était très imposant"
+    }
+  ],
+  "0:50:10": [
+    {
+      "fr": "un deuil de sept jours",
+      "heb": "אֵבֶל שִׁבְעַת יָמִים",
+      "tr": "ével shiv‘at yamim",
+      "note": "Hébreu : un deuil de sept jours"
+    }
+  ],
+  "0:50:11": [
+    {
+      "fr": "Abel-Mitsraïm",
+      "heb": "אָבֵל מִצְרַיִם",
+      "tr": "Avel Mitsrayim",
+      "note": "Hébreu : Abel-Mitsraïm, rapproché du deuil d’Égypte"
+    }
+  ],
+  "0:50:12": [
+    {
+      "fr": "exécutèrent les ordres",
+      "heb": "כַּאֲשֶׁר צִוָּם",
+      "tr": "ka’asher tsivvam",
+      "note": "Hébreu : comme il leur avait ordonné"
+    }
+  ],
+  "0:50:13": [
+    {
+      "fr": "la caverne du champ de Macpéla",
+      "heb": "בִּמְעָרַת שְׂדֵה הַמַּכְפֵּלָה",
+      "tr": "bim‘arat sedé hamMakhpéla",
+      "note": "Hébreu : dans la caverne du champ de Macpéla"
+    }
+  ],
+  "0:50:14": [
+    {
+      "fr": "retourna en Égypte",
+      "heb": "וַיָּשָׁב יוֹסֵף מִצְרַיְמָה",
+      "tr": "vayyashav Yosef Mitsrayma",
+      "note": "Hébreu : et Joseph revint en Égypte"
+    }
+  ],
+  "0:50:15": [
+    {
+      "fr": "nous rendait tout le mal",
+      "heb": "וְהָשֵׁב יָשִׁיב לָנוּ",
+      "tr": "vehashév yashiv lanou",
+      "note": "Hébreu : et il nous rendrait certainement"
+    }
+  ],
+  "0:50:16": [
+    {
+      "fr": "avant de mourir",
+      "heb": "לִפְנֵי מוֹתוֹ",
+      "tr": "lifnê moto",
+      "note": "Hébreu : avant sa mort"
+    }
+  ],
+  "0:50:17": [
+    {
+      "fr": "pardonne le crime",
+      "heb": "שָׂא נָא פֶּשַׁע",
+      "tr": "sa na pésha‘",
+      "note": "Hébreu : porte ou ôte, je t’en prie, la faute"
+    }
+  ],
+  "0:50:18": [
+    {
+      "fr": "Nous sommes tes serviteurs",
+      "heb": "הִנֶּנּוּ לְךָ לַעֲבָדִים",
+      "tr": "hinnénou lekha la‘avadim",
+      "note": "Hébreu : nous voici à toi comme serviteurs, esclaves"
+    }
+  ],
+  "0:50:19": [
+    {
+      "fr": "à la place de Dieu",
+      "heb": "הֲתַחַת אֱלֹהִים אָנִי",
+      "tr": "hataḥat Elohim ani",
+      "note": "Hébreu : suis-je à la place de Dieu ?"
+    }
+  ],
+  "0:50:21": [
+    {
+      "fr": "je vous entretiendrai",
+      "heb": "אָנֹכִי אֲכַלְכֵּל אֶתְכֶם",
+      "tr": "anokhi akhalkél etkhem",
+      "note": "Hébreu : moi, je pourvoirai à vos besoins"
+    }
+  ],
+  "0:50:22": [
+    {
+      "fr": "cent dix ans",
+      "heb": "מֵאָה וָעֶשֶׂר שָׁנִים",
+      "tr": "mé’a va‘ésser shanim",
+      "note": "Hébreu : cent dix années"
+    }
+  ],
+  "0:50:23": [
+    {
+      "fr": "sur ses genoux",
+      "heb": "עַל בִּרְכֵּי יוֹסֵף",
+      "tr": "al birkê Yosef",
+      "note": "Hébreu : sur les genoux de Joseph"
+    }
+  ],
+  "0:50:25": [
+    {
+      "fr": "vous ferez remonter mes os",
+      "heb": "וְהַעֲלִתֶם אֶת עַצְמֹתַי",
+      "tr": "veha‘alitem et atsmotay",
+      "note": "Hébreu : vous ferez remonter mes os"
+    }
+  ],
+  "0:50:26": [
+    {
+      "fr": "dans un cercueil en Égypte",
+      "heb": "בָּאָרוֹן בְּמִצְרָיִם",
+      "tr": "ba’aron beMitsrayim",
+      "note": "Hébreu : dans le cercueil en Égypte"
     }
   ]
 }

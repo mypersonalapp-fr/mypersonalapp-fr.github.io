@@ -1199,6 +1199,12 @@
       "heb": "אַתָּה אֵל רֳאִי",
       "tr": "attah El Ro'i",
       "note": "Agar, servante égyptienne, maltraitée et en fuite dans le désert, est la première personne de la Bible à donner un nom à Dieu : El Ro'i, « le Dieu qui me voit ». Le Dieu d'Abraham s'occupe aussi de l'étrangère rejetée. Le puits s'appellera « puits du Vivant qui me voit »."
+    },
+    {
+      "fr": "Atta-El-roï",
+      "heb": "אַתָּה אֵל רֳאִי",
+      "tr": "attah El ro’i",
+      "note": "Hébreu : tu es le Dieu qui me voit, selon la lecture courante"
     }
   ],
   "0:17:1": [
@@ -1213,6 +1219,12 @@
       "heb": "הִתְהַלֵּךְ לְפָנַי וֶהְיֵה תָמִים",
       "tr": "hithallekh lefanay wehyeh tamim",
       "note": "La même forme de « marcher » que pour Hénoc et Noé. Tamim, intègre, entier, est le mot de Noé et de Job. Dieu ne demande pas la perfection sans faute, mais un cœur entier, sans partage."
+    },
+    {
+      "fr": "le Dieu tout-puissant",
+      "heb": "אֵל שַׁדַּי",
+      "tr": "El Shadday",
+      "note": "Hébreu : El Shaddaï, rendu traditionnellement « Dieu tout-puissant »"
     }
   ],
   "0:17:5": [
@@ -1221,6 +1233,12 @@
       "heb": "אַבְרָהָם",
       "tr": "Avraham",
       "note": "Abram veut dire « père élevé » ; Abraham est expliqué comme « père d'une multitude ». Dieu change son nom avant que la promesse soit visible : Abraham doit porter, devant tous, un nom qui semble ridicule pour un homme sans enfant de Sara. Paul y voit la foi au Dieu « qui appelle les choses qui ne sont point comme si elles étaient » (Romains 4:17)."
+    },
+    {
+      "fr": "ton nom sera Abraham",
+      "heb": "וְהָיָה שִׁמְךָ אַבְרָהָם",
+      "tr": "wehayah shimkha Avraham",
+      "note": "Hébreu : et ton nom sera Abraham"
     }
   ],
   "0:17:15": [
@@ -1229,6 +1247,12 @@
       "heb": "שָׂרָה",
       "tr": "Sarah",
       "note": "Saraï devient Sara, « princesse ». Elle aussi reçoit un nom nouveau, et elle sera « mère de nations, des rois de peuples sortiront d'elle » (verset 16). La promesse passe par elle, et pas seulement par Abraham."
+    },
+    {
+      "fr": "son nom sera Sara",
+      "heb": "שָׂרָה שְׁמָהּ",
+      "tr": "Sarah shemah",
+      "note": "Hébreu : Sara est son nom"
     }
   ],
   "0:17:17": [
@@ -1237,6 +1261,12 @@
       "heb": "וַיִּצְחָק",
       "tr": "wayyitshaq",
       "note": "Abraham se prosterne et rit à l'idée d'avoir un fils à cent ans. Ce rire donnera son nom à l'enfant : Isaac (Yitshaq), « il rit » (verset 19). Le rire de l'étonnement deviendra le rire de la joie (21:6)."
+    },
+    {
+      "fr": "il rit",
+      "heb": "וַיִּצְחָק",
+      "tr": "wayyitschaq",
+      "note": "Hébreu : il rit"
     }
   ],
   "0:18:14": [
@@ -50589,6 +50619,310 @@
       "heb": "הַיְבוּסִי",
       "tr": "hayevusi",
       "note": "Hébreu : le Jébusien, le peuple des Jébusiens"
+    }
+  ],
+  "0:16:1": [
+    {
+      "fr": "nommée Agar",
+      "heb": "וּשְׁמָהּ הָגָר",
+      "tr": "ushemah Hagar",
+      "note": "Hébreu : et son nom était Agar"
+    }
+  ],
+  "0:16:2": [
+    {
+      "fr": "peut-être aurai-je par elle des enfants",
+      "heb": "אוּלַי אִבָּנֶה מִמֶּנָּה",
+      "tr": "ulay ibbaneh mimmennah",
+      "note": "Hébreu : peut-être serai-je bâtie par elle"
+    }
+  ],
+  "0:16:3": [
+    {
+      "fr": "la donna",
+      "heb": "וַתִּתֵּן אֹתָהּ",
+      "tr": "wattitten otah",
+      "note": "Hébreu : elle la donna"
+    }
+  ],
+  "0:16:4": [
+    {
+      "fr": "avec mépris",
+      "heb": "וַתֵּקַל",
+      "tr": "watteqal",
+      "note": "Hébreu : elle devint légère, de moindre poids aux yeux de quelqu’un"
+    }
+  ],
+  "0:16:5": [
+    {
+      "fr": "L'outrage qui m'est fait",
+      "heb": "חֲמָסִי",
+      "tr": "chamasi",
+      "note": "Hébreu : le tort que je subis"
+    }
+  ],
+  "0:16:6": [
+    {
+      "fr": "la maltraita",
+      "heb": "וַתְּעַנֶּהָ",
+      "tr": "watte‘anneha",
+      "note": "Hébreu : elle l’opprima, la maltraita"
+    }
+  ],
+  "0:16:7": [
+    {
+      "fr": "la trouva",
+      "heb": "וַיִּמְצָאָהּ",
+      "tr": "wayyimtsa’ah",
+      "note": "Hébreu : il la trouva"
+    }
+  ],
+  "0:16:8": [
+    {
+      "fr": "Je fuis",
+      "heb": "אָנֹכִי בֹּרַחַת",
+      "tr": "anokhi borachat",
+      "note": "Hébreu : moi, je suis en fuite"
+    }
+  ],
+  "0:16:9": [
+    {
+      "fr": "Retourne",
+      "heb": "שׁוּבִי",
+      "tr": "shuvi",
+      "note": "Hébreu : retourne, adressé à une femme"
+    }
+  ],
+  "0:16:10": [
+    {
+      "fr": "Je multiplierai",
+      "heb": "הַרְבָּה אַרְבֶּה",
+      "tr": "harbah arbeh",
+      "note": "Hébreu : je multiplierai assurément"
+    }
+  ],
+  "0:16:11": [
+    {
+      "fr": "l'Éternel t'a entendue",
+      "heb": "שָׁמַע יְהוָה",
+      "tr": "shama‘ YHWH",
+      "note": "Hébreu : l’Éternel a entendu"
+    }
+  ],
+  "0:16:12": [
+    {
+      "fr": "un âne sauvage",
+      "heb": "פֶּרֶא אָדָם",
+      "tr": "pere adam",
+      "note": "Hébreu : un homme semblable à l’onagre"
+    }
+  ],
+  "0:16:14": [
+    {
+      "fr": "le puits de Lachaï-roï",
+      "heb": "בְּאֵר לַחַי רֹאִי",
+      "tr": "be’er lachay ro’i",
+      "note": "Hébreu : puits du Vivant qui me voit"
+    }
+  ],
+  "0:16:15": [
+    {
+      "fr": "Agar enfanta",
+      "heb": "וַתֵּלֶד הָגָר",
+      "tr": "watteled Hagar",
+      "note": "Hébreu : Agar donna naissance"
+    }
+  ],
+  "0:16:16": [
+    {
+      "fr": "quatre-vingt-six ans",
+      "heb": "בֶּן שְׁמֹנִים שָׁנָה וְשֵׁשׁ שָׁנִים",
+      "tr": "ben shemonim shanah weshesh shanim",
+      "note": "Hébreu : âgé de quatre-vingt-six ans"
+    }
+  ],
+  "0:17:2": [
+    {
+      "fr": "mon alliance entre moi et toi",
+      "heb": "בְרִיתִי בֵּינִי וּבֵינֶךָ",
+      "tr": "veriti beini uveinekha",
+      "note": "Hébreu : mon alliance entre moi et toi"
+    }
+  ],
+  "0:17:3": [
+    {
+      "fr": "tomba sur sa face",
+      "heb": "וַיִּפֹּל אַבְרָם עַל פָּנָיו",
+      "tr": "wayyippol Avram ‘al panaw",
+      "note": "Hébreu : Abram se prosterna"
+    }
+  ],
+  "0:17:4": [
+    {
+      "fr": "père d'une multitude de nations",
+      "heb": "לְאַב הֲמוֹן גּוֹיִם",
+      "tr": "le’av hamon goyim",
+      "note": "Hébreu : pour père d’une multitude de nations"
+    }
+  ],
+  "0:17:6": [
+    {
+      "fr": "des rois sortiront de toi",
+      "heb": "וּמְלָכִים מִמְּךָ יֵצֵאוּ",
+      "tr": "umelakhim mimmekha yetse’u",
+      "note": "Hébreu : et des rois sortiront de toi"
+    }
+  ],
+  "0:17:7": [
+    {
+      "fr": "une alliance perpétuelle",
+      "heb": "לִבְרִית עוֹלָם",
+      "tr": "livrit ‘olam",
+      "note": "Hébreu : pour une alliance durable, perpétuelle"
+    }
+  ],
+  "0:17:8": [
+    {
+      "fr": "comme étranger",
+      "heb": "מְגֻרֶיךָ",
+      "tr": "megurekha",
+      "note": "Hébreu : tes lieux de séjour comme étranger"
+    }
+  ],
+  "0:17:9": [
+    {
+      "fr": "tu garderas mon alliance",
+      "heb": "בְּרִיתִי תִשְׁמֹר",
+      "tr": "beriti tishmor",
+      "note": "Hébreu : tu garderas mon alliance"
+    }
+  ],
+  "0:17:10": [
+    {
+      "fr": "tout mâle",
+      "heb": "כָּל זָכָר",
+      "tr": "kol zakhar",
+      "note": "Hébreu : tout homme, tout mâle"
+    }
+  ],
+  "0:17:11": [
+    {
+      "fr": "un signe d'alliance",
+      "heb": "לְאוֹת בְּרִית",
+      "tr": "le’ot berit",
+      "note": "Hébreu : comme signe d’alliance"
+    }
+  ],
+  "0:17:12": [
+    {
+      "fr": "A l'âge de huit jours",
+      "heb": "וּבֶן שְׁמֹנַת יָמִים",
+      "tr": "uven shemonat yamim",
+      "note": "Hébreu : et âgé de huit jours"
+    }
+  ],
+  "0:17:13": [
+    {
+      "fr": "dans votre chair",
+      "heb": "בִּבְשַׂרְכֶם",
+      "tr": "bivesarkhem",
+      "note": "Hébreu : dans votre chair"
+    }
+  ],
+  "0:17:14": [
+    {
+      "fr": "sera exterminé",
+      "heb": "וְנִכְרְתָה",
+      "tr": "wenikhretah",
+      "note": "Hébreu : sera retranchée, coupée"
+    }
+  ],
+  "0:17:16": [
+    {
+      "fr": "je te donnerai d'elle un fils",
+      "heb": "נָתַתִּי מִמֶּנָּה לְךָ בֵּן",
+      "tr": "natatti mimmennah lekha ben",
+      "note": "Hébreu : je te donne d’elle un fils"
+    }
+  ],
+  "0:17:18": [
+    {
+      "fr": "qu'Ismaël vive devant ta face",
+      "heb": "יִשְׁמָעֵאל יִחְיֶה לְפָנֶיךָ",
+      "tr": "Yishma‘el yichyeh lefanekha",
+      "note": "Hébreu : qu’Ismaël vive devant toi"
+    }
+  ],
+  "0:17:19": [
+    {
+      "fr": "Isaac",
+      "heb": "יִצְחָק",
+      "tr": "Yitschaq",
+      "note": "Hébreu : il rit, que l’on rie ; nom Isaac"
+    }
+  ],
+  "0:17:20": [
+    {
+      "fr": "je t'ai exaucé",
+      "heb": "שְׁמַעְתִּיךָ",
+      "tr": "shema‘tikha",
+      "note": "Hébreu : je t’ai entendu"
+    }
+  ],
+  "0:17:21": [
+    {
+      "fr": "à cette époque-ci de l'année prochaine",
+      "heb": "לַמּוֹעֵד הַזֶּה בַּשָּׁנָה הָאַחֶרֶת",
+      "tr": "lammo‘ed hazzeh bashshanah ha’acheret",
+      "note": "Hébreu : à ce temps fixé, l’année suivante"
+    }
+  ],
+  "0:17:22": [
+    {
+      "fr": "achevé de lui parler",
+      "heb": "וַיְכַל לְדַבֵּר אִתּוֹ",
+      "tr": "wayekhal ledabber itto",
+      "note": "Hébreu : il termina de parler avec lui"
+    }
+  ],
+  "0:17:23": [
+    {
+      "fr": "ce même jour",
+      "heb": "בְּעֶצֶם הַיּוֹם הַזֶּה",
+      "tr": "be‘etsem hayyom hazzeh",
+      "note": "Hébreu : ce jour même"
+    }
+  ],
+  "0:17:24": [
+    {
+      "fr": "quatre-vingt-dix-neuf ans",
+      "heb": "תִּשְׁעִים וָתֵשַׁע שָׁנָה",
+      "tr": "tish‘im watesha‘ shanah",
+      "note": "Hébreu : quatre-vingt-dix-neuf ans"
+    }
+  ],
+  "0:17:25": [
+    {
+      "fr": "était âgé de treize ans",
+      "heb": "בֶּן שְׁלֹשׁ עֶשְׂרֵה שָׁנָה",
+      "tr": "ben shelosh ‘esreh shanah",
+      "note": "Hébreu : âgé de treize ans"
+    }
+  ],
+  "0:17:26": [
+    {
+      "fr": "ainsi qu'Ismaël, son fils",
+      "heb": "וְיִשְׁמָעֵאל בְּנוֹ",
+      "tr": "weYishma‘el beno",
+      "note": "Hébreu : et Ismaël son fils"
+    }
+  ],
+  "0:17:27": [
+    {
+      "fr": "avec lui",
+      "heb": "אִתּוֹ",
+      "tr": "itto",
+      "note": "Hébreu : avec lui"
     }
   ]
 }

@@ -1889,6 +1889,12 @@
       "heb": "כִּי לְמִחְיָה שְׁלָחַנִי אֱלֹהִים לִפְנֵיכֶם",
       "tr": "ki lemihyah shelahani Elohim lifneykhem",
       "note": "Joseph dit trois fois que c'est Dieu qui l'a envoyé (versets 5, 7, 8). Il ne nie pas la faute de ses frères, mais il voit au-dessus d'elle la main de Dieu. C'est ce regard qui lui permet de pardonner : il les console au lieu de les accabler."
+    },
+    {
+      "fr": "sauver la vie",
+      "heb": "לְמִחְיָה",
+      "tr": "lemiḥya",
+      "note": "Hébreu : pour conserver la vie"
     }
   ],
   "0:46:3": [
@@ -58307,6 +58313,222 @@
       "heb": "בָרָע",
       "tr": "vara‘",
       "note": "Hébreu : dans le malheur"
+    }
+  ],
+  "0:45:1": [
+    {
+      "fr": "ne pouvait plus se contenir",
+      "heb": "לְהִתְאַפֵּק",
+      "tr": "lehit’appéq",
+      "note": "Hébreu : se contenir"
+    }
+  ],
+  "0:45:2": [
+    {
+      "fr": "en pleurant",
+      "heb": "בִּבְכִי",
+      "tr": "bivkhi",
+      "note": "Hébreu : en larmes"
+    }
+  ],
+  "0:45:3": [
+    {
+      "fr": "Je suis Joseph",
+      "heb": "אֲנִי יוֹסֵף",
+      "tr": "ani Yosef",
+      "note": "Hébreu : je suis Joseph"
+    }
+  ],
+  "0:45:4": [
+    {
+      "fr": "que vous avez vendu",
+      "heb": "מְכַרְתֶּם אֹתִי",
+      "tr": "mekhartem oti",
+      "note": "Hébreu : vous m’avez vendu"
+    }
+  ],
+  "0:45:6": [
+    {
+      "fr": "ni labour, ni moisson",
+      "heb": "חָרִישׁ וְקָצִיר",
+      "tr": "ḥarish veqatsir",
+      "note": "Hébreu : labour et moisson"
+    }
+  ],
+  "0:45:7": [
+    {
+      "fr": "une grande délivrance",
+      "heb": "לִפְלֵיטָה גְּדֹלָה",
+      "tr": "liflêta gedola",
+      "note": "Hébreu : pour une grande survie, délivrance"
+    }
+  ],
+  "0:45:8": [
+    {
+      "fr": "père de Pharaon",
+      "heb": "לְאָב לְפַרְעֹה",
+      "tr": "le’av leFar‘o",
+      "note": "Hébreu : comme père pour Pharaon, image de conseiller"
+    }
+  ],
+  "0:45:9": [
+    {
+      "fr": "ton fils Joseph",
+      "heb": "בִּנְךָ יוֹסֵף",
+      "tr": "binkha Yosef",
+      "note": "Hébreu : ton fils Joseph"
+    }
+  ],
+  "0:45:10": [
+    {
+      "fr": "tu seras près de moi",
+      "heb": "וְהָיִיתָ קָרוֹב אֵלַי",
+      "tr": "vehayita qarov élay",
+      "note": "Hébreu : et tu seras près de moi"
+    }
+  ],
+  "0:45:11": [
+    {
+      "fr": "je te nourrirai",
+      "heb": "וְכִלְכַּלְתִּי אֹתְךָ",
+      "tr": "vekhilkalti otekha",
+      "note": "Hébreu : et je pourvoirai à tes besoins"
+    }
+  ],
+  "0:45:12": [
+    {
+      "fr": "moi-même qui vous parle",
+      "heb": "פִּי הַמְדַבֵּר",
+      "tr": "pi hammedabbér",
+      "note": "Hébreu : ma bouche est celle qui parle"
+    }
+  ],
+  "0:45:13": [
+    {
+      "fr": "tout ce que vous avez vu",
+      "heb": "כָּל אֲשֶׁר רְאִיתֶם",
+      "tr": "kol asher re’item",
+      "note": "Hébreu : tout ce que vous avez vu"
+    }
+  ],
+  "0:45:14": [
+    {
+      "fr": "Benjamin pleura",
+      "heb": "וּבִנְיָמִן בָּכָה",
+      "tr": "ouVinyamin bakha",
+      "note": "Hébreu : et Benjamin pleura"
+    }
+  ],
+  "0:45:15": [
+    {
+      "fr": "ses frères s'entretinrent avec lui",
+      "heb": "דִּבְּרוּ אֶחָיו אִתּוֹ",
+      "tr": "dibberou eḥav itto",
+      "note": "Hébreu : ses frères parlèrent avec lui"
+    }
+  ],
+  "0:45:16": [
+    {
+      "fr": "agréable à Pharaon",
+      "heb": "וַיִּיטַב",
+      "tr": "vayyitav",
+      "note": "Hébreu : et cela plut"
+    }
+  ],
+  "0:45:17": [
+    {
+      "fr": "Chargez vos bêtes",
+      "heb": "טַעֲנוּ אֶת בְּעִירְכֶם",
+      "tr": "ta‘anou et be‘irkhem",
+      "note": "Hébreu : chargez vos animaux"
+    }
+  ],
+  "0:45:18": [
+    {
+      "fr": "vos familles",
+      "heb": "בָּתֵּיכֶם",
+      "tr": "battêkhem",
+      "note": "Hébreu : vos maisons, vos maisonnées"
+    }
+  ],
+  "0:45:19": [
+    {
+      "fr": "des chars pour vos enfants",
+      "heb": "עֲגָלוֹת לְטַפְּכֶם",
+      "tr": "agalot letappekhem",
+      "note": "Hébreu : des chariots pour vos petits"
+    }
+  ],
+  "0:45:20": [
+    {
+      "fr": "ce que vous laisserez",
+      "heb": "עַל כְּלֵיכֶם",
+      "tr": "al kelêkhem",
+      "note": "Hébreu : au sujet de vos biens, vos effets"
+    }
+  ],
+  "0:45:21": [
+    {
+      "fr": "selon l'ordre de Pharaon",
+      "heb": "עַל פִּי פַרְעֹה",
+      "tr": "al pi Far‘o",
+      "note": "Hébreu : sur l’ordre de Pharaon"
+    }
+  ],
+  "0:45:22": [
+    {
+      "fr": "vêtements de rechange",
+      "heb": "חֲלִפוֹת שְׂמָלֹת",
+      "tr": "ḥalifot semalot",
+      "note": "Hébreu : habits de rechange"
+    }
+  ],
+  "0:45:23": [
+    {
+      "fr": "pour son père pendant le voyage",
+      "heb": "לְאָבִיו לַדָּרֶךְ",
+      "tr": "le’aviv laddarékh",
+      "note": "Hébreu : pour son père, pour la route"
+    }
+  ],
+  "0:45:24": [
+    {
+      "fr": "Ne vous querellez pas",
+      "heb": "אַל תִּרְגְּזוּ",
+      "tr": "al tirgezou",
+      "note": "Hébreu : ne vous agitez pas, ne vous querellez pas"
+    }
+  ],
+  "0:45:25": [
+    {
+      "fr": "auprès de Jacob, leur père",
+      "heb": "אֶל יַעֲקֹב אֲבִיהֶם",
+      "tr": "el Ya‘aqov avihem",
+      "note": "Hébreu : auprès de Jacob leur père"
+    }
+  ],
+  "0:45:26": [
+    {
+      "fr": "il ne les croyait pas",
+      "heb": "לֹא הֶאֱמִין לָהֶם",
+      "tr": "lo he’emin lahem",
+      "note": "Hébreu : il ne les crut pas"
+    }
+  ],
+  "0:45:27": [
+    {
+      "fr": "l'esprit de Jacob",
+      "heb": "רוּחַ יַעֲקֹב",
+      "tr": "rouaḥ Ya‘aqov",
+      "note": "Hébreu : l’esprit, le souffle de Jacob"
+    }
+  ],
+  "0:45:28": [
+    {
+      "fr": "je le verrai",
+      "heb": "וְאֶרְאֶנּוּ",
+      "tr": "ve’er’ennou",
+      "note": "Hébreu : et je le verrai"
     }
   ]
 }

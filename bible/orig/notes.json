@@ -1567,6 +1567,12 @@
       "heb": "סֻלָּם",
       "tr": "soullam",
       "note": "Le mot n'apparaît qu'ici dans la Bible ; il désigne peut-être un escalier ou une rampe, comme celles des temples à étages de Mésopotamie. Ce que Babel cherchait à construire par en bas, Dieu le montre venant d'en haut. Jésus dit à Nathanaël : « vous verrez les anges de Dieu monter et descendre sur le Fils de l'homme » (Jean 1:51) : il est lui-même le lien entre le ciel et la terre."
+    },
+    {
+      "fr": "une échelle",
+      "heb": "סֻלָּם",
+      "tr": "sullam",
+      "note": "Hébreu : échelle, rampe ou escalier ; mot rare"
     }
   ],
   "0:28:15": [
@@ -1575,6 +1581,12 @@
       "heb": "אָנֹכִי עִמָּךְ",
       "tr": "anokhi immakh",
       "note": "Jacob fuit seul, après avoir trompé son père et son frère. Dieu ne lui fait aucun reproche cette nuit-là : il lui fait quatre promesses : je suis avec toi, je te garderai partout, je te ramènerai, je ne t'abandonnerai pas. La grâce précède la transformation de Jacob."
+    },
+    {
+      "fr": "je ne t'abandonnerai point",
+      "heb": "לֹא אֶעֱזָבְךָ",
+      "tr": "lo e‘ezovkha",
+      "note": "Hébreu : je ne te quitterai pas"
     }
   ],
   "0:28:17": [
@@ -1583,6 +1595,12 @@
       "heb": "בֵּית אֱלֹהִים … שַׁעַר הַשָּׁמָיִם",
       "tr": "beyt Elohim… sha'ar hashamayim",
       "note": "Jacob nomme ce lieu Béthel, « maison de Dieu ». Babel prétendait être la « porte du dieu » ; ici, c'est Dieu qui ouvre la porte. Jacob a peur, une crainte respectueuse : il découvre que Dieu était là « et moi, je ne le savais pas » (verset 16)."
+    },
+    {
+      "fr": "la porte des cieux",
+      "heb": "שַׁעַר הַשָּׁמָיִם",
+      "tr": "sha‘ar hashshamayim",
+      "note": "Hébreu : porte des cieux"
     }
   ],
   "0:29:25": [
@@ -53675,6 +53693,158 @@
       "heb": "לָמָּה לִּי חַיִּים",
       "tr": "lammah li chayyim",
       "note": "Hébreu : pourquoi me faudrait-il vivre ?"
+    }
+  ],
+  "0:28:1": [
+    {
+      "fr": "Isaac appela Jacob",
+      "heb": "וַיִּקְרָא יִצְחָק אֶל יַעֲקֹב",
+      "tr": "wayyiqra Yitschaq el Ya‘aqov",
+      "note": "Hébreu : Isaac appela Jacob"
+    }
+  ],
+  "0:28:2": [
+    {
+      "fr": "à la maison de Bethuel",
+      "heb": "בֵּיתָה בְתוּאֵל",
+      "tr": "beitah Betu’el",
+      "note": "Hébreu : vers la maison de Bethuel"
+    }
+  ],
+  "0:28:3": [
+    {
+      "fr": "une multitude de peuples",
+      "heb": "לִקְהַל עַמִּים",
+      "tr": "liqhal ‘ammim",
+      "note": "Hébreu : en une assemblée de peuples"
+    }
+  ],
+  "0:28:4": [
+    {
+      "fr": "comme étranger",
+      "heb": "מְגֻרֶיךָ",
+      "tr": "megurekha",
+      "note": "Hébreu : tes lieux de séjour comme étranger"
+    }
+  ],
+  "0:28:5": [
+    {
+      "fr": "mère de Jacob et d'Ésaü",
+      "heb": "אֵם יַעֲקֹב וְעֵשָׂו",
+      "tr": "em Ya‘aqov we‘Esaw",
+      "note": "Hébreu : mère de Jacob et d’Ésaü"
+    }
+  ],
+  "0:28:6": [
+    {
+      "fr": "en le bénissant",
+      "heb": "בְּבָרֲכוֹ אֹתוֹ",
+      "tr": "bevarekho oto",
+      "note": "Hébreu : en le bénissant"
+    }
+  ],
+  "0:28:7": [
+    {
+      "fr": "avait obéi",
+      "heb": "וַיִּשְׁמַע יַעֲקֹב",
+      "tr": "wayyishma‘ Ya‘aqov",
+      "note": "Hébreu : Jacob écouta, suivit ce qui lui était dit"
+    }
+  ],
+  "0:28:8": [
+    {
+      "fr": "déplaisaient à Isaac",
+      "heb": "בְּעֵינֵי יִצְחָק אָבִיו",
+      "tr": "be‘enei Yitschaq aviw",
+      "note": "Hébreu : aux yeux d’Isaac son père"
+    }
+  ],
+  "0:28:9": [
+    {
+      "fr": "outre les femmes qu'il avait",
+      "heb": "עַל נָשָׁיו",
+      "tr": "‘al nashaw",
+      "note": "Hébreu : en plus de ses femmes"
+    }
+  ],
+  "0:28:10": [
+    {
+      "fr": "Jacob partit",
+      "heb": "וַיֵּצֵא יַעֲקֹב",
+      "tr": "wayyetse Ya‘aqov",
+      "note": "Hébreu : Jacob sortit, se mit en route"
+    }
+  ],
+  "0:28:11": [
+    {
+      "fr": "son chevet",
+      "heb": "מְרַאֲשֹׁתָיו",
+      "tr": "mera’ashotaw",
+      "note": "Hébreu : près de sa tête"
+    }
+  ],
+  "0:28:13": [
+    {
+      "fr": "au-dessus d'elle",
+      "heb": "נִצָּב עָלָיו",
+      "tr": "nitstsav ‘alaw",
+      "note": "Hébreu : se tenait au-dessus de lui ou de l’échelle"
+    }
+  ],
+  "0:28:14": [
+    {
+      "fr": "comme la poussière de la terre",
+      "heb": "כַּעֲפַר הָאָרֶץ",
+      "tr": "ka‘afar ha’arets",
+      "note": "Hébreu : comme la poussière du sol"
+    }
+  ],
+  "0:28:16": [
+    {
+      "fr": "je ne le savais pas",
+      "heb": "וְאָנֹכִי לֹא יָדָעְתִּי",
+      "tr": "we’anokhi lo yada‘ti",
+      "note": "Hébreu : et moi, je ne savais pas"
+    }
+  ],
+  "0:28:18": [
+    {
+      "fr": "pour monument",
+      "heb": "מַצֵּבָה",
+      "tr": "matstsevah",
+      "note": "Hébreu : stèle, pierre dressée"
+    }
+  ],
+  "0:28:19": [
+    {
+      "fr": "Béthel",
+      "heb": "בֵּית אֵל",
+      "tr": "Beit El",
+      "note": "Hébreu : maison de Dieu"
+    }
+  ],
+  "0:28:20": [
+    {
+      "fr": "fit un voeu",
+      "heb": "וַיִּדַּר יַעֲקֹב נֶדֶר",
+      "tr": "wayyiddar Ya‘aqov neder",
+      "note": "Hébreu : Jacob fit un vœu"
+    }
+  ],
+  "0:28:21": [
+    {
+      "fr": "je retourne en paix",
+      "heb": "וְשַׁבְתִּי בְשָׁלוֹם",
+      "tr": "weshavti veshalom",
+      "note": "Hébreu : et que je revienne en paix"
+    }
+  ],
+  "0:28:22": [
+    {
+      "fr": "je te donnerai la dîme",
+      "heb": "עַשֵּׂר אֲעַשְּׂרֶנּוּ לָךְ",
+      "tr": "‘asser a‘asserennu lakh",
+      "note": "Hébreu : j’en prélèverai assurément le dixième pour toi"
     }
   ]
 }

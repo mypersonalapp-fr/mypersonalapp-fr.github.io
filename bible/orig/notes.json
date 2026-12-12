@@ -60906,5 +60906,461 @@
       "tr": "ve'ekh yishma elai paroh",
       "note": "Hébreu : « Et comment Pharaon m’écouterait-il ? »"
     }
+  ],
+  "1:7:1": [
+    {
+      "fr": "ton prophète",
+      "heb": "נְבִיאֶךָ",
+      "tr": "nevi'ekha",
+      "note": "Hébreu : « Ton prophète », ici le porte-parole de Moïse."
+    }
+  ],
+  "1:7:2": [
+    {
+      "fr": "parlera à Pharaon",
+      "heb": "יְדַבֵּר אֶל פַּרְעֹה",
+      "tr": "yedabber el par'oh",
+      "note": "Hébreu : « Il parlera à Pharaon. »"
+    }
+  ],
+  "1:7:3": [
+    {
+      "fr": "j'endurcirai",
+      "heb": "אַקְשֶׁה",
+      "tr": "aqsheh",
+      "note": "Hébreu : « Je rendrai dur », employé ici pour le cœur de Pharaon."
+    }
+  ],
+  "1:7:4": [
+    {
+      "fr": "mon peuple",
+      "heb": "אֶת עַמִּי",
+      "tr": "et ammi",
+      "note": "Hébreu : « Mon peuple », complément du verbe « faire sortir »."
+    }
+  ],
+  "1:7:5": [
+    {
+      "fr": "Les Égyptiens connaîtront",
+      "heb": "וְיָדְעוּ מִצְרַיִם",
+      "tr": "veyade'u Mitsrayim",
+      "note": "Hébreu : « Et l’Égypte / les Égyptiens sauront. »"
+    }
+  ],
+  "1:7:6": [
+    {
+      "fr": "ils firent ainsi",
+      "heb": "כֵּן עָשׂוּ",
+      "tr": "ken asu",
+      "note": "Hébreu : « Ainsi ils firent. »"
+    }
+  ],
+  "1:7:7": [
+    {
+      "fr": "quatre-vingts ans",
+      "heb": "בֶּן שְׁמֹנִים שָׁנָה",
+      "tr": "ben shemonim shanah",
+      "note": "Hébreu : « Âgé de quatre-vingts ans », à propos de Moïse."
+    }
+  ],
+  "1:7:8": [
+    {
+      "fr": "à Moïse et à Aaron",
+      "heb": "אֶל מֹשֶׁה וְאֶל אַהֲרֹן",
+      "tr": "el Mosheh ve'el Aharon",
+      "note": "Hébreu : « À Moïse et à Aaron », les deux destinataires."
+    }
+  ],
+  "1:7:9": [
+    {
+      "fr": "Faites un miracle",
+      "heb": "מוֹפֵת",
+      "tr": "mofet",
+      "note": "Hébreu : « Prodige », un acte remarquable qui sert ici de signe."
+    }
+  ],
+  "1:7:10": [
+    {
+      "fr": "elle devint un serpent",
+      "heb": "לְתַנִּין",
+      "tr": "letannin",
+      "note": "Hébreu : « En tannin », terme pour une grande créature, rendu ici par « serpent »."
+    }
+  ],
+  "1:7:11": [
+    {
+      "fr": "les magiciens d'Égypte",
+      "heb": "חַרְטֻמֵּי מִצְרַיִם",
+      "tr": "ḥartummei Mitsrayim",
+      "note": "Hébreu : « Magiciens d’Égypte », spécialistes convoqués par le roi."
+    }
+  ],
+  "1:7:12": [
+    {
+      "fr": "engloutit",
+      "heb": "וַיִּבְלַע",
+      "tr": "vayyivlaʿ",
+      "note": "Hébreu : « Et il engloutit », au sujet du bâton d’Aaron."
+    }
+  ],
+  "1:7:13": [
+    {
+      "fr": "n'écouta point",
+      "heb": "וְלֹא שָׁמַע",
+      "tr": "velo shama",
+      "note": "Hébreu : « Et il n’écouta pas », ici sans donner suite à la demande."
+    }
+  ],
+  "1:7:14": [
+    {
+      "fr": "il refuse",
+      "heb": "מֵאֵן",
+      "tr": "me'en",
+      "note": "Hébreu : « Il refuse », un refus dit explicitement."
+    }
+  ],
+  "1:7:15": [
+    {
+      "fr": "au bord du fleuve",
+      "heb": "עַל שְׂפַת הַיְאֹר",
+      "tr": "al sefat haye'or",
+      "note": "Hébreu : « Sur la rive du fleuve », ici le Nil."
+    }
+  ],
+  "1:7:16": [
+    {
+      "fr": "afin qu'il me serve",
+      "heb": "וְיַעַבְדֻנִי",
+      "tr": "veyaavduni",
+      "note": "Hébreu : « Afin qu’ils me servent », ici dans le cadre du culte au désert."
+    }
+  ],
+  "1:7:17": [
+    {
+      "fr": "tu connaîtras",
+      "heb": "תֵּדַע",
+      "tr": "teda",
+      "note": "Hébreu : « Tu sauras », adressé au roi."
+    }
+  ],
+  "1:7:18": [
+    {
+      "fr": "boire l'eau du fleuve",
+      "heb": "לִשְׁתּוֹת מַיִם מִן הַיְאֹר",
+      "tr": "lishtot mayim min haye'or",
+      "note": "Hébreu : « Boire de l’eau du fleuve. »"
+    }
+  ],
+  "1:7:19": [
+    {
+      "fr": "amas d'eaux",
+      "heb": "מִקְוֵה מֵימֵיהֶם",
+      "tr": "miqveh meimeihem",
+      "note": "Hébreu : « Réunion / réserve de leurs eaux. »"
+    }
+  ],
+  "1:7:20": [
+    {
+      "fr": "sous les yeux de Pharaon",
+      "heb": "לְעֵינֵי פַרְעֹה",
+      "tr": "le'einei par'oh",
+      "note": "Hébreu : « Aux yeux de Pharaon », c’est-à-dire en sa présence."
+    }
+  ],
+  "1:7:21": [
+    {
+      "fr": "les Égyptiens ne pouvaient plus boire",
+      "heb": "וְלֹא יָכְלוּ מִצְרַיִם לִשְׁתּוֹת",
+      "tr": "velo yakhlu Mitsrayim lishtot",
+      "note": "Hébreu : « Et les Égyptiens ne pouvaient pas boire. »"
+    }
+  ],
+  "1:7:22": [
+    {
+      "fr": "en firent autant",
+      "heb": "וַיַּעֲשׂוּ כֵן",
+      "tr": "vayya'asu khen",
+      "note": "Hébreu : « Ils firent de même. »"
+    }
+  ],
+  "1:7:23": [
+    {
+      "fr": "il ne prit pas même à coeur",
+      "heb": "וְלֹא שָׁת לִבּוֹ",
+      "tr": "velo shat libbo",
+      "note": "Hébreu : « Il n’y appliqua pas son cœur », il n’y prêta pas attention."
+    }
+  ],
+  "1:7:24": [
+    {
+      "fr": "pour trouver de l'eau à boire",
+      "heb": "מַיִם לִשְׁתּוֹת",
+      "tr": "mayim lishtot",
+      "note": "Hébreu : « De l’eau à boire. »"
+    }
+  ],
+  "1:7:25": [
+    {
+      "fr": "sept jours",
+      "heb": "שִׁבְעַת יָמִים",
+      "tr": "shiv'at yamim",
+      "note": "Hébreu : « Sept jours. »"
+    }
+  ],
+  "1:8:1": [
+    {
+      "fr": "afin qu'il me serve",
+      "heb": "וְיַעַבְדֻנִי",
+      "tr": "veyaavduni",
+      "note": "Hébreu : « Afin qu’ils me servent. » (Texte hébreu : Exode 7:26.)"
+    }
+  ],
+  "1:8:2": [
+    {
+      "fr": "Si tu refuses",
+      "heb": "וְאִם מָאֵן אַתָּה",
+      "tr": "ve'im ma'en attah",
+      "note": "Hébreu : « Et si tu refuses. » (Texte hébreu : Exode 7:27.)"
+    }
+  ],
+  "1:8:3": [
+    {
+      "fr": "dans ta chambre à coucher",
+      "heb": "וּבַחֲדַר מִשְׁכָּבְךָ",
+      "tr": "uvaḥadar mishkavkha",
+      "note": "Hébreu : « Et dans la chambre où tu couches. » (Texte hébreu : Exode 7:28.)"
+    }
+  ],
+  "1:8:4": [
+    {
+      "fr": "sur ton peuple",
+      "heb": "וּבְעַמְּךָ",
+      "tr": "uve'ammekha",
+      "note": "Hébreu : « Et sur / parmi ton peuple. » (Texte hébreu : Exode 7:29.)"
+    }
+  ],
+  "1:8:5": [
+    {
+      "fr": "Dis à Aaron",
+      "heb": "אֱמֹר אֶל אַהֲרֹן",
+      "tr": "emor el Aharon",
+      "note": "Hébreu : « Dis à Aaron. » (Texte hébreu : Exode 8:1.)"
+    }
+  ],
+  "1:8:6": [
+    {
+      "fr": "couvrirent le pays",
+      "heb": "וַתְּכַס אֶת אֶרֶץ מִצְרָיִם",
+      "tr": "vattekhas et erets Mitsrayim",
+      "note": "Hébreu : « Et [elle] couvrit le pays d’Égypte », avec le singulier collectif pour les grenouilles. (Texte hébreu : Exode 8:2.)"
+    }
+  ],
+  "1:8:7": [
+    {
+      "fr": "en firent autant",
+      "heb": "וַיַּעֲשׂוּ כֵן",
+      "tr": "vayya'asu khen",
+      "note": "Hébreu : « Ils firent de même. » (Texte hébreu : Exode 8:3.)"
+    }
+  ],
+  "1:8:8": [
+    {
+      "fr": "Priez l'Éternel",
+      "heb": "הַעְתִּירוּ אֶל יְהוָה",
+      "tr": "ha'tiru el YHWH",
+      "note": "Hébreu : « Suppliez YHWH », adressé aux deux frères. (Texte hébreu : Exode 8:4.)"
+    }
+  ],
+  "1:8:9": [
+    {
+      "fr": "Pour quand",
+      "heb": "לְמָתַי",
+      "tr": "lematai",
+      "note": "Hébreu : « Pour quand ? » (Texte hébreu : Exode 8:5.)"
+    }
+  ],
+  "1:8:10": [
+    {
+      "fr": "Pour demain",
+      "heb": "לְמָחָר",
+      "tr": "lemaḥar",
+      "note": "Hébreu : « Pour demain. » (Texte hébreu : Exode 8:6.)"
+    }
+  ],
+  "1:8:11": [
+    {
+      "fr": "que dans le fleuve",
+      "heb": "רַק בַּיְאֹר",
+      "tr": "raq baye'or",
+      "note": "Hébreu : « Seulement dans le fleuve. » (Texte hébreu : Exode 8:7.)"
+    }
+  ],
+  "1:8:12": [
+    {
+      "fr": "cria à l'Éternel",
+      "heb": "וַיִּצְעַק מֹשֶׁה אֶל יְהוָה",
+      "tr": "vayyits'aq Mosheh el YHWH",
+      "note": "Hébreu : « Moïse cria vers YHWH. » (Texte hébreu : Exode 8:8.)"
+    }
+  ],
+  "1:8:13": [
+    {
+      "fr": "fit ce que demandait Moïse",
+      "heb": "כִּדְבַר מֹשֶׁה",
+      "tr": "kidvar Mosheh",
+      "note": "Hébreu : « Selon la parole de Moïse. » (Texte hébreu : Exode 8:9.)"
+    }
+  ],
+  "1:8:14": [
+    {
+      "fr": "par monceaux",
+      "heb": "חֳמָרִם חֳמָרִם",
+      "tr": "ḥomarim ḥomarim",
+      "note": "Hébreu : « Des tas et des tas », répétition qui souligne la quantité. (Texte hébreu : Exode 8:10.)"
+    }
+  ],
+  "1:8:15": [
+    {
+      "fr": "endurcit son coeur",
+      "heb": "וְהַכְבֵּד אֶת לִבּוֹ",
+      "tr": "vehakhbed et libbo",
+      "note": "Hébreu : « Et il alourdit son cœur » ; le sujet est Pharaon. (Texte hébreu : Exode 8:11.)"
+    }
+  ],
+  "1:8:16": [
+    {
+      "fr": "en poux",
+      "heb": "לְכִנִּם",
+      "tr": "lekhinnim",
+      "note": "Hébreu : « En kinnim » ; Segond traduit « poux », d’autres traductions « moustiques » ou « moucherons ». (Texte hébreu : Exode 8:12.)"
+    }
+  ],
+  "1:8:17": [
+    {
+      "fr": "sur les hommes et sur les animaux",
+      "heb": "בָּאָדָם וּבַבְּהֵמָה",
+      "tr": "ba'adam uvabbehemah",
+      "note": "Hébreu : « Sur les humains et sur les bêtes. » (Texte hébreu : Exode 8:13.)"
+    }
+  ],
+  "1:8:18": [
+    {
+      "fr": "ne purent pas",
+      "heb": "וְלֹא יָכֹלוּ",
+      "tr": "velo yakhlu",
+      "note": "Hébreu : « Et ils ne purent pas. » (Texte hébreu : Exode 8:14.)"
+    }
+  ],
+  "1:8:19": [
+    {
+      "fr": "le doigt de Dieu",
+      "heb": "אֶצְבַּע אֱלֹהִים",
+      "tr": "etsba Elohim",
+      "note": "Hébreu : « Doigt de Dieu » ou « d’un dieu » dans la bouche de ces hommes de cour. (Texte hébreu : Exode 8:15.)"
+    }
+  ],
+  "1:8:20": [
+    {
+      "fr": "Laisse aller mon peuple",
+      "heb": "שַׁלַּח עַמִּי",
+      "tr": "shallaḥ ammi",
+      "note": "Hébreu : « Renvoie / laisse partir mon peuple. » (Texte hébreu : Exode 8:16.)"
+    }
+  ],
+  "1:8:21": [
+    {
+      "fr": "mouches venimeuses",
+      "heb": "הֶעָרֹב",
+      "tr": "he'arov",
+      "note": "Hébreu : « L’essaim », rendu par Segond « mouches venimeuses » ; l’espèce n’est pas donnée avec certitude. (Texte hébreu : Exode 8:17.)"
+    }
+  ],
+  "1:8:22": [
+    {
+      "fr": "le pays de Gosen",
+      "heb": "אֶרֶץ גֹּשֶׁן",
+      "tr": "erets Goshen",
+      "note": "Hébreu : « Pays de Gosen », lieu où vit le peuple dans ce passage. (Texte hébreu : Exode 8:18.)"
+    }
+  ],
+  "1:8:23": [
+    {
+      "fr": "une distinction",
+      "heb": "פְדֻת",
+      "tr": "fedut",
+      "note": "Hébreu : Terme lié à la délivrance ou au rachat ; dans cette phrase, Segond traduit « distinction ». (Texte hébreu : Exode 8:19.)"
+    }
+  ],
+  "1:8:24": [
+    {
+      "fr": "le pays d'Égypte fut dévasté",
+      "heb": "תִּשָּׁחֵת הָאָרֶץ",
+      "tr": "tishshaḥet ha'arets",
+      "note": "Hébreu : « Le pays fut ravagé / abîmé. » (Texte hébreu : Exode 8:20.)"
+    }
+  ],
+  "1:8:25": [
+    {
+      "fr": "dans le pays",
+      "heb": "בָּאָרֶץ",
+      "tr": "ba'arets",
+      "note": "Hébreu : « Dans le pays », ici en Égypte. (Texte hébreu : Exode 8:21.)"
+    }
+  ],
+  "1:8:26": [
+    {
+      "fr": "en abomination aux Égyptiens",
+      "heb": "תּוֹעֲבַת מִצְרַיִם",
+      "tr": "to'avat Mitsrayim",
+      "note": "Hébreu : « Ce qui est tenu pour abominable en Égypte. » (Texte hébreu : Exode 8:22.)"
+    }
+  ],
+  "1:8:27": [
+    {
+      "fr": "trois journées de marche",
+      "heb": "דֶּרֶךְ שְׁלֹשֶׁת יָמִים",
+      "tr": "derekh sheloshet yamim",
+      "note": "Hébreu : « Un trajet de trois jours. » (Texte hébreu : Exode 8:23.)"
+    }
+  ],
+  "1:8:28": [
+    {
+      "fr": "Priez pour moi",
+      "heb": "הַעְתִּירוּ בַּעֲדִי",
+      "tr": "ha'tiru ba'adi",
+      "note": "Hébreu : « Suppliez en ma faveur. » (Texte hébreu : Exode 8:24.)"
+    }
+  ],
+  "1:8:29": [
+    {
+      "fr": "ne trompe plus",
+      "heb": "אַל יֹסֵף פַּרְעֹה הָתֵל",
+      "tr": "al yosef par'oh hatel",
+      "note": "Hébreu : « Que Pharaon ne recommence pas à tromper. » (Texte hébreu : Exode 8:25.)"
+    }
+  ],
+  "1:8:30": [
+    {
+      "fr": "il pria l'Éternel",
+      "heb": "וַיֶּעְתַּר אֶל יְהוָה",
+      "tr": "vayye'tar el YHWH",
+      "note": "Hébreu : « Et il supplia YHWH. » (Texte hébreu : Exode 8:26.)"
+    }
+  ],
+  "1:8:31": [
+    {
+      "fr": "Il n'en resta pas une",
+      "heb": "לֹא נִשְׁאַר אֶחָד",
+      "tr": "lo nish'ar eḥad",
+      "note": "Hébreu : « Il n’en resta pas un seul. » (Texte hébreu : Exode 8:27.)"
+    }
+  ],
+  "1:8:32": [
+    {
+      "fr": "cette fois encore",
+      "heb": "גַּם בַּפַּעַם הַזֹּאת",
+      "tr": "gam bappa'am hazzot",
+      "note": "Hébreu : « Cette fois-ci aussi. » (Texte hébreu : Exode 8:28.)"
+    }
   ]
 }

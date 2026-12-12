@@ -1951,6 +1951,12 @@
       "heb": "עַד כִּי־יָבֹא שִׁילֹה",
       "tr": "ad ki yavo Shiloh",
       "note": "Le mot est mystérieux : il peut vouloir dire « celui à qui il appartient » ou « celui qui apporte la paix ». Depuis l'Antiquité, les Juifs comme les chrétiens y ont lu une annonce du Messie, à qui « les peuples obéiront ». Ézéchiel semble y faire écho : « jusqu'à ce que vienne celui à qui appartient le jugement » (Ézéchiel 21:32)."
+    },
+    {
+      "fr": "le Schilo",
+      "heb": "שילה",
+      "tr": "Shilo",
+      "note": "Hébreu : terme difficile, parfois lu Shilo ou compris en rapport avec celui à qui revient le sceptre"
     }
   ],
   "0:49:18": [
@@ -1959,6 +1965,12 @@
       "heb": "לִישׁוּעָתְךָ קִוִּיתִי יְהוָה",
       "tr": "lishou'atekha qiwwiti YHWH",
       "note": "Au milieu des bénédictions de ses fils, Jacob s'interrompt pour une prière. Yeshou'ah, le salut, est de la même racine que le nom de Jésus (Yeshoua). Qawah, espérer, veut dire attendre avec tension, comme une corde tendue. La dernière espérance du patriarche, c'est le salut de Dieu."
+    },
+    {
+      "fr": "J'espère en ton secours",
+      "heb": "לִישׁוּעָתְךָ קִוִּיתִי",
+      "tr": "lishou‘atekha qivviti",
+      "note": "Hébreu : j’ai attendu ton salut"
     }
   ],
   "0:50:20": [
@@ -59217,6 +59229,254 @@
       "heb": "שְׁכֶם אַחַד",
       "tr": "shekhem eḥad",
       "note": "Hébreu : une part, avec un possible jeu sur Sichem"
+    }
+  ],
+  "0:49:1": [
+    {
+      "fr": "dans la suite des temps",
+      "heb": "בְּאַחֲרִית הַיָּמִים",
+      "tr": "be’aḥarit hayyamim",
+      "note": "Hébreu : dans les temps à venir"
+    }
+  ],
+  "0:49:2": [
+    {
+      "fr": "Écoutez Israël, votre père",
+      "heb": "יִשְׂרָאֵל אֲבִיכֶם",
+      "tr": "Yisra’el avikhem",
+      "note": "Hébreu : Israël, votre père"
+    }
+  ],
+  "0:49:3": [
+    {
+      "fr": "mon premier-né",
+      "heb": "בְּכֹרִי",
+      "tr": "bekhori",
+      "note": "Hébreu : mon premier-né"
+    }
+  ],
+  "0:49:4": [
+    {
+      "fr": "Impétueux comme les eaux",
+      "heb": "פַּחַז כַּמַּיִם",
+      "tr": "paḥaz kammayim",
+      "note": "Hébreu : impétuosité ou instabilité comme l’eau"
+    }
+  ],
+  "0:49:5": [
+    {
+      "fr": "des instruments de violence",
+      "heb": "כְּלֵי חָמָס",
+      "tr": "kelê ḥamas",
+      "note": "Hébreu : instruments de violence"
+    }
+  ],
+  "0:49:6": [
+    {
+      "fr": "Que mon âme n'entre point",
+      "heb": "אַל תָּבֹא נַפְשִׁי",
+      "tr": "al tavo nafshi",
+      "note": "Hébreu : que ma personne n’entre pas"
+    }
+  ],
+  "0:49:7": [
+    {
+      "fr": "Maudite soit leur colère",
+      "heb": "אָרוּר אַפָּם",
+      "tr": "arour appam",
+      "note": "Hébreu : maudite soit leur colère"
+    }
+  ],
+  "0:49:8": [
+    {
+      "fr": "les hommages de tes frères",
+      "heb": "יוֹדוּךָ אַחֶיךָ",
+      "tr": "yodoukha aḥékha",
+      "note": "Hébreu : tes frères te loueront, te reconnaîtront"
+    }
+  ],
+  "0:49:9": [
+    {
+      "fr": "un jeune lion",
+      "heb": "גּוּר אַרְיֵה",
+      "tr": "gour aryé",
+      "note": "Hébreu : lionceau"
+    }
+  ],
+  "0:49:11": [
+    {
+      "fr": "dans le sang des raisins",
+      "heb": "וּבְדַם עֲנָבִים",
+      "tr": "ouvdam anavim",
+      "note": "Hébreu : et dans le sang des raisins, leur jus"
+    }
+  ],
+  "0:49:12": [
+    {
+      "fr": "les dents blanches de lait",
+      "heb": "וּלְבֶן שִׁנַּיִם מֵחָלָב",
+      "tr": "oulven shinayim méḥalav",
+      "note": "Hébreu : et blancheur des dents par le lait"
+    }
+  ],
+  "0:49:13": [
+    {
+      "fr": "sur la côte des navires",
+      "heb": "לְחוֹף אֳנִיּוֹת",
+      "tr": "leḥof oniyyot",
+      "note": "Hébreu : au rivage des navires"
+    }
+  ],
+  "0:49:14": [
+    {
+      "fr": "un âne robuste",
+      "heb": "חֲמֹר גָּרֶם",
+      "tr": "ḥamor garem",
+      "note": "Hébreu : âne à forte ossature"
+    }
+  ],
+  "0:49:15": [
+    {
+      "fr": "il courbe son épaule",
+      "heb": "וַיֵּט שִׁכְמוֹ",
+      "tr": "vayyét shikhmo",
+      "note": "Hébreu : et il inclina son épaule"
+    }
+  ],
+  "0:49:16": [
+    {
+      "fr": "Dan jugera",
+      "heb": "דָּן יָדִין",
+      "tr": "Dan yadin",
+      "note": "Hébreu : Dan rendra justice"
+    }
+  ],
+  "0:49:17": [
+    {
+      "fr": "un serpent sur le chemin",
+      "heb": "נָחָשׁ",
+      "tr": "naḥash",
+      "note": "Hébreu : serpent"
+    }
+  ],
+  "0:49:19": [
+    {
+      "fr": "Gad sera assailli",
+      "heb": "גָּד גְּדוּד יְגוּדֶנּוּ",
+      "tr": "Gad gedoud yegoudénnou",
+      "note": "Hébreu : Gad, une troupe l’assaillira"
+    }
+  ],
+  "0:49:20": [
+    {
+      "fr": "les mets délicats des rois",
+      "heb": "מַעֲדַנֵּי מֶלֶךְ",
+      "tr": "ma‘adannê mélekh",
+      "note": "Hébreu : mets délicats de roi"
+    }
+  ],
+  "0:49:21": [
+    {
+      "fr": "une biche en liberté",
+      "heb": "אַיָּלָה שְׁלֻחָה",
+      "tr": "ayyala shelouḥa",
+      "note": "Hébreu : biche lâchée, en liberté"
+    }
+  ],
+  "0:49:22": [
+    {
+      "fr": "près d'une source",
+      "heb": "עֲלֵי עָיִן",
+      "tr": "alê ayin",
+      "note": "Hébreu : près d’une source"
+    }
+  ],
+  "0:49:23": [
+    {
+      "fr": "de leur haine",
+      "heb": "וַיִּשְׂטְמֻהוּ",
+      "tr": "vayyistemouhou",
+      "note": "Hébreu : et ils lui ont porté de la haine"
+    }
+  ],
+  "0:49:24": [
+    {
+      "fr": "du Puissant de Jacob",
+      "heb": "אֲבִיר יַעֲקֹב",
+      "tr": "avir Ya‘aqov",
+      "note": "Hébreu : Puissant de Jacob"
+    }
+  ],
+  "0:49:25": [
+    {
+      "fr": "des bénédictions des eaux en bas",
+      "heb": "בִּרְכֹת תְּהוֹם",
+      "tr": "birkhot tehom",
+      "note": "Hébreu : bénédictions de l’abîme, des eaux profondes"
+    }
+  ],
+  "0:49:26": [
+    {
+      "fr": "du prince de ses frères",
+      "heb": "נְזִיר אֶחָיו",
+      "tr": "nezir eḥav",
+      "note": "Hébreu : celui qui est distingué ou mis à part parmi ses frères"
+    }
+  ],
+  "0:49:27": [
+    {
+      "fr": "Benjamin est un loup",
+      "heb": "זְאֵב",
+      "tr": "ze’ev",
+      "note": "Hébreu : loup"
+    }
+  ],
+  "0:49:28": [
+    {
+      "fr": "chacun selon sa bénédiction",
+      "heb": "כְּבִרְכָתוֹ",
+      "tr": "kevirkhato",
+      "note": "Hébreu : selon sa bénédiction"
+    }
+  ],
+  "0:49:29": [
+    {
+      "fr": "recueilli auprès de mon peuple",
+      "heb": "נֶאֱסָף אֶל עַמִּי",
+      "tr": "né’esaf el ammi",
+      "note": "Hébreu : recueilli auprès de mon peuple"
+    }
+  ],
+  "0:49:30": [
+    {
+      "fr": "comme propriété sépulcrale",
+      "heb": "לַאֲחֻזַּת קָבֶר",
+      "tr": "la’aḥouzzat qaver",
+      "note": "Hébreu : comme possession pour tombeau"
+    }
+  ],
+  "0:49:31": [
+    {
+      "fr": "j'ai enterré Léa",
+      "heb": "קָבַרְתִּי אֶת לֵאָה",
+      "tr": "qavarti et Léa",
+      "note": "Hébreu : j’ai enseveli Léa"
+    }
+  ],
+  "0:49:32": [
+    {
+      "fr": "des fils de Heth",
+      "heb": "מֵאֵת בְּנֵי חֵת",
+      "tr": "mé’et benê Ḥet",
+      "note": "Hébreu : auprès des fils de Heth"
+    }
+  ],
+  "0:49:33": [
+    {
+      "fr": "fut recueilli auprès de son peuple",
+      "heb": "וַיֵּאָסֶף אֶל עַמָּיו",
+      "tr": "vayyé’asef el ammav",
+      "note": "Hébreu : et il fut recueilli auprès des siens"
     }
   ]
 }

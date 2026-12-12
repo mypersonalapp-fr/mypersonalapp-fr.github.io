@@ -60482,5 +60482,429 @@
       "tr": "vayya’amen ha‘am",
       "note": "Hébreu : et le peuple crut"
     }
+  ],
+  "1:5:1": [
+    {
+      "fr": "Laisse aller mon peuple",
+      "heb": "שַׁלַּח אֶת עַמִּי",
+      "tr": "shallaḥ et ammi",
+      "note": "Hébreu : « Renvoie / laisse partir mon peuple. »"
+    }
+  ],
+  "1:5:2": [
+    {
+      "fr": "Qui est l'Éternel",
+      "heb": "מִי יְהוָה",
+      "tr": "mi YHWH",
+      "note": "Hébreu : « Qui est YHWH ? », le nom divin rendu par « l’Éternel »."
+    }
+  ],
+  "1:5:3": [
+    {
+      "fr": "trois journées de marche",
+      "heb": "דֶּרֶךְ שְׁלֹשֶׁת יָמִים",
+      "tr": "derekh sheloshet yamim",
+      "note": "Hébreu : « Un chemin de trois jours. »"
+    }
+  ],
+  "1:5:4": [
+    {
+      "fr": "vos travaux",
+      "heb": "לְסִבְלֹתֵיכֶם",
+      "tr": "lesivlotekhem",
+      "note": "Hébreu : « À vos charges / corvées. »"
+    }
+  ],
+  "1:5:5": [
+    {
+      "fr": "maintenant nombreux",
+      "heb": "רַבִּים עַתָּה",
+      "tr": "rabbim attah",
+      "note": "Hébreu : « Nombreux maintenant. »"
+    }
+  ],
+  "1:5:6": [
+    {
+      "fr": "ce jour même",
+      "heb": "בַּיּוֹם הַהוּא",
+      "tr": "bayom hahu",
+      "note": "Hébreu : « En ce jour-là. »"
+    }
+  ],
+  "1:5:7": [
+    {
+      "fr": "de la paille",
+      "heb": "תֶּבֶן",
+      "tr": "teven",
+      "note": "Hébreu : « Paille », ici une matière fournie pour fabriquer les briques."
+    }
+  ],
+  "1:5:8": [
+    {
+      "fr": "des paresseux",
+      "heb": "נִרְפִּים",
+      "tr": "nirpim",
+      "note": "Hébreu : « Relâchés, inactifs », accusation employée par Pharaon."
+    }
+  ],
+  "1:5:9": [
+    {
+      "fr": "paroles de mensonge",
+      "heb": "בְּדִבְרֵי שָׁקֶר",
+      "tr": "bedivrei shaqer",
+      "note": "Hébreu : « Paroles de mensonge. »"
+    }
+  ],
+  "1:5:10": [
+    {
+      "fr": "Ainsi parle Pharaon",
+      "heb": "כֹּה אָמַר פַּרְעֹה",
+      "tr": "koh amar paroh",
+      "note": "Hébreu : « Ainsi a dit Pharaon. »"
+    }
+  ],
+  "1:5:11": [
+    {
+      "fr": "où vous en trouverez",
+      "heb": "מֵאֲשֶׁר תִּמְצָאוּ",
+      "tr": "me'asher timtsa'u",
+      "note": "Hébreu : « De l’endroit où vous en trouverez. »"
+    }
+  ],
+  "1:5:12": [
+    {
+      "fr": "du chaume au lieu de paille",
+      "heb": "קַשׁ",
+      "tr": "qash",
+      "note": "Hébreu : « Chaume », les tiges sèches restées après la récolte."
+    }
+  ],
+  "1:5:13": [
+    {
+      "fr": "jour par jour",
+      "heb": "דְּבַר יוֹם בְּיוֹמוֹ",
+      "tr": "devar yom beyomo",
+      "note": "Hébreu : « L’affaire de chaque jour en son jour », ici le quota quotidien."
+    }
+  ],
+  "1:5:14": [
+    {
+      "fr": "On battit",
+      "heb": "וַיֻּכּוּ",
+      "tr": "vayyukku",
+      "note": "Hébreu : « Ils furent frappés. »"
+    }
+  ],
+  "1:5:15": [
+    {
+      "fr": "Pourquoi traites-tu ainsi",
+      "heb": "לָמָּה תַעֲשֶׂה כֹה",
+      "tr": "lammah taaseh khoh",
+      "note": "Hébreu : « Pourquoi agis-tu ainsi ? »"
+    }
+  ],
+  "1:5:16": [
+    {
+      "fr": "On ne donne point de paille",
+      "heb": "תֶּבֶן אֵין נִתָּן",
+      "tr": "teven ein nittan",
+      "note": "Hébreu : « La paille n’est pas donnée. »"
+    }
+  ],
+  "1:5:17": [
+    {
+      "fr": "des paresseux, des paresseux",
+      "heb": "נִרְפִּים אַתֶּם נִרְפִּים",
+      "tr": "nirpim attem nirpim",
+      "note": "Hébreu : « Paresseux, vous l’êtes, paresseux. »"
+    }
+  ],
+  "1:5:18": [
+    {
+      "fr": "la même quantité de briques",
+      "heb": "וְתֹכֶן לְבֵנִים",
+      "tr": "vetokhen levenim",
+      "note": "Hébreu : « La quantité fixée de briques. »"
+    }
+  ],
+  "1:5:19": [
+    {
+      "fr": "qu'on les rendait malheureux",
+      "heb": "בְּרָע",
+      "tr": "bera",
+      "note": "Hébreu : « Dans le malheur », ici une situation de détresse."
+    }
+  ],
+  "1:5:20": [
+    {
+      "fr": "qui les attendaient",
+      "heb": "נִצָּבִים לִקְרָאתָם",
+      "tr": "nitsavim liqratam",
+      "note": "Hébreu : « Postés pour venir à leur rencontre. »"
+    }
+  ],
+  "1:5:21": [
+    {
+      "fr": "rendus odieux",
+      "heb": "הִבְאַשְׁתֶּם אֶת רֵיחֵנוּ",
+      "tr": "hivashtem et reiḥenu",
+      "note": "Hébreu : Littéralement « vous avez rendu notre odeur mauvaise », image de l’hostilité suscitée."
+    }
+  ],
+  "1:5:22": [
+    {
+      "fr": "pourquoi m'as-tu envoyé",
+      "heb": "לָמָּה זֶּה שְׁלַחְתָּנִי",
+      "tr": "lammah zeh shelaḥtani",
+      "note": "Hébreu : « Pourquoi donc m’as-tu envoyé ? »"
+    }
+  ],
+  "1:5:23": [
+    {
+      "fr": "tu n'as point délivré",
+      "heb": "וְהַצֵּל לֹא הִצַּלְתָּ",
+      "tr": "vehatsel lo hitsalta",
+      "note": "Hébreu : La répétition de la racine renforce « tu n’as pas délivré »."
+    }
+  ],
+  "1:6:1": [
+    {
+      "fr": "une main puissante",
+      "heb": "בְיָד חֲזָקָה",
+      "tr": "veyad ḥazaqah",
+      "note": "Hébreu : « Par une main forte », image d’une puissance qui agit."
+    }
+  ],
+  "1:6:2": [
+    {
+      "fr": "Je suis l'Éternel",
+      "heb": "אֲנִי יְהוָה",
+      "tr": "ani YHWH",
+      "note": "Hébreu : « Moi, YHWH », formule d’identification."
+    }
+  ],
+  "1:6:3": [
+    {
+      "fr": "Dieu tout-puissant",
+      "heb": "בְּאֵל שַׁדָּי",
+      "tr": "be'El Shadday",
+      "note": "Hébreu : « Comme El Shaddaï », titre traditionnellement rendu par « Dieu tout-puissant » ; son étymologie est discutée."
+    }
+  ],
+  "1:6:4": [
+    {
+      "fr": "établi mon alliance",
+      "heb": "הֲקִמֹתִי אֶת בְּרִיתִי",
+      "tr": "haqimoti et beriti",
+      "note": "Hébreu : « J’ai établi mon alliance », un engagement déclaré par Dieu."
+    }
+  ],
+  "1:6:5": [
+    {
+      "fr": "entendu les gémissements",
+      "heb": "שָׁמַעְתִּי אֶת נַאֲקַת",
+      "tr": "shama'ti et na'aqat",
+      "note": "Hébreu : « J’ai entendu le gémissement de… » ; le groupe se poursuit avec « les enfants d’Israël »."
+    }
+  ],
+  "1:6:6": [
+    {
+      "fr": "je vous sauverai",
+      "heb": "וְגָאַלְתִּי אֶתְכֶם",
+      "tr": "vega'alti etkhem",
+      "note": "Hébreu : « Je vous rachèterai », ici au sens de reprendre les siens à l’esclavage."
+    }
+  ],
+  "1:6:7": [
+    {
+      "fr": "je serai votre Dieu",
+      "heb": "וְהָיִיתִי לָכֶם לֵאלֹהִים",
+      "tr": "vehayiti lakhem lelohim",
+      "note": "Hébreu : « Je serai pour vous Dieu », formule de relation d’alliance."
+    }
+  ],
+  "1:6:8": [
+    {
+      "fr": "que j'ai juré",
+      "heb": "נָשָׂאתִי אֶת יָדִי",
+      "tr": "nasati et yadi",
+      "note": "Hébreu : Littéralement « j’ai levé ma main », geste de serment."
+    }
+  ],
+  "1:6:9": [
+    {
+      "fr": "l'angoisse et la dure servitude",
+      "heb": "מִקֹּצֶר רוּחַ",
+      "tr": "miqotser ruaḥ",
+      "note": "Hébreu : Littéralement « par manque de souffle / d’esprit », ici une image de détresse intérieure."
+    }
+  ],
+  "1:6:10": [
+    {
+      "fr": "L'Éternel parla à Moïse",
+      "heb": "וַיְדַבֵּר יְהוָה אֶל מֹשֶׁה",
+      "tr": "vayedabber YHWH el Mosheh",
+      "note": "Hébreu : « YHWH parla à Moïse », ouverture d’une nouvelle parole."
+    }
+  ],
+  "1:6:11": [
+    {
+      "fr": "hors de son pays",
+      "heb": "מֵאַרְצוֹ",
+      "tr": "me'artso",
+      "note": "Hébreu : « Hors de son pays » ; le possesseur désigné est Pharaon."
+    }
+  ],
+  "1:6:12": [
+    {
+      "fr": "pas la parole facile",
+      "heb": "עֲרַל שְׂפָתָיִם",
+      "tr": "aral sefatayim",
+      "note": "Hébreu : Littéralement « incirconcis des lèvres », image d’une parole entravée, sans diagnostic précisé."
+    }
+  ],
+  "1:6:13": [
+    {
+      "fr": "à Moïse et à Aaron",
+      "heb": "אֶל מֹשֶׁה וְאֶל אַהֲרֹן",
+      "tr": "el Mosheh ve'el Aharon",
+      "note": "Hébreu : « À Moïse et à Aaron », les deux destinataires sont nommés."
+    }
+  ],
+  "1:6:14": [
+    {
+      "fr": "chefs de leurs familles",
+      "heb": "רָאשֵׁי בֵית אֲבֹתָם",
+      "tr": "rashei vet avotam",
+      "note": "Hébreu : « Têtes de leur maison paternelle », responsables ou ancêtres des lignées."
+    }
+  ],
+  "1:6:15": [
+    {
+      "fr": "fils de la Cananéenne",
+      "heb": "בֶּן הַכְּנַעֲנִית",
+      "tr": "ben hakenaanit",
+      "note": "Hébreu : « Fils de la Cananéenne. »"
+    }
+  ],
+  "1:6:16": [
+    {
+      "fr": "avec leur postérité",
+      "heb": "לְתֹלְדֹתָם",
+      "tr": "letoldotam",
+      "note": "Hébreu : « Selon leurs générations / leurs lignées. »"
+    }
+  ],
+  "1:6:17": [
+    {
+      "fr": "Libni et Schimeï",
+      "heb": "לִבְנִי וְשִׁמְעִי",
+      "tr": "Livni veShim'i",
+      "note": "Hébreu : « Libni et Schimeï », les deux fils de Guerschon nommés ici."
+    }
+  ],
+  "1:6:18": [
+    {
+      "fr": "Fils de Kehath",
+      "heb": "וּבְנֵי קְהָת",
+      "tr": "uvenei Qehat",
+      "note": "Hébreu : « Fils de Kehath » ; l’hébreu ajoute une conjonction au début du mot dans le verset."
+    }
+  ],
+  "1:6:19": [
+    {
+      "fr": "Fils de Merari",
+      "heb": "וּבְנֵי מְרָרִי",
+      "tr": "uvenei Merari",
+      "note": "Hébreu : « Fils de Merari », derniers descendants directs de Lévi détaillés dans ce groupe."
+    }
+  ],
+  "1:6:20": [
+    {
+      "fr": "Jokébed, sa tante",
+      "heb": "יוֹכֶבֶד דֹּדָתוֹ",
+      "tr": "Yokheved dodato",
+      "note": "Hébreu : « Jokébed, sa tante. »"
+    }
+  ],
+  "1:6:21": [
+    {
+      "fr": "Koré, Népheg et Zicri",
+      "heb": "קֹרַח",
+      "tr": "Qoraḥ",
+      "note": "Hébreu : « Koré », premier fils de Jitsehar nommé dans ce verset."
+    }
+  ],
+  "1:6:22": [
+    {
+      "fr": "Mischaël, Eltsaphan et Sithri",
+      "heb": "מִישָׁאֵל וְאֶלְצָפָן",
+      "tr": "Misha'el ve'Eltsafan",
+      "note": "Hébreu : « Mischaël et Eltsaphan », deux des trois fils d’Uziel cités."
+    }
+  ],
+  "1:6:23": [
+    {
+      "fr": "soeur de Nachschon",
+      "heb": "אֲחוֹת נַחְשׁוֹן",
+      "tr": "aḥot Naḥshon",
+      "note": "Hébreu : « Sœur de Nachschon », précision donnée sur Elischéba."
+    }
+  ],
+  "1:6:24": [
+    {
+      "fr": "familles des Korites",
+      "heb": "מִשְׁפְּחֹת הַקָּרְחִי",
+      "tr": "mishpeḥot haqqorḥi",
+      "note": "Hébreu : « Familles du Korite », nom collectif de la lignée de Koré."
+    }
+  ],
+  "1:6:25": [
+    {
+      "fr": "une des filles de Puthiel",
+      "heb": "מִבְּנוֹת פּוּטִיאֵל",
+      "tr": "mibbenot Puti'el",
+      "note": "Hébreu : « Parmi les filles de Puthiel » ; la femme elle-même n’est pas nommée."
+    }
+  ],
+  "1:6:26": [
+    {
+      "fr": "selon leurs armées",
+      "heb": "עַל צִבְאֹתָם",
+      "tr": "al tsivotam",
+      "note": "Hébreu : « Selon leurs groupes rangés », terme pouvant désigner des troupes."
+    }
+  ],
+  "1:6:27": [
+    {
+      "fr": "qui parlèrent à Pharaon",
+      "heb": "הַמְדַבְּרִים אֶל פַּרְעֹה",
+      "tr": "hamedabberim el paroh",
+      "note": "Hébreu : « Ceux qui parlent à Pharaon. »"
+    }
+  ],
+  "1:6:28": [
+    {
+      "fr": "dans le pays d'Égypte",
+      "heb": "בְּאֶרֶץ מִצְרָיִם",
+      "tr": "be'erets Mitsrayim",
+      "note": "Hébreu : « Dans le pays d’Égypte. »"
+    }
+  ],
+  "1:6:29": [
+    {
+      "fr": "tout ce que je te dis",
+      "heb": "אֵת כָּל אֲשֶׁר אֲנִי דֹּבֵר אֵלֶיךָ",
+      "tr": "et kol asher ani dover elekha",
+      "note": "Hébreu : « Tout ce que je te dis », avec insistance sur l’intégralité du message."
+    }
+  ],
+  "1:6:30": [
+    {
+      "fr": "comment Pharaon m'écouterait-il",
+      "heb": "וְאֵיךְ יִשְׁמַע אֵלַי פַּרְעֹה",
+      "tr": "ve'ekh yishma elai paroh",
+      "note": "Hébreu : « Et comment Pharaon m’écouterait-il ? »"
+    }
   ]
 }

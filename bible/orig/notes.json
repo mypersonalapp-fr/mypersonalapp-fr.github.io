@@ -49294,5 +49294,469 @@
       "tr": "kata taxin",
       "note": "Grec : selon un ordre, de façon réglée"
     }
+  ],
+  "45:15:1": [
+    {
+      "fr": "que vous avez reçu",
+      "heb": "παρελάβετε",
+      "tr": "parelabete",
+      "note": "Grec : vous avez reçu"
+    }
+  ],
+  "45:15:2": [
+    {
+      "fr": "si vous le retenez",
+      "heb": "εἰ κατέχετε",
+      "tr": "ei katechete",
+      "note": "Grec : si vous gardez fermement"
+    }
+  ],
+  "45:15:3": [
+    {
+      "fr": "comme je l'avais aussi reçu",
+      "heb": "ὃ καὶ παρέλαβον",
+      "tr": "ho kai parelabon",
+      "note": "Grec : ce que j’avais aussi reçu"
+    }
+  ],
+  "45:15:4": [
+    {
+      "fr": "il est ressuscité",
+      "heb": "ἐγήγερται",
+      "tr": "egēgertai",
+      "note": "Grec : il a été relevé et demeure vivant"
+    }
+  ],
+  "45:15:5": [
+    {
+      "fr": "apparu à Céphas",
+      "heb": "ὤφθη Κηφᾷ",
+      "tr": "ōphthē Kēpha",
+      "note": "Grec : il est apparu à Céphas"
+    }
+  ],
+  "45:15:6": [
+    {
+      "fr": "à la fois",
+      "heb": "ἐφάπαξ",
+      "tr": "ephapax",
+      "note": "Grec : ensemble, une fois"
+    }
+  ],
+  "45:15:7": [
+    {
+      "fr": "apparu à Jacques",
+      "heb": "ὤφθη Ἰακώβῳ",
+      "tr": "ōphthē Iakōbō",
+      "note": "Grec : il est apparu à Jacques"
+    }
+  ],
+  "45:15:8": [
+    {
+      "fr": "à l'avorton",
+      "heb": "τῷ ἐκτρώματι",
+      "tr": "tō ektrōmati",
+      "note": "Grec : à l’être né hors terme, image rude de soi"
+    }
+  ],
+  "45:15:9": [
+    {
+      "fr": "j'ai persécuté",
+      "heb": "ἐδίωξα",
+      "tr": "ediōxa",
+      "note": "Grec : j’ai persécuté"
+    }
+  ],
+  "45:15:10": [
+    {
+      "fr": "la grâce de Dieu qui est avec moi",
+      "heb": "ἡ χάρις τοῦ θεοῦ ἡ σὺν ἐμοί",
+      "tr": "hē charis tou theou hē syn emoi",
+      "note": "Grec : la grâce de Dieu avec moi"
+    }
+  ],
+  "45:15:11": [
+    {
+      "fr": "voilà ce que nous prêchons",
+      "heb": "οὕτως κηρύσσομεν",
+      "tr": "houtōs kēryssomen",
+      "note": "Grec : c’est ainsi que nous proclamons"
+    }
+  ],
+  "45:15:12": [
+    {
+      "fr": "point de résurrection des morts",
+      "heb": "ἀνάστασις νεκρῶν οὐκ ἔστιν",
+      "tr": "anastasis nekrōn ouk estin",
+      "note": "Grec : il n’y a pas de résurrection des morts"
+    }
+  ],
+  "45:15:13": [
+    {
+      "fr": "Christ non plus",
+      "heb": "οὐδὲ Χριστὸς",
+      "tr": "oude Christos",
+      "note": "Grec : le Christ non plus"
+    }
+  ],
+  "45:15:14": [
+    {
+      "fr": "notre prédication est donc vaine",
+      "heb": "κενὸν ἄρα τὸ κήρυγμα",
+      "tr": "kenon ara to kērygma",
+      "note": "Grec : la proclamation serait donc vide"
+    }
+  ],
+  "45:15:15": [
+    {
+      "fr": "de faux témoins",
+      "heb": "ψευδομάρτυρες",
+      "tr": "pseudomartyres",
+      "note": "Grec : faux témoins"
+    }
+  ],
+  "45:15:16": [
+    {
+      "fr": "si les morts ne ressuscitent point",
+      "heb": "νεκροὶ οὐκ ἐγείρονται",
+      "tr": "nekroi ouk egeirontai",
+      "note": "Grec : les morts ne sont pas relevés"
+    }
+  ],
+  "45:15:17": [
+    {
+      "fr": "encore dans vos péchés",
+      "heb": "ἔτι ἐστὲ ἐν ταῖς ἁμαρτίαις",
+      "tr": "eti este en tais hamartiais",
+      "note": "Grec : vous êtes encore dans les péchés"
+    }
+  ],
+  "45:15:18": [
+    {
+      "fr": "ceux qui sont morts en Christ",
+      "heb": "οἱ κοιμηθέντες ἐν Χριστῷ",
+      "tr": "hoi koimēthentes en Christō",
+      "note": "Grec : ceux qui se sont endormis en Christ"
+    }
+  ],
+  "45:15:19": [
+    {
+      "fr": "dans cette vie seulement",
+      "heb": "ἐν τῇ ζωῇ ταύτῃ",
+      "tr": "en tē zōē tautē",
+      "note": "Grec : dans cette vie-ci"
+    }
+  ],
+  "45:15:20": [
+    {
+      "fr": "les prémices",
+      "heb": "ἀπαρχὴ",
+      "tr": "aparchē",
+      "note": "Grec : première part de la récolte"
+    }
+  ],
+  "45:15:21": [
+    {
+      "fr": "par un homme",
+      "heb": "διʼ ἀνθρώπου",
+      "tr": "di’ anthrōpou",
+      "note": "Grec : par l’intermédiaire d’un humain"
+    }
+  ],
+  "45:15:22": [
+    {
+      "fr": "tous revivront",
+      "heb": "πάντες ζῳοποιηθήσονται",
+      "tr": "pantes zōopoiēthēsontai",
+      "note": "Grec : tous seront rendus vivants"
+    }
+  ],
+  "45:15:23": [
+    {
+      "fr": "chacun en son rang",
+      "heb": "ἐν τῷ ἰδίῳ τάγματι",
+      "tr": "en tō idiō tagmati",
+      "note": "Grec : dans son ordre propre"
+    }
+  ],
+  "45:15:24": [
+    {
+      "fr": "remettra le royaume",
+      "heb": "παραδιδῷ τὴν βασιλείαν",
+      "tr": "paradidō tēn basileian",
+      "note": "Grec : remettra le règne"
+    }
+  ],
+  "45:15:25": [
+    {
+      "fr": "il faut qu'il règne",
+      "heb": "δεῖ γὰρ αὐτὸν βασιλεύειν",
+      "tr": "dei gar auton basileuein",
+      "note": "Grec : il faut en effet qu’il règne"
+    }
+  ],
+  "45:15:26": [
+    {
+      "fr": "Le dernier ennemi",
+      "heb": "ἔσχατος ἐχθρὸς",
+      "tr": "eschatos echthros",
+      "note": "Grec : dernier ennemi"
+    }
+  ],
+  "45:15:27": [
+    {
+      "fr": "est excepté",
+      "heb": "ἐκτὸς",
+      "tr": "ektos",
+      "note": "Grec : hors de ce qui est inclus, à l’exception de"
+    }
+  ],
+  "45:15:28": [
+    {
+      "fr": "Dieu soit tout en tous",
+      "heb": "ὁ θεὸς πάντα ἐν πᾶσιν",
+      "tr": "ho theos panta en pasin",
+      "note": "Grec : que Dieu soit tout en tous"
+    }
+  ],
+  "45:15:29": [
+    {
+      "fr": "baptiser pour les morts",
+      "heb": "βαπτιζόμενοι ὑπὲρ τῶν νεκρῶν",
+      "tr": "baptizomenoi hyper tōn nekrōn",
+      "note": "Grec : se faisant baptiser pour les morts"
+    }
+  ],
+  "45:15:30": [
+    {
+      "fr": "en péril",
+      "heb": "κινδυνεύομεν",
+      "tr": "kindyneuomen",
+      "note": "Grec : nous sommes en danger"
+    }
+  ],
+  "45:15:31": [
+    {
+      "fr": "Chaque jour",
+      "heb": "καθʼ ἡμέραν",
+      "tr": "kath’ hēmeran",
+      "note": "Grec : chaque jour"
+    }
+  ],
+  "45:15:32": [
+    {
+      "fr": "à Éphèse",
+      "heb": "ἐν Ἐφέσῳ",
+      "tr": "en Ephesō",
+      "note": "Grec : à Éphèse"
+    }
+  ],
+  "45:15:33": [
+    {
+      "fr": "les mauvaises compagnies",
+      "heb": "ὁμιλίαι κακαί",
+      "tr": "homiliai kakai",
+      "note": "Grec : fréquentations ou échanges mauvais"
+    }
+  ],
+  "45:15:34": [
+    {
+      "fr": "Revenez à vous-mêmes",
+      "heb": "ἐκνήψατε",
+      "tr": "eknēpsate",
+      "note": "Grec : revenez à la sobriété"
+    }
+  ],
+  "45:15:35": [
+    {
+      "fr": "avec quel corps",
+      "heb": "ποίῳ δὲ σώματι",
+      "tr": "poiō de sōmati",
+      "note": "Grec : et avec quelle sorte de corps ?"
+    }
+  ],
+  "45:15:36": [
+    {
+      "fr": "ce que tu sèmes",
+      "heb": "ὃ σπείρεις",
+      "tr": "ho speireis",
+      "note": "Grec : ce que tu sèmes"
+    }
+  ],
+  "45:15:37": [
+    {
+      "fr": "un simple grain",
+      "heb": "γυμνὸν κόκκον",
+      "tr": "gymnon kokkon",
+      "note": "Grec : un grain nu"
+    }
+  ],
+  "45:15:38": [
+    {
+      "fr": "Dieu lui donne un corps",
+      "heb": "δίδωσιν αὐτῷ σῶμα",
+      "tr": "didōsin autō sōma",
+      "note": "Grec : lui donne un corps"
+    }
+  ],
+  "45:15:39": [
+    {
+      "fr": "Toute chair n'est pas la même chair",
+      "heb": "οὐ πᾶσα σὰρξ ἡ αὐτὴ σάρξ",
+      "tr": "ou pasa sarx hē autē sarx",
+      "note": "Grec : toute chair n’est pas identique"
+    }
+  ],
+  "45:15:40": [
+    {
+      "fr": "des corps célestes",
+      "heb": "σώματα ἐπουράνια",
+      "tr": "sōmata epourania",
+      "note": "Grec : des corps célestes"
+    }
+  ],
+  "45:15:41": [
+    {
+      "fr": "diffère en éclat",
+      "heb": "διαφέρει ἐν δόξῃ",
+      "tr": "diapherei en doxē",
+      "note": "Grec : diffère en éclat"
+    }
+  ],
+  "45:15:42": [
+    {
+      "fr": "il ressuscite incorruptible",
+      "heb": "ἐγείρεται ἐν ἀφθαρσίᾳ",
+      "tr": "egeiretai en aphtharsia",
+      "note": "Grec : il est relevé dans l’incorruptibilité"
+    }
+  ],
+  "45:15:43": [
+    {
+      "fr": "il ressuscite plein de force",
+      "heb": "ἐγείρεται ἐν δυνάμει",
+      "tr": "egeiretai en dynamei",
+      "note": "Grec : il est relevé en puissance"
+    }
+  ],
+  "45:15:44": [
+    {
+      "fr": "corps spirituel",
+      "heb": "σῶμα πνευματικόν",
+      "tr": "sōma pneumatikon",
+      "note": "Grec : corps animé par l’Esprit, spirituel"
+    }
+  ],
+  "45:15:45": [
+    {
+      "fr": "un esprit vivifiant",
+      "heb": "πνεῦμα ζῳοποιοῦν",
+      "tr": "pneuma zōopoioun",
+      "note": "Grec : un esprit qui donne la vie"
+    }
+  ],
+  "45:15:46": [
+    {
+      "fr": "vient ensuite",
+      "heb": "ἔπειτα",
+      "tr": "epeita",
+      "note": "Grec : ensuite"
+    }
+  ],
+  "45:15:47": [
+    {
+      "fr": "tiré de la terre",
+      "heb": "ἐκ γῆς χοϊκός",
+      "tr": "ek gēs choikos",
+      "note": "Grec : de la terre, fait de poussière"
+    }
+  ],
+  "45:15:48": [
+    {
+      "fr": "tel est le céleste",
+      "heb": "οἷος ὁ ἐπουράνιος",
+      "tr": "hoios ho epouranios",
+      "note": "Grec : tel est celui qui vient du ciel"
+    }
+  ],
+  "45:15:49": [
+    {
+      "fr": "nous porterons aussi l'image",
+      "heb": "φορέσομεν καὶ τὴν εἰκόνα",
+      "tr": "phoresomen kai tēn eikona",
+      "note": "Grec : nous porterons aussi l’image"
+    }
+  ],
+  "45:15:50": [
+    {
+      "fr": "la chair et le sang",
+      "heb": "σὰρξ καὶ αἷμα",
+      "tr": "sarx kai haima",
+      "note": "Grec : chair et sang, condition mortelle"
+    }
+  ],
+  "45:15:51": [
+    {
+      "fr": "tous nous serons changés",
+      "heb": "πάντες δὲ ἀλλαγησόμεθα",
+      "tr": "pantes de allagēsometha",
+      "note": "Grec : mais tous nous serons changés"
+    }
+  ],
+  "45:15:52": [
+    {
+      "fr": "en un clin d'oeil",
+      "heb": "ἐν ῥιπῇ ὀφθαλμοῦ",
+      "tr": "en rhipē ophthalmou",
+      "note": "Grec : en un mouvement d’œil"
+    }
+  ],
+  "45:15:53": [
+    {
+      "fr": "revête l'immortalité",
+      "heb": "ἐνδύσασθαι ἀθανασίαν",
+      "tr": "endysasthai athanasian",
+      "note": "Grec : enfiler l’immortalité comme un vêtement"
+    }
+  ],
+  "45:15:54": [
+    {
+      "fr": "La mort a été engloutie",
+      "heb": "Κατεπόθη ὁ θάνατος",
+      "tr": "katepothē ho thanatos",
+      "note": "Grec : la mort a été avalée"
+    }
+  ],
+  "45:15:55": [
+    {
+      "fr": "ton aiguillon",
+      "heb": "τὸ κέντρον",
+      "tr": "to kentron",
+      "note": "Grec : l’aiguillon, le dard"
+    }
+  ],
+  "45:15:56": [
+    {
+      "fr": "la puissance du péché",
+      "heb": "δύναμις τῆς ἁμαρτίας",
+      "tr": "dynamis tēs hamartias",
+      "note": "Grec : la force du péché"
+    }
+  ],
+  "45:15:57": [
+    {
+      "fr": "nous donne la victoire",
+      "heb": "διδόντι ἡμῖν τὸ νῖκος",
+      "tr": "didonti hēmin to nikos",
+      "note": "Grec : qui nous donne la victoire"
+    }
+  ],
+  "45:15:58": [
+    {
+      "fr": "votre travail ne sera pas vain",
+      "heb": "ὁ κόπος ὑμῶν οὐκ ἔστιν κενὸς",
+      "tr": "ho kopos hymōn ouk estin kenos",
+      "note": "Grec : votre peine n’est pas vide"
+    }
   ]
 }

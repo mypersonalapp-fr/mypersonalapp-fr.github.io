@@ -1317,6 +1317,12 @@
       "heb": "וַיִּתְמַהְמָהּ",
       "tr": "wayyitmahmah",
       "note": "Même averti, Lot hésite, attaché à Sodome. Les anges le saisissent par la main, lui, sa femme et ses filles, « car l'Éternel voulait l'épargner » (littéralement « dans la compassion de l'Éternel pour lui »). Lot est sauvé par la miséricorde, pas par son empressement."
+    },
+    {
+      "fr": "car l'Éternel voulait l'épargner",
+      "heb": "בְּחֶמְלַת יְהוָה",
+      "tr": "bechemlat YHWH",
+      "note": "Hébreu : par la compassion de l’Éternel"
     }
   ],
   "0:19:26": [
@@ -1325,6 +1331,12 @@
       "heb": "וַתַּבֵּט … מֵאַחֲרָיו",
       "tr": "wattabbet… me'aharaw",
       "note": "Le verbe nabat désigne un regard appuyé, qui s'attarde. La femme de Lot regarde avec regret ce qu'elle quitte. Jésus en fait un avertissement : « Souvenez-vous de la femme de Lot » (Luc 17:32), et « Quiconque met la main à la charrue, et regarde en arrière, n'est pas propre au royaume de Dieu » (Luc 9:62)."
+    },
+    {
+      "fr": "regarda en arrière",
+      "heb": "וַתַּבֵּט אִשְׁתּוֹ",
+      "tr": "wattabbet ishto",
+      "note": "Hébreu : sa femme regarda"
     }
   ],
   "0:21:1": [
@@ -51181,6 +51193,294 @@
       "heb": "שָׁב לִמְקֹמוֹ",
       "tr": "shav limeqomo",
       "note": "Hébreu : revint à son lieu"
+    }
+  ],
+  "0:19:1": [
+    {
+      "fr": "Les deux anges",
+      "heb": "שְׁנֵי הַמַּלְאָכִים",
+      "tr": "shenei hammal’akhim",
+      "note": "Hébreu : les deux messagers"
+    }
+  ],
+  "0:19:2": [
+    {
+      "fr": "passez-y la nuit",
+      "heb": "וְלִינוּ",
+      "tr": "welinu",
+      "note": "Hébreu : et passez la nuit"
+    }
+  ],
+  "0:19:3": [
+    {
+      "fr": "un festin",
+      "heb": "מִשְׁתֶּה",
+      "tr": "mishteh",
+      "note": "Hébreu : repas de fête"
+    }
+  ],
+  "0:19:4": [
+    {
+      "fr": "entourèrent la maison",
+      "heb": "נָסַבּוּ עַל הַבַּיִת",
+      "tr": "nasabbu ‘al habbayit",
+      "note": "Hébreu : encerclèrent la maison"
+    }
+  ],
+  "0:19:5": [
+    {
+      "fr": "pour que nous les connaissions",
+      "heb": "וְנֵדְעָה אֹתָם",
+      "tr": "wenede‘ah otam",
+      "note": "Hébreu : pour que nous les connaissions"
+    }
+  ],
+  "0:19:6": [
+    {
+      "fr": "ferma la porte derrière lui",
+      "heb": "סָגַר אַחֲרָיו",
+      "tr": "sagar acharaw",
+      "note": "Hébreu : ferma derrière lui"
+    }
+  ],
+  "0:19:7": [
+    {
+      "fr": "ne faites pas le mal",
+      "heb": "אַל נָא אַחַי תָּרֵעוּ",
+      "tr": "al na achay tare‘u",
+      "note": "Hébreu : mes frères, ne faites pas de mal, je vous prie"
+    }
+  ],
+  "0:19:8": [
+    {
+      "fr": "deux filles",
+      "heb": "שְׁתֵּי בָנוֹת",
+      "tr": "shetei vanot",
+      "note": "Hébreu : deux filles"
+    }
+  ],
+  "0:19:9": [
+    {
+      "fr": "venu comme étranger",
+      "heb": "בָּא לָגוּר",
+      "tr": "ba lagur",
+      "note": "Hébreu : venu séjourner en étranger"
+    }
+  ],
+  "0:19:10": [
+    {
+      "fr": "firent rentrer Lot",
+      "heb": "וַיָּבִיאוּ אֶת לוֹט",
+      "tr": "wayyavi’u et Lot",
+      "note": "Hébreu : ils firent entrer Lot"
+    }
+  ],
+  "0:19:11": [
+    {
+      "fr": "d'aveuglement",
+      "heb": "בַּסַּנְוֵרִים",
+      "tr": "bassanwerim",
+      "note": "Hébreu : par un aveuglement ou un éblouissement"
+    }
+  ],
+  "0:19:12": [
+    {
+      "fr": "Qui as-tu encore ici",
+      "heb": "עֹד מִי לְךָ פֹה",
+      "tr": "‘od mi lekha foh",
+      "note": "Hébreu : qui as-tu encore ici ?"
+    }
+  ],
+  "0:19:13": [
+    {
+      "fr": "le cri",
+      "heb": "צַעֲקָתָם",
+      "tr": "tsa‘aqatam",
+      "note": "Hébreu : leur cri, la clameur qui les concerne"
+    }
+  ],
+  "0:19:14": [
+    {
+      "fr": "il parut plaisanter",
+      "heb": "כִמְצַחֵק",
+      "tr": "kimmetsacheq",
+      "note": "Hébreu : comme quelqu’un qui plaisante"
+    }
+  ],
+  "0:19:15": [
+    {
+      "fr": "qui se trouvent ici",
+      "heb": "הַנִּמְצָאֹת",
+      "tr": "hannimtsa’ot",
+      "note": "Hébreu : celles qui se trouvent là"
+    }
+  ],
+  "0:19:17": [
+    {
+      "fr": "pour ta vie",
+      "heb": "עַל נַפְשֶׁךָ",
+      "tr": "‘al nafshekha",
+      "note": "Hébreu : pour sauver ta vie"
+    }
+  ],
+  "0:19:18": [
+    {
+      "fr": "Oh! non",
+      "heb": "אַל נָא",
+      "tr": "al na",
+      "note": "Hébreu : non, je te prie"
+    }
+  ],
+  "0:19:19": [
+    {
+      "fr": "je ne puis",
+      "heb": "לֹא אוּכַל",
+      "tr": "lo ukhal",
+      "note": "Hébreu : je ne peux pas"
+    }
+  ],
+  "0:19:20": [
+    {
+      "fr": "elle est petite",
+      "heb": "וְהִיא מִצְעָר",
+      "tr": "wehi mits‘ar",
+      "note": "Hébreu : et elle est petite, un petit lieu"
+    }
+  ],
+  "0:19:21": [
+    {
+      "fr": "je t'accorde encore cette grâce",
+      "heb": "נָשָׂאתִי פָנֶיךָ",
+      "tr": "nasa’ti fanekha",
+      "note": "Hébreu : j’ai accueilli ta demande, littéralement relevé ta face"
+    }
+  ],
+  "0:19:22": [
+    {
+      "fr": "le nom de Tsoar",
+      "heb": "צוֹעַר",
+      "tr": "Tso‘ar",
+      "note": "Hébreu : Tsoar, nom rapproché de « petit »"
+    }
+  ],
+  "0:19:23": [
+    {
+      "fr": "Lot entra dans Tsoar",
+      "heb": "וְלוֹט בָּא צֹעֲרָה",
+      "tr": "weLot ba Tso‘arah",
+      "note": "Hébreu : et Lot arriva à Tsoar"
+    }
+  ],
+  "0:19:24": [
+    {
+      "fr": "fit pleuvoir",
+      "heb": "הִמְטִיר",
+      "tr": "himtir",
+      "note": "Hébreu : fit tomber comme de la pluie"
+    }
+  ],
+  "0:19:25": [
+    {
+      "fr": "les plantes de la terre",
+      "heb": "וְצֶמַח הָאֲדָמָה",
+      "tr": "wetsemach ha’adamah",
+      "note": "Hébreu : et ce qui pousse du sol"
+    }
+  ],
+  "0:19:27": [
+    {
+      "fr": "il s'était tenu",
+      "heb": "עָמַד שָׁם",
+      "tr": "‘amad sham",
+      "note": "Hébreu : il s’était tenu là"
+    }
+  ],
+  "0:19:28": [
+    {
+      "fr": "une fumée",
+      "heb": "קִיטֹר",
+      "tr": "qitor",
+      "note": "Hébreu : fumée ou vapeur épaisse"
+    }
+  ],
+  "0:19:29": [
+    {
+      "fr": "se souvint d'Abraham",
+      "heb": "וַיִּזְכֹּר אֱלֹהִים אֶת אַבְרָהָם",
+      "tr": "wayyizkor Elohim et Avraham",
+      "note": "Hébreu : Dieu se souvint d’Abraham"
+    }
+  ],
+  "0:19:30": [
+    {
+      "fr": "il craignait",
+      "heb": "כִּי יָרֵא",
+      "tr": "ki yare",
+      "note": "Hébreu : car il avait peur"
+    }
+  ],
+  "0:19:31": [
+    {
+      "fr": "il n'y a point d'homme",
+      "heb": "וְאִישׁ אֵין",
+      "tr": "we’ish en",
+      "note": "Hébreu : et il n’y a pas d’homme"
+    }
+  ],
+  "0:19:32": [
+    {
+      "fr": "conservions la race de notre père",
+      "heb": "וּנְחַיֶּה מֵאָבִינוּ זָרַע",
+      "tr": "unechayyeh me’avinu zara‘",
+      "note": "Hébreu : que nous préservions une descendance de notre père"
+    }
+  ],
+  "0:19:33": [
+    {
+      "fr": "il ne s'aperçut",
+      "heb": "וְלֹא יָדַע",
+      "tr": "welo yada‘",
+      "note": "Hébreu : et il ne sut pas"
+    }
+  ],
+  "0:19:34": [
+    {
+      "fr": "l'aînée dit à la plus jeune",
+      "heb": "הַבְּכִירָה אֶל הַצְּעִירָה",
+      "tr": "habbekhirah el hatse‘irah",
+      "note": "Hébreu : l’aînée à la plus jeune"
+    }
+  ],
+  "0:19:35": [
+    {
+      "fr": "il ne s'aperçut ni quand",
+      "heb": "וְלֹא יָדַע בְּשִׁכְבָהּ",
+      "tr": "welo yada‘ beshikhvah",
+      "note": "Hébreu : il ne sut pas quand elle se coucha"
+    }
+  ],
+  "0:19:36": [
+    {
+      "fr": "devinrent enceintes",
+      "heb": "וַתַּהֲרֶיןָ",
+      "tr": "wattahareyna",
+      "note": "Hébreu : elles devinrent enceintes"
+    }
+  ],
+  "0:19:37": [
+    {
+      "fr": "Moab",
+      "heb": "מוֹאָב",
+      "tr": "Mo’av",
+      "note": "Hébreu : Moab, associé dans ce récit à l’origine paternelle"
+    }
+  ],
+  "0:19:38": [
+    {
+      "fr": "Ben-Ammi",
+      "heb": "בֶּן עַמִּי",
+      "tr": "Ben ‘Ammi",
+      "note": "Hébreu : fils de mon peuple ou de mon parent"
     }
   ]
 }

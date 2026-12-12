@@ -1497,6 +1497,12 @@
       "heb": "וְרַב יַעֲבֹד צָעִיר",
       "tr": "werav ya'avod tsa'ir",
       "note": "Avant la naissance des jumeaux, Dieu annonce que l'aîné servira le cadet, contre la coutume. Paul cite ce verset pour montrer que le choix de Dieu ne dépend pas des œuvres, « afin que le dessein d'élection de Dieu subsistât, sans dépendre des œuvres, et par la seule volonté de celui qui appelle » (Romains 9:11-12)."
+    },
+    {
+      "fr": "le plus grand sera assujetti au plus petit",
+      "heb": "וְרַב יַעֲבֹד צָעִיר",
+      "tr": "werav ya‘avod tsa‘ir",
+      "note": "Hébreu : le plus grand servira le plus petit"
     }
   ],
   "0:25:26": [
@@ -1505,6 +1511,12 @@
       "heb": "יַעֲקֹב",
       "tr": "Ya'aqov",
       "note": "Le nom est lié à aqev, le talon : Jacob naît en tenant le talon de son frère. Le mot évoque aussi l'idée de supplanter, de prendre la place par ruse (Ésaïe 3:7 ; Genèse 27:36). Jacob devra être transformé avant de recevoir un nouveau nom."
+    },
+    {
+      "fr": "le talon d'Ésaü",
+      "heb": "בַּעֲקֵב עֵשָׂו",
+      "tr": "ba‘aqev ‘Esaw",
+      "note": "Hébreu : au talon d’Ésaü"
     }
   ],
   "0:25:34": [
@@ -1513,6 +1525,12 @@
       "heb": "וַיִּבֶז עֵשָׂו אֶת־הַבְּכֹרָה",
       "tr": "wayyivez Esaw et habbekhorah",
       "note": "Le droit d'aînesse donnait la double part de l'héritage et la direction spirituelle de la famille, avec la promesse d'Abraham. Ésaü le vend pour un plat de lentilles. Le texte conclut d'un mot : il « méprisa ». Hébreux l'appelle « un profane, qui pour un mets vendit son droit d'aînesse » (Hébreux 12:16)."
+    },
+    {
+      "fr": "méprisa le droit d'aînesse",
+      "heb": "וַיִּבֶז עֵשָׂו אֶת הַבְּכֹרָה",
+      "tr": "wayyivez ‘Esaw et habbekhorah",
+      "note": "Hébreu : Ésaü méprisa le droit du premier-né"
     }
   ],
   "0:26:24": [
@@ -52765,6 +52783,254 @@
       "heb": "וַיֶּאֱהָבֶהָ",
       "tr": "wayye’ehaveha",
       "note": "Hébreu : il l’aima"
+    }
+  ],
+  "0:25:1": [
+    {
+      "fr": "nommée Ketura",
+      "heb": "וּשְׁמָהּ קְטוּרָה",
+      "tr": "ushemah Qeturah",
+      "note": "Hébreu : et son nom était Ketura"
+    }
+  ],
+  "0:25:2": [
+    {
+      "fr": "Elle lui enfanta",
+      "heb": "וַתֵּלֶד לוֹ",
+      "tr": "watteled lo",
+      "note": "Hébreu : elle lui donna naissance"
+    }
+  ],
+  "0:25:3": [
+    {
+      "fr": "Les fils de Dedan",
+      "heb": "וּבְנֵי דְדָן",
+      "tr": "uvene Dedan",
+      "note": "Hébreu : et les fils de Dedan"
+    }
+  ],
+  "0:25:4": [
+    {
+      "fr": "tous les fils de Ketura",
+      "heb": "בְּנֵי קְטוּרָה",
+      "tr": "bene Qeturah",
+      "note": "Hébreu : les fils de Ketura"
+    }
+  ],
+  "0:25:5": [
+    {
+      "fr": "à Isaac",
+      "heb": "לְיִצְחָק",
+      "tr": "leYitschaq",
+      "note": "Hébreu : à Isaac"
+    }
+  ],
+  "0:25:6": [
+    {
+      "fr": "des dons",
+      "heb": "מַתָּנֹת",
+      "tr": "mattanot",
+      "note": "Hébreu : des cadeaux, des dons"
+    }
+  ],
+  "0:25:7": [
+    {
+      "fr": "les jours des années de la vie d'Abraham",
+      "heb": "יְמֵי שְׁנֵי חַיֵּי אַבְרָהָם",
+      "tr": "yemei shenei chayyei Avraham",
+      "note": "Hébreu : les jours des années de la vie d’Abraham"
+    }
+  ],
+  "0:25:8": [
+    {
+      "fr": "recueilli auprès de son peuple",
+      "heb": "וַיֵּאָסֶף אֶל עַמָּיו",
+      "tr": "wayye’asef el ‘ammaw",
+      "note": "Hébreu : il fut réuni à son peuple"
+    }
+  ],
+  "0:25:9": [
+    {
+      "fr": "Isaac et Ismaël, ses fils",
+      "heb": "יִצְחָק וְיִשְׁמָעֵאל בָּנָיו",
+      "tr": "Yitschaq weYishma‘el banaw",
+      "note": "Hébreu : Isaac et Ismaël, ses fils"
+    }
+  ],
+  "0:25:10": [
+    {
+      "fr": "furent enterrés Abraham et Sara",
+      "heb": "קֻבַּר אַבְרָהָם וְשָׂרָה",
+      "tr": "qubbar Avraham weSarah",
+      "note": "Hébreu : furent enterrés Abraham et Sara"
+    }
+  ],
+  "0:25:11": [
+    {
+      "fr": "Dieu bénit Isaac",
+      "heb": "וַיְבָרֶךְ אֱלֹהִים אֶת יִצְחָק",
+      "tr": "wayevarekh Elohim et Yitschaq",
+      "note": "Hébreu : Dieu bénit Isaac"
+    }
+  ],
+  "0:25:12": [
+    {
+      "fr": "la postérité d'Ismaël",
+      "heb": "תֹּלְדֹת יִשְׁמָעֵאל",
+      "tr": "toledot Yishma‘el",
+      "note": "Hébreu : générations d’Ismaël"
+    }
+  ],
+  "0:25:13": [
+    {
+      "fr": "premier-né d'Ismaël",
+      "heb": "בְּכֹר יִשְׁמָעֵאל",
+      "tr": "bekhor Yishma‘el",
+      "note": "Hébreu : premier-né d’Ismaël"
+    }
+  ],
+  "0:25:14": [
+    {
+      "fr": "Duma",
+      "heb": "וְדוּמָה",
+      "tr": "wedumah",
+      "note": "Hébreu : et Douma, nom propre"
+    }
+  ],
+  "0:25:15": [
+    {
+      "fr": "Théma",
+      "heb": "וְתֵימָא",
+      "tr": "weteima",
+      "note": "Hébreu : et Téma, nom propre"
+    }
+  ],
+  "0:25:16": [
+    {
+      "fr": "les douze chefs",
+      "heb": "שְׁנֵים עָשָׂר נְשִׂיאִם",
+      "tr": "sheneim ‘asar nesi’im",
+      "note": "Hébreu : douze chefs"
+    }
+  ],
+  "0:25:17": [
+    {
+      "fr": "les années de la vie d'Ismaël",
+      "heb": "שְׁנֵי חַיֵּי יִשְׁמָעֵאל",
+      "tr": "shenei chayyei Yishma‘el",
+      "note": "Hébreu : les années de la vie d’Ismaël"
+    }
+  ],
+  "0:25:18": [
+    {
+      "fr": "en présence de tous ses frères",
+      "heb": "עַל פְּנֵי כָל אֶחָיו",
+      "tr": "‘al penei khol echaw",
+      "note": "Hébreu : en face de tous ses frères"
+    }
+  ],
+  "0:25:19": [
+    {
+      "fr": "la postérité d'Isaac",
+      "heb": "תּוֹלְדֹת יִצְחָק",
+      "tr": "toledot Yitschaq",
+      "note": "Hébreu : générations d’Isaac"
+    }
+  ],
+  "0:25:20": [
+    {
+      "fr": "Rebecca, fille de Bethuel",
+      "heb": "רִבְקָה בַּת בְּתוּאֵל",
+      "tr": "Rivqah bat Betu’el",
+      "note": "Hébreu : Rebecca, fille de Bethuel"
+    }
+  ],
+  "0:25:21": [
+    {
+      "fr": "implora l'Éternel pour sa femme",
+      "heb": "וַיֶּעְתַּר יִצְחָק לַיהוָה",
+      "tr": "wayye‘tar Yitschaq laYHWH",
+      "note": "Hébreu : Isaac implora l’Éternel"
+    }
+  ],
+  "0:25:22": [
+    {
+      "fr": "Elle alla consulter l'Éternel",
+      "heb": "וַתֵּלֶךְ לִדְרֹשׁ אֶת יְהוָה",
+      "tr": "wattelekh lidrosh et YHWH",
+      "note": "Hébreu : elle alla rechercher la parole de l’Éternel"
+    }
+  ],
+  "0:25:24": [
+    {
+      "fr": "deux jumeaux",
+      "heb": "תוֹמִם",
+      "tr": "tomim",
+      "note": "Hébreu : jumeaux"
+    }
+  ],
+  "0:25:25": [
+    {
+      "fr": "entièrement roux",
+      "heb": "אַדְמוֹנִי",
+      "tr": "admoni",
+      "note": "Hébreu : roux, rougeâtre"
+    }
+  ],
+  "0:25:27": [
+    {
+      "fr": "un homme tranquille",
+      "heb": "אִישׁ תָּם",
+      "tr": "ish tam",
+      "note": "Hébreu : homme paisible, intègre selon le contexte"
+    }
+  ],
+  "0:25:28": [
+    {
+      "fr": "Rebecca aimait Jacob",
+      "heb": "וְרִבְקָה אֹהֶבֶת אֶת יַעֲקֹב",
+      "tr": "weRivqah ohevet et Ya‘aqov",
+      "note": "Hébreu : et Rebecca aimait Jacob"
+    }
+  ],
+  "0:25:29": [
+    {
+      "fr": "accablé de fatigue",
+      "heb": "עָיֵף",
+      "tr": "‘ayef",
+      "note": "Hébreu : fatigué, épuisé"
+    }
+  ],
+  "0:25:30": [
+    {
+      "fr": "de ce roux, de ce roux-là",
+      "heb": "מִן הָאָדֹם הָאָדֹם הַזֶּה",
+      "tr": "min ha’adom ha’adom hazzeh",
+      "note": "Hébreu : de ce rouge, ce rouge-là"
+    }
+  ],
+  "0:25:31": [
+    {
+      "fr": "ton droit d'aînesse",
+      "heb": "בְּכֹרָתְךָ",
+      "tr": "bekhoratekha",
+      "note": "Hébreu : ton droit du premier-né"
+    }
+  ],
+  "0:25:32": [
+    {
+      "fr": "à quoi me sert",
+      "heb": "וְלָמָּה זֶּה לִי",
+      "tr": "welammah zeh li",
+      "note": "Hébreu : et à quoi me sert cela ?"
+    }
+  ],
+  "0:25:33": [
+    {
+      "fr": "Jure-le moi d'abord",
+      "heb": "הִשָּׁבְעָה לִּי כַּיּוֹם",
+      "tr": "hishshave‘ah li kayyom",
+      "note": "Hébreu : jure-le-moi aujourd’hui"
     }
   ]
 }

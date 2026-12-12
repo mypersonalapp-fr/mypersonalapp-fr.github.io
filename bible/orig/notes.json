@@ -1469,6 +1469,12 @@
       "heb": "הַקְרֵה־נָא לְפָנַי הַיּוֹם",
       "tr": "haqreh na lefanay hayyom",
       "note": "Le serviteur d'Abraham fait la première prière de direction rapportée dans la Bible. Il demande à Dieu de « faire arriver » (qarah) la bonne rencontre, au nom du hésèd (la bonté fidèle) de Dieu envers son maître. Avant même qu'il ait fini de parler, Rebecca arrive (verset 15)."
+    },
+    {
+      "fr": "use de bonté",
+      "heb": "וַעֲשֵׂה חֶסֶד",
+      "tr": "wa‘aseh chesed",
+      "note": "Hébreu : et exerce la bonté fidèle"
     }
   ],
   "0:24:27": [
@@ -1477,6 +1483,12 @@
       "heb": "חַסְדּוֹ וַאֲמִתּוֹ",
       "tr": "hasdo wa'amitto",
       "note": "Hésèd (l'amour fidèle de l'alliance) et émet (la vérité, la fiabilité) : deux mots qui reviennent souvent ensemble dans la Bible pour décrire Dieu (Exode 34:6). Le serviteur reconnaît que Dieu l'a conduit sur le chemin : « l'Éternel m'a conduit »."
+    },
+    {
+      "fr": "à sa miséricorde et à sa fidélité",
+      "heb": "חַסְדּוֹ וַאֲמִתּוֹ",
+      "tr": "chasdo wa’amitto",
+      "note": "Hébreu : sa bonté fidèle et sa vérité"
     }
   ],
   "0:25:23": [
@@ -52233,6 +52245,526 @@
       "heb": "מֵאֵת בְּנֵי חֵת",
       "tr": "me’et bene Chet",
       "note": "Hébreu : de la part des fils de Heth"
+    }
+  ],
+  "0:24:1": [
+    {
+      "fr": "avait béni Abraham",
+      "heb": "בֵּרַךְ אֶת אַבְרָהָם",
+      "tr": "berakh et Avraham",
+      "note": "Hébreu : il bénit Abraham"
+    }
+  ],
+  "0:24:2": [
+    {
+      "fr": "l'intendant",
+      "heb": "הַמֹּשֵׁל",
+      "tr": "hammoshel",
+      "note": "Hébreu : celui qui administre"
+    }
+  ],
+  "0:24:3": [
+    {
+      "fr": "le Dieu du ciel et le Dieu de la terre",
+      "heb": "אֱלֹהֵי הַשָּׁמַיִם וֵאלֹהֵי הָאָרֶץ",
+      "tr": "Elohei hashshamayim we’Elohei ha’arets",
+      "note": "Hébreu : Dieu du ciel et Dieu de la terre"
+    }
+  ],
+  "0:24:4": [
+    {
+      "fr": "dans mon pays et dans ma patrie",
+      "heb": "אֶל אַרְצִי וְאֶל מוֹלַדְתִּי",
+      "tr": "el artsi we’el moladti",
+      "note": "Hébreu : vers mon pays et ma parenté"
+    }
+  ],
+  "0:24:5": [
+    {
+      "fr": "Peut-être",
+      "heb": "אוּלַי",
+      "tr": "ulay",
+      "note": "Hébreu : peut-être"
+    }
+  ],
+  "0:24:6": [
+    {
+      "fr": "Garde-toi",
+      "heb": "הִשָּׁמֶר לְךָ",
+      "tr": "hishshamer lekha",
+      "note": "Hébreu : prends garde"
+    }
+  ],
+  "0:24:7": [
+    {
+      "fr": "enverra son ange devant toi",
+      "heb": "יִשְׁלַח מַלְאָכוֹ לְפָנֶיךָ",
+      "tr": "yishlach mal’akho lefanekha",
+      "note": "Hébreu : enverra son messager devant toi"
+    }
+  ],
+  "0:24:8": [
+    {
+      "fr": "tu seras dégagé",
+      "heb": "וְנִקִּיתָ",
+      "tr": "weniqqita",
+      "note": "Hébreu : tu seras dégagé, quitte"
+    }
+  ],
+  "0:24:9": [
+    {
+      "fr": "lui jura",
+      "heb": "וַיִּשָּׁבַע לוֹ",
+      "tr": "wayyishshava‘ lo",
+      "note": "Hébreu : il lui prêta serment"
+    }
+  ],
+  "0:24:10": [
+    {
+      "fr": "ayant à sa disposition",
+      "heb": "בְּיָדוֹ",
+      "tr": "beyado",
+      "note": "Hébreu : dans sa main, à sa disposition"
+    }
+  ],
+  "0:24:11": [
+    {
+      "fr": "celles qui vont puiser",
+      "heb": "הַשֹּׁאֲבֹת",
+      "tr": "hashsho’avot",
+      "note": "Hébreu : les femmes qui puisent"
+    }
+  ],
+  "0:24:13": [
+    {
+      "fr": "je me tiens près de la source d'eau",
+      "heb": "נִצָּב עַל עֵין הַמָּיִם",
+      "tr": "nitstsav ‘al ‘en hammayim",
+      "note": "Hébreu : je me tiens à la source d’eau"
+    }
+  ],
+  "0:24:14": [
+    {
+      "fr": "je donnerai aussi à boire à tes chameaux",
+      "heb": "וְגַם גְּמַלֶּיךָ אַשְׁקֶה",
+      "tr": "wegam gemallekha ashqeh",
+      "note": "Hébreu : et j’abreuverai aussi tes chameaux"
+    }
+  ],
+  "0:24:15": [
+    {
+      "fr": "pas encore fini de parler",
+      "heb": "טֶרֶם כִּלָּה לְדַבֵּר",
+      "tr": "terem killah ledabber",
+      "note": "Hébreu : avant qu’il ait fini de parler"
+    }
+  ],
+  "0:24:16": [
+    {
+      "fr": "remplit sa cruche",
+      "heb": "וַתְּמַלֵּא כַדָּהּ",
+      "tr": "wattemalle kaddah",
+      "note": "Hébreu : elle remplit sa cruche"
+    }
+  ],
+  "0:24:17": [
+    {
+      "fr": "un peu d'eau de ta cruche",
+      "heb": "מְעַט מַיִם מִכַּדֵּךְ",
+      "tr": "me‘at mayim mikkaddekh",
+      "note": "Hébreu : un peu d’eau de ta cruche"
+    }
+  ],
+  "0:24:18": [
+    {
+      "fr": "Bois, mon seigneur",
+      "heb": "שְׁתֵה אֲדֹנִי",
+      "tr": "sheteh adoni",
+      "note": "Hébreu : bois, mon seigneur"
+    }
+  ],
+  "0:24:19": [
+    {
+      "fr": "jusqu'à ce qu'ils aient assez bu",
+      "heb": "עַד אִם כִּלּוּ לִשְׁתֹּת",
+      "tr": "‘ad im killu lishtot",
+      "note": "Hébreu : jusqu’à ce qu’ils aient fini de boire"
+    }
+  ],
+  "0:24:20": [
+    {
+      "fr": "elle puisa pour tous les chameaux",
+      "heb": "וַתִּשְׁאַב לְכָל גְּמַלָּיו",
+      "tr": "wattish’av lekhol gemallaw",
+      "note": "Hébreu : elle puisa pour tous ses chameaux"
+    }
+  ],
+  "0:24:21": [
+    {
+      "fr": "ou non",
+      "heb": "אִם לֹא",
+      "tr": "im lo",
+      "note": "Hébreu : ou non"
+    }
+  ],
+  "0:24:22": [
+    {
+      "fr": "un anneau d'or",
+      "heb": "נֶזֶם זָהָב",
+      "tr": "nezem zahav",
+      "note": "Hébreu : un anneau d’or"
+    }
+  ],
+  "0:24:23": [
+    {
+      "fr": "De qui es-tu fille",
+      "heb": "בַּת מִי אַתְּ",
+      "tr": "bat mi at",
+      "note": "Hébreu : de qui es-tu la fille ?"
+    }
+  ],
+  "0:24:24": [
+    {
+      "fr": "Je suis fille de Bethuel",
+      "heb": "בַּת בְּתוּאֵל אָנֹכִי",
+      "tr": "bat Betu’el anokhi",
+      "note": "Hébreu : moi, je suis fille de Bethuel"
+    }
+  ],
+  "0:24:25": [
+    {
+      "fr": "de la place pour passer la nuit",
+      "heb": "מָקוֹם לָלוּן",
+      "tr": "maqom lalun",
+      "note": "Hébreu : un lieu où passer la nuit"
+    }
+  ],
+  "0:24:26": [
+    {
+      "fr": "se prosterna",
+      "heb": "וַיִּשְׁתַּחוּ",
+      "tr": "wayyishtachu",
+      "note": "Hébreu : il se prosterna"
+    }
+  ],
+  "0:24:28": [
+    {
+      "fr": "à la maison de sa mère",
+      "heb": "לְבֵית אִמָּהּ",
+      "tr": "leveit immah",
+      "note": "Hébreu : à la maison de sa mère"
+    }
+  ],
+  "0:24:29": [
+    {
+      "fr": "nommé Laban",
+      "heb": "וּשְׁמוֹ לָבָן",
+      "tr": "ushemo Lavan",
+      "note": "Hébreu : et son nom était Laban"
+    }
+  ],
+  "0:24:30": [
+    {
+      "fr": "les paroles de Rebecca",
+      "heb": "דִּבְרֵי רִבְקָה",
+      "tr": "divrei Rivqah",
+      "note": "Hébreu : les paroles de Rebecca"
+    }
+  ],
+  "0:24:31": [
+    {
+      "fr": "J'ai préparé la maison",
+      "heb": "פִּנִּיתִי הַבַּיִת",
+      "tr": "pinniti habbayit",
+      "note": "Hébreu : j’ai dégagé, préparé la maison"
+    }
+  ],
+  "0:24:32": [
+    {
+      "fr": "des gens qui étaient avec lui",
+      "heb": "הָאֲנָשִׁים אֲשֶׁר אִתּוֹ",
+      "tr": "ha’anashim asher itto",
+      "note": "Hébreu : les hommes qui étaient avec lui"
+    }
+  ],
+  "0:24:33": [
+    {
+      "fr": "avant d'avoir dit ce que j'ai à dire",
+      "heb": "עַד אִם דִּבַּרְתִּי דְּבָרָי",
+      "tr": "‘ad im dibbarti devaray",
+      "note": "Hébreu : jusqu’à ce que j’aie dit mes paroles"
+    }
+  ],
+  "0:24:34": [
+    {
+      "fr": "Je suis serviteur d'Abraham",
+      "heb": "עֶבֶד אַבְרָהָם אָנֹכִי",
+      "tr": "‘eved Avraham anokhi",
+      "note": "Hébreu : je suis au service d’Abraham"
+    }
+  ],
+  "0:24:35": [
+    {
+      "fr": "a comblé de bénédictions",
+      "heb": "בֵּרַךְ אֶת אֲדֹנִי מְאֹד",
+      "tr": "berakh et adoni me’od",
+      "note": "Hébreu : a grandement béni mon maître"
+    }
+  ],
+  "0:24:36": [
+    {
+      "fr": "Sara, la femme de mon seigneur",
+      "heb": "שָׂרָה אֵשֶׁת אֲדֹנִי",
+      "tr": "Sarah eshet adoni",
+      "note": "Hébreu : Sara, l’épouse de mon maître"
+    }
+  ],
+  "0:24:37": [
+    {
+      "fr": "Mon seigneur m'a fait jurer",
+      "heb": "וַיַּשְׁבִּעֵנִי אֲדֹנִי",
+      "tr": "wayyashbi‘eni adoni",
+      "note": "Hébreu : mon maître m’a fait prêter serment"
+    }
+  ],
+  "0:24:38": [
+    {
+      "fr": "de ma famille",
+      "heb": "מִשְׁפַּחְתִּי",
+      "tr": "mishpachti",
+      "note": "Hébreu : ma parenté, mon clan"
+    }
+  ],
+  "0:24:39": [
+    {
+      "fr": "Peut-être la femme ne voudra-t-elle pas me suivre",
+      "heb": "אֻלַי לֹא תֵלֵךְ הָאִשָּׁה אַחֲרָי",
+      "tr": "ulay lo telekh ha’ishshah acharay",
+      "note": "Hébreu : peut-être la femme ne viendra-t-elle pas après moi"
+    }
+  ],
+  "0:24:40": [
+    {
+      "fr": "devant qui j'ai marché",
+      "heb": "אֲשֶׁר הִתְהַלַּכְתִּי לְפָנָיו",
+      "tr": "asher hithallakhti lefanaw",
+      "note": "Hébreu : devant qui j’ai marché"
+    }
+  ],
+  "0:24:41": [
+    {
+      "fr": "tu seras dégagé du serment",
+      "heb": "תִּנָּקֶה מֵאָלָתִי",
+      "tr": "tinnaqeh me’alati",
+      "note": "Hébreu : tu seras libéré de mon serment"
+    }
+  ],
+  "0:24:42": [
+    {
+      "fr": "si tu daignes faire réussir",
+      "heb": "מַצְלִיחַ דַּרְכִּי",
+      "tr": "matsliach darki",
+      "note": "Hébreu : faisant réussir mon chemin"
+    }
+  ],
+  "0:24:43": [
+    {
+      "fr": "la jeune fille qui sortira",
+      "heb": "הָעַלְמָה הַיֹּצֵאת",
+      "tr": "ha‘almah hayyotset",
+      "note": "Hébreu : la jeune femme qui sort"
+    }
+  ],
+  "0:24:44": [
+    {
+      "fr": "je puiserai aussi",
+      "heb": "וְגַם לִגְמַלֶּיךָ אֶשְׁאָב",
+      "tr": "wegam ligmallekha esh’av",
+      "note": "Hébreu : et je puiserai aussi pour tes chameaux"
+    }
+  ],
+  "0:24:45": [
+    {
+      "fr": "parler en mon coeur",
+      "heb": "לְדַבֵּר אֶל לִבִּי",
+      "tr": "ledabber el libbi",
+      "note": "Hébreu : parler à mon cœur, intérieurement"
+    }
+  ],
+  "0:24:46": [
+    {
+      "fr": "elle a aussi donné à boire",
+      "heb": "הִשְׁקָתָה",
+      "tr": "hishqatah",
+      "note": "Hébreu : elle a fait boire"
+    }
+  ],
+  "0:24:47": [
+    {
+      "fr": "J'ai mis l'anneau à son nez",
+      "heb": "וָאָשִׂם הַנֶּזֶם עַל אַפָּהּ",
+      "tr": "wa’asim hannezem ‘al appah",
+      "note": "Hébreu : je mis l’anneau sur son nez"
+    }
+  ],
+  "0:24:48": [
+    {
+      "fr": "m'a conduit fidèlement",
+      "heb": "הִנְחַנִי בְּדֶרֶךְ אֱמֶת",
+      "tr": "hinchani bederekh emet",
+      "note": "Hébreu : m’a conduit sur un chemin fiable"
+    }
+  ],
+  "0:24:49": [
+    {
+      "fr": "déclarez-le-moi",
+      "heb": "הַגִּידוּ לִי",
+      "tr": "haggidu li",
+      "note": "Hébreu : dites-le-moi, déclarez-le-moi"
+    }
+  ],
+  "0:24:50": [
+    {
+      "fr": "C'est de l'Éternel que la chose vient",
+      "heb": "מֵיְהוָה יָצָא הַדָּבָר",
+      "tr": "meYHWH yatsa haddavar",
+      "note": "Hébreu : la chose est sortie de l’Éternel"
+    }
+  ],
+  "0:24:51": [
+    {
+      "fr": "Voici Rebecca devant toi",
+      "heb": "הִנֵּה רִבְקָה לְפָנֶיךָ",
+      "tr": "hinneh Rivqah lefanekha",
+      "note": "Hébreu : voici Rebecca devant toi"
+    }
+  ],
+  "0:24:52": [
+    {
+      "fr": "se prosterna en terre devant l'Éternel",
+      "heb": "וַיִּשְׁתַּחוּ אַרְצָה לַיהוָה",
+      "tr": "wayyishtachu artsah laYHWH",
+      "note": "Hébreu : il s’inclina à terre devant l’Éternel"
+    }
+  ],
+  "0:24:53": [
+    {
+      "fr": "de riches présents",
+      "heb": "וּמִגְדָּנֹת",
+      "tr": "umigdanot",
+      "note": "Hébreu : et des présents précieux"
+    }
+  ],
+  "0:24:54": [
+    {
+      "fr": "Laissez-moi retourner vers mon seigneur",
+      "heb": "שַׁלְּחֻנִי לַאדֹנִי",
+      "tr": "shallechuni la’adoni",
+      "note": "Hébreu : laissez-moi repartir vers mon maître"
+    }
+  ],
+  "0:24:55": [
+    {
+      "fr": "quelque temps encore",
+      "heb": "יָמִים אוֹ עָשׂוֹר",
+      "tr": "yamim o ‘asor",
+      "note": "Hébreu : des jours, ou une dizaine"
+    }
+  ],
+  "0:24:56": [
+    {
+      "fr": "Ne me retardez pas",
+      "heb": "אַל תְּאַחֲרוּ אֹתִי",
+      "tr": "al te’acharu oti",
+      "note": "Hébreu : ne me retardez pas"
+    }
+  ],
+  "0:24:57": [
+    {
+      "fr": "consultons-la",
+      "heb": "וְנִשְׁאֲלָה אֶת פִּיהָ",
+      "tr": "wenish’alah et piha",
+      "note": "Hébreu : et interrogeons sa bouche, demandons-lui directement"
+    }
+  ],
+  "0:24:58": [
+    {
+      "fr": "J'irai",
+      "heb": "אֵלֵךְ",
+      "tr": "elekh",
+      "note": "Hébreu : j’irai"
+    }
+  ],
+  "0:24:59": [
+    {
+      "fr": "et sa nourrice",
+      "heb": "וְאֶת מֵנִקְתָּהּ",
+      "tr": "we’et meniqtah",
+      "note": "Hébreu : et celle qui l’avait nourrie"
+    }
+  ],
+  "0:24:60": [
+    {
+      "fr": "Ils bénirent Rebecca",
+      "heb": "וַיְבָרֲכוּ אֶת רִבְקָה",
+      "tr": "wayevarekhu et Rivqah",
+      "note": "Hébreu : ils bénirent Rebecca"
+    }
+  ],
+  "0:24:61": [
+    {
+      "fr": "Rebecca se leva",
+      "heb": "וַתָּקָם רִבְקָה",
+      "tr": "wattaqam Rivqah",
+      "note": "Hébreu : Rebecca se leva"
+    }
+  ],
+  "0:24:62": [
+    {
+      "fr": "du puits de Lachaï-roï",
+      "heb": "בְּאֵר לַחַי רֹאִי",
+      "tr": "be’er lachay ro’i",
+      "note": "Hébreu : puits du Vivant qui me voit"
+    }
+  ],
+  "0:24:63": [
+    {
+      "fr": "pour méditer",
+      "heb": "לָשׂוּחַ",
+      "tr": "lasuach",
+      "note": "Hébreu : terme rare : méditer, ou se promener selon la lecture"
+    }
+  ],
+  "0:24:64": [
+    {
+      "fr": "Rebecca leva aussi les yeux",
+      "heb": "וַתִּשָּׂא רִבְקָה אֶת עֵינֶיהָ",
+      "tr": "wattissa Rivqah et ‘eneha",
+      "note": "Hébreu : Rebecca leva les yeux"
+    }
+  ],
+  "0:24:65": [
+    {
+      "fr": "se couvrit",
+      "heb": "וַתִּתְכָּס",
+      "tr": "wattitkas",
+      "note": "Hébreu : elle se couvrit"
+    }
+  ],
+  "0:24:66": [
+    {
+      "fr": "Le serviteur raconta",
+      "heb": "וַיְסַפֵּר הָעֶבֶד",
+      "tr": "wayesapper ha‘eved",
+      "note": "Hébreu : le serviteur raconta"
+    }
+  ],
+  "0:24:67": [
+    {
+      "fr": "il l'aima",
+      "heb": "וַיֶּאֱהָבֶהָ",
+      "tr": "wayye’ehaveha",
+      "note": "Hébreu : il l’aima"
     }
   ]
 }

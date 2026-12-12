@@ -55784,5 +55784,349 @@
       "tr": "Esav veya‘aqov",
       "note": "Hébreu : Ésaü et Jacob"
     }
+  ],
+  "0:36:1": [
+    {
+      "fr": "la postérité d'Ésaü",
+      "heb": "תֹּלְדוֹת עֵשָׂו",
+      "tr": "toledot Esav",
+      "note": "Hébreu : histoire des descendants d’Ésaü"
+    }
+  ],
+  "0:36:2": [
+    {
+      "fr": "les filles de Canaan",
+      "heb": "מִבְּנוֹת כְּנָעַן",
+      "tr": "mibbenot Kena‘an",
+      "note": "Hébreu : parmi les filles de Canaan"
+    }
+  ],
+  "0:36:3": [
+    {
+      "fr": "fille d'Ismaël",
+      "heb": "בַּת יִשְׁמָעֵאל",
+      "tr": "bat Yishma‘el",
+      "note": "Hébreu : fille d’Ismaël"
+    }
+  ],
+  "0:36:4": [
+    {
+      "fr": "Ada enfanta",
+      "heb": "וַתֵּלֶד עָדָה",
+      "tr": "vattéled Ada",
+      "note": "Hébreu : et Ada donna naissance"
+    }
+  ],
+  "0:36:5": [
+    {
+      "fr": "dans le pays de Canaan",
+      "heb": "בְּאֶרֶץ כְּנָעַן",
+      "tr": "be’erets Kena‘an",
+      "note": "Hébreu : dans le pays de Canaan"
+    }
+  ],
+  "0:36:6": [
+    {
+      "fr": "loin de Jacob, son frère",
+      "heb": "מִפְּנֵי יַעֲקֹב אָחִיו",
+      "tr": "mippenê Ya‘aqov aḥiv",
+      "note": "Hébreu : en s’éloignant de Jacob son frère"
+    }
+  ],
+  "0:36:7": [
+    {
+      "fr": "ne pouvait plus leur suffire",
+      "heb": "לָשֵׂאת אֹתָם",
+      "tr": "lasêt otam",
+      "note": "Hébreu : les porter, les accueillir"
+    }
+  ],
+  "0:36:8": [
+    {
+      "fr": "la montagne de Séir",
+      "heb": "בְּהַר שֵׂעִיר",
+      "tr": "behar Se‘ir",
+      "note": "Hébreu : dans la montagne de Séir"
+    }
+  ],
+  "0:36:9": [
+    {
+      "fr": "père d'Édom",
+      "heb": "אֲבִי אֱדוֹם",
+      "tr": "avi Edom",
+      "note": "Hébreu : ancêtre d’Édom"
+    }
+  ],
+  "0:36:10": [
+    {
+      "fr": "les noms des fils",
+      "heb": "שְׁמוֹת בְּנֵי עֵשָׂו",
+      "tr": "shemot benê Esav",
+      "note": "Hébreu : noms des fils d’Ésaü"
+    }
+  ],
+  "0:36:11": [
+    {
+      "fr": "Les fils d'Eliphaz",
+      "heb": "בְּנֵי אֱלִיפָז",
+      "tr": "benê Elifaz",
+      "note": "Hébreu : fils d’Eliphaz"
+    }
+  ],
+  "0:36:12": [
+    {
+      "fr": "Thimna",
+      "heb": "וְתִמְנַע",
+      "tr": "veTimna",
+      "note": "Hébreu : et Thimna"
+    }
+  ],
+  "0:36:13": [
+    {
+      "fr": "les fils de Basmath",
+      "heb": "בְּנֵי בָשְׂמַת",
+      "tr": "benê Basmat",
+      "note": "Hébreu : descendants de Basmath"
+    }
+  ],
+  "0:36:14": [
+    {
+      "fr": "fille d'Ana",
+      "heb": "בַת עֲנָה",
+      "tr": "vat Ana",
+      "note": "Hébreu : fille d’Ana"
+    }
+  ],
+  "0:36:15": [
+    {
+      "fr": "chefs de tribus",
+      "heb": "אַלּוּפֵי",
+      "tr": "alloufê",
+      "note": "Hébreu : chefs de clans"
+    }
+  ],
+  "0:36:16": [
+    {
+      "fr": "les fils d'Ada",
+      "heb": "בְּנֵי עָדָה",
+      "tr": "benê Ada",
+      "note": "Hébreu : descendants d’Ada"
+    }
+  ],
+  "0:36:17": [
+    {
+      "fr": "chefs issus de Réuel",
+      "heb": "אַלּוּפֵי רְעוּאֵל",
+      "tr": "alloufê Re‘ouel",
+      "note": "Hébreu : chefs issus de Réuel"
+    }
+  ],
+  "0:36:18": [
+    {
+      "fr": "chefs issus d'Oholibama",
+      "heb": "בַּת עֲנָה",
+      "tr": "bat Ana",
+      "note": "Hébreu : fille d’Ana"
+    }
+  ],
+  "0:36:19": [
+    {
+      "fr": "Ésaü, c'est Édom",
+      "heb": "הוּא אֱדוֹם",
+      "tr": "hou Edom",
+      "note": "Hébreu : c’est Édom"
+    }
+  ],
+  "0:36:20": [
+    {
+      "fr": "anciens habitants du pays",
+      "heb": "יֹשְׁבֵי הָאָרֶץ",
+      "tr": "yoshvê ha’arets",
+      "note": "Hébreu : habitants du pays"
+    }
+  ],
+  "0:36:21": [
+    {
+      "fr": "les chefs des Horiens",
+      "heb": "אַלּוּפֵי הַחֹרִי",
+      "tr": "alloufê haḥori",
+      "note": "Hébreu : chefs des Horiens"
+    }
+  ],
+  "0:36:22": [
+    {
+      "fr": "La soeur de Lothan",
+      "heb": "וַאֲחוֹת לוֹטָן",
+      "tr": "vaaḥot Lotan",
+      "note": "Hébreu : et la sœur de Lothan"
+    }
+  ],
+  "0:36:23": [
+    {
+      "fr": "les fils de Schobal",
+      "heb": "בְּנֵי שׁוֹבָל",
+      "tr": "benê Shoval",
+      "note": "Hébreu : fils de Schobal"
+    }
+  ],
+  "0:36:24": [
+    {
+      "fr": "les sources chaudes",
+      "heb": "הַיֵּמִם",
+      "tr": "hayyémim",
+      "note": "Hébreu : terme rare de sens débattu, souvent traduit « sources chaudes »"
+    }
+  ],
+  "0:36:25": [
+    {
+      "fr": "Oholibama, fille d'Ana",
+      "heb": "וְאָהֳלִיבָמָה בַּת עֲנָה",
+      "tr": "ve’Oholivama bat Ana",
+      "note": "Hébreu : Oholibama, fille d’Ana"
+    }
+  ],
+  "0:36:26": [
+    {
+      "fr": "les fils de Dischon",
+      "heb": "חֶמְדָּן",
+      "tr": "Ḥemdan",
+      "note": "Hébreu : Hemdan, nom propre"
+    }
+  ],
+  "0:36:27": [
+    {
+      "fr": "les fils d'Etser",
+      "heb": "בְּנֵי אֵצֶר",
+      "tr": "benê Étser",
+      "note": "Hébreu : fils d’Etser"
+    }
+  ],
+  "0:36:28": [
+    {
+      "fr": "Uts et Aran",
+      "heb": "עוּץ וַאֲרָן",
+      "tr": "Outs vaAran",
+      "note": "Hébreu : Uts et Aran, noms propres"
+    }
+  ],
+  "0:36:29": [
+    {
+      "fr": "le chef Lothan",
+      "heb": "אַלּוּף לוֹטָן",
+      "tr": "allouf Lotan",
+      "note": "Hébreu : chef Lothan"
+    }
+  ],
+  "0:36:30": [
+    {
+      "fr": "dans le pays de Séir",
+      "heb": "בְּאֶרֶץ שֵׂעִיר",
+      "tr": "be’erets Se‘ir",
+      "note": "Hébreu : dans le pays de Séir"
+    }
+  ],
+  "0:36:31": [
+    {
+      "fr": "les rois qui ont régné",
+      "heb": "הַמְּלָכִים אֲשֶׁר מָלְכוּ",
+      "tr": "hammelakhim asher malekhou",
+      "note": "Hébreu : les rois qui régnèrent"
+    }
+  ],
+  "0:36:32": [
+    {
+      "fr": "le nom de sa ville",
+      "heb": "וְשֵׁם עִירוֹ",
+      "tr": "veshem iro",
+      "note": "Hébreu : le nom de sa ville"
+    }
+  ],
+  "0:36:33": [
+    {
+      "fr": "régna à sa place",
+      "heb": "וַיִּמְלֹךְ תַּחְתָּיו",
+      "tr": "vayyimlokh taḥtav",
+      "note": "Hébreu : et il régna à sa place"
+    }
+  ],
+  "0:36:34": [
+    {
+      "fr": "du pays des Thémanites",
+      "heb": "מֵאֶרֶץ הַתֵּימָנִי",
+      "tr": "mé’erets hattêmani",
+      "note": "Hébreu : du pays du Thémanite"
+    }
+  ],
+  "0:36:35": [
+    {
+      "fr": "le nom de sa ville",
+      "heb": "עֲוִית",
+      "tr": "Avit",
+      "note": "Hébreu : Avith, nom de ville"
+    }
+  ],
+  "0:36:36": [
+    {
+      "fr": "de Masréka",
+      "heb": "מִמַּשְׂרֵקָה",
+      "tr": "mimmasréqa",
+      "note": "Hébreu : de Masréka"
+    }
+  ],
+  "0:36:37": [
+    {
+      "fr": "de Rehoboth sur le fleuve",
+      "heb": "מֵרְחֹבוֹת הַנָּהָר",
+      "tr": "méréḥovot hannahar",
+      "note": "Hébreu : de Rehoboth du fleuve"
+    }
+  ],
+  "0:36:38": [
+    {
+      "fr": "fils d'Acbor",
+      "heb": "בֶּן עַכְבּוֹר",
+      "tr": "ben Akhbor",
+      "note": "Hébreu : fils d’Acbor"
+    }
+  ],
+  "0:36:39": [
+    {
+      "fr": "le nom de sa femme",
+      "heb": "וְשֵׁם אִשְׁתּוֹ",
+      "tr": "veshem ishto",
+      "note": "Hébreu : le nom de sa femme"
+    }
+  ],
+  "0:36:40": [
+    {
+      "fr": "selon leurs territoires",
+      "heb": "לִמְקֹמֹתָם",
+      "tr": "limqomotam",
+      "note": "Hébreu : selon leurs lieux"
+    }
+  ],
+  "0:36:41": [
+    {
+      "fr": "le chef Oholibama",
+      "heb": "אַלּוּף אָהֳלִיבָמָה",
+      "tr": "allouf Oholivama",
+      "note": "Hébreu : chef ou clan Oholibama"
+    }
+  ],
+  "0:36:42": [
+    {
+      "fr": "le chef Théman",
+      "heb": "אַלּוּף תֵּימָן",
+      "tr": "allouf Têman",
+      "note": "Hébreu : chef ou clan Théman"
+    }
+  ],
+  "0:36:43": [
+    {
+      "fr": "selon leurs habitations",
+      "heb": "לְמֹשְׁבֹתָם",
+      "tr": "lemoshvotam",
+      "note": "Hébreu : selon leurs lieux d’habitation"
+    }
   ]
 }

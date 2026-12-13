@@ -64042,5 +64042,541 @@
       "tr": "lo tiggaleh ervatekha",
       "note": "Hébreu : « Que ta nudité ne soit pas exposée. »"
     }
+  ],
+  "1:21:1": [
+    {
+      "fr": "Voici les lois",
+      "heb": "הַמִּשְׁפָּטִים",
+      "tr": "hammishpatim",
+      "note": "Hébreu : « Les règles de jugement. »"
+    }
+  ],
+  "1:21:2": [
+    {
+      "fr": "il sortira libre",
+      "heb": "יֵצֵא לַחָפְשִׁי",
+      "tr": "yetse laḥofshi",
+      "note": "Hébreu : « Il sortira libre. »"
+    }
+  ],
+  "1:21:3": [
+    {
+      "fr": "sa femme sortira avec lui",
+      "heb": "וְיָצְאָה אִשְׁתּוֹ עִמּוֹ",
+      "tr": "veyatse'ah ishto immo",
+      "note": "Hébreu : « Et sa femme sortira avec lui. »"
+    }
+  ],
+  "1:21:4": [
+    {
+      "fr": "il sortira seul",
+      "heb": "יֵצֵא בְגַפּוֹ",
+      "tr": "yetse vegappo",
+      "note": "Hébreu : « Il sortira par lui-même / seul. »"
+    }
+  ],
+  "1:21:5": [
+    {
+      "fr": "je ne veux pas sortir libre",
+      "heb": "לֹא אֵצֵא חָפְשִׁי",
+      "tr": "lo etse ḥofshi",
+      "note": "Hébreu : « Je ne sortirai pas libre. »"
+    }
+  ],
+  "1:21:6": [
+    {
+      "fr": "pour toujours",
+      "heb": "לְעֹלָם",
+      "tr": "le'olam",
+      "note": "Hébreu : « Durable, pour toujours », à propos du service dans ce cas."
+    }
+  ],
+  "1:21:7": [
+    {
+      "fr": "vend sa fille",
+      "heb": "יִמְכֹּר אִישׁ אֶת בִּתּוֹ",
+      "tr": "yimkor ish et bitto",
+      "note": "Hébreu : « Un homme vend sa fille. »"
+    }
+  ],
+  "1:21:8": [
+    {
+      "fr": "après lui avoir été infidèle",
+      "heb": "בְּבִגְדוֹ בָהּ",
+      "tr": "bevigdo vah",
+      "note": "Hébreu : « Parce qu’il a manqué de fidélité envers elle. »"
+    }
+  ],
+  "1:21:9": [
+    {
+      "fr": "le droit des filles",
+      "heb": "כְּמִשְׁפַּט הַבָּנוֹת",
+      "tr": "kemishpat habbanot",
+      "note": "Hébreu : « Selon le droit des filles. »"
+    }
+  ],
+  "1:21:10": [
+    {
+      "fr": "il ne retranchera rien",
+      "heb": "לֹא יִגְרָע",
+      "tr": "lo yigra",
+      "note": "Hébreu : « Il ne diminuera pas. »"
+    }
+  ],
+  "1:21:11": [
+    {
+      "fr": "sans rien payer",
+      "heb": "וְיָצְאָה חִנָּם",
+      "tr": "veyatse'ah ḥinnam",
+      "note": "Hébreu : « Elle sortira gratuitement. »"
+    }
+  ],
+  "1:21:12": [
+    {
+      "fr": "frappera un homme mortellement",
+      "heb": "מַכֵּה אִישׁ וָמֵת",
+      "tr": "makkeh ish vamet",
+      "note": "Hébreu : « Qui frappe une personne et qu’elle meure. »"
+    }
+  ],
+  "1:21:13": [
+    {
+      "fr": "où il pourra se réfugier",
+      "heb": "אֲשֶׁר יָנוּס שָׁמָּה",
+      "tr": "asher yanus shammah",
+      "note": "Hébreu : « Où il pourra fuir. »"
+    }
+  ],
+  "1:21:14": [
+    {
+      "fr": "en employant la ruse",
+      "heb": "בְעָרְמָה",
+      "tr": "ve'ormah",
+      "note": "Hébreu : « Avec ruse / préméditation. »"
+    }
+  ],
+  "1:21:15": [
+    {
+      "fr": "son père ou sa mère",
+      "heb": "אָבִיו וְאִמּוֹ",
+      "tr": "aviv ve'immo",
+      "note": "Hébreu : « Son père et sa mère », les deux parents sont visés."
+    }
+  ],
+  "1:21:16": [
+    {
+      "fr": "dérobera un homme",
+      "heb": "וְגֹנֵב אִישׁ",
+      "tr": "vegonev ish",
+      "note": "Hébreu : « Qui enlève une personne », littéralement « vole un homme »."
+    }
+  ],
+  "1:21:17": [
+    {
+      "fr": "maudira son père ou sa mère",
+      "heb": "וּמְקַלֵּל אָבִיו וְאִמּוֹ",
+      "tr": "umeqallel aviv ve'immo",
+      "note": "Hébreu : « Et qui maudit son père et sa mère. »"
+    }
+  ],
+  "1:21:18": [
+    {
+      "fr": "l'obligeant à garder le lit",
+      "heb": "וְנָפַל לְמִשְׁכָּב",
+      "tr": "venafal lemishkav",
+      "note": "Hébreu : « Et il est alité. »"
+    }
+  ],
+  "1:21:19": [
+    {
+      "fr": "il le fera soigner",
+      "heb": "וְרַפֹּא יְרַפֵּא",
+      "tr": "verappo yerappe",
+      "note": "Hébreu : « Il devra faire soigner », obligation renforcée par la répétition."
+    }
+  ],
+  "1:21:20": [
+    {
+      "fr": "le maître sera puni",
+      "heb": "נָקֹם יִנָּקֵם",
+      "tr": "naqom yinnaqem",
+      "note": "Hébreu : « Il sera vengé / il y aura sanction », sans peine précisée ici."
+    }
+  ],
+  "1:21:21": [
+    {
+      "fr": "car c'est son argent",
+      "heb": "כִּי כַסְפּוֹ הוּא",
+      "tr": "ki khaspo hu",
+      "note": "Hébreu : « Car il est son argent », logique économique du maître."
+    }
+  ],
+  "1:21:22": [
+    {
+      "fr": "la fassent accoucher",
+      "heb": "וְיָצְאוּ יְלָדֶיהָ",
+      "tr": "veyatse'u yeladeha",
+      "note": "Hébreu : Littéralement « et ses enfants sortent »."
+    }
+  ],
+  "1:21:23": [
+    {
+      "fr": "vie pour vie",
+      "heb": "נֶפֶשׁ תַּחַת נָפֶשׁ",
+      "tr": "nefesh taḥat nafesh",
+      "note": "Hébreu : « Vie à la place de vie. »"
+    }
+  ],
+  "1:21:24": [
+    {
+      "fr": "oeil pour oeil",
+      "heb": "עַיִן תַּחַת עַיִן",
+      "tr": "ayin taḥat ayin",
+      "note": "Hébreu : « Œil à la place d’œil. »"
+    }
+  ],
+  "1:21:25": [
+    {
+      "fr": "blessure pour blessure",
+      "heb": "פֶּצַע תַּחַת פָּצַע",
+      "tr": "petsa taḥat patsa",
+      "note": "Hébreu : « Blessure à la place de blessure. »"
+    }
+  ],
+  "1:21:26": [
+    {
+      "fr": "il le mettra en liberté",
+      "heb": "לַחָפְשִׁי יְשַׁלְּחֶנּוּ",
+      "tr": "laḥofshi yeshalleḥennu",
+      "note": "Hébreu : « Il le laissera aller libre. »"
+    }
+  ],
+  "1:21:27": [
+    {
+      "fr": "pour prix de sa dent",
+      "heb": "תַּחַת שִׁנּוֹ",
+      "tr": "taḥat shinno",
+      "note": "Hébreu : « En contrepartie de sa dent. »"
+    }
+  ],
+  "1:21:28": [
+    {
+      "fr": "le maître du boeuf ne sera point puni",
+      "heb": "וּבַעַל הַשּׁוֹר נָקִי",
+      "tr": "uva'al hashshor naqi",
+      "note": "Hébreu : « Et le propriétaire du bœuf est quitte. »"
+    }
+  ],
+  "1:21:29": [
+    {
+      "fr": "qu'on en ait averti le maître",
+      "heb": "וְהוּעַד בִּבְעָלָיו",
+      "tr": "vehu'ad biv'alav",
+      "note": "Hébreu : « Et son propriétaire en avait été averti. »"
+    }
+  ],
+  "1:21:30": [
+    {
+      "fr": "le rachat de sa vie",
+      "heb": "פִּדְיֹן נַפְשׁוֹ",
+      "tr": "pidyon nafsho",
+      "note": "Hébreu : « La rançon de sa vie. »"
+    }
+  ],
+  "1:21:31": [
+    {
+      "fr": "un fils ou une fille",
+      "heb": "בֵן יִגָּח אוֹ בַת",
+      "tr": "ven yiggaḥ o vat",
+      "note": "Hébreu : « S’il encorne un fils ou une fille. »"
+    }
+  ],
+  "1:21:32": [
+    {
+      "fr": "trente sicles d'argent",
+      "heb": "כֶּסֶף שְׁלֹשִׁים שְׁקָלִים",
+      "tr": "kesef sheloshim sheqalim",
+      "note": "Hébreu : « Trente sicles d’argent », une somme versée au maître dans ce cas."
+    }
+  ],
+  "1:21:33": [
+    {
+      "fr": "et ne la couvre pas",
+      "heb": "וְלֹא יְכַסֶּנּוּ",
+      "tr": "velo yekhassennu",
+      "note": "Hébreu : « Et il ne le couvre pas », au sujet du trou ou de la citerne."
+    }
+  ],
+  "1:21:34": [
+    {
+      "fr": "le possesseur de la citerne paiera",
+      "heb": "בַּעַל הַבּוֹר יְשַׁלֵּם",
+      "tr": "ba'al habbor yeshallem",
+      "note": "Hébreu : « Le responsable de la fosse paiera. »"
+    }
+  ],
+  "1:21:35": [
+    {
+      "fr": "en partageront le prix",
+      "heb": "וְחָצוּ אֶת כַּסְפּוֹ",
+      "tr": "veḥatsu et kaspo",
+      "note": "Hébreu : « Et ils diviseront son prix. »"
+    }
+  ],
+  "1:21:36": [
+    {
+      "fr": "rendra boeuf pour boeuf",
+      "heb": "שׁוֹר תַּחַת הַשּׁוֹר",
+      "tr": "shor taḥat hashshor",
+      "note": "Hébreu : « Un bœuf à la place du bœuf. »"
+    }
+  ],
+  "1:22:1": [
+    {
+      "fr": "il restituera cinq boeufs",
+      "heb": "חֲמִשָּׁה בָקָר יְשַׁלֵּם",
+      "tr": "ḥamishshah vaqar yeshallem",
+      "note": "Hébreu : « Il rendra cinq bêtes du gros bétail. » (Texte hébreu : Exode 21:37.)"
+    }
+  ],
+  "1:22:2": [
+    {
+      "fr": "on ne sera point coupable de meurtre",
+      "heb": "אֵין לוֹ דָּמִים",
+      "tr": "ein lo damim",
+      "note": "Hébreu : « Il n’y a pas pour lui de sang », formule de responsabilité d’une mort. (Texte hébreu : Exode 22:1.)"
+    }
+  ],
+  "1:22:3": [
+    {
+      "fr": "si le soleil est levé",
+      "heb": "זָרְחָה הַשֶּׁמֶשׁ",
+      "tr": "zarḥah hashshemesh",
+      "note": "Hébreu : « Le soleil s’est levé. » (Texte hébreu : Exode 22:2.)"
+    }
+  ],
+  "1:22:4": [
+    {
+      "fr": "une restitution au double",
+      "heb": "שְׁנַיִם יְשַׁלֵּם",
+      "tr": "shenayim yeshallem",
+      "note": "Hébreu : « Il paiera le double. » (Texte hébreu : Exode 22:3.)"
+    }
+  ],
+  "1:22:5": [
+    {
+      "fr": "le meilleur produit de son champ",
+      "heb": "מֵיטַב שָׂדֵהוּ",
+      "tr": "meitav sadehu",
+      "note": "Hébreu : « Le meilleur de son champ. » (Texte hébreu : Exode 22:4.)"
+    }
+  ],
+  "1:22:6": [
+    {
+      "fr": "celui qui a causé l'incendie",
+      "heb": "הַמַּבְעִר אֶת הַבְּעֵרָה",
+      "tr": "hammav'ir et habbe'erah",
+      "note": "Hébreu : « Celui qui a allumé le feu. » (Texte hébreu : Exode 22:5.)"
+    }
+  ],
+  "1:22:7": [
+    {
+      "fr": "à garder",
+      "heb": "לִשְׁמֹר",
+      "tr": "lishmor",
+      "note": "Hébreu : « Pour garder / protéger. » (Texte hébreu : Exode 22:6.)"
+    }
+  ],
+  "1:22:8": [
+    {
+      "fr": "se présentera devant Dieu",
+      "heb": "אֶל הָאֱלֹהִים",
+      "tr": "el ha'Elohim",
+      "note": "Hébreu : « Devant Dieu » ; certains comprennent une instance qui juge sous son autorité. (Texte hébreu : Exode 22:7.)"
+    }
+  ],
+  "1:22:9": [
+    {
+      "fr": "la cause des deux parties",
+      "heb": "דְּבַר שְׁנֵיהֶם",
+      "tr": "devar sheneihem",
+      "note": "Hébreu : « L’affaire de tous les deux. » (Texte hébreu : Exode 22:8.)"
+    }
+  ],
+  "1:22:10": [
+    {
+      "fr": "sans que personne l'ait vu",
+      "heb": "אֵין רֹאֶה",
+      "tr": "ein ro'eh",
+      "note": "Hébreu : « Il n’y a personne qui voie. » (Texte hébreu : Exode 22:9.)"
+    }
+  ],
+  "1:22:11": [
+    {
+      "fr": "le serment au nom de l'Éternel",
+      "heb": "שְׁבֻעַת יְהוָה",
+      "tr": "shevu'at YHWH",
+      "note": "Hébreu : « Serment de YHWH », ici prêté en son nom. (Texte hébreu : Exode 22:10.)"
+    }
+  ],
+  "1:22:12": [
+    {
+      "fr": "l'animal a été dérobé chez lui",
+      "heb": "גָּנֹב יִגָּנֵב מֵעִמּוֹ",
+      "tr": "ganov yigganev me'immo",
+      "note": "Hébreu : « Il a bel et bien été volé auprès de lui. » (Texte hébreu : Exode 22:11.)"
+    }
+  ],
+  "1:22:13": [
+    {
+      "fr": "en témoignage",
+      "heb": "עֵד",
+      "tr": "ed",
+      "note": "Hébreu : « Témoin / preuve », ici un élément matériel. (Texte hébreu : Exode 22:12.)"
+    }
+  ],
+  "1:22:14": [
+    {
+      "fr": "en l'absence de son maître",
+      "heb": "בְּעָלָיו אֵין עִמּוֹ",
+      "tr": "be'alav ein immo",
+      "note": "Hébreu : « Son propriétaire n’est pas avec lui. » (Texte hébreu : Exode 22:13.)"
+    }
+  ],
+  "1:22:15": [
+    {
+      "fr": "Si le maître est présent",
+      "heb": "בְּעָלָיו עִמּוֹ",
+      "tr": "be'alav immo",
+      "note": "Hébreu : « Son propriétaire est avec lui. » (Texte hébreu : Exode 22:14.)"
+    }
+  ],
+  "1:22:16": [
+    {
+      "fr": "Si un homme séduit",
+      "heb": "יְפַתֶּה אִישׁ",
+      "tr": "yefatteh ish",
+      "note": "Hébreu : « Un homme persuade / séduit », sans préciser le point de vue de la jeune femme. (Texte hébreu : Exode 22:15.)"
+    }
+  ],
+  "1:22:17": [
+    {
+      "fr": "Si le père refuse",
+      "heb": "מָאֵן יְמָאֵן אָבִיהָ",
+      "tr": "ma'en yema'en aviha",
+      "note": "Hébreu : « Si son père refuse catégoriquement. » (Texte hébreu : Exode 22:16.)"
+    }
+  ],
+  "1:22:18": [
+    {
+      "fr": "la magicienne",
+      "heb": "מְכַשֵּׁפָה",
+      "tr": "mekhashefah",
+      "note": "Hébreu : « Femme qui pratique la magie », forme féminine du terme. (Texte hébreu : Exode 22:17.)"
+    }
+  ],
+  "1:22:19": [
+    {
+      "fr": "sera puni de mort",
+      "heb": "מוֹת יוּמָת",
+      "tr": "mot yumat",
+      "note": "Hébreu : Formule de sanction : « il sera mis à mort ». (Texte hébreu : Exode 22:18.)"
+    }
+  ],
+  "1:22:20": [
+    {
+      "fr": "à l'Éternel seul",
+      "heb": "לַיהוָה לְבַדּוֹ",
+      "tr": "laYHWH levado",
+      "note": "Hébreu : « À YHWH seul. » (Texte hébreu : Exode 22:19.)"
+    }
+  ],
+  "1:22:21": [
+    {
+      "fr": "vous avez été étrangers",
+      "heb": "גֵרִים הֱיִיתֶם",
+      "tr": "gerim heyitem",
+      "note": "Hébreu : « Vous avez été des résidents étrangers. » (Texte hébreu : Exode 22:20.)"
+    }
+  ],
+  "1:22:22": [
+    {
+      "fr": "la veuve, ni l'orphelin",
+      "heb": "אַלְמָנָה וְיָתוֹם",
+      "tr": "almanah veyatom",
+      "note": "Hébreu : « Veuve et orphelin », personnes souvent moins protégées dans ce cadre social. (Texte hébreu : Exode 22:21.)"
+    }
+  ],
+  "1:22:23": [
+    {
+      "fr": "j'entendrai leurs cris",
+      "heb": "שָׁמֹעַ אֶשְׁמַע צַעֲקָתוֹ",
+      "tr": "shamoa eshma tsa'aqato",
+      "note": "Hébreu : « J’entendrai assurément son cri », avec insistance. (Texte hébreu : Exode 22:22.)"
+    }
+  ],
+  "1:22:24": [
+    {
+      "fr": "vos enfants orphelins",
+      "heb": "וּבְנֵיכֶם יְתֹמִים",
+      "tr": "uvenekhem yetomim",
+      "note": "Hébreu : « Et vos enfants, orphelins. » (Texte hébreu : Exode 22:23.)"
+    }
+  ],
+  "1:22:25": [
+    {
+      "fr": "point d'intérêt",
+      "heb": "נֶשֶׁךְ",
+      "tr": "neshekh",
+      "note": "Hébreu : « Intérêt » exigé sur un prêt. (Texte hébreu : Exode 22:24.)"
+    }
+  ],
+  "1:22:26": [
+    {
+      "fr": "tu le lui rendras",
+      "heb": "תְּשִׁיבֶנּוּ לוֹ",
+      "tr": "teshivennu lo",
+      "note": "Hébreu : « Tu le lui rendras », à propos du vêtement pris en garantie. (Texte hébreu : Exode 22:25.)"
+    }
+  ],
+  "1:22:27": [
+    {
+      "fr": "dans quoi coucherait-il",
+      "heb": "בַּמֶּה יִשְׁכָּב",
+      "tr": "bammeh yishkav",
+      "note": "Hébreu : « Avec quoi / dans quoi se couchera-t-il ? » (Texte hébreu : Exode 22:26.)"
+    }
+  ],
+  "1:22:28": [
+    {
+      "fr": "Tu ne maudiras point Dieu",
+      "heb": "אֱלֹהִים לֹא תְקַלֵּל",
+      "tr": "Elohim lo teqallel",
+      "note": "Hébreu : « Tu ne maudiras pas Dieu » ; certains comprennent la première expression au sens de juges. (Texte hébreu : Exode 22:27.)"
+    }
+  ],
+  "1:22:29": [
+    {
+      "fr": "Tu ne différeras point",
+      "heb": "לֹא תְאַחֵר",
+      "tr": "lo te'aḥer",
+      "note": "Hébreu : « Tu ne tarderas pas. » (Texte hébreu : Exode 22:28.)"
+    }
+  ],
+  "1:22:30": [
+    {
+      "fr": "sept jours avec sa mère",
+      "heb": "שִׁבְעַת יָמִים יִהְיֶה עִם אִמּוֹ",
+      "tr": "shiv'at yamim yihyeh im immo",
+      "note": "Hébreu : « Sept jours, il sera avec sa mère. » (Texte hébreu : Exode 22:29.)"
+    }
+  ],
+  "1:22:31": [
+    {
+      "fr": "Vous serez pour moi des hommes saints",
+      "heb": "וְאַנְשֵׁי קֹדֶשׁ תִּהְיוּן לִי",
+      "tr": "ve'anshei qodesh tihyun li",
+      "note": "Hébreu : « Vous serez pour moi des gens mis à part. » (Texte hébreu : Exode 22:30.)"
+    }
   ]
 }

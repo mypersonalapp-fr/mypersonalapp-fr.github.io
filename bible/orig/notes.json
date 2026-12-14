@@ -68738,5 +68738,653 @@
       "tr": "yitedot hammishkan",
       "note": "Hébreu : Les piquets de la demeure."
     }
+  ],
+  "1:39:1": [
+    {
+      "fr": "vêtements sacrés",
+      "heb": "בִּגְדֵי הַקֹּדֶשׁ",
+      "tr": "bigdei haqqodesh",
+      "note": "Hébreu : Habits mis à part pour le culte."
+    }
+  ],
+  "1:39:2": [
+    {
+      "fr": "l'éphod",
+      "heb": "הָאֵפֹד",
+      "tr": "haefod",
+      "note": "Hébreu : L'éphod, vêtement sacerdotal porté sur le haut du corps."
+    }
+  ],
+  "1:39:3": [
+    {
+      "fr": "lames d'or",
+      "heb": "פַּחֵי הַזָּהָב",
+      "tr": "paḥei hazzahav",
+      "note": "Hébreu : Les feuilles ou plaques d'or."
+    }
+  ],
+  "1:39:4": [
+    {
+      "fr": "des épaulettes",
+      "heb": "כְּתֵפֹת",
+      "tr": "ketefot",
+      "note": "Hébreu : Pièces placées aux épaules."
+    }
+  ],
+  "1:39:5": [
+    {
+      "fr": "La ceinture",
+      "heb": "וְחֵשֶׁב אֲפֻדָּתוֹ",
+      "tr": "veḥeshev afuddato",
+      "note": "Hébreu : Et la bande ouvragée de l'éphod."
+    }
+  ],
+  "1:39:6": [
+    {
+      "fr": "comme on grave les cachets",
+      "heb": "פִּתּוּחֵי חוֹתָם",
+      "tr": "pittuḥei ḥotam",
+      "note": "Hébreu : Gravures de sceau."
+    }
+  ],
+  "1:39:7": [
+    {
+      "fr": "en souvenir des fils d'Israël",
+      "heb": "אַבְנֵי זִכָּרוֹן",
+      "tr": "avnei zikkaron",
+      "note": "Hébreu : Pierres de mémorial."
+    }
+  ],
+  "1:39:8": [
+    {
+      "fr": "le pectoral",
+      "heb": "הַחֹשֶׁן",
+      "tr": "haḥoshen",
+      "note": "Hébreu : Le pectoral, pièce portée sur la poitrine."
+    }
+  ],
+  "1:39:9": [
+    {
+      "fr": "d'un empan",
+      "heb": "זֶרֶת",
+      "tr": "zeret",
+      "note": "Hébreu : Empan, mesure fondée sur une main écartée."
+    }
+  ],
+  "1:39:10": [
+    {
+      "fr": "quatre rangées de pierres",
+      "heb": "אַרְבָּעָה טוּרֵי אָבֶן",
+      "tr": "arbaah turei aven",
+      "note": "Hébreu : Quatre rangées de pierres."
+    }
+  ],
+  "1:39:11": [
+    {
+      "fr": "seconde rangée",
+      "heb": "וְהַטּוּר הַשֵּׁנִי",
+      "tr": "vehattur hashsheni",
+      "note": "Hébreu : Et la deuxième rangée."
+    }
+  ],
+  "1:39:12": [
+    {
+      "fr": "troisième rangée",
+      "heb": "וְהַטּוּר הַשְּׁלִישִׁי",
+      "tr": "vehattur hashshlishi",
+      "note": "Hébreu : Et la troisième rangée."
+    }
+  ],
+  "1:39:13": [
+    {
+      "fr": "leurs montures d'or",
+      "heb": "מִשְׁבְּצוֹת זָהָב",
+      "tr": "mishbetsot zahav",
+      "note": "Hébreu : Sertissures d'or."
+    }
+  ],
+  "1:39:14": [
+    {
+      "fr": "chacune avec le nom",
+      "heb": "אִישׁ עַל שְׁמוֹ",
+      "tr": "ish al shemo",
+      "note": "Hébreu : Chacun selon son nom."
+    }
+  ],
+  "1:39:15": [
+    {
+      "fr": "des chaînettes d'or pur",
+      "heb": "שַׁרְשְׁרֹת גַּבְלֻת",
+      "tr": "sharshrot gavlut",
+      "note": "Hébreu : Chaînettes façonnées à la manière de cordons."
+    }
+  ],
+  "1:39:16": [
+    {
+      "fr": "deux montures d'or",
+      "heb": "שְׁתֵּי מִשְׁבְּצֹת זָהָב",
+      "tr": "shetei mishbetsot zahav",
+      "note": "Hébreu : Deux montures d'or."
+    }
+  ],
+  "1:39:17": [
+    {
+      "fr": "les deux cordons d'or",
+      "heb": "שְׁתֵּי הָעֲבֹתֹת הַזָּהָב",
+      "tr": "shetei haavotot hazzahav",
+      "note": "Hébreu : Les deux cordons tressés d'or."
+    }
+  ],
+  "1:39:18": [
+    {
+      "fr": "placées sur les épaulettes",
+      "heb": "עַל כִּתְפֹת הָאֵפֹד",
+      "tr": "al kitfot haefod",
+      "note": "Hébreu : Sur les épaules de l'éphod."
+    }
+  ],
+  "1:39:19": [
+    {
+      "fr": "sur le bord intérieur",
+      "heb": "עַל שְׂפָתוֹ",
+      "tr": "al sefato",
+      "note": "Hébreu : Sur son bord."
+    }
+  ],
+  "1:39:20": [
+    {
+      "fr": "au-dessus de la ceinture",
+      "heb": "מִמַּעַל לְחֵשֶׁב הָאֵפֹד",
+      "tr": "mimmaal leḥeshev haefod",
+      "note": "Hébreu : Au-dessus de la bande ouvragée de l'éphod."
+    }
+  ],
+  "1:39:21": [
+    {
+      "fr": "avec un cordon bleu",
+      "heb": "בִּפְתִיל תְּכֵלֶת",
+      "tr": "biftil tekhelet",
+      "note": "Hébreu : Avec un cordon de fil bleu."
+    }
+  ],
+  "1:39:22": [
+    {
+      "fr": "la robe de l'éphod",
+      "heb": "מְעִיל הָאֵפֹד",
+      "tr": "meil haefod",
+      "note": "Hébreu : Robe ou manteau associé à l'éphod."
+    }
+  ],
+  "1:39:23": [
+    {
+      "fr": "afin que la robe ne se déchirât pas",
+      "heb": "לֹא יִקָּרֵעַ",
+      "tr": "lo yiqqarea",
+      "note": "Hébreu : Qu'elle ne se déchire pas."
+    }
+  ],
+  "1:39:24": [
+    {
+      "fr": "des grenades de couleur bleue",
+      "heb": "רִמּוֹנֵי תְּכֵלֶת",
+      "tr": "rimmonei tekhelet",
+      "note": "Hébreu : Grenades en fil bleu, motifs en forme de fruits."
+    }
+  ],
+  "1:39:25": [
+    {
+      "fr": "des clochettes d'or pur",
+      "heb": "פַעֲמֹנֵי זָהָב טָהוֹר",
+      "tr": "paamonei zahav tahor",
+      "note": "Hébreu : Clochettes d'or pur."
+    }
+  ],
+  "1:39:26": [
+    {
+      "fr": "une clochette et une grenade",
+      "heb": "פַּעֲמֹן וְרִמֹּן",
+      "tr": "paamon verimmon",
+      "note": "Hébreu : Une clochette et une grenade."
+    }
+  ],
+  "1:39:27": [
+    {
+      "fr": "pour Aaron et pour ses fils",
+      "heb": "לְאַהֲרֹן וּלְבָנָיו",
+      "tr": "leAharon ulevanav",
+      "note": "Hébreu : Pour Aaron et ses fils."
+    }
+  ],
+  "1:39:28": [
+    {
+      "fr": "la tiare de fin lin",
+      "heb": "הַמִּצְנֶפֶת שֵׁשׁ",
+      "tr": "hammitsnefet shesh",
+      "note": "Hébreu : La coiffe de lin fin."
+    }
+  ],
+  "1:39:29": [
+    {
+      "fr": "brodée",
+      "heb": "מַעֲשֵׂה רֹקֵם",
+      "tr": "maaseh roqem",
+      "note": "Hébreu : Travail de brodeur."
+    }
+  ],
+  "1:39:30": [
+    {
+      "fr": "Sainteté à l'Éternel",
+      "heb": "קֹדֶשׁ לַיהוָה",
+      "tr": "qodesh laAdonai",
+      "note": "Hébreu : Saint ou consacré au Seigneur."
+    }
+  ],
+  "1:39:31": [
+    {
+      "fr": "à la tiare",
+      "heb": "עַל הַמִּצְנֶפֶת",
+      "tr": "al hammitsnefet",
+      "note": "Hébreu : Sur la coiffe."
+    }
+  ],
+  "1:39:32": [
+    {
+      "fr": "furent achevés",
+      "heb": "וַתֵּכֶל כָּל עֲבֹדַת",
+      "tr": "vattekhel kol avodat",
+      "note": "Hébreu : Tout le travail fut achevé."
+    }
+  ],
+  "1:39:33": [
+    {
+      "fr": "On amena le tabernacle à Moïse",
+      "heb": "וַיָּבִיאוּ אֶת הַמִּשְׁכָּן אֶל מֹשֶׁה",
+      "tr": "vayyaviu et hammishkan el Mosheh",
+      "note": "Hébreu : Ils apportèrent la demeure à Moïse."
+    }
+  ],
+  "1:39:34": [
+    {
+      "fr": "le voile de séparation",
+      "heb": "פָּרֹכֶת הַמָּסָךְ",
+      "tr": "parokhet hammasakh",
+      "note": "Hébreu : Le voile formant écran."
+    }
+  ],
+  "1:39:35": [
+    {
+      "fr": "l'arche du témoignage",
+      "heb": "אֲרֹן הָעֵדֻת",
+      "tr": "aron haedut",
+      "note": "Hébreu : Le coffre du témoignage de l'alliance."
+    }
+  ],
+  "1:39:36": [
+    {
+      "fr": "les pains de proposition",
+      "heb": "לֶחֶם הַפָּנִים",
+      "tr": "leḥem happanim",
+      "note": "Hébreu : Pain de la présence, littéralement pain de la face."
+    }
+  ],
+  "1:39:37": [
+    {
+      "fr": "les lampes préparées",
+      "heb": "נֵרֹת הַמַּעֲרָכָה",
+      "tr": "nerot hammaarakha",
+      "note": "Hébreu : Lampes prêtes à être disposées."
+    }
+  ],
+  "1:39:38": [
+    {
+      "fr": "l'autel d'or",
+      "heb": "מִזְבַּח הַזָּהָב",
+      "tr": "mizbaḥ hazzahav",
+      "note": "Hébreu : L'autel revêtu d'or."
+    }
+  ],
+  "1:39:39": [
+    {
+      "fr": "la cuve avec sa base",
+      "heb": "הַכִּיֹּר וְאֶת כַּנּוֹ",
+      "tr": "hakkiyyor veet kanno",
+      "note": "Hébreu : Le bassin et son socle."
+    }
+  ],
+  "1:39:40": [
+    {
+      "fr": "les toiles du parvis",
+      "heb": "קַלְעֵי הֶחָצֵר",
+      "tr": "qalei heḥatser",
+      "note": "Hébreu : Les tentures de la cour."
+    }
+  ],
+  "1:39:41": [
+    {
+      "fr": "pour les fonctions du sacerdoce",
+      "heb": "לְכַהֵן",
+      "tr": "lekhahen",
+      "note": "Hébreu : Pour exercer la charge de prêtre."
+    }
+  ],
+  "1:39:42": [
+    {
+      "fr": "tous ces ouvrages",
+      "heb": "אֵת כָּל הָעֲבֹדָה",
+      "tr": "et kol haavodah",
+      "note": "Hébreu : Tout le travail, tout le service accompli."
+    }
+  ],
+  "1:39:43": [
+    {
+      "fr": "Moïse les bénit",
+      "heb": "וַיְבָרֶךְ אֹתָם מֹשֶׁה",
+      "tr": "vayevarekh otam Mosheh",
+      "note": "Hébreu : Moïse les bénit."
+    }
+  ],
+  "1:40:1": [
+    {
+      "fr": "parla à Moïse",
+      "heb": "אֶל מֹשֶׁה",
+      "tr": "el Mosheh",
+      "note": "Hébreu : À Moïse."
+    }
+  ],
+  "1:40:2": [
+    {
+      "fr": "tu dresseras le tabernacle",
+      "heb": "תָּקִים אֶת מִשְׁכַּן",
+      "tr": "taqim et mishkan",
+      "note": "Hébreu : Tu dresseras la demeure."
+    }
+  ],
+  "1:40:3": [
+    {
+      "fr": "tu couvriras l'arche avec le voile",
+      "heb": "אֶת הַפָּרֹכֶת",
+      "tr": "et happarokhet",
+      "note": "Hébreu : Le voile intérieur."
+    }
+  ],
+  "1:40:4": [
+    {
+      "fr": "tu en arrangeras les lampes",
+      "heb": "וְהַעֲלֵיתָ אֶת נֵרֹתֶיהָ",
+      "tr": "vehaaleta et neroteiha",
+      "note": "Hébreu : Tu feras monter la flamme de ses lampes ; tu les allumeras."
+    }
+  ],
+  "1:40:5": [
+    {
+      "fr": "le rideau à l'entrée",
+      "heb": "מָסַךְ הַפֶּתַח",
+      "tr": "masakh happetaḥ",
+      "note": "Hébreu : L'écran de l'entrée."
+    }
+  ],
+  "1:40:6": [
+    {
+      "fr": "l'autel des holocaustes",
+      "heb": "מִזְבַּח הָעֹלָה",
+      "tr": "mizbaḥ haolah",
+      "note": "Hébreu : Autel de l'offrande entièrement consumée."
+    }
+  ],
+  "1:40:7": [
+    {
+      "fr": "entre la tente d'assignation et l'autel",
+      "heb": "בֵּין אֹהֶל מוֹעֵד וּבֵין הַמִּזְבֵּחַ",
+      "tr": "bein ohel moed uvein hammizbeaḥ",
+      "note": "Hébreu : Entre la tente de la rencontre et l'autel."
+    }
+  ],
+  "1:40:8": [
+    {
+      "fr": "le rideau à la porte du parvis",
+      "heb": "מָסַךְ שַׁעַר הֶחָצֵר",
+      "tr": "masakh shaar heḥatser",
+      "note": "Hébreu : Rideau de la porte de la cour."
+    }
+  ],
+  "1:40:9": [
+    {
+      "fr": "l'huile d'onction",
+      "heb": "שֶׁמֶן הַמִּשְׁחָה",
+      "tr": "shemen hammishḥah",
+      "note": "Hébreu : Huile utilisée dans le rite de consécration."
+    }
+  ],
+  "1:40:10": [
+    {
+      "fr": "l'autel sera très saint",
+      "heb": "קֹדֶשׁ קָדָשִׁים",
+      "tr": "qodesh qodashim",
+      "note": "Hébreu : Très saint, par une tournure intensive."
+    }
+  ],
+  "1:40:11": [
+    {
+      "fr": "la cuve avec sa base",
+      "heb": "הַכִּיֹּר וְאֶת כַּנּוֹ",
+      "tr": "hakkiyyor veet kanno",
+      "note": "Hébreu : Le bassin et son socle."
+    }
+  ],
+  "1:40:12": [
+    {
+      "fr": "tu les laveras avec de l'eau",
+      "heb": "וְרָחַצְתָּ אֹתָם בַּמָּיִם",
+      "tr": "veraḥatsta otam bammayim",
+      "note": "Hébreu : Et tu les laveras à l'eau."
+    }
+  ],
+  "1:40:13": [
+    {
+      "fr": "pour qu'il soit à mon service",
+      "heb": "וְכִהֵן לִי",
+      "tr": "vekhihen li",
+      "note": "Hébreu : Et qu'il exerce pour moi la charge de prêtre."
+    }
+  ],
+  "1:40:14": [
+    {
+      "fr": "tu les revêtiras des tuniques",
+      "heb": "וְהִלְבַּשְׁתָּ אֹתָם כֻּתֳּנֹת",
+      "tr": "vehilbashta otam kuttonot",
+      "note": "Hébreu : Et tu les revêtiras de tuniques."
+    }
+  ],
+  "1:40:15": [
+    {
+      "fr": "parmi leurs descendants",
+      "heb": "לְדֹרֹתָם",
+      "tr": "ledorotam",
+      "note": "Hébreu : Dans leurs générations."
+    }
+  ],
+  "1:40:16": [
+    {
+      "fr": "il fit ainsi",
+      "heb": "כֵּן עָשָׂה",
+      "tr": "ken asah",
+      "note": "Hébreu : Ainsi il fit."
+    }
+  ],
+  "1:40:17": [
+    {
+      "fr": "de la seconde année",
+      "heb": "בַּשָּׁנָה הַשֵּׁנִית",
+      "tr": "bashshanah hashshenit",
+      "note": "Hébreu : Dans la deuxième année."
+    }
+  ],
+  "1:40:18": [
+    {
+      "fr": "il en posa les bases",
+      "heb": "אֶת אֲדָנָיו",
+      "tr": "et adanav",
+      "note": "Hébreu : Ses socles ou bases."
+    }
+  ],
+  "1:40:19": [
+    {
+      "fr": "la couverture de la tente",
+      "heb": "מִכְסֵה הָאֹהֶל",
+      "tr": "mikhseh haohel",
+      "note": "Hébreu : La couverture de la tente."
+    }
+  ],
+  "1:40:20": [
+    {
+      "fr": "Il prit le témoignage",
+      "heb": "אֶת הָעֵדֻת",
+      "tr": "et haedut",
+      "note": "Hébreu : Le témoignage écrit de l'alliance."
+    }
+  ],
+  "1:40:21": [
+    {
+      "fr": "le voile de séparation",
+      "heb": "פָּרֹכֶת הַמָּסָךְ",
+      "tr": "parokhet hammasakh",
+      "note": "Hébreu : Le voile qui fait écran."
+    }
+  ],
+  "1:40:22": [
+    {
+      "fr": "en dehors du voile",
+      "heb": "מִחוּץ לַפָּרֹכֶת",
+      "tr": "miḥuts lapparokhet",
+      "note": "Hébreu : À l'extérieur du voile intérieur."
+    }
+  ],
+  "1:40:23": [
+    {
+      "fr": "en ordre les pains",
+      "heb": "עֵרֶךְ לֶחֶם",
+      "tr": "erekh leḥem",
+      "note": "Hébreu : Une disposition ordonnée de pain."
+    }
+  ],
+  "1:40:24": [
+    {
+      "fr": "en face de la table",
+      "heb": "נֹכַח הַשֻּׁלְחָן",
+      "tr": "nokhaḥ hashshulḥan",
+      "note": "Hébreu : En vis-à-vis de la table."
+    }
+  ],
+  "1:40:25": [
+    {
+      "fr": "il en arrangea les lampes",
+      "heb": "וַיַּעַל הַנֵּרֹת",
+      "tr": "vayyaal hannerot",
+      "note": "Hébreu : Il fit monter la flamme des lampes, ou il les mit en service."
+    }
+  ],
+  "1:40:26": [
+    {
+      "fr": "devant le voile",
+      "heb": "לִפְנֵי הַפָּרֹכֶת",
+      "tr": "lifnei happarokhet",
+      "note": "Hébreu : Devant le voile intérieur."
+    }
+  ],
+  "1:40:27": [
+    {
+      "fr": "fit brûler le parfum odoriférant",
+      "heb": "קְטֹרֶת סַמִּים",
+      "tr": "qetoret sammim",
+      "note": "Hébreu : Encens fait d'aromates."
+    }
+  ],
+  "1:40:28": [
+    {
+      "fr": "le rideau à l'entrée du tabernacle",
+      "heb": "מָסַךְ הַפֶּתַח לַמִּשְׁכָּן",
+      "tr": "masakh happetaḥ lammishkan",
+      "note": "Hébreu : Rideau de l'entrée de la demeure."
+    }
+  ],
+  "1:40:29": [
+    {
+      "fr": "il y offrit l'holocauste et l'offrande",
+      "heb": "אֶת הָעֹלָה וְאֶת הַמִּנְחָה",
+      "tr": "et haolah veet hamminḥah",
+      "note": "Hébreu : L'offrande consumée et l'offrande qui l'accompagne."
+    }
+  ],
+  "1:40:30": [
+    {
+      "fr": "de l'eau pour les ablutions",
+      "heb": "מַיִם לְרָחְצָה",
+      "tr": "mayim leraḥtsah",
+      "note": "Hébreu : Eau destinée au lavage."
+    }
+  ],
+  "1:40:31": [
+    {
+      "fr": "les mains et les pieds",
+      "heb": "אֶת יְדֵיהֶם וְאֶת רַגְלֵיהֶם",
+      "tr": "et yedeihem veet ragleihem",
+      "note": "Hébreu : Leurs mains et leurs pieds."
+    }
+  ],
+  "1:40:32": [
+    {
+      "fr": "ils s'approchèrent de l'autel",
+      "heb": "וּבְקָרְבָתָם אֶל הַמִּזְבֵּחַ",
+      "tr": "uveqorvatam el hammizbeaḥ",
+      "note": "Hébreu : Et quand ils s'approchaient de l'autel."
+    }
+  ],
+  "1:40:33": [
+    {
+      "fr": "Moïse acheva l'ouvrage",
+      "heb": "וַיְכַל מֹשֶׁה אֶת הַמְּלָאכָה",
+      "tr": "vaykhal Mosheh et hammelakhah",
+      "note": "Hébreu : Moïse termina le travail."
+    }
+  ],
+  "1:40:34": [
+    {
+      "fr": "la gloire de l'Éternel remplit le tabernacle",
+      "heb": "וּכְבוֹד יְהוָה מָלֵא אֶת הַמִּשְׁכָּן",
+      "tr": "ukhvod Adonai male et hammishkan",
+      "note": "Hébreu : Et la gloire du Seigneur remplit la demeure."
+    }
+  ],
+  "1:40:35": [
+    {
+      "fr": "Moïse ne pouvait pas entrer",
+      "heb": "וְלֹא יָכֹל מֹשֶׁה לָבוֹא",
+      "tr": "velo yakhol Mosheh lavo",
+      "note": "Hébreu : Et Moïse ne pouvait pas entrer."
+    }
+  ],
+  "1:40:36": [
+    {
+      "fr": "quand la nuée s'élevait",
+      "heb": "וּבְהֵעָלוֹת הֶעָנָן",
+      "tr": "uvehealot heanan",
+      "note": "Hébreu : Et quand la nuée se levait."
+    }
+  ],
+  "1:40:37": [
+    {
+      "fr": "ils ne partaient pas",
+      "heb": "וְלֹא יִסְעוּ",
+      "tr": "velo yiseu",
+      "note": "Hébreu : Et ils ne partaient pas."
+    }
+  ],
+  "1:40:38": [
+    {
+      "fr": "aux yeux de toute la maison d'Israël",
+      "heb": "לְעֵינֵי כָל בֵּית יִשְׂרָאֵל",
+      "tr": "leeinei khol beit Yisrael",
+      "note": "Hébreu : Aux yeux de toute la communauté d'Israël."
+    }
   ]
 }

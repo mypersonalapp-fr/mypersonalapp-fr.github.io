@@ -69386,5 +69386,405 @@
       "tr": "leeinei khol beit Yisrael",
       "note": "Hébreu : Aux yeux de toute la communauté d'Israël."
     }
+  ],
+  "2:1:1": [
+    {
+      "fr": "appela",
+      "heb": "וַיִּקְרָא",
+      "tr": "vayyiqra",
+      "note": "Hébreu : « et il appela », du verbe qara, appeler."
+    }
+  ],
+  "2:1:2": [
+    {
+      "fr": "une offrande",
+      "heb": "קָרְבָּן",
+      "tr": "qorban",
+      "note": "Hébreu : « offrande », un don présenté à Dieu ; le mot est apparenté au verbe approcher."
+    }
+  ],
+  "2:1:3": [
+    {
+      "fr": "un holocauste",
+      "heb": "עֹלָה",
+      "tr": "‘olah",
+      "note": "Hébreu : Nom du sacrifice offert tout entier sur l’autel, apparenté au verbe « monter »."
+    }
+  ],
+  "2:1:4": [
+    {
+      "fr": "d'expiation",
+      "heb": "לְכַפֵּר עָלָיו",
+      "tr": "lekhapper ‘alav",
+      "note": "Hébreu : « pour faire expiation pour lui » ; l’expression indique pour qui le rite est accompli."
+    }
+  ],
+  "2:1:5": [
+    {
+      "fr": "les sacrificateurs",
+      "heb": "הַכֹּהֲנִים",
+      "tr": "hakkohanim",
+      "note": "Hébreu : « les prêtres », au pluriel ; ici, les fils d’Aaron."
+    }
+  ],
+  "2:1:6": [
+    {
+      "fr": "le coupera par morceaux",
+      "heb": "וְנִתַּח אֹתָהּ לִנְתָחֶיהָ",
+      "tr": "venittaḥ otah lintaḥeha",
+      "note": "Hébreu : « il la découpera en ses morceaux » ; le verbe et le nom reprennent la même racine."
+    }
+  ],
+  "2:1:7": [
+    {
+      "fr": "arrangeront du bois",
+      "heb": "וְעָרְכוּ עֵצִים",
+      "tr": "ve‘arekhu ‘etsim",
+      "note": "Hébreu : « ils disposeront du bois » ; le verbe désigne une mise en ordre."
+    }
+  ],
+  "2:1:8": [
+    {
+      "fr": "poseront les morceaux",
+      "heb": "הַנְּתָחִים",
+      "tr": "hannetaḥim",
+      "note": "Hébreu : « les morceaux », ceux qui ont été préparés au verset 6."
+    }
+  ],
+  "2:1:9": [
+    {
+      "fr": "d'une agréable odeur",
+      "heb": "רֵיחַ נִיחוֹחַ",
+      "tr": "reaḥ niḥoaḥ",
+      "note": "Hébreu : Expression rituelle : « odeur apaisante » ou « parfum agréable »."
+    }
+  ],
+  "2:1:10": [
+    {
+      "fr": "de menu bétail",
+      "heb": "מִן הַצֹּאן",
+      "tr": "min hatson",
+      "note": "Hébreu : « du petit bétail », c’est-à-dire du troupeau de moutons ou de chèvres."
+    }
+  ],
+  "2:1:11": [
+    {
+      "fr": "au côté septentrional",
+      "heb": "צָפֹנָה",
+      "tr": "tsafonah",
+      "note": "Hébreu : « vers le nord » ; « septentrional » signifie « du côté nord »."
+    }
+  ],
+  "2:1:12": [
+    {
+      "fr": "sur le bois",
+      "heb": "עַל הָעֵצִים",
+      "tr": "‘al ha‘etsim",
+      "note": "Hébreu : « sur le bois », c’est-à-dire sur les pièces de bois déjà en place."
+    }
+  ],
+  "2:1:13": [
+    {
+      "fr": "C'est un holocauste",
+      "heb": "עֹלָה הוּא",
+      "tr": "‘olah hu",
+      "note": "Hébreu : « c’est un holocauste » ; la formule classe explicitement le sacrifice."
+    }
+  ],
+  "2:1:14": [
+    {
+      "fr": "de jeunes pigeons",
+      "heb": "בְּנֵי הַיּוֹנָה",
+      "tr": "bene hayyonah",
+      "note": "Hébreu : Littéralement « petits du pigeon », c’est-à-dire de jeunes pigeons."
+    }
+  ],
+  "2:1:15": [
+    {
+      "fr": "contre un côté de l'autel",
+      "heb": "עַל קִיר הַמִּזְבֵּחַ",
+      "tr": "‘al qir hammizbeaḥ",
+      "note": "Hébreu : « contre la paroi de l’autel »."
+    }
+  ],
+  "2:1:16": [
+    {
+      "fr": "le lieu où l'on met les cendres",
+      "heb": "מְקוֹם הַדָּשֶׁן",
+      "tr": "meqom haddashen",
+      "note": "Hébreu : « le lieu des cendres », l’endroit réservé aux résidus de l’autel."
+    }
+  ],
+  "2:1:17": [
+    {
+      "fr": "sans les détacher",
+      "heb": "לֹא יַבְדִּיל",
+      "tr": "lo yavdil",
+      "note": "Hébreu : « il ne séparera pas » ; c’est une limite donnée au geste."
+    }
+  ],
+  "2:2:1": [
+    {
+      "fr": "de fleur de farine",
+      "heb": "סֹלֶת",
+      "tr": "solet",
+      "note": "Hébreu : « farine fine », sens de l’ancienne expression française « fleur de farine »."
+    }
+  ],
+  "2:2:2": [
+    {
+      "fr": "comme souvenir",
+      "heb": "אַזְכָּרָתָהּ",
+      "tr": "azkaratah",
+      "note": "Hébreu : « sa portion de mémorial », nom de la part de l’offrande brûlée sur l’autel."
+    }
+  ],
+  "2:2:3": [
+    {
+      "fr": "une chose très sainte",
+      "heb": "קֹדֶשׁ קָדָשִׁים",
+      "tr": "qodesh qodashim",
+      "note": "Hébreu : Littéralement « sainteté des saintetés », une expression marquant ici un haut degré de consécration."
+    }
+  ],
+  "2:2:4": [
+    {
+      "fr": "cuit au four",
+      "heb": "מַאֲפֵה תַנּוּר",
+      "tr": "ma’afe tannur",
+      "note": "Hébreu : « préparation cuite au four » ; tannur désigne le four."
+    }
+  ],
+  "2:2:5": [
+    {
+      "fr": "cuit à la poêle",
+      "heb": "הַמַּחֲבַת",
+      "tr": "hammaḥavat",
+      "note": "Hébreu : « la plaque » ou « la poêle », un ustensile de cuisson."
+    }
+  ],
+  "2:2:6": [
+    {
+      "fr": "en morceaux",
+      "heb": "פִּתִּים",
+      "tr": "pittim",
+      "note": "Hébreu : « morceaux », les portions de cette préparation rompue."
+    }
+  ],
+  "2:2:7": [
+    {
+      "fr": "cuit sur le gril",
+      "heb": "מַרְחֶשֶׁת",
+      "tr": "marḥeshet",
+      "note": "Hébreu : Un récipient de cuisson, rendu ici par « gril » ; la forme exacte n’est pas donnée par le verset."
+    }
+  ],
+  "2:2:8": [
+    {
+      "fr": "au sacrificateur",
+      "heb": "אֶל הַכֹּהֵן",
+      "tr": "el hakkohen",
+      "note": "Hébreu : « vers le prêtre » ou « au prêtre »."
+    }
+  ],
+  "2:2:9": [
+    {
+      "fr": "ce qui doit être offert comme souvenir",
+      "heb": "אֶת אַזְכָּרָתָהּ",
+      "tr": "et azkaratah",
+      "note": "Hébreu : « sa portion de mémorial », la part prélevée par le prêtre."
+    }
+  ],
+  "2:2:10": [
+    {
+      "fr": "pour Aaron et pour ses fils",
+      "heb": "לְאַהֲרֹן וּלְבָנָיו",
+      "tr": "le’Aharon ulevanav",
+      "note": "Hébreu : « pour Aaron et pour ses fils » ; la formule nomme les destinataires de la part restante."
+    }
+  ],
+  "2:2:11": [
+    {
+      "fr": "du levain ou du miel",
+      "heb": "שְׂאֹר וְכָל דְּבַשׁ",
+      "tr": "se’or vekhol devash",
+      "note": "Hébreu : « levain et tout miel » ; le levain est une pâte fermentée qui fait lever une autre pâte."
+    }
+  ],
+  "2:2:12": [
+    {
+      "fr": "offrande des prémices",
+      "heb": "קָרְבַּן רֵאשִׁית",
+      "tr": "qorban reshit",
+      "note": "Hébreu : « offrande de la première part », c’est-à-dire des premiers produits."
+    }
+  ],
+  "2:2:13": [
+    {
+      "fr": "sel, signe de l'alliance",
+      "heb": "מֶלַח בְּרִית",
+      "tr": "melaḥ berit",
+      "note": "Hébreu : « sel d’alliance », expression que la Segond développe en « sel, signe de l’alliance »."
+    }
+  ],
+  "2:2:14": [
+    {
+      "fr": "des épis nouveaux",
+      "heb": "אָבִיב",
+      "tr": "aviv",
+      "note": "Hébreu : « épis frais » ou « grain nouveau », au début de la récolte."
+    }
+  ],
+  "2:2:15": [
+    {
+      "fr": "tu y ajouteras de l'encens",
+      "heb": "לְבֹנָה",
+      "tr": "levonah",
+      "note": "Hébreu : « encens », une résine aromatique employée dans le culte."
+    }
+  ],
+  "2:2:16": [
+    {
+      "fr": "une portion des épis broyés",
+      "heb": "מִגִּרְשָׂהּ",
+      "tr": "migirsah",
+      "note": "Hébreu : « d’une part de ses grains broyés » ; le préfixe indique ce dont on prélève une portion."
+    }
+  ],
+  "2:3:1": [
+    {
+      "fr": "un sacrifice d'actions de grâces",
+      "heb": "זֶבַח שְׁלָמִים",
+      "tr": "zevaḥ shelamim",
+      "note": "Hébreu : « sacrifice de paix » ou « de communion » ; « actions de grâces » est le choix de traduction de la Segond ici."
+    }
+  ],
+  "2:3:2": [
+    {
+      "fr": "sur la tête de la victime",
+      "heb": "עַל רֹאשׁ קָרְבָּנוֹ",
+      "tr": "‘al rosh qorbano",
+      "note": "Hébreu : « sur la tête de son offrande » ; l’hébreu dit ici « offrande »."
+    }
+  ],
+  "2:3:3": [
+    {
+      "fr": "la graisse qui couvre",
+      "heb": "הַחֵלֶב",
+      "tr": "haḥelev",
+      "note": "Hébreu : « la graisse », dans une liste de parties réservées à l’autel."
+    }
+  ],
+  "2:3:4": [
+    {
+      "fr": "les deux rognons",
+      "heb": "שְׁתֵּי הַכְּלָיֹת",
+      "tr": "shete hakkelayot",
+      "note": "Hébreu : « les deux reins » ; « rognons » est un terme anatomique ou culinaire plus ancien dans ce contexte."
+    }
+  ],
+  "2:3:5": [
+    {
+      "fr": "par-dessus l'holocauste",
+      "heb": "עַל הָעֹלָה",
+      "tr": "‘al ha‘olah",
+      "note": "Hébreu : « sur l’holocauste », qui se trouve déjà sur le bois de l’autel."
+    }
+  ],
+  "2:3:6": [
+    {
+      "fr": "mâle ou femelle",
+      "heb": "זָכָר אוֹ נְקֵבָה",
+      "tr": "zakhar o neqevah",
+      "note": "Hébreu : « mâle ou femelle » ; le choix est explicite pour ce sacrifice."
+    }
+  ],
+  "2:3:7": [
+    {
+      "fr": "un agneau",
+      "heb": "כֶּשֶׂב",
+      "tr": "kesev",
+      "note": "Hébreu : Un « mouton » ; la Segond rend ici le terme par « agneau »."
+    }
+  ],
+  "2:3:8": [
+    {
+      "fr": "devant la tente d'assignation",
+      "heb": "לִפְנֵי אֹהֶל מוֹעֵד",
+      "tr": "lifne ohel mo‘ed",
+      "note": "Hébreu : « devant la tente de la rencontre », l’endroit où se déroule cette partie du rite."
+    }
+  ],
+  "2:3:9": [
+    {
+      "fr": "la queue entière",
+      "heb": "הָאַלְיָה תְמִימָה",
+      "tr": "ha’alyah temimah",
+      "note": "Hébreu : « la queue grasse entière », donnée spécifique au cas du mouton."
+    }
+  ],
+  "2:3:10": [
+    {
+      "fr": "le grand lobe du foie",
+      "heb": "הַיֹּתֶרֶת עַל הַכָּבֵד",
+      "tr": "hayyoteret ‘al hakkaved",
+      "note": "Hébreu : « la partie attenante au foie » ; la Segond la nomme « grand lobe du foie »."
+    }
+  ],
+  "2:3:11": [
+    {
+      "fr": "l'aliment d'un sacrifice",
+      "heb": "לֶחֶם אִשֶּׁה",
+      "tr": "leḥem ishsheh",
+      "note": "Hébreu : « nourriture d’une offrande par le feu » ; leḥem peut désigner la nourriture, pas uniquement du pain."
+    }
+  ],
+  "2:3:12": [
+    {
+      "fr": "une chèvre",
+      "heb": "עֵז",
+      "tr": "‘ez",
+      "note": "Hébreu : « chèvre », l’autre cas de petit bétail développé dans ce chapitre."
+    }
+  ],
+  "2:3:13": [
+    {
+      "fr": "sur la tête de sa victime",
+      "heb": "עַל רֹאשׁוֹ",
+      "tr": "‘al rosho",
+      "note": "Hébreu : « sur sa tête », avec un pronom qui renvoie à l’animal présenté."
+    }
+  ],
+  "2:3:14": [
+    {
+      "fr": "toute celle qui y est attachée",
+      "heb": "כָּל הַחֵלֶב",
+      "tr": "kol haḥelev",
+      "note": "Hébreu : « toute la graisse » ; ici la suite de la phrase désigne celle qui est sur les entrailles."
+    }
+  ],
+  "2:3:15": [
+    {
+      "fr": "la graisse qui les entoure",
+      "heb": "אֲשֶׁר עֲלֵהֶן",
+      "tr": "asher ‘alehen",
+      "note": "Hébreu : « qui est sur eux », un relatif renvoyant aux deux reins en hébreu."
+    }
+  ],
+  "2:3:16": [
+    {
+      "fr": "Toute la graisse",
+      "heb": "כָּל חֵלֶב לַיהוָה",
+      "tr": "kol ḥelev laYHWH",
+      "note": "Hébreu : « toute graisse pour le Seigneur » ; cette formule conclut la liste des parts réservées."
+    }
+  ],
+  "2:3:17": [
+    {
+      "fr": "vos descendants",
+      "heb": "לְדֹרֹתֵיכֶם",
+      "tr": "ledorotekhem",
+      "note": "Hébreu : « pour vos générations », c’est-à-dire pour celles qui succéderont au peuple à qui Moïse parle."
+    }
   ]
 }

@@ -65602,5 +65602,517 @@
       "tr": "ḥamishshah adnei neḥoshet",
       "note": "Hébreu : « Cinq socles de cuivre ou de bronze. »"
     }
+  ],
+  "1:27:1": [
+    {
+      "fr": "L'autel sera carré",
+      "heb": "רָבוּעַ יִהְיֶה הַמִּזְבֵּחַ",
+      "tr": "ravua yihyeh hammizbeaḥ",
+      "note": "Hébreu : « L’autel sera carré. »"
+    }
+  ],
+  "1:27:2": [
+    {
+      "fr": "des cornes qui sortiront de l'autel",
+      "heb": "קַרְנֹתָיו",
+      "tr": "qarnotav",
+      "note": "Hébreu : « Ses cornes », saillies aux angles."
+    }
+  ],
+  "1:27:3": [
+    {
+      "fr": "tous ses ustensiles",
+      "heb": "לְכָל כֵּלָיו",
+      "tr": "lekhol kelav",
+      "note": "Hébreu : « Pour tous ses ustensiles. »"
+    }
+  ],
+  "1:27:4": [
+    {
+      "fr": "en forme de treillis",
+      "heb": "מַעֲשֵׂה רֶשֶׁת",
+      "tr": "ma'aseh reshet",
+      "note": "Hébreu : « Ouvrage en réseau / treillis. »"
+    }
+  ],
+  "1:27:5": [
+    {
+      "fr": "au-dessous du rebord de l'autel",
+      "heb": "תַּחַת כַּרְכֹּב הַמִּזְבֵּחַ",
+      "tr": "taḥat karkov hammizbeaḥ",
+      "note": "Hébreu : « Sous le rebord de l’autel » ; la forme exacte du rebord reste discutée."
+    }
+  ],
+  "1:27:6": [
+    {
+      "fr": "des barres pour l'autel",
+      "heb": "בַדִּים לַמִּזְבֵּחַ",
+      "tr": "vaddim lammizbeaḥ",
+      "note": "Hébreu : « Barres pour l’autel. »"
+    }
+  ],
+  "1:27:7": [
+    {
+      "fr": "quand on le portera",
+      "heb": "בִּשְׂאֵת אֹתוֹ",
+      "tr": "bis'et oto",
+      "note": "Hébreu : « Lorsqu’on le portera. »"
+    }
+  ],
+  "1:27:8": [
+    {
+      "fr": "Tu le feras creux",
+      "heb": "נְבוּב לֻחֹת",
+      "tr": "nevuv luḥot",
+      "note": "Hébreu : « Creux, fait de planches. »"
+    }
+  ],
+  "1:27:9": [
+    {
+      "fr": "le parvis du tabernacle",
+      "heb": "חֲצַר הַמִּשְׁכָּן",
+      "tr": "ḥatsar hammishkan",
+      "note": "Hébreu : « La cour de la demeure. »"
+    }
+  ],
+  "1:27:10": [
+    {
+      "fr": "vingt colonnes",
+      "heb": "וְעַמֻּדָיו עֶשְׂרִים",
+      "tr": "ve'ammudav esrim",
+      "note": "Hébreu : « Ses colonnes, au nombre de vingt. »"
+    }
+  ],
+  "1:27:11": [
+    {
+      "fr": "Du côté du nord",
+      "heb": "לִפְאַת צָפוֹן",
+      "tr": "lif'at tsafon",
+      "note": "Hébreu : « Pour le côté nord. »"
+    }
+  ],
+  "1:27:12": [
+    {
+      "fr": "cinquante coudées de toiles",
+      "heb": "קְלָעִים חֲמִשִּׁים אַמָּה",
+      "tr": "qela'im ḥamishshim ammah",
+      "note": "Hébreu : « Des tentures sur cinquante coudées. »"
+    }
+  ],
+  "1:27:13": [
+    {
+      "fr": "Du côté de l'orient",
+      "heb": "לִפְאַת קֵדְמָה מִזְרָחָה",
+      "tr": "lif'at qedmah mizraḥah",
+      "note": "Hébreu : « Du côté de l’est / du levant. »"
+    }
+  ],
+  "1:27:14": [
+    {
+      "fr": "pour une aile",
+      "heb": "לַכָּתֵף",
+      "tr": "lakkatef",
+      "note": "Hébreu : Littéralement « pour l’épaule », ici un côté qui borde l’ouverture."
+    }
+  ],
+  "1:27:15": [
+    {
+      "fr": "pour la seconde aile",
+      "heb": "וְלַכָּתֵף הַשֵּׁנִית",
+      "tr": "velakkatef hashshenit",
+      "note": "Hébreu : « Et pour le deuxième côté de l’ouverture. »"
+    }
+  ],
+  "1:27:16": [
+    {
+      "fr": "Pour la porte du parvis",
+      "heb": "וּלְשַׁעַר הֶחָצֵר",
+      "tr": "ulesha'ar heḥatser",
+      "note": "Hébreu : « Et pour l’entrée de la cour. »"
+    }
+  ],
+  "1:27:17": [
+    {
+      "fr": "des bases d'airain",
+      "heb": "וְאַדְנֵיהֶם נְחֹשֶׁת",
+      "tr": "ve'adneihem neḥoshet",
+      "note": "Hébreu : « Et leurs socles de cuivre / de bronze. »"
+    }
+  ],
+  "1:27:18": [
+    {
+      "fr": "sa hauteur de cinq coudées",
+      "heb": "וְקֹמָה חָמֵשׁ אַמּוֹת",
+      "tr": "veqomah ḥamesh ammot",
+      "note": "Hébreu : « Et une hauteur de cinq coudées. »"
+    }
+  ],
+  "1:27:19": [
+    {
+      "fr": "tous les pieux du parvis",
+      "heb": "וְכָל יִתְדֹת הֶחָצֵר",
+      "tr": "vekhol yitdot heḥatser",
+      "note": "Hébreu : « Et tous les piquets de la cour. »"
+    }
+  ],
+  "1:27:20": [
+    {
+      "fr": "de l'huile pure d'olives",
+      "heb": "שֶׁמֶן זַיִת זָךְ",
+      "tr": "shemen zayit zakh",
+      "note": "Hébreu : « Huile pure d’olive. »"
+    }
+  ],
+  "1:27:21": [
+    {
+      "fr": "du soir au matin",
+      "heb": "מֵעֶרֶב עַד בֹּקֶר",
+      "tr": "me'erev ad boqer",
+      "note": "Hébreu : « Du soir jusqu’au matin. »"
+    }
+  ],
+  "1:28:1": [
+    {
+      "fr": "à mon service dans le sacerdoce",
+      "heb": "לְכַהֲנוֹ לִי",
+      "tr": "lekhahano li",
+      "note": "Hébreu : « Pour exercer pour moi la fonction de prêtre. »"
+    }
+  ],
+  "1:28:2": [
+    {
+      "fr": "des vêtements sacrés",
+      "heb": "בִגְדֵי קֹדֶשׁ",
+      "tr": "vigdei qodesh",
+      "note": "Hébreu : « Des vêtements mis à part pour le service sacré. »"
+    }
+  ],
+  "1:28:3": [
+    {
+      "fr": "un esprit plein d'intelligence",
+      "heb": "רוּחַ חָכְמָה",
+      "tr": "ruaḥ ḥokhmah",
+      "note": "Hébreu : « Un esprit de sagesse / d’habileté. »"
+    }
+  ],
+  "1:28:4": [
+    {
+      "fr": "un pectoral, un éphod",
+      "heb": "חֹשֶׁן וְאֵפוֹד",
+      "tr": "ḥoshen ve'efod",
+      "note": "Hébreu : « Pectoral et éphod », deux pièces distinctes de la tenue."
+    }
+  ],
+  "1:28:5": [
+    {
+      "fr": "en bleu, en pourpre, en cramoisi",
+      "heb": "הַתְּכֵלֶת",
+      "tr": "hattekhelet",
+      "note": "Hébreu : « Le fil ou tissu bleu », première couleur de cette série."
+    }
+  ],
+  "1:28:6": [
+    {
+      "fr": "il sera artistement travaillé",
+      "heb": "מַעֲשֵׂה חֹשֵׁב",
+      "tr": "ma'aseh ḥoshev",
+      "note": "Hébreu : « Ouvrage d’un artisan qualifié », ici un travail textile élaboré."
+    }
+  ],
+  "1:28:7": [
+    {
+      "fr": "deux épaulettes",
+      "heb": "שְׁתֵּי כְתֵפֹת",
+      "tr": "shetei ketefot",
+      "note": "Hébreu : « Deux pièces d’épaule. »"
+    }
+  ],
+  "1:28:8": [
+    {
+      "fr": "fixée sur lui",
+      "heb": "מִמֶּנּוּ יִהְיֶה",
+      "tr": "mimmennu yihyeh",
+      "note": "Hébreu : « Elle en fera partie. »"
+    }
+  ],
+  "1:28:9": [
+    {
+      "fr": "les noms des fils d'Israël",
+      "heb": "שְׁמוֹת בְּנֵי יִשְׂרָאֵל",
+      "tr": "shemot benei Yisra'el",
+      "note": "Hébreu : « Les noms des fils d’Israël. »"
+    }
+  ],
+  "1:28:10": [
+    {
+      "fr": "d'après l'ordre des naissances",
+      "heb": "כְּתוֹלְדֹתָם",
+      "tr": "ketoldotam",
+      "note": "Hébreu : « Selon leur ordre de naissance. »"
+    }
+  ],
+  "1:28:11": [
+    {
+      "fr": "comme on grave les pierres et les cachets",
+      "heb": "פִּתּוּחֵי חֹתָם",
+      "tr": "pittuḥei ḥotam",
+      "note": "Hébreu : « Gravures de sceau. »"
+    }
+  ],
+  "1:28:12": [
+    {
+      "fr": "sur ses deux épaules",
+      "heb": "עַל שְׁתֵּי כְתֵפָיו",
+      "tr": "al shetei khetefav",
+      "note": "Hébreu : « Sur ses deux épaules. »"
+    }
+  ],
+  "1:28:13": [
+    {
+      "fr": "des montures d'or",
+      "heb": "מִשְׁבְּצֹת זָהָב",
+      "tr": "mishbetsot zahav",
+      "note": "Hébreu : « Sertissures en or. »"
+    }
+  ],
+  "1:28:14": [
+    {
+      "fr": "en forme de cordons",
+      "heb": "מַעֲשֵׂה עֲבֹת",
+      "tr": "ma'aseh avot",
+      "note": "Hébreu : « Ouvrage en forme de cordon tressé. »"
+    }
+  ],
+  "1:28:15": [
+    {
+      "fr": "le pectoral du jugement",
+      "heb": "חֹשֶׁן מִשְׁפָּט",
+      "tr": "ḥoshen mishpat",
+      "note": "Hébreu : « Pectoral du jugement / de la décision. »"
+    }
+  ],
+  "1:28:16": [
+    {
+      "fr": "d'un empan",
+      "heb": "זֶרֶת",
+      "tr": "zeret",
+      "note": "Hébreu : « Un empan », ancienne mesure correspondant à une main ouverte."
+    }
+  ],
+  "1:28:17": [
+    {
+      "fr": "quatre rangées de pierres",
+      "heb": "אַרְבָּעָה טוּרִים אָבֶן",
+      "tr": "arba'ah turim aven",
+      "note": "Hébreu : « Quatre rangées de pierres. »"
+    }
+  ],
+  "1:28:18": [
+    {
+      "fr": "seconde rangée",
+      "heb": "וְהַטּוּר הַשֵּׁנִי",
+      "tr": "vehattur hashsheni",
+      "note": "Hébreu : « Et la deuxième rangée. »"
+    }
+  ],
+  "1:28:19": [
+    {
+      "fr": "troisième rangée",
+      "heb": "וְהַטּוּר הַשְּׁלִישִׁי",
+      "tr": "vehattur hashlishi",
+      "note": "Hébreu : « Et la troisième rangée. »"
+    }
+  ],
+  "1:28:20": [
+    {
+      "fr": "leurs montures d'or",
+      "heb": "מְשֻׁבָּצִים זָהָב",
+      "tr": "meshubatsim zahav",
+      "note": "Hébreu : « Serties dans l’or. »"
+    }
+  ],
+  "1:28:21": [
+    {
+      "fr": "chacune avec le nom",
+      "heb": "אִישׁ עַל שְׁמוֹ",
+      "tr": "ish al shemo",
+      "note": "Hébreu : « Chacune selon son nom », expression appliquée aux pierres."
+    }
+  ],
+  "1:28:22": [
+    {
+      "fr": "des chaînettes d'or pur",
+      "heb": "זָהָב טָהוֹר",
+      "tr": "zahav tahor",
+      "note": "Hébreu : « Or pur », matière des chaînettes."
+    }
+  ],
+  "1:28:23": [
+    {
+      "fr": "aux deux extrémités du pectoral",
+      "heb": "עַל שְׁנֵי קְצוֹת הַחֹשֶׁן",
+      "tr": "al shenei qetsot haḥoshen",
+      "note": "Hébreu : « Sur les deux extrémités du pectoral. »"
+    }
+  ],
+  "1:28:24": [
+    {
+      "fr": "les deux cordons d'or",
+      "heb": "שְׁתֵּי עֲבֹתֹת הַזָּהָב",
+      "tr": "shetei avotot hazzahav",
+      "note": "Hébreu : « Les deux cordons d’or. »"
+    }
+  ],
+  "1:28:25": [
+    {
+      "fr": "sur les épaulettes de l'éphod",
+      "heb": "עַל כִּתְפוֹת הָאֵפֹד",
+      "tr": "al kitfot ha'efod",
+      "note": "Hébreu : « Sur les épaules de l’éphod. »"
+    }
+  ],
+  "1:28:26": [
+    {
+      "fr": "sur le bord intérieur",
+      "heb": "עַל שְׂפָתוֹ",
+      "tr": "al sefato",
+      "note": "Hébreu : « Sur son bord », ici du côté tourné vers l’éphod."
+    }
+  ],
+  "1:28:27": [
+    {
+      "fr": "au-dessus de la ceinture",
+      "heb": "מִמַּעַל לְחֵשֶׁב הָאֵפוֹד",
+      "tr": "mimma'al leḥeshev ha'efod",
+      "note": "Hébreu : « Au-dessus de la ceinture de l’éphod. »"
+    }
+  ],
+  "1:28:28": [
+    {
+      "fr": "avec un cordon bleu",
+      "heb": "בִּפְתִיל תְּכֵלֶת",
+      "tr": "biftil tekhelet",
+      "note": "Hébreu : « Avec un cordon bleu. »"
+    }
+  ],
+  "1:28:29": [
+    {
+      "fr": "il portera sur son coeur",
+      "heb": "עַל לִבּוֹ",
+      "tr": "al libbo",
+      "note": "Hébreu : « Sur son cœur », ici sur sa poitrine."
+    }
+  ],
+  "1:28:30": [
+    {
+      "fr": "l'urim et le thummim",
+      "heb": "הָאוּרִים וְאֶת הַתֻּמִּים",
+      "tr": "ha'urim ve'et hattummim",
+      "note": "Hébreu : « L’Ourim et le Toummim », objets associés à la consultation de Dieu."
+    }
+  ],
+  "1:28:31": [
+    {
+      "fr": "entièrement d'étoffe bleue",
+      "heb": "כְּלִיל תְּכֵלֶת",
+      "tr": "kelil tekhelet",
+      "note": "Hébreu : « Entièrement en tissu bleu. »"
+    }
+  ],
+  "1:28:32": [
+    {
+      "fr": "afin que la robe ne se déchire pas",
+      "heb": "לֹא יִקָּרֵעַ",
+      "tr": "lo yiqqarea",
+      "note": "Hébreu : « Qu’elle ne se déchire pas. »"
+    }
+  ],
+  "1:28:33": [
+    {
+      "fr": "entremêlées de clochettes d'or",
+      "heb": "וּפַעֲמֹנֵי זָהָב",
+      "tr": "ufa'amonei zahav",
+      "note": "Hébreu : « Et des clochettes d’or. »"
+    }
+  ],
+  "1:28:34": [
+    {
+      "fr": "une clochette d'or et une grenade",
+      "heb": "פַּעֲמֹן זָהָב וְרִמּוֹן",
+      "tr": "pa'amon zahav verimmon",
+      "note": "Hébreu : « Une clochette d’or et une grenade. »"
+    }
+  ],
+  "1:28:35": [
+    {
+      "fr": "on entendra le son des clochettes",
+      "heb": "וְנִשְׁמַע קוֹלוֹ",
+      "tr": "venishma qolo",
+      "note": "Hébreu : « Et son bruit sera entendu. »"
+    }
+  ],
+  "1:28:36": [
+    {
+      "fr": "Sainteté à l'Éternel",
+      "heb": "קֹדֶשׁ לַיהוָה",
+      "tr": "qodesh laYHWH",
+      "note": "Hébreu : « Consacré / saint pour YHWH. »"
+    }
+  ],
+  "1:28:37": [
+    {
+      "fr": "sur le devant de la tiare",
+      "heb": "אֶל מוּל פְּנֵי הַמִּצְנֶפֶת",
+      "tr": "el mul penei hammitsnefet",
+      "note": "Hébreu : « En face de l’avant de la coiffe. »"
+    }
+  ],
+  "1:28:38": [
+    {
+      "fr": "pour qu'il leur soit favorable",
+      "heb": "לְרָצוֹן לָהֶם",
+      "tr": "leratson lahem",
+      "note": "Hébreu : « Pour qu’ils soient agréés. »"
+    }
+  ],
+  "1:28:39": [
+    {
+      "fr": "une ceinture brodée",
+      "heb": "מַעֲשֵׂה רֹקֵם",
+      "tr": "ma'aseh roqem",
+      "note": "Hébreu : « Ouvrage de brodeur. »"
+    }
+  ],
+  "1:28:40": [
+    {
+      "fr": "Pour les fils d'Aaron",
+      "heb": "וְלִבְנֵי אַהֲרֹן",
+      "tr": "velivnei Aharon",
+      "note": "Hébreu : « Et pour les fils d’Aaron. »"
+    }
+  ],
+  "1:28:41": [
+    {
+      "fr": "tu les consacreras",
+      "heb": "וּמִלֵּאתָ אֶת יָדָם",
+      "tr": "umille'ta et yadam",
+      "note": "Hébreu : Littéralement « et tu rempliras leur main », formule d’installation dans le service."
+    }
+  ],
+  "1:28:42": [
+    {
+      "fr": "pour couvrir leur nudité",
+      "heb": "לְכַסּוֹת בְּשַׂר עֶרְוָה",
+      "tr": "lekhasot besar ervah",
+      "note": "Hébreu : « Pour couvrir la chair de la nudité. »"
+    }
+  ],
+  "1:28:43": [
+    {
+      "fr": "pour faire le service dans le sanctuaire",
+      "heb": "לְשָׁרֵת בַּקֹּדֶשׁ",
+      "tr": "lesharet baqqodesh",
+      "note": "Hébreu : « Pour servir dans le lieu saint. »"
+    }
   ]
 }

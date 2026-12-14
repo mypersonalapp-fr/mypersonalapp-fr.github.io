@@ -3750,5 +3750,329 @@
       "ch": "Pas de parallèle direct ; comparer ce dernier verset avec 26:32.",
       "auj": "Quels deux détails permettent d’identifier sans hésitation les supports de l’entrée ?"
     }
+  },
+  "27": {
+    "1": {
+      "c": "De quel nouvel objet s’agit-il ? Après la tente, le texte décrit l’autel où seront présentées des offrandes. Il distingue la forme au sol et la hauteur.",
+      "ch": "Pas de parallèle direct ; l’autel sera placé devant la tente en 40:29.",
+      "auj": "Est-ce que je distingue l’autel du parvis de l’autel des parfums décrit plus loin ?"
+    },
+    "2": {
+      "c": "Pourquoi les appeler « cornes » ? Leur forme rappelle des cornes, mais elles font partie de l’autel. Le texte les situe aux quatre coins sans donner un sens séparé à chaque coin.",
+      "ch": "Lévitique 4:7 montre un usage rituel de cornes d’autel, sur l’autel des parfums dans ce cas.",
+      "auj": "Quel indice me permet de distinguer la forme d’un objet et son usage ?"
+    },
+    "3": {
+      "c": "Pourquoi nommer jusqu’aux pelles et aux cendriers ? La construction comprend les outils qui permettent le service et son entretien, pas seulement la partie que voit le public.",
+      "ch": "Pas de parallèle direct ; la matière des outils reprend le revêtement de l’autel.",
+      "auj": "Quelle tâche discrète permet à un service visible de durer ?"
+    },
+    "4": {
+      "c": "De quelle pièce parle-t-on ? D’une grille métallique, avec des anneaux à ses angles. Le texte distingue cette pièce ajourée des planches de l’autel.",
+      "ch": "Pas de parallèle direct ; 27:5 indique sa position.",
+      "auj": "Qu’est-ce qui me permet de distinguer la grille de la structure extérieure ?"
+    },
+    "5": {
+      "c": "Où placer la grille ? Sous le rebord, jusqu’à mi-hauteur. Le texte donne un repère de position même si la forme de chaque pièce n’est pas certaine.",
+      "ch": "Pas de parallèle direct ; la grille a été introduite au verset précédent.",
+      "auj": "Puis-je reconnaître ce que la description permet de situer sans prétendre en redessiner chaque détail ?"
+    },
+    "6": {
+      "c": "Qu’est-ce que les barres ont en commun avec l’autel ? Le bois d’acacia et le revêtement d’airain. Elles font partie de son équipement plutôt que de celui du coffre ou de la table.",
+      "ch": "Pas de lien direct ; l’usage des barres est précisé en 27:7.",
+      "auj": "Comment reconnaître à quel objet appartient un accessoire qui ressemble à un autre ?"
+    },
+    "7": {
+      "c": "Pourquoi placer les barres sur deux côtés ? Elles servent au transport. Le texte prévoit des déplacements aussi pour cet autel, pas seulement pour les objets de la tente.",
+      "ch": "Pas de parallèle direct ; comparer les barres de la table en 25:27–28.",
+      "auj": "Quel détail me rappelle que ce sanctuaire accompagne un peuple en route ?"
+    },
+    "8": {
+      "c": "L’autel est-il décrit comme un bloc plein ? Non. Le texte revient au modèle de la montagne et précise la structure sans expliquer ici tout ce qui se faisait à l’intérieur.",
+      "ch": "Hébreux 8:5 reprend le motif du modèle montré à Moïse.",
+      "auj": "Quelle différence y a-t-il entre ce que le plan précise et ce que je reconstruis par hypothèse ?"
+    },
+    "9": {
+      "c": "Quel espace vient après l’autel ? L’enceinte extérieure qui entoure le tabernacle. Les toiles décrites ici bordent la cour et ne sont pas les tentures de la tente elle-même.",
+      "ch": "Pas de parallèle direct ; 27:18 donnera les dimensions de toute la cour.",
+      "auj": "Puis-je distinguer l’enceinte du parvis et le bâtiment qu’elle entoure ?"
+    },
+    "10": {
+      "c": "Quels éléments portent les toiles du sud ? Les colonnes et leurs bases, avec des crochets et attaches en argent. La séparation du parvis repose sur un assemblage de matières différentes.",
+      "ch": "Pas de parallèle direct ; le nord reprend la même disposition en 27:11.",
+      "auj": "Est-ce que je distingue ce qui porte au sol de ce qui tient la toile ?"
+    },
+    "11": {
+      "c": "En quoi le nord ressemble-t-il au sud ? Mêmes longueur, nombre de colonnes et matériaux pour les supports. Le mot « également » invite à comparer les deux flancs.",
+      "ch": "Pas de parallèle direct ; relire 27:9–10 pour cette comparaison.",
+      "auj": "Quels détails sont répétés pour signaler la symétrie des deux côtés ?"
+    },
+    "12": {
+      "c": "Pourquoi la toile de l’ouest est-elle plus courte ? Elle est sur un petit côté, et non le long de la cour. Le nombre de supports est lui aussi réduit.",
+      "ch": "Pas de parallèle direct ; l’autre petit côté a la même largeur en 27:13.",
+      "auj": "Quelle mesure m’aide à distinguer largeur et longueur plutôt qu’à les confondre ?"
+    },
+    "13": {
+      "c": "L’est a-t-il la même largeur que l’ouest ? Oui, mais les versets suivants fractionnent ce côté pour l’entrée. La dimension totale et le tracé du rideau ne doivent pas être confondus.",
+      "ch": "Pas de parallèle direct ; la porte est décrite en 27:16.",
+      "auj": "Une mesure identique signifie-t-elle que les deux côtés remplissent la même fonction ?"
+    },
+    "14": {
+      "c": "Qu’est-ce que l’« aile » dans ce plan ? Un pan de toile à côté de l’entrée. Il reçoit trois supports avant que le texte ne décrive son pendant.",
+      "ch": "Pas de parallèle direct ; 27:15 décrit l’autre côté de l’ouverture.",
+      "auj": "Quel indice m’empêche de prendre une image d’architecture pour un objet séparé ?"
+    },
+    "15": {
+      "c": "Les deux côtés de l’entrée sont-ils égaux ? Le texte donne à chacun quinze coudées de toile et trois supports. Le rideau d’entrée complétera la largeur restante.",
+      "ch": "Pas de parallèle direct ; le rideau est décrit en 27:16.",
+      "auj": "Puis-je retrouver la place laissée libre en additionnant les deux pans ?"
+    },
+    "16": {
+      "c": "Comment reconnaît-on l’entrée ? Un rideau ouvragé et coloré occupe l’espace entre les deux pans. Ce rideau est celui de la cour, pas celui de l’entrée de la tente en 26:36.",
+      "ch": "Pas de parallèle direct ; les deux seuils appartiennent à deux espaces distincts.",
+      "auj": "Combien de seuils le récit me fait-il distinguer avant d’arriver au voile intérieur ?"
+    },
+    "17": {
+      "c": "Que résume le verset sur l’enceinte ? Les attaches et crochets sont d’argent, les bases d’airain. La règle commune vaut tout autour, pas uniquement pour les premiers côtés décrits.",
+      "ch": "Pas de parallèle direct ; c’est le résumé des matériaux de la cour.",
+      "auj": "Quand un résumé reprend plusieurs côtés, quels détails met-il en commun ?"
+    },
+    "18": {
+      "c": "Quelle mesure le résumé ajoute-t-il ? La hauteur, en plus de la longueur et de la largeur. On passe des côtés pris séparément à la vue d’ensemble du parvis.",
+      "ch": "Pas de parallèle direct ; le verset réunit les indications données depuis 27:9.",
+      "auj": "Quelle dimension me manquait pour me représenter l’enceinte entière ?"
+    },
+    "19": {
+      "c": "Pourquoi mentionner les petits éléments à la fin ? Les piquets servent à tenir l’installation. Le texte compte les pièces qui stabilisent la tente et la cour, pas seulement les grandes matières.",
+      "ch": "Pas de parallèle direct ; le dernier détail de montage précède l’entretien des lampes.",
+      "auj": "Qu’est-ce qui maintient en place un service auquel je ne pense que lorsqu’il s’arrête ?"
+    },
+    "20": {
+      "c": "Pourquoi revenir aux lampes après les dimensions ? Construire le support ne suffit pas : le peuple doit fournir ce qui nourrit la lumière de façon régulière. L’huile avait déjà été prévue dans la collecte en 25:6.",
+      "ch": "Pas de parallèle direct ; l’objet de 25:37 reçoit ici son approvisionnement.",
+      "auj": "Quelle contribution doit revenir régulièrement, même après l’inauguration ?"
+    },
+    "21": {
+      "c": "À qui revient l’entretien, et où ? À Aaron et ses fils, dans la tente de la rencontre, en dehors du voile intérieur. La fourniture de l’huile et le service des lampes sont donc distincts.",
+      "ch": "Pas de parallèle direct ; ce verset introduit le rôle des prêtres décrit au chapitre 28.",
+      "auj": "Dans un service commun, ai-je distingué qui fournit le matériel et qui en assure l’usage ?"
+    }
+  },
+  "28": {
+    "1": {
+      "c": "Qui est appelé à ce service précis ? Aaron et ses fils, nommés au milieu du peuple dont ils font partie. Le texte définit une responsabilité particulière, pas une valeur humaine supérieure.",
+      "ch": "Hébreux 5:4 rappelle qu’Aaron a reçu cet appel.",
+      "auj": "Quand une personne reçoit un rôle, est-ce que je distingue la responsabilité de son rang à mes yeux ?"
+    },
+    "2": {
+      "c": "À quoi sert leur beauté ? Elle rend visible la dignité de la fonction d’Aaron. Le vêtement est lié au service, pas la preuve que celui qui le porte est meilleur que les autres.",
+      "ch": "Pas de parallèle direct ; la fonction et la consécration sont précisées en 28:3.",
+      "auj": "Qu’est-ce qu’une tenue peut signaler sans rien prouver du caractère de la personne ?"
+    },
+    "3": {
+      "c": "Pourquoi Dieu parle-t-il de sagesse à propos d’artisans ? Leur travail exige discernement et savoir-faire, et le texte attribue aussi ce don à Dieu. Ils participent au service sans être ceux qui portent l’habit.",
+      "ch": "Pas de parallèle direct ; Exode 31:3 reviendra sur l’habileté des artisans.",
+      "auj": "Quel savoir-faire pratique puis-je reconnaître comme une manière de servir ?"
+    },
+    "4": {
+      "c": "Pourquoi donner la liste avant les détails ? Elle permet de repérer les pièces qui vont être décrites. Le pectoral se porte sur la poitrine et sera attaché à l’éphod.",
+      "ch": "Pas de parallèle direct ; 28:15–28 donne la disposition des deux pièces.",
+      "auj": "Puis-je distinguer ces deux pièces avant d’essayer de comprendre leurs attaches ?"
+    },
+    "5": {
+      "c": "Que reprennent les artisans ? Des matériaux déjà cités dans les dons du peuple. La beauté de la tenue est rendue possible par ces apports et le travail des personnes habiles.",
+      "ch": "Pas de parallèle direct ; rapprocher la liste d’Exode 25:3–4.",
+      "auj": "Qui contribue à un service sans jamais apparaître au premier plan ?"
+    },
+    "6": {
+      "c": "Qu’apprend-on d’abord de l’éphod ? Il réunit l’or, des fils colorés et le lin. Le texte décrit une pièce travaillée, avant de préciser comment elle tient sur le corps.",
+      "ch": "Pas de lien direct ; l’assemblage suit en 28:7.",
+      "auj": "Puis-je reconnaître le travail humain derrière un objet consacré à Dieu ?"
+    },
+    "7": {
+      "c": "À quoi servent ces pièces ? Elles joignent les bords de l’éphod. Elles porteront aussi les deux pierres nommées en 28:12.",
+      "ch": "Pas de parallèle direct ; leur deuxième rôle est donné en 28:12.",
+      "auj": "Quel détail me fait voir qu’une même pièce a deux usages ?"
+    },
+    "8": {
+      "c": "La ceinture est-elle un accessoire indépendant ? Elle appartient à l’éphod et reprend ses matières. Ce détail deviendra un repère pour fixer le pectoral.",
+      "ch": "Pas de parallèle direct ; la position du pectoral est donnée en 28:28.",
+      "auj": "Pourquoi ce point d’attache est-il nommé avant la pièce qui s’y raccordera ?"
+    },
+    "9": {
+      "c": "Qu’est-ce qui donne leur sens aux deux pierres ? Les noms gravés dessus. L’identification précise du minéral est moins déterminante que la fonction de mémoire expliquée en 28:12.",
+      "ch": "Pas de parallèle direct ; le port de ces noms est décrit en 28:12.",
+      "auj": "Dans un signe collectif, qu’est-ce qui rappelle les personnes au lieu de les réduire à un groupe anonyme ?"
+    },
+    "10": {
+      "c": "Les noms sont-ils répartis selon les préférences d’Aaron ? Le texte donne un critère d’ordre et répartit les douze noms en deux groupes. Il ne présente pas l’ordre comme un classement de valeur.",
+      "ch": "Pas de parallèle direct ; la répartition précise 28:9.",
+      "auj": "Est-ce que je confonds l’ordre dans lequel on nomme des personnes et l’importance qu’on leur accorde ?"
+    },
+    "11": {
+      "c": "Pourquoi comparer au travail d’un graveur de sceaux ? Les noms ne doivent pas être seulement évoqués : ils sont gravés comme des inscriptions distinctes. Les montures maintiennent les pierres sur le vêtement.",
+      "ch": "Pas de parallèle direct ; des gravures semblables reviennent en 28:21.",
+      "auj": "Quel soin concret permet à un nom d’être gardé et reconnu ?"
+    },
+    "12": {
+      "c": "Pourquoi Aaron porte-t-il des noms au lieu d’un simple ornement ? Il représente Israël devant Dieu et porte le souvenir des personnes au nom desquelles il sert. Le sens vient des mots du verset, pas d’un symbole inventé pour le poids des pierres.",
+      "ch": "Hébreux 7:25 parle, dans un autre cadre, de Jésus qui intercède pour ceux qui s’approchent de Dieu.",
+      "auj": "Pour quelles personnes puis-je prier par leur nom au lieu de parler d’elles seulement en général ?"
+    },
+    "13": {
+      "c": "Pourquoi un verset aussi court sur des supports ? Il prépare le raccordement des chaînettes. Leur rôle apparaît en lisant le verset suivant, pas en isolant leur matière.",
+      "ch": "Pas de parallèle direct ; voir les attaches de 28:14 et 28:25.",
+      "auj": "Quand un détail n’a pas encore de sens, puis-je chercher ce qu’il relie dans la suite ?"
+    },
+    "14": {
+      "c": "Où ces chaînettes s’attachent-elles d’abord dans la description ? Aux montures d’or. Le texte prépare le raccord entre les épaules et le pectoral avant de le détailler.",
+      "ch": "Pas de parallèle direct ; 28:24–25 décrit le raccord complet.",
+      "auj": "Quel point d’attache puis-je garder en tête en lisant les étapes ?"
+    },
+    "15": {
+      "c": "Pourquoi cette pièce porte-t-elle ce nom ? Elle sera associée au discernement pour Israël en 28:30. Elle reprend la matière de l’éphod mais reste une pièce distincte posée dessus.",
+      "ch": "Pas de parallèle direct ; la fonction de jugement est précisée plus loin dans le même chapitre.",
+      "auj": "Est-ce que je cherche le sens du nom dans le rôle que le texte attribue à l’objet ?"
+    },
+    "16": {
+      "c": "Quelles caractéristiques définissent le pectoral ? Il est carré et doublé, avec la même mesure en longueur et en largeur. Il ne couvre pas toute la tenue.",
+      "ch": "Pas de parallèle direct ; ces proportions cadrent les rangées de pierres des versets suivants.",
+      "auj": "Puis-je me représenter la taille sans inventer une équivalence moderne au millimètre ?"
+    },
+    "17": {
+      "c": "Comment commence la liste ? Par une première rangée de trois pierres. Leurs noms français varient selon les traductions ; la disposition en rangées est plus sûre.",
+      "ch": "Apocalypse 21:19–20 décrit aussi des pierres précieuses, mais dans la ville, non sur ce vêtement.",
+      "auj": "Qu’est-ce qui est clair dans l’agencement même si l’identification d’une pierre est incertaine ?"
+    },
+    "18": {
+      "c": "Que permet ce repère ? De compter trois pierres supplémentaires sans mélanger les listes. Le verset n’attribue pas un pouvoir spirituel aux minéraux.",
+      "ch": "Pas de parallèle direct ; la signification des douze pierres est donnée en 28:21.",
+      "auj": "Quand une traduction nomme une pierre familière, est-ce que je vérifie le rôle donné par le texte ?"
+    },
+    "19": {
+      "c": "Pourquoi continuer rangée par rangée ? La mise en ordre permet de saisir l’ensemble, qui recevra douze noms. L’identité de certaines pierres reste incertaine en dehors de cet agencement.",
+      "ch": "Pas de parallèle direct ; le verset suivant termine le décompte.",
+      "auj": "Puis-je faire un décompte simple avant de chercher un sens caché ?"
+    },
+    "20": {
+      "c": "À quoi le verset revient-il après la dernière rangée ? À la façon dont les pierres sont retenues sur la pièce. La monture sert à les placer, elle n’est pas ce qui identifie chaque tribu.",
+      "ch": "Pas de parallèle direct ; les noms gravés feront cette identification en 28:21.",
+      "auj": "Qu’est-ce qui distingue le support, la pierre et ce qui y est inscrit ?"
+    },
+    "21": {
+      "c": "Pourquoi douze pierres plutôt qu’un seul emblème pour tout Israël ? Chaque tribu est nommée. La représentation du peuple entier ne gomme pas l’identité de ses parties.",
+      "ch": "Apocalypse 21:12 porte aussi les noms des tribus d’Israël, cette fois aux portes de la ville.",
+      "auj": "Comment éviter qu’une représentation collective rende invisibles certains de ses membres ?"
+    },
+    "22": {
+      "c": "Que reste-t-il à faire après l’ornement ? Préparer la fixation du pectoral. Cette série d’instructions explique comment il sera porté, pas seulement regardé.",
+      "ch": "Pas de parallèle direct ; les anneaux sont ajoutés en 28:23.",
+      "auj": "Quel détail révèle qu’un objet a été pensé pour être porté plutôt qu’exposé ?"
+    },
+    "23": {
+      "c": "Pourquoi placer deux anneaux ? Ils fournissent deux points de liaison aux cordons qui vont jusqu’aux épaules. Le texte les distingue des attaches plus basses décrites ensuite.",
+      "ch": "Pas de parallèle direct ; 28:24 précise la liaison.",
+      "auj": "Quel indice me permet de ne pas confondre les différentes paires d’anneaux ?"
+    },
+    "24": {
+      "c": "Que reçoit chaque anneau ? Un cordon de la paire, avant que l’autre bout soit fixé aux épaules. Ce verset décrit un côté du raccord.",
+      "ch": "Pas de parallèle direct ; le deuxième côté se trouve en 28:25.",
+      "auj": "Puis-je suivre les deux extrémités du lien sans les confondre ?"
+    },
+    "25": {
+      "c": "Comment le pectoral rejoint-il l’éphod ? Les cordons rattachent ses anneaux aux montures d’épaule, sur le devant. La tenue a des pièces distinctes, mais coordonnées.",
+      "ch": "Pas de parallèle direct ; ces montures avaient été introduites en 28:13–14.",
+      "auj": "Quel détail antérieur trouve son utilité seulement à cette étape ?"
+    },
+    "26": {
+      "c": "Où vont les anneaux ajoutés ici ? Sur le bord intérieur du pectoral, face à la pièce qu’ils rejoignent. Le verset ne répète pas simplement les anneaux extérieurs de 28:23.",
+      "ch": "Pas de parallèle direct ; 28:27 nomme ceux qui leur correspondent.",
+      "auj": "Puis-je suivre la différence entre le bord vu de face et celui qui touche l’éphod ?"
+    },
+    "27": {
+      "c": "Où se trouve l’autre paire ? Sur l’éphod, au-dessus de la ceinture. Ce repère permettra d’attacher le bas du pectoral sans déplacer sa position.",
+      "ch": "Pas de parallèle direct ; 28:28 explique l’usage du cordon.",
+      "auj": "Quel repère m’aide à distinguer le raccord du bas de celui aux épaules ?"
+    },
+    "28": {
+      "c": "Pourquoi ajouter ce cordon après les chaînettes d’or ? Il retient le pectoral près de la ceinture pour qu’il ne se sépare pas de l’éphod. Le texte indique explicitement sa fonction.",
+      "ch": "Pas de parallèle direct ; le verset conclut l’assemblage commencé en 28:22.",
+      "auj": "Quel détail de fixation aide l’objet à rester en place pendant le service ?"
+    },
+    "29": {
+      "c": "Qu’est-ce qu’Aaron emporte lorsqu’il entre ? Les noms d’Israël. Le pectoral fait de ses fonctions un service de représentation, pas une manière de montrer son propre nom.",
+      "ch": "Hébreux 7:25 parle de Jésus qui intercède pour les siens.",
+      "auj": "Quel nom ai-je besoin de remettre aujourd’hui au centre de ma prière ?"
+    },
+    "30": {
+      "c": "Le texte explique-t-il leur fonctionnement ? Il les place auprès du cœur d’Aaron et les lie au jugement pour Israël, sans décrire leur forme ni une méthode complète. Ce ne sont pas des instruments à reproduire.",
+      "ch": "Pas de parallèle direct ; Nombres 27:21 relie l’Ourim à une demande de décision devant Dieu.",
+      "auj": "Que puis-je dire avec assurance sur leur rôle, et quel détail dois-je laisser ouvert ?"
+    },
+    "31": {
+      "c": "Quel habit change de palette ? La robe de l’éphod est entièrement bleue, contrairement aux pièces à plusieurs couleurs déjà décrites. Il ne s’agit pas d’un autre nom pour le pectoral.",
+      "ch": "Pas de parallèle direct ; la bordure de cette robe est précisée en 28:33.",
+      "auj": "Quel détail me permet d’identifier la robe parmi les autres vêtements ?"
+    },
+    "32": {
+      "c": "Pourquoi renforcer le passage de la tête ? L’habit doit résister lorsqu’on l’enfile. La comparaison décrit la solidité de l’ouverture, pas la fonction d’une armure de combat.",
+      "ch": "Pas de parallèle direct ; la fonction du bord est donnée explicitement.",
+      "auj": "Quel détail de fabrication répond à un usage répété ?"
+    },
+    "33": {
+      "c": "De quelles grenades s’agit-il ? De formes textiles en fruit cousues au bas de la robe, avec des clochettes entre elles. Le texte décrit la bordure et non des fruits posés sur le vêtement.",
+      "ch": "Pas de parallèle direct ; le son des clochettes sera expliqué en 28:35.",
+      "auj": "Un mot familier désigne-t-il l’objet lui-même ou sa forme ?"
+    },
+    "34": {
+      "c": "Que montre la répétition de cette paire ? L’alternance continue tout autour de l’ourlet. Sa disposition a un effet audible que le prochain verset précise.",
+      "ch": "Pas de parallèle direct ; l’effet du mouvement est repris en 28:35.",
+      "auj": "Qu’est-ce que la répétition des mots me fait percevoir de la forme ou du rythme ?"
+    },
+    "35": {
+      "c": "À quels moments le son est-il entendu ? Quand Aaron entre et quand il sort pour le service. Le texte y associe une protection rituelle mais ne décrit ni une corde ni un moyen de tirer le prêtre hors du sanctuaire.",
+      "ch": "Pas de parallèle direct ; l’indication concerne Aaron dans ce lieu et à ces moments.",
+      "auj": "Puis-je distinguer un détail écrit dans le passage d’un récit ajouté plus tard ?"
+    },
+    "36": {
+      "c": "Que fait lire la plaque au lieu du nom d’Aaron ? L’appartenance à Dieu de ce qui est mis à part pour lui. La fonction du prêtre ne s’affiche pas comme une propriété personnelle.",
+      "ch": "Pas de parallèle direct ; Zacharie 14:20 reprend la même inscription dans une autre vision.",
+      "auj": "Un signe de responsabilité attire-t-il l’attention sur la personne ou sur le service auquel elle est appelée ?"
+    },
+    "37": {
+      "c": "Pourquoi indiquer l’avant de la tiare ? L’inscription est placée de manière visible sur la coiffe. Le verset situe la plaque avant que la suite ne précise son rôle.",
+      "ch": "Pas de parallèle direct ; 28:38 donne le lien avec les offrandes.",
+      "auj": "Quel emplacement met en évidence le message inscrit sur l’objet ?"
+    },
+    "38": {
+      "c": "Quel tort Aaron porte-t-il ici ? Celui qui se rapporte aux offrandes sacrées d’Israël, pas la responsabilité indistincte de chacune de leurs fautes. Le texte associe sa fonction à l’accueil du don devant Dieu.",
+      "ch": "Hébreux 9:11–14 parle de Jésus et de la purification dans un cadre distinct du rite d’Aaron.",
+      "auj": "Quand je parle de porter une charge pour quelqu’un, puis-je dire précisément de quelle charge il s’agit ?"
+    },
+    "39": {
+      "c": "Quelles pièces sont ajoutées à la description ? La tunique, la coiffe et une ceinture brodée. Elles complètent la tenue sans être toutes identiques aux pièces précédentes.",
+      "ch": "Pas de parallèle direct ; les habits des fils seront décrits au verset suivant.",
+      "auj": "Puis-je reconnaître les différentes formes de travail textile derrière un même vêtement ?"
+    },
+    "40": {
+      "c": "Reçoivent-ils exactement la tenue d’Aaron ? Le verset donne pour eux tuniques, ceintures et bonnets. La dignité de leur service est reconnue sans leur attribuer chacun le pectoral d’Aaron.",
+      "ch": "Pas de parallèle direct ; comparer les pièces nommées en 28:4 et 28:40.",
+      "auj": "Comment reconnaître la dignité de rôles différents sans vouloir leur donner tous le même signe ?"
+    },
+    "41": {
+      "c": "Les habits suffisent-ils à installer Aaron et ses fils ? Non : le texte nomme aussi l’onction, la consécration et la mise à part. Ce sont des gestes rattachés au service qui leur est confié.",
+      "ch": "Hébreux 5:4 distingue l’appel reçu de l’honneur qu’on se donnerait soi-même.",
+      "auj": "Quelle différence y a-t-il entre revêtir une tenue et recevoir une responsabilité ?"
+    },
+    "42": {
+      "c": "Quel besoin pratique ce vêtement couvre-t-il ? Garder le corps couvert pendant le service. La consigne concerne cette tenue ; elle ne fait pas du corps un problème en soi.",
+      "ch": "Pas de parallèle direct ; Exode 20:26 aborde aussi la nudité dans le cadre du service à l’autel.",
+      "auj": "Puis-je expliquer une règle de tenue sans transformer la pudeur en mépris du corps ?"
+    },
+    "43": {
+      "c": "Quand ces vêtements doivent-ils être portés ? Quand Aaron et ses fils entrent dans la tente ou s’approchent de l’autel pour servir. La gravité de la sanction reste liée à cet office, pas aux tenues de tous les lecteurs.",
+      "ch": "Hébreux 9:6 distingue aussi ceux qui entraient régulièrement dans le premier espace pour servir.",
+      "auj": "Avant d’étendre une règle, ai-je identifié qui doit l’observer, pour quel service et où ?"
+    }
   }
 }

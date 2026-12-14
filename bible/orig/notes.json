@@ -64986,5 +64986,621 @@
       "tr": "arba'im yom ve'arba'im laylah",
       "note": "Hébreu : « Quarante jours et quarante nuits. »"
     }
+  ],
+  "1:25:1": [
+    {
+      "fr": "L'Éternel parla à Moïse",
+      "heb": "וַיְדַבֵּר יְהוָה אֶל מֹשֶׁה",
+      "tr": "vayedabber YHWH el Mosheh",
+      "note": "Hébreu : « YHWH parla à Moïse. »"
+    }
+  ],
+  "1:25:2": [
+    {
+      "fr": "de bon coeur",
+      "heb": "יִדְּבֶנּוּ לִבּוֹ",
+      "tr": "yiddevennu libbo",
+      "note": "Hébreu : « Son cœur le pousse à donner. »"
+    }
+  ],
+  "1:25:3": [
+    {
+      "fr": "de l'or, de l'argent",
+      "heb": "זָהָב וָכֶסֶף",
+      "tr": "zahav vakhesef",
+      "note": "Hébreu : « Or et argent », premiers métaux mentionnés."
+    }
+  ],
+  "1:25:4": [
+    {
+      "fr": "du fin lin",
+      "heb": "וְשֵׁשׁ",
+      "tr": "veshesh",
+      "note": "Hébreu : « Et du fin lin », une fibre pour les étoffes."
+    }
+  ],
+  "1:25:5": [
+    {
+      "fr": "des peaux de dauphins",
+      "heb": "וְעֹרֹת תְּחָשִׁים",
+      "tr": "ve'orot teḥashim",
+      "note": "Hébreu : « Peaux de teḥashim » ; l’identification exacte est incertaine."
+    }
+  ],
+  "1:25:6": [
+    {
+      "fr": "de l'huile pour le chandelier",
+      "heb": "שֶׁמֶן לַמָּאֹר",
+      "tr": "shemen lamma'or",
+      "note": "Hébreu : « Huile pour l’éclairage. »"
+    }
+  ],
+  "1:25:7": [
+    {
+      "fr": "de l'éphod et du pectoral",
+      "heb": "לָאֵפֹד וְלַחֹשֶׁן",
+      "tr": "la'efod velaḥoshen",
+      "note": "Hébreu : « Pour l’éphod et pour le pectoral », deux pièces du vêtement sacerdotal."
+    }
+  ],
+  "1:25:8": [
+    {
+      "fr": "j'habiterai au milieu d'eux",
+      "heb": "וְשָׁכַנְתִּי בְּתוֹכָם",
+      "tr": "veshakhanti betokham",
+      "note": "Hébreu : « Et j’habiterai parmi eux. »"
+    }
+  ],
+  "1:25:9": [
+    {
+      "fr": "d'après le modèle",
+      "heb": "תַּבְנִית הַמִּשְׁכָּן",
+      "tr": "tavnit hammishkan",
+      "note": "Hébreu : « Le modèle de la demeure », ou tabernacle."
+    }
+  ],
+  "1:25:10": [
+    {
+      "fr": "une arche de bois d'acacia",
+      "heb": "אֲרוֹן עֲצֵי שִׁטִּים",
+      "tr": "aron atsei shittim",
+      "note": "Hébreu : « Un coffre en bois d’acacia. »"
+    }
+  ],
+  "1:25:11": [
+    {
+      "fr": "en dedans et en dehors",
+      "heb": "מִבַּיִת וּמִחוּץ",
+      "tr": "mibbayit umiḥuts",
+      "note": "Hébreu : « À l’intérieur et à l’extérieur. »"
+    }
+  ],
+  "1:25:12": [
+    {
+      "fr": "quatre anneaux d'or",
+      "heb": "אַרְבַּע טַבְּעֹת זָהָב",
+      "tr": "arba tabbe'ot zahav",
+      "note": "Hébreu : « Quatre anneaux d’or. »"
+    }
+  ],
+  "1:25:13": [
+    {
+      "fr": "des barres de bois d'acacia",
+      "heb": "בַדֵּי עֲצֵי שִׁטִּים",
+      "tr": "vaddei atsei shittim",
+      "note": "Hébreu : « Barres en bois d’acacia. »"
+    }
+  ],
+  "1:25:14": [
+    {
+      "fr": "pour qu'elles servent à porter l'arche",
+      "heb": "לָשֵׂאת אֶת הָאָרֹן",
+      "tr": "laset et ha'aron",
+      "note": "Hébreu : « Pour porter le coffre. »"
+    }
+  ],
+  "1:25:15": [
+    {
+      "fr": "n'en seront point retirées",
+      "heb": "לֹא יָסֻרוּ מִמֶּנּוּ",
+      "tr": "lo yasuru mimmennu",
+      "note": "Hébreu : « Elles ne s’en écarteront pas. »"
+    }
+  ],
+  "1:25:16": [
+    {
+      "fr": "le témoignage",
+      "heb": "אֵת הָעֵדֻת",
+      "tr": "et ha'edut",
+      "note": "Hébreu : « Le témoignage », ici ce que Dieu donnera à déposer dans l’arche."
+    }
+  ],
+  "1:25:17": [
+    {
+      "fr": "un propitiatoire d'or pur",
+      "heb": "כַפֹּרֶת זָהָב טָהוֹר",
+      "tr": "kapporet zahav tahor",
+      "note": "Hébreu : « Une kapporet d’or pur », la plaque au-dessus de l’arche."
+    }
+  ],
+  "1:25:18": [
+    {
+      "fr": "deux chérubins d'or",
+      "heb": "שְׁנַיִם כְּרֻבִים זָהָב",
+      "tr": "shenayim keruvim zahav",
+      "note": "Hébreu : « Deux chérubins en or », figures du sanctuaire."
+    }
+  ],
+  "1:25:19": [
+    {
+      "fr": "à ses deux extrémités",
+      "heb": "עַל שְׁנֵי קְצוֹתָיו",
+      "tr": "al shenei qetsotav",
+      "note": "Hébreu : « Sur ses deux extrémités. »"
+    }
+  ],
+  "1:25:20": [
+    {
+      "fr": "la face tournée vers le propitiatoire",
+      "heb": "אֶל הַכַּפֹּרֶת",
+      "tr": "el hakkapporet",
+      "note": "Hébreu : « Vers la plaque de l’arche. »"
+    }
+  ],
+  "1:25:21": [
+    {
+      "fr": "sur l'arche",
+      "heb": "עַל הָאָרֹן",
+      "tr": "al ha'aron",
+      "note": "Hébreu : « Sur le coffre. »"
+    }
+  ],
+  "1:25:22": [
+    {
+      "fr": "je me rencontrerai avec toi",
+      "heb": "וְנוֹעַדְתִּי לְךָ שָׁם",
+      "tr": "veno'adti lekha sham",
+      "note": "Hébreu : « Et je te rencontrerai là. »"
+    }
+  ],
+  "1:25:23": [
+    {
+      "fr": "une table de bois d'acacia",
+      "heb": "שֻׁלְחָן עֲצֵי שִׁטִּים",
+      "tr": "shulḥan atsei shittim",
+      "note": "Hébreu : « Une table en bois d’acacia. »"
+    }
+  ],
+  "1:25:24": [
+    {
+      "fr": "une bordure d'or",
+      "heb": "זֵר זָהָב",
+      "tr": "zer zahav",
+      "note": "Hébreu : « Une moulure / bordure d’or. »"
+    }
+  ],
+  "1:25:25": [
+    {
+      "fr": "un rebord de quatre doigts",
+      "heb": "מִסְגֶּרֶת טֹפַח",
+      "tr": "misgeret tofaḥ",
+      "note": "Hébreu : « Un cadre d’une largeur de main », mesure rendue par quatre doigts."
+    }
+  ],
+  "1:25:26": [
+    {
+      "fr": "à ses quatre pieds",
+      "heb": "לְאַרְבַּע רַגְלָיו",
+      "tr": "learba raglav",
+      "note": "Hébreu : « À ses quatre pieds. »"
+    }
+  ],
+  "1:25:27": [
+    {
+      "fr": "pour porter la table",
+      "heb": "לָשֵׂאת אֶת הַשֻּׁלְחָן",
+      "tr": "laset et hashshulḥan",
+      "note": "Hébreu : « Pour porter la table. »"
+    }
+  ],
+  "1:25:28": [
+    {
+      "fr": "elles serviront à porter la table",
+      "heb": "וְנִשָּׂא בָם אֶת הַשֻּׁלְחָן",
+      "tr": "venissa vam et hashshulḥan",
+      "note": "Hébreu : « Et l’on portera la table avec elles. »"
+    }
+  ],
+  "1:25:29": [
+    {
+      "fr": "pour servir aux libations",
+      "heb": "אֲשֶׁר יֻסַּךְ בָּהֵן",
+      "tr": "asher yussakh bahen",
+      "note": "Hébreu : « Avec lesquels on versera », à propos des offrandes liquides."
+    }
+  ],
+  "1:25:30": [
+    {
+      "fr": "les pains de proposition",
+      "heb": "לֶחֶם פָּנִים",
+      "tr": "leḥem panim",
+      "note": "Hébreu : « Pain de la face / de la présence », placé devant Dieu."
+    }
+  ],
+  "1:25:31": [
+    {
+      "fr": "un chandelier d'or pur",
+      "heb": "מְנֹרַת זָהָב טָהוֹר",
+      "tr": "menorat zahav tahor",
+      "note": "Hébreu : « Un lampadaire d’or pur », la menorah."
+    }
+  ],
+  "1:25:32": [
+    {
+      "fr": "Six branches",
+      "heb": "וְשִׁשָּׁה קָנִים",
+      "tr": "veshishshah qanim",
+      "note": "Hébreu : « Et six branches / tiges. »"
+    }
+  ],
+  "1:25:33": [
+    {
+      "fr": "en forme d'amande",
+      "heb": "גְבִעִים מְשֻׁקָּדִים",
+      "tr": "gevi'im meshuqqadim",
+      "note": "Hébreu : « Coupelles façonnées comme des amandes / fleurs d’amandier. »"
+    }
+  ],
+  "1:25:34": [
+    {
+      "fr": "quatre calices",
+      "heb": "אַרְבָּעָה גְבִעִים",
+      "tr": "arba'ah gevi'im",
+      "note": "Hébreu : « Quatre coupelles. »"
+    }
+  ],
+  "1:25:35": [
+    {
+      "fr": "sous deux des branches",
+      "heb": "תַּחַת שְׁנֵי הַקָּנִים",
+      "tr": "taḥat shenei haqqanim",
+      "note": "Hébreu : « Sous les deux branches. »"
+    }
+  ],
+  "1:25:36": [
+    {
+      "fr": "d'une même pièce",
+      "heb": "מִקְשָׁה אַחַת",
+      "tr": "miqshah aḥat",
+      "note": "Hébreu : « Un seul ouvrage de métal travaillé. »"
+    }
+  ],
+  "1:25:37": [
+    {
+      "fr": "ses sept lampes",
+      "heb": "נֵרֹתֶיהָ שִׁבְעָה",
+      "tr": "neroteha shiv'ah",
+      "note": "Hébreu : « Ses lampes, au nombre de sept. »"
+    }
+  ],
+  "1:25:38": [
+    {
+      "fr": "Ses mouchettes",
+      "heb": "וּמַלְקָחֶיהָ",
+      "tr": "umalqaḥeha",
+      "note": "Hébreu : « Et ses pinces », outils utilisés avec les lampes."
+    }
+  ],
+  "1:25:39": [
+    {
+      "fr": "un talent d'or pur",
+      "heb": "כִּכָּר זָהָב טָהוֹר",
+      "tr": "kikkar zahav tahor",
+      "note": "Hébreu : « Un talent d’or pur », mesure de poids ancienne."
+    }
+  ],
+  "1:25:40": [
+    {
+      "fr": "le modèle qui t'est montré",
+      "heb": "בְּתַבְנִיתָם",
+      "tr": "betavnitam",
+      "note": "Hébreu : « Selon leur modèle. »"
+    }
+  ],
+  "1:26:1": [
+    {
+      "fr": "dix tapis",
+      "heb": "עֶשֶׂר יְרִיעֹת",
+      "tr": "eser yeri'ot",
+      "note": "Hébreu : « Dix tentures », plutôt que des tapis de sol."
+    }
+  ],
+  "1:26:2": [
+    {
+      "fr": "la mesure sera la même",
+      "heb": "מִדָּה אַחַת",
+      "tr": "middah aḥat",
+      "note": "Hébreu : « Une même mesure. »"
+    }
+  ],
+  "1:26:3": [
+    {
+      "fr": "Cinq de ces tapis seront joints",
+      "heb": "חֲמֵשׁ הַיְרִיעֹת",
+      "tr": "ḥamesh hayyeri'ot",
+      "note": "Hébreu : « Cinq tentures. »"
+    }
+  ],
+  "1:26:4": [
+    {
+      "fr": "des lacets bleus",
+      "heb": "לֻלְאֹת תְּכֵלֶת",
+      "tr": "lule'ot tekhelet",
+      "note": "Hébreu : « Des boucles de fil bleu. »"
+    }
+  ],
+  "1:26:5": [
+    {
+      "fr": "ces lacets se correspondront",
+      "heb": "מַקְבִּילֹת הַלֻּלָאֹת",
+      "tr": "maqbilot hallula'ot",
+      "note": "Hébreu : « Les boucles en vis-à-vis. »"
+    }
+  ],
+  "1:26:6": [
+    {
+      "fr": "le tabernacle formera un tout",
+      "heb": "וְהָיָה הַמִּשְׁכָּן אֶחָד",
+      "tr": "vehayah hammishkan eḥad",
+      "note": "Hébreu : « Et la demeure sera une. »"
+    }
+  ],
+  "1:26:7": [
+    {
+      "fr": "pour servir de tente",
+      "heb": "לְאֹהֶל עַל הַמִּשְׁכָּן",
+      "tr": "le'ohel al hammishkan",
+      "note": "Hébreu : « Pour une tente au-dessus de la demeure. »"
+    }
+  ],
+  "1:26:8": [
+    {
+      "fr": "de trente coudées",
+      "heb": "שְׁלֹשִׁים בָּאַמָּה",
+      "tr": "sheloshim ba'amah",
+      "note": "Hébreu : « Trente coudées. »"
+    }
+  ],
+  "1:26:9": [
+    {
+      "fr": "tu redoubleras le sixième tapis",
+      "heb": "וְכָפַלְתָּ אֶת הַיְרִיעָה הַשִּׁשִּׁית",
+      "tr": "vekhafalta et hayyeri'ah hashshishshit",
+      "note": "Hébreu : « Et tu replieras la sixième tenture. »"
+    }
+  ],
+  "1:26:10": [
+    {
+      "fr": "cinquante lacets",
+      "heb": "חֲמִשִּׁים לֻלָאֹת",
+      "tr": "ḥamishshim lula'ot",
+      "note": "Hébreu : « Cinquante boucles. »"
+    }
+  ],
+  "1:26:11": [
+    {
+      "fr": "agrafes d'airain",
+      "heb": "קַרְסֵי נְחֹשֶׁת",
+      "tr": "qarsei neḥoshet",
+      "note": "Hébreu : « Agrafes de cuivre ou de bronze », airain chez Segond."
+    }
+  ],
+  "1:26:12": [
+    {
+      "fr": "sur le derrière du tabernacle",
+      "heb": "עַל אֲחֹרֵי הַמִּשְׁכָּן",
+      "tr": "al aḥorei hammishkan",
+      "note": "Hébreu : « Sur l’arrière de la demeure. »"
+    }
+  ],
+  "1:26:13": [
+    {
+      "fr": "pour le couvrir",
+      "heb": "לְכַסֹּתוֹ",
+      "tr": "lekhasoto",
+      "note": "Hébreu : « Pour le couvrir. »"
+    }
+  ],
+  "1:26:14": [
+    {
+      "fr": "une couverture de peaux de dauphins",
+      "heb": "וּמִכְסֵה עֹרֹת תְּחָשִׁים",
+      "tr": "umikhseh orot teḥashim",
+      "note": "Hébreu : « Couverture en peaux de teḥashim », espèce incertaine."
+    }
+  ],
+  "1:26:15": [
+    {
+      "fr": "placées debout",
+      "heb": "עֹמְדִים",
+      "tr": "omedim",
+      "note": "Hébreu : « Debout / dressés », parlant des panneaux de bois."
+    }
+  ],
+  "1:26:16": [
+    {
+      "fr": "dix coudées",
+      "heb": "עֶשֶׂר אַמּוֹת",
+      "tr": "eser ammot",
+      "note": "Hébreu : « Dix coudées. »"
+    }
+  ],
+  "1:26:17": [
+    {
+      "fr": "deux tenons",
+      "heb": "שְׁתֵּי יָדוֹת",
+      "tr": "shetei yadot",
+      "note": "Hébreu : Littéralement « deux mains », ici deux saillies d’assemblage."
+    }
+  ],
+  "1:26:18": [
+    {
+      "fr": "du côté du midi",
+      "heb": "לִפְאַת נֶגְבָּה",
+      "tr": "lif'at negbah",
+      "note": "Hébreu : « Sur le côté orienté au sud. »"
+    }
+  ],
+  "1:26:19": [
+    {
+      "fr": "deux bases sous chaque planche",
+      "heb": "שְׁנֵי אֲדָנִים",
+      "tr": "shenei adanim",
+      "note": "Hébreu : « Deux socles », sous un panneau."
+    }
+  ],
+  "1:26:20": [
+    {
+      "fr": "le côté du nord",
+      "heb": "לִפְאַת צָפוֹן",
+      "tr": "lif'at tsafon",
+      "note": "Hébreu : « Sur le côté nord. »"
+    }
+  ],
+  "1:26:21": [
+    {
+      "fr": "leurs quarante bases d'argent",
+      "heb": "אַדְנֵיהֶם כָּסֶף",
+      "tr": "adneihem kasef",
+      "note": "Hébreu : « Leurs socles en argent. »"
+    }
+  ],
+  "1:26:22": [
+    {
+      "fr": "du côté de l'occident",
+      "heb": "יָמָּה",
+      "tr": "yammah",
+      "note": "Hébreu : « Vers la mer », direction de l’ouest dans cette description."
+    }
+  ],
+  "1:26:23": [
+    {
+      "fr": "pour les angles du tabernacle",
+      "heb": "לִמְקֻצְעֹת הַמִּשְׁכָּן",
+      "tr": "limquts'ot hammishkan",
+      "note": "Hébreu : « Pour les angles de la demeure. »"
+    }
+  ],
+  "1:26:24": [
+    {
+      "fr": "bien liées à leur sommet",
+      "heb": "עַל רֹאשׁוֹ",
+      "tr": "al rosho",
+      "note": "Hébreu : « À son sommet », dans la description des angles."
+    }
+  ],
+  "1:26:25": [
+    {
+      "fr": "soit seize bases",
+      "heb": "שִׁשָּׁה עָשָׂר אֲדָנִים",
+      "tr": "shishshah asar adanim",
+      "note": "Hébreu : « Seize socles. »"
+    }
+  ],
+  "1:26:26": [
+    {
+      "fr": "cinq barres",
+      "heb": "בְרִיחִם עֲצֵי שִׁטִּים חֲמִשָּׁה",
+      "tr": "veriḥim atsei shittim ḥamishshah",
+      "note": "Hébreu : « Cinq barres transversales en bois d’acacia. »"
+    }
+  ],
+  "1:26:27": [
+    {
+      "fr": "second côté du tabernacle",
+      "heb": "לְקַרְשֵׁי צֶלַע הַמִּשְׁכָּן הַשֵּׁנִית",
+      "tr": "leqarshei tsela hammishkan hashshenit",
+      "note": "Hébreu : « Pour les planches du deuxième flanc de la demeure. »"
+    }
+  ],
+  "1:26:28": [
+    {
+      "fr": "La barre du milieu",
+      "heb": "וְהַבְּרִיחַ הַתִּיכֹן",
+      "tr": "vehabberiaḥ hattikhon",
+      "note": "Hébreu : « Et la barre centrale. »"
+    }
+  ],
+  "1:26:29": [
+    {
+      "fr": "leurs anneaux qui recevront les barres",
+      "heb": "בָּתִּים לַבְּרִיחִם",
+      "tr": "battim labberiḥim",
+      "note": "Hébreu : Littéralement « logements pour les barres », c’est-à-dire des supports."
+    }
+  ],
+  "1:26:30": [
+    {
+      "fr": "Tu dresseras le tabernacle",
+      "heb": "וַהֲקֵמֹתָ אֶת הַמִּשְׁכָּן",
+      "tr": "vahaqemota et hammishkan",
+      "note": "Hébreu : « Et tu dresseras la demeure. »"
+    }
+  ],
+  "1:26:31": [
+    {
+      "fr": "Tu feras un voile",
+      "heb": "וְעָשִׂיתָ פָרֹכֶת",
+      "tr": "ve'asita farokhet",
+      "note": "Hébreu : « Et tu feras un voile de séparation. »"
+    }
+  ],
+  "1:26:32": [
+    {
+      "fr": "sur quatre colonnes d'acacia",
+      "heb": "עַל אַרְבָּעָה עַמּוּדֵי שִׁטִּים",
+      "tr": "al arba'ah ammudei shittim",
+      "note": "Hébreu : « Sur quatre colonnes d’acacia. »"
+    }
+  ],
+  "1:26:33": [
+    {
+      "fr": "entre le lieu saint et le lieu très saint",
+      "heb": "בֵּין הַקֹּדֶשׁ וּבֵין קֹדֶשׁ הַקֳּדָשִׁים",
+      "tr": "bein haqqodesh uvein qodesh haqqodashim",
+      "note": "Hébreu : « Entre le saint et le saint des saints », deux espaces du sanctuaire."
+    }
+  ],
+  "1:26:34": [
+    {
+      "fr": "dans le lieu très saint",
+      "heb": "בְּקֹדֶשׁ הַקֳּדָשִׁים",
+      "tr": "beqodesh haqqodashim",
+      "note": "Hébreu : « Dans le saint des saints. »"
+    }
+  ],
+  "1:26:35": [
+    {
+      "fr": "le chandelier en face de la table",
+      "heb": "הַמְּנֹרָה נֹכַח הַשֻּׁלְחָן",
+      "tr": "hammenorah nokhaḥ hashshulḥan",
+      "note": "Hébreu : « Le lampadaire en face de la table. »"
+    }
+  ],
+  "1:26:36": [
+    {
+      "fr": "pour l'entrée de la tente",
+      "heb": "לְפֶתַח הָאֹהֶל",
+      "tr": "lefetaḥ ha'ohel",
+      "note": "Hébreu : « Pour l’ouverture de la tente. »"
+    }
+  ],
+  "1:26:37": [
+    {
+      "fr": "cinq bases d'airain",
+      "heb": "חֲמִשָּׁה אַדְנֵי נְחֹשֶׁת",
+      "tr": "ḥamishshah adnei neḥoshet",
+      "note": "Hébreu : « Cinq socles de cuivre ou de bronze. »"
+    }
   ]
 }

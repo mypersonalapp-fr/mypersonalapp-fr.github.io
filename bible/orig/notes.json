@@ -71778,5 +71778,69 @@
       "tr": "lehavdil",
       "note": "Hébreu : « pour distinguer », le but pédagogique donné à la fin."
     }
+  ],
+  "2:12:1": [
+    {
+      "fr": "parla à Moïse",
+      "heb": "וַיְדַבֵּר יְהוָה",
+      "tr": "vayedabber YHWH",
+      "note": "Hébreu : « et le Seigneur parla »."
+    }
+  ],
+  "2:12:2": [
+    {
+      "fr": "elle sera impure pendant sept jours",
+      "heb": "וְטָמְאָה שִׁבְעַת יָמִים",
+      "tr": "vetame’ah shiv‘at yamim",
+      "note": "Hébreu : « elle sera rituellement impure sept jours »."
+    }
+  ],
+  "2:12:3": [
+    {
+      "fr": "Le huitième jour",
+      "heb": "וּבַיּוֹם הַשְּׁמִינִי",
+      "tr": "uvayyom hashshemini",
+      "note": "Hébreu : « et au huitième jour »."
+    }
+  ],
+  "2:12:4": [
+    {
+      "fr": "les jours de sa purification",
+      "heb": "יְמֵי טָהֳרָהּ",
+      "tr": "yeme tohorah",
+      "note": "Hébreu : « les jours de sa purification », la période à terminer avant le retour au sanctuaire."
+    }
+  ],
+  "2:12:5": [
+    {
+      "fr": "impure pendant deux semaines",
+      "heb": "וְטָמְאָה שְׁבֻעַיִם",
+      "tr": "vetame’ah shevu‘ayim",
+      "note": "Hébreu : « elle sera rituellement impure deux semaines »."
+    }
+  ],
+  "2:12:6": [
+    {
+      "fr": "pour un fils ou pour une fille",
+      "heb": "לְבֵן אוֹ לְבַת",
+      "tr": "leven o levat",
+      "note": "Hébreu : « pour un fils ou pour une fille »."
+    }
+  ],
+  "2:12:7": [
+    {
+      "fr": "elle sera purifiée du flux de son sang",
+      "heb": "וְטָהֲרָה מִמְּקֹר דָּמֶיהָ",
+      "tr": "vetaharah mimmeqor dameha",
+      "note": "Hébreu : « elle sera purifiée de la source de son sang », dans le cadre du rite."
+    }
+  ],
+  "2:12:8": [
+    {
+      "fr": "elle n'a pas de quoi se procurer un agneau",
+      "heb": "לֹא תִמְצָא יָדָהּ דֵּי שֶׂה",
+      "tr": "lo timtsa yadah de seh",
+      "note": "Hébreu : Littéralement « sa main ne trouve pas assez pour un animal du petit bétail », c’est-à-dire qu’elle n’en a pas les moyens."
+    }
   ]
 }

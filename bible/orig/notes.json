@@ -72314,5 +72314,461 @@
       "tr": "letaharo o letamme’o",
       "note": "Hébreu : « pour le déclarer pur ou impur », au sujet de l’objet concerné."
     }
+  ],
+  "2:14:1": [
+    {
+      "fr": "parla à Moïse",
+      "heb": "וַיְדַבֵּר יְהוָה",
+      "tr": "vayedabber YHWH",
+      "note": "Hébreu : « et le Seigneur parla »."
+    }
+  ],
+  "2:14:2": [
+    {
+      "fr": "le jour de sa purification",
+      "heb": "בְּיוֹם טָהֳרָתוֹ",
+      "tr": "beyom tohorato",
+      "note": "Hébreu : « au jour de sa purification »."
+    }
+  ],
+  "2:14:3": [
+    {
+      "fr": "sortira du camp",
+      "heb": "מִחוּץ לַמַּחֲנֶה",
+      "tr": "miḥuts lammaḥaneh",
+      "note": "Hébreu : « à l’extérieur du camp »."
+    }
+  ],
+  "2:14:4": [
+    {
+      "fr": "deux oiseaux vivants et purs",
+      "heb": "שְׁתֵּי צִפֳּרִים חַיּוֹת טְהֹרוֹת",
+      "tr": "shete tsipporim ḥayyot tehorot",
+      "note": "Hébreu : « deux oiseaux vivants et purs »."
+    }
+  ],
+  "2:14:5": [
+    {
+      "fr": "de l'eau vive",
+      "heb": "מַיִם חַיִּים",
+      "tr": "mayim ḥayyim",
+      "note": "Hébreu : « eau vive », eau fraîche ou courante dans ce cadre."
+    }
+  ],
+  "2:14:6": [
+    {
+      "fr": "l'oiseau vivant",
+      "heb": "הַצִּפֹּר הַחַיָּה",
+      "tr": "hatsippor haḥayyah",
+      "note": "Hébreu : « l’oiseau vivant », le second dans cette scène."
+    }
+  ],
+  "2:14:7": [
+    {
+      "fr": "il lâchera dans les champs",
+      "heb": "וְשִׁלַּח אֶת הַצִּפֹּר הַחַיָּה",
+      "tr": "veshillaḥ et hatsippor haḥayyah",
+      "note": "Hébreu : « et il relâchera l’oiseau vivant » ; la fin du verset indique les champs."
+    }
+  ],
+  "2:14:8": [
+    {
+      "fr": "hors de sa tente",
+      "heb": "מִחוּץ לְאָהֳלוֹ",
+      "tr": "miḥuts le’oholo",
+      "note": "Hébreu : « à l’extérieur de sa tente », distinct de l’extérieur du camp."
+    }
+  ],
+  "2:14:9": [
+    {
+      "fr": "ses sourcils",
+      "heb": "גַּבֹּת עֵינָיו",
+      "tr": "gabbot ‘enav",
+      "note": "Hébreu : « les sourcils de ses yeux »."
+    }
+  ],
+  "2:14:10": [
+    {
+      "fr": "un log d'huile",
+      "heb": "וְלֹג אֶחָד שָׁמֶן",
+      "tr": "velog eḥad shamen",
+      "note": "Hébreu : « une mesure d’huile », le log étant une mesure ancienne."
+    }
+  ],
+  "2:14:11": [
+    {
+      "fr": "à l'entrée de la tente d'assignation",
+      "heb": "פֶּתַח אֹהֶל מוֹעֵד",
+      "tr": "petaḥ ohel mo‘ed",
+      "note": "Hébreu : « entrée de la tente de la rencontre »."
+    }
+  ],
+  "2:14:12": [
+    {
+      "fr": "en sacrifice de culpabilité",
+      "heb": "לְאָשָׁם",
+      "tr": "le’asham",
+      "note": "Hébreu : « pour le sacrifice de culpabilité », nom du rite utilisé ici."
+    }
+  ],
+  "2:14:13": [
+    {
+      "fr": "la victime est pour le sacrificateur",
+      "heb": "לַכֹּהֵן",
+      "tr": "lakkohen",
+      "note": "Hébreu : « pour le prêtre », attribution de l’offrande dans le cadre du rite."
+    }
+  ],
+  "2:14:14": [
+    {
+      "fr": "de celui qui se purifie",
+      "heb": "הַמִּטַּהֵר",
+      "tr": "hammittaher",
+      "note": "Hébreu : « celui qui se fait purifier », la personne en cours de réintégration."
+    }
+  ],
+  "2:14:15": [
+    {
+      "fr": "dans le creux de sa main gauche",
+      "heb": "כַּף הַכֹּהֵן הַשְּׂמָאלִית",
+      "tr": "kaf hakkohen hassema’lit",
+      "note": "Hébreu : « paume gauche du prêtre »."
+    }
+  ],
+  "2:14:16": [
+    {
+      "fr": "sept fois l'aspersion",
+      "heb": "שֶׁבַע פְּעָמִים",
+      "tr": "sheva‘ pe‘amim",
+      "note": "Hébreu : « sept fois », indique le nombre d’aspersions prescrit."
+    }
+  ],
+  "2:14:17": [
+    {
+      "fr": "par-dessus le sang",
+      "heb": "עַל דַּם הָאָשָׁם",
+      "tr": "‘al dam ha’asham",
+      "note": "Hébreu : « sur le sang du sacrifice de culpabilité »."
+    }
+  ],
+  "2:14:18": [
+    {
+      "fr": "sur la tête de celui qui se purifie",
+      "heb": "עַל רֹאשׁ הַמִּטַּהֵר",
+      "tr": "‘al rosh hammittaher",
+      "note": "Hébreu : « sur la tête de celui qui se fait purifier »."
+    }
+  ],
+  "2:14:19": [
+    {
+      "fr": "Ensuite il égorgera l'holocauste",
+      "heb": "וְאַחַר יִשְׁחַט אֶת הָעֹלָה",
+      "tr": "ve’aḥar yishḥat et ha‘olah",
+      "note": "Hébreu : « et ensuite il égorgera l’holocauste »."
+    }
+  ],
+  "2:14:20": [
+    {
+      "fr": "et il sera pur",
+      "heb": "וְטָהֵר",
+      "tr": "vetaher",
+      "note": "Hébreu : « et il sera pur », formule de clôture du rite."
+    }
+  ],
+  "2:14:21": [
+    {
+      "fr": "ses ressources soient insuffisantes",
+      "heb": "וְאֵין יָדוֹ מַשֶּׂגֶת",
+      "tr": "ve’en yado masseget",
+      "note": "Hébreu : « et sa main n’atteint pas », manière de dire que ses moyens ne suffisent pas."
+    }
+  ],
+  "2:14:22": [
+    {
+      "fr": "selon ses ressources",
+      "heb": "אֲשֶׁר תַּשִּׂיג יָדוֹ",
+      "tr": "asher tassig yado",
+      "note": "Hébreu : « ce que sa main peut atteindre », c’est-à-dire ce qu’elle peut se procurer."
+    }
+  ],
+  "2:14:23": [
+    {
+      "fr": "il apportera pour sa purification",
+      "heb": "לְטָהֳרָתוֹ",
+      "tr": "letahorato",
+      "note": "Hébreu : « pour sa purification », le but de l’apport."
+    }
+  ],
+  "2:14:24": [
+    {
+      "fr": "l'agneau pour le sacrifice de culpabilité",
+      "heb": "כֶּבֶשׂ הָאָשָׁם",
+      "tr": "kevesh ha’asham",
+      "note": "Hébreu : « l’agneau du sacrifice de culpabilité »."
+    }
+  ],
+  "2:14:25": [
+    {
+      "fr": "sur le gros orteil de son pied droit",
+      "heb": "וְעַל בֹּהֶן רַגְלוֹ הַיְמָנִית",
+      "tr": "ve‘al bohen raglo hayemanit",
+      "note": "Hébreu : « sur le gros orteil de son pied droit »."
+    }
+  ],
+  "2:14:26": [
+    {
+      "fr": "dans le creux de sa main gauche",
+      "heb": "כַּף הַכֹּהֵן הַשְּׂמָאלִית",
+      "tr": "kaf hakkohen hassema’lit",
+      "note": "Hébreu : « paume gauche du prêtre »."
+    }
+  ],
+  "2:14:27": [
+    {
+      "fr": "sept fois",
+      "heb": "שֶׁבַע פְּעָמִים",
+      "tr": "sheva‘ pe‘amim",
+      "note": "Hébreu : « sept fois », nombre maintenu pour cette aspersion."
+    }
+  ],
+  "2:14:28": [
+    {
+      "fr": "à la place où il a mis du sang",
+      "heb": "עַל מְקוֹם דַּם הָאָשָׁם",
+      "tr": "‘al meqom dam ha’asham",
+      "note": "Hébreu : « à l’endroit du sang de l’offrande de culpabilité »."
+    }
+  ],
+  "2:14:29": [
+    {
+      "fr": "afin de faire pour lui l'expiation",
+      "heb": "לְכַפֵּר עָלָיו",
+      "tr": "lekhapper ‘alav",
+      "note": "Hébreu : « pour faire expiation pour lui »."
+    }
+  ],
+  "2:14:30": [
+    {
+      "fr": "qu'il a pu se procurer",
+      "heb": "מֵאֲשֶׁר תַּשִּׂיג יָדוֹ",
+      "tr": "me’asher tassig yado",
+      "note": "Hébreu : « parmi ce que sa main a pu atteindre », selon ses moyens."
+    }
+  ],
+  "2:14:31": [
+    {
+      "fr": "l'un en sacrifice d'expiation, l'autre en holocauste",
+      "heb": "אֶת הָאֶחָד חַטָּאת וְאֶת הָאֶחָד עֹלָה",
+      "tr": "et ha’eḥad ḥattat ve’et ha’eḥad ‘olah",
+      "note": "Hébreu : « l’un comme offrande pour le péché et l’autre comme holocauste »."
+    }
+  ],
+  "2:14:32": [
+    {
+      "fr": "dont les ressources sont insuffisantes",
+      "heb": "אֲשֶׁר לֹא תַשִּׂיג יָדוֹ",
+      "tr": "asher lo tassig yado",
+      "note": "Hébreu : « dont la main ne peut atteindre », ici dont les moyens sont insuffisants."
+    }
+  ],
+  "2:14:33": [
+    {
+      "fr": "à Moïse et à Aaron",
+      "heb": "אֶל מֹשֶׁה וְאֶל אַהֲרֹן",
+      "tr": "el Mosheh ve’el Aharon",
+      "note": "Hébreu : « à Moïse et à Aaron »."
+    }
+  ],
+  "2:14:34": [
+    {
+      "fr": "une plaie de lèpre sur une maison",
+      "heb": "נֶגַע צָרָעַת בְּבֵית",
+      "tr": "nega‘ tsara‘at beveit",
+      "note": "Hébreu : « atteinte de tsara‘at dans une maison »."
+    }
+  ],
+  "2:14:35": [
+    {
+      "fr": "comme une plaie",
+      "heb": "כְּנֶגַע",
+      "tr": "kenega‘",
+      "note": "Hébreu : « comme une atteinte », formule de ressemblance, non de certitude."
+    }
+  ],
+  "2:14:36": [
+    {
+      "fr": "qu'on vide la maison",
+      "heb": "וּפִנּוּ אֶת הַבַּיִת",
+      "tr": "ufinnu et habbayit",
+      "note": "Hébreu : « et ils videront la maison »."
+    }
+  ],
+  "2:14:37": [
+    {
+      "fr": "sur les murs de la maison",
+      "heb": "בְּקִירֹת הַבַּיִת",
+      "tr": "beqirot habbayit",
+      "note": "Hébreu : « dans les murs de la maison », lieu où le prêtre regarde."
+    }
+  ],
+  "2:14:38": [
+    {
+      "fr": "il fera fermer la maison",
+      "heb": "וְהִסְגִּיר אֶת הַבַּיִת",
+      "tr": "vehisgir et habbayit",
+      "note": "Hébreu : « et il fermera la maison », pour la durée fixée."
+    }
+  ],
+  "2:14:39": [
+    {
+      "fr": "y retournera le septième jour",
+      "heb": "וְשָׁב הַכֹּהֵן בַּיּוֹם הַשְּׁבִיעִי",
+      "tr": "veshav hakkohen bayyom hashevi‘i",
+      "note": "Hébreu : « et le prêtre reviendra au septième jour »."
+    }
+  ],
+  "2:14:40": [
+    {
+      "fr": "hors de la ville",
+      "heb": "אֶל מִחוּץ לָעִיר",
+      "tr": "el miḥuts la‘ir",
+      "note": "Hébreu : « à l’extérieur de la ville »."
+    }
+  ],
+  "2:14:41": [
+    {
+      "fr": "la poussière qu'on aura râclée",
+      "heb": "הֶעָפָר אֲשֶׁר הִקְצוּ",
+      "tr": "he‘afar asher hiqtsu",
+      "note": "Hébreu : « la poussière ou l’enduit qu’ils ont raclé »."
+    }
+  ],
+  "2:14:42": [
+    {
+      "fr": "d'autres pierres",
+      "heb": "אֲבָנִים אֲחֵרוֹת",
+      "tr": "avanim aḥerot",
+      "note": "Hébreu : « d’autres pierres », qui remplacent celles retirées."
+    }
+  ],
+  "2:14:43": [
+    {
+      "fr": "Si la plaie revient",
+      "heb": "וְאִם יָשׁוּב הַנֶּגַע",
+      "tr": "ve’im yashuv hannega‘",
+      "note": "Hébreu : « et si l’atteinte revient »."
+    }
+  ],
+  "2:14:44": [
+    {
+      "fr": "une lèpre invétérée dans la maison",
+      "heb": "צָרַעַת מַמְאֶרֶת הִוא בַּבָּיִת",
+      "tr": "tsara‘at mam’eret hi babbayit",
+      "note": "Hébreu : « c’est une atteinte tenace dans la maison », selon les termes du chapitre."
+    }
+  ],
+  "2:14:45": [
+    {
+      "fr": "On abattra la maison",
+      "heb": "וְנָתַץ אֶת הַבַּיִת",
+      "tr": "venatats et habbayit",
+      "note": "Hébreu : « et l’on démolira la maison »."
+    }
+  ],
+  "2:14:46": [
+    {
+      "fr": "impur jusqu'au soir",
+      "heb": "יִטְמָא עַד הָעָרֶב",
+      "tr": "yitma ad ha‘arev",
+      "note": "Hébreu : « sera impur jusqu’au soir », statut rituel à durée limitée."
+    }
+  ],
+  "2:14:47": [
+    {
+      "fr": "lavera aussi ses vêtements",
+      "heb": "יְכַבֵּס אֶת בְּגָדָיו",
+      "tr": "yekhabbes et begadav",
+      "note": "Hébreu : « il lavera ses vêtements », consigne répétée pour les deux cas."
+    }
+  ],
+  "2:14:48": [
+    {
+      "fr": "il déclarera la maison pure",
+      "heb": "וְטִהַר הַכֹּהֵן אֶת הַבַּיִת",
+      "tr": "vetihar hakkohen et habbayit",
+      "note": "Hébreu : « et le prêtre déclarera la maison pure »."
+    }
+  ],
+  "2:14:49": [
+    {
+      "fr": "pour purifier la maison",
+      "heb": "לְחַטֵּא אֶת הַבַּיִת",
+      "tr": "leḥatte et habbayit",
+      "note": "Hébreu : « pour purifier la maison », emploi rituel du verbe."
+    }
+  ],
+  "2:14:50": [
+    {
+      "fr": "sur un vase de terre",
+      "heb": "אֶל כְּלִי חֶרֶשׂ",
+      "tr": "el keli ḥeres",
+      "note": "Hébreu : « dans ou vers un récipient en terre cuite », selon la formulation."
+    }
+  ],
+  "2:14:51": [
+    {
+      "fr": "sept fois l'aspersion sur la maison",
+      "heb": "וְהִזָּה אֶל הַבַּיִת שֶׁבַע פְּעָמִים",
+      "tr": "vehizzah el habbayit sheva‘ pe‘amim",
+      "note": "Hébreu : « et il aspergera la maison sept fois »."
+    }
+  ],
+  "2:14:52": [
+    {
+      "fr": "Il purifiera la maison",
+      "heb": "וְחִטֵּא אֶת הַבַּיִת",
+      "tr": "veḥitte et habbayit",
+      "note": "Hébreu : « et il purifiera la maison », qualification du rite."
+    }
+  ],
+  "2:14:53": [
+    {
+      "fr": "elle sera pure",
+      "heb": "וְטָהֵר",
+      "tr": "vetaher",
+      "note": "Hébreu : « et elle sera pure », conclusion au sujet de la maison."
+    }
+  ],
+  "2:14:54": [
+    {
+      "fr": "et pour la teigne",
+      "heb": "וְלַנָּתֶק",
+      "tr": "velannateq",
+      "note": "Hébreu : « et pour le neteq », atteinte de la tête ou de la barbe rendue ici par « teigne »."
+    }
+  ],
+  "2:14:55": [
+    {
+      "fr": "des vêtements et des maisons",
+      "heb": "הַבֶּגֶד וְלַבָּיִת",
+      "tr": "habbeged velabbayit",
+      "note": "Hébreu : « du vêtement et de la maison »."
+    }
+  ],
+  "2:14:56": [
+    {
+      "fr": "les dartres et les taches",
+      "heb": "וְלַסַּפַּחַת וְלַבֶּהָרֶת",
+      "tr": "velassappaḥat velabbaheret",
+      "note": "Hébreu : « pour la dartre et pour la tache », noms descriptifs de marques."
+    }
+  ],
+  "2:14:57": [
+    {
+      "fr": "elle enseigne",
+      "heb": "לְהוֹרֹת",
+      "tr": "lehorot",
+      "note": "Hébreu : « pour enseigner » ou « pour indiquer », le but du récapitulatif."
+    }
   ]
 }

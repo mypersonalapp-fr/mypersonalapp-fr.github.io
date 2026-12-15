@@ -73674,5 +73674,301 @@
       "tr": "ushmartem et mishmarti",
       "note": "Hébreu : Littéralement « et vous garderez ce que je vous charge de garder »."
     }
+  ],
+  "2:19:1": [
+    {
+      "fr": "parla à Moïse",
+      "heb": "וַיְדַבֵּר יְהוָה",
+      "tr": "vayedabber YHWH",
+      "note": "Hébreu : « et le Seigneur parla »."
+    }
+  ],
+  "2:19:2": [
+    {
+      "fr": "Soyez saints, car je suis saint",
+      "heb": "קְדֹשִׁים תִּהְיוּ כִּי קָדוֹשׁ אֲנִי",
+      "tr": "qedoshim tihyu ki qadosh ani",
+      "note": "Hébreu : « vous serez saints, car moi, je suis saint »."
+    }
+  ],
+  "2:19:3": [
+    {
+      "fr": "respectera sa mère et son père",
+      "heb": "אִמּוֹ וְאָבִיו תִּירָאוּ",
+      "tr": "immo ve’aviv tira’u",
+      "note": "Hébreu : « vous témoignerez de la révérence à votre mère et à votre père », la mère étant nommée en premier."
+    }
+  ],
+  "2:19:4": [
+    {
+      "fr": "les idoles",
+      "heb": "הָאֱלִילִים",
+      "tr": "ha’elilim",
+      "note": "Hébreu : « les idoles », celles vers lesquelles le peuple ne doit pas se tourner."
+    }
+  ],
+  "2:19:5": [
+    {
+      "fr": "un sacrifice d'actions de grâces",
+      "heb": "זֶבַח שְׁלָמִים",
+      "tr": "zevaḥ shelamim",
+      "note": "Hébreu : « sacrifice de communion », catégorie que la Segond appelle « actions de grâces »."
+    }
+  ],
+  "2:19:6": [
+    {
+      "fr": "ou le lendemain",
+      "heb": "וּמִמָּחֳרָת",
+      "tr": "umimmaḥorat",
+      "note": "Hébreu : « et le lendemain »."
+    }
+  ],
+  "2:19:7": [
+    {
+      "fr": "une chose infecte",
+      "heb": "פִּגּוּל הוּא",
+      "tr": "piggul hu",
+      "note": "Hébreu : « c’est une chose rejetée », qualification rituelle de l’offrande dans ce cas."
+    }
+  ],
+  "2:19:8": [
+    {
+      "fr": "ce qui est consacré à l'Éternel",
+      "heb": "קֹדֶשׁ יְהוָה",
+      "tr": "qodesh YHWH",
+      "note": "Hébreu : « ce qui est saint pour le Seigneur »."
+    }
+  ],
+  "2:19:9": [
+    {
+      "fr": "un coin de ton champ",
+      "heb": "פְּאַת שָׂדְךָ",
+      "tr": "pe’at sadekha",
+      "note": "Hébreu : « le bord de ton champ », la portion laissée lors de la récolte."
+    }
+  ],
+  "2:19:10": [
+    {
+      "fr": "au pauvre et à l'étranger",
+      "heb": "לֶעָנִי וְלַגֵּר",
+      "tr": "le‘ani velagger",
+      "note": "Hébreu : « pour le pauvre et le résident étranger »."
+    }
+  ],
+  "2:19:11": [
+    {
+      "fr": "ni de mensonge ni de tromperie",
+      "heb": "וְלֹא תְכַחֲשׁוּ וְלֹא תְשַׁקְּרוּ",
+      "tr": "velo tekhaḥashu velo teshaqqeru",
+      "note": "Hébreu : « et vous ne nierez pas faussement et ne mentirez pas »."
+    }
+  ],
+  "2:19:12": [
+    {
+      "fr": "faussement par mon nom",
+      "heb": "בִשְׁמִי לַשָּׁקֶר",
+      "tr": "vishmi lashshaqer",
+      "note": "Hébreu : « par mon nom pour le mensonge »."
+    }
+  ],
+  "2:19:13": [
+    {
+      "fr": "le salaire du mercenaire",
+      "heb": "פְּעֻלַּת שָׂכִיר",
+      "tr": "pe‘ullat sakhir",
+      "note": "Hébreu : « salaire du travailleur embauché », que le français ancien appelle ici « mercenaire »."
+    }
+  ],
+  "2:19:14": [
+    {
+      "fr": "rien qui puisse le faire tomber",
+      "heb": "מִכְשֹׁל",
+      "tr": "mikhshol",
+      "note": "Hébreu : « obstacle qui fait trébucher »."
+    }
+  ],
+  "2:19:15": [
+    {
+      "fr": "selon la justice",
+      "heb": "בְּצֶדֶק",
+      "tr": "betsedeq",
+      "note": "Hébreu : « avec justice », la manière de juger exigée."
+    }
+  ],
+  "2:19:16": [
+    {
+      "fr": "contre le sang de ton prochain",
+      "heb": "עַל דַּם רֵעֶךָ",
+      "tr": "‘al dam re‘ekha",
+      "note": "Hébreu : « sur le sang de ton prochain », expression dont le sens exact est discuté."
+    }
+  ],
+  "2:19:17": [
+    {
+      "fr": "reprendre ton prochain",
+      "heb": "הוֹכֵחַ תּוֹכִיחַ אֶת עֲמִיתֶךָ",
+      "tr": "hokheaḥ tokhiaḥ et ‘amitekha",
+      "note": "Hébreu : « tu reprendras ton prochain », la répétition renforce l’exhortation."
+    }
+  ],
+  "2:19:18": [
+    {
+      "fr": "Tu aimeras ton prochain comme toi-même",
+      "heb": "וְאָהַבְתָּ לְרֵעֲךָ כָּמוֹךָ",
+      "tr": "ve’ahavta lere‘akha kamokha",
+      "note": "Hébreu : « et tu aimeras ton prochain comme toi-même »."
+    }
+  ],
+  "2:19:19": [
+    {
+      "fr": "un vêtement tissé de deux espèces de fils",
+      "heb": "וּבֶגֶד כִּלְאַיִם שַׁעַטְנֵז",
+      "tr": "uveged kil’ayim sha‘atnez",
+      "note": "Hébreu : « et un vêtement de mélange », nommé sha‘atnez dans le texte."
+    }
+  ],
+  "2:19:20": [
+    {
+      "fr": "une esclave fiancée à un autre homme",
+      "heb": "שִׁפְחָה נֶחֱרֶפֶת לְאִישׁ",
+      "tr": "shifḥah neḥerefet le’ish",
+      "note": "Hébreu : « une femme esclave rattachée à un homme » ; le statut précis est difficile à rendre."
+    }
+  ],
+  "2:19:21": [
+    {
+      "fr": "un bélier en sacrifice de culpabilité",
+      "heb": "אֵיל אָשָׁם",
+      "tr": "eil asham",
+      "note": "Hébreu : « bélier pour l’offrande de culpabilité »."
+    }
+  ],
+  "2:19:22": [
+    {
+      "fr": "lui sera pardonné",
+      "heb": "וְנִסְלַח לוֹ",
+      "tr": "venislaḥ lo",
+      "note": "Hébreu : « et il lui sera pardonné », le pronom vise l’homme dont la faute est nommée."
+    }
+  ],
+  "2:19:23": [
+    {
+      "fr": "pendant trois ans",
+      "heb": "שָׁלֹשׁ שָׁנִים",
+      "tr": "shalosh shanim",
+      "note": "Hébreu : « trois années », durée pendant laquelle le fruit n’est pas mangé."
+    }
+  ],
+  "2:19:24": [
+    {
+      "fr": "consacrés à l'Éternel au milieu des réjouissances",
+      "heb": "קֹדֶשׁ הִלּוּלִים לַיהוָה",
+      "tr": "qodesh hillulim laYHWH",
+      "note": "Hébreu : « chose consacrée, louanges pour le Seigneur »."
+    }
+  ],
+  "2:19:25": [
+    {
+      "fr": "La cinquième année",
+      "heb": "וּבַשָּׁנָה הַחֲמִישִׁת",
+      "tr": "uvashshanah haḥamishit",
+      "note": "Hébreu : « et la cinquième année »."
+    }
+  ],
+  "2:19:26": [
+    {
+      "fr": "pour en tirer des pronostics",
+      "heb": "לֹא תְנַחֲשׁוּ וְלֹא תְעוֹנֵנוּ",
+      "tr": "lo tenaḥashu velo te‘onenu",
+      "note": "Hébreu : « ne pratiquez pas la divination ni la recherche de présages » ; la Segond explicite par les serpents et les nuages."
+    }
+  ],
+  "2:19:27": [
+    {
+      "fr": "les coins de ta barbe",
+      "heb": "פְּאַת זְקָנֶךָ",
+      "tr": "pe’at zeqanekha",
+      "note": "Hébreu : « le bord de ta barbe »."
+    }
+  ],
+  "2:19:28": [
+    {
+      "fr": "pour un mort",
+      "heb": "לָנֶפֶשׁ",
+      "tr": "lanefesh",
+      "note": "Hébreu : « pour une personne », ici comprise comme une personne décédée dans le contexte du deuil."
+    }
+  ],
+  "2:19:29": [
+    {
+      "fr": "en la livrant à la prostitution",
+      "heb": "לְהַזְנוֹתָהּ",
+      "tr": "lehaznotah",
+      "note": "Hébreu : « en la faisant se prostituer », l’action est imputée à celui qui la livre."
+    }
+  ],
+  "2:19:30": [
+    {
+      "fr": "mes sabbats",
+      "heb": "שַׁבְּתֹתַי",
+      "tr": "shabbetotai",
+      "note": "Hébreu : « mes sabbats », au pluriel."
+    }
+  ],
+  "2:19:31": [
+    {
+      "fr": "ni vers les devins",
+      "heb": "וְאֶל הַיִּדְּעֹנִים",
+      "tr": "ve’el hayyidde‘onim",
+      "note": "Hébreu : « et vers ceux qui prétendent détenir une connaissance occulte », associés ici aux évocateurs d’esprits."
+    }
+  ],
+  "2:19:32": [
+    {
+      "fr": "devant les cheveux blancs",
+      "heb": "מִפְּנֵי שֵׂיבָה",
+      "tr": "mippene sevah",
+      "note": "Hébreu : « devant la vieillesse », exprimée par l’image des cheveux blancs."
+    }
+  ],
+  "2:19:33": [
+    {
+      "fr": "vous ne l'opprimerez point",
+      "heb": "לֹא תוֹנוּ אֹתוֹ",
+      "tr": "lo tonu oto",
+      "note": "Hébreu : « vous ne le maltraiterez pas », à propos du résident étranger."
+    }
+  ],
+  "2:19:34": [
+    {
+      "fr": "vous l'aimerez comme vous-mêmes",
+      "heb": "וְאָהַבְתָּ לוֹ כָּמוֹךָ",
+      "tr": "ve’ahavta lo kamokha",
+      "note": "Hébreu : « et tu l’aimeras comme toi-même »."
+    }
+  ],
+  "2:19:35": [
+    {
+      "fr": "ni dans les poids",
+      "heb": "בַּמִּשְׁקָל",
+      "tr": "bammishqal",
+      "note": "Hébreu : « dans le poids » ou « dans la pesée »."
+    }
+  ],
+  "2:19:36": [
+    {
+      "fr": "des balances justes",
+      "heb": "מֹאזְנֵי צֶדֶק",
+      "tr": "mozene tsedeq",
+      "note": "Hébreu : « balances de justice », des balances honnêtes qui donnent la bonne mesure."
+    }
+  ],
+  "2:19:37": [
+    {
+      "fr": "vous les mettrez en pratique",
+      "heb": "וַעֲשִׂיתֶם אֹתָם",
+      "tr": "va‘asitem otam",
+      "note": "Hébreu : « et vous les accomplirez »."
+    }
   ]
 }

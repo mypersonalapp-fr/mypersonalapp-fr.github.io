@@ -73306,5 +73306,133 @@
       "tr": "aḥat bashshanah",
       "note": "Hébreu : « une fois dans l’année », fréquence prescrite pour ce rite."
     }
+  ],
+  "2:17:1": [
+    {
+      "fr": "parla à Moïse",
+      "heb": "וַיְדַבֵּר יְהוָה",
+      "tr": "vayedabber YHWH",
+      "note": "Hébreu : « et le Seigneur parla »."
+    }
+  ],
+  "2:17:2": [
+    {
+      "fr": "à tous les enfants d'Israël",
+      "heb": "וְאֶל כָּל בְּנֵי יִשְׂרָאֵל",
+      "tr": "ve’el kol bene Yisra’el",
+      "note": "Hébreu : « à tous les enfants d’Israël »."
+    }
+  ],
+  "2:17:3": [
+    {
+      "fr": "dans le camp ou hors du camp",
+      "heb": "בַּמַּחֲנֶה",
+      "tr": "bammaḥaneh",
+      "note": "Hébreu : « dans le camp » ; la suite du verset ajoute aussi le cas hors du camp."
+    }
+  ],
+  "2:17:4": [
+    {
+      "fr": "le sang sera imputé à cet homme",
+      "heb": "דָּם יֵחָשֵׁב לָאִישׁ הַהוּא",
+      "tr": "dam yeḥashev la’ish hahu",
+      "note": "Hébreu : « le sang sera compté à cet homme », formule qui lui impute la responsabilité du geste."
+    }
+  ],
+  "2:17:5": [
+    {
+      "fr": "en sacrifices d'actions de grâces",
+      "heb": "זִבְחֵי שְׁלָמִים",
+      "tr": "zivḥe shelamim",
+      "note": "Hébreu : « sacrifices de communion », catégorie que la Segond appelle « actions de grâces »."
+    }
+  ],
+  "2:17:6": [
+    {
+      "fr": "sur l'autel de l'Éternel",
+      "heb": "עַל מִזְבַּח יְהוָה",
+      "tr": "‘al mizbaḥ YHWH",
+      "note": "Hébreu : « sur l’autel du Seigneur »."
+    }
+  ],
+  "2:17:7": [
+    {
+      "fr": "aux boucs",
+      "heb": "לַשְּׂעִירִם",
+      "tr": "lasse‘irim",
+      "note": "Hébreu : « aux boucs » ; ici le contexte en fait des figures auxquelles les sacrifices étaient adressés."
+    }
+  ],
+  "2:17:8": [
+    {
+      "fr": "des étrangers qui séjournent au milieu d'eux",
+      "heb": "וּמִן הַגֵּר אֲשֶׁר יָגוּר בְּתוֹכָם",
+      "tr": "umin hagger asher yagur betokham",
+      "note": "Hébreu : « parmi les résidents étrangers qui vivent au milieu d’eux »."
+    }
+  ],
+  "2:17:9": [
+    {
+      "fr": "cet homme-là sera retranché",
+      "heb": "וְנִכְרַת הָאִישׁ הַהוּא",
+      "tr": "venikhrat ha’ish hahu",
+      "note": "Hébreu : « cet homme sera retranché », formule de sanction dont le mécanisme n’est pas exposé ici."
+    }
+  ],
+  "2:17:10": [
+    {
+      "fr": "je tournerai ma face contre",
+      "heb": "וְנָתַתִּי פָנַי",
+      "tr": "venatatti fanay",
+      "note": "Hébreu : « et je placerai ma face contre », formule où Dieu dit s’opposer à quelqu’un."
+    }
+  ],
+  "2:17:11": [
+    {
+      "fr": "l'âme de la chair est dans le sang",
+      "heb": "נֶפֶשׁ הַבָּשָׂר בַּדָּם הִוא",
+      "tr": "nefesh habbasar baddam hi",
+      "note": "Hébreu : « la vie de la chair est dans le sang » ; nefesh désigne ici la vie de l’être vivant."
+    }
+  ],
+  "2:17:12": [
+    {
+      "fr": "l'étranger qui séjourne au milieu de vous",
+      "heb": "וְהַגֵּר הַגָּר בְּתוֹכְכֶם",
+      "tr": "vehagger haggar betokhekhem",
+      "note": "Hébreu : « et le résident étranger qui vit au milieu de vous »."
+    }
+  ],
+  "2:17:13": [
+    {
+      "fr": "le couvrira de poussière",
+      "heb": "וְכִסָּהוּ בֶּעָפָר",
+      "tr": "vekhissahu be‘afar",
+      "note": "Hébreu : « et il le couvrira de terre », le pronom vise le sang."
+    }
+  ],
+  "2:17:14": [
+    {
+      "fr": "l'âme de toute chair",
+      "heb": "נֶפֶשׁ כָּל בָּשָׂר",
+      "tr": "nefesh kol basar",
+      "note": "Hébreu : « la vie de tout être de chair », le sens de nefesh dans ce contexte."
+    }
+  ],
+  "2:17:15": [
+    {
+      "fr": "d'une bête morte ou déchirée",
+      "heb": "נְבֵלָה וּטְרֵפָה",
+      "tr": "nevelah uterefah",
+      "note": "Hébreu : « carcasse et bête déchirée », deux cas distingués dans la formulation."
+    }
+  ],
+  "2:17:16": [
+    {
+      "fr": "elle portera la peine de sa faute",
+      "heb": "וְנָשָׂא עֲוֺנוֹ",
+      "tr": "venasa ‘avono",
+      "note": "Hébreu : « et il portera sa faute », formule de responsabilité."
+    }
   ]
 }

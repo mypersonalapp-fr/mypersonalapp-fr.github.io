@@ -142962,5 +142962,4805 @@
       "tr": "veya‘al",
       "note": "Hébreu : et qu’il monte"
     }
+  ],
+  "17:9:31": [
+    {
+      "fr": "dans la fange",
+      "heb": "בַּשַּׁחַת",
+      "tr": "bashshaḥat",
+      "note": "Hébreu : dans la fosse, la boue"
+    }
+  ],
+  "17:9:32": [
+    {
+      "fr": "ensemble en justice",
+      "heb": "נָבוֹא יַחְדָּו בַּמִּשְׁפָּט",
+      "tr": "nāvô’ yaḥdāv bammishpāt",
+      "note": "Hébreu : venir ensemble en jugement"
+    }
+  ],
+  "17:9:33": [
+    {
+      "fr": "d'arbitre",
+      "heb": "מוֹכִיחַ",
+      "tr": "môkhîaḥ",
+      "note": "Hébreu : arbitre, celui qui tranche"
+    }
+  ],
+  "17:9:34": [
+    {
+      "fr": "ses terreurs ne me troublent plus",
+      "heb": "וְאֵמָתוֹ אַל תְּבַעֲתַנִּי",
+      "tr": "ve’ēmātô ’al teva‘ătannî",
+      "note": "Hébreu : que sa terreur ne m’épouvante pas"
+    }
+  ],
+  "17:9:35": [
+    {
+      "fr": "je parlerai",
+      "heb": "אַדַבְּרָה",
+      "tr": "’ădabbərāh",
+      "note": "Hébreu : je parlerai"
+    }
+  ],
+  "17:10:1": [
+    {
+      "fr": "dans l'amertume de mon âme",
+      "heb": "בְּמַר נַפְשִׁי",
+      "tr": "bemar nafshî",
+      "note": "Hébreu : dans l’amertume de mon être"
+    }
+  ],
+  "17:10:2": [
+    {
+      "fr": "Ne me condamne pas",
+      "heb": "אַל תַּרְשִׁיעֵנִי",
+      "tr": "’al tarshî‘ēnî",
+      "note": "Hébreu : ne me déclare pas coupable"
+    }
+  ],
+  "17:10:3": [
+    {
+      "fr": "l'ouvrage de tes mains",
+      "heb": "יְגִיעַ כַּפֶּיךָ",
+      "tr": "yegîa‘ kappêkha",
+      "note": "Hébreu : l’ouvrage de tes mains"
+    }
+  ],
+  "17:10:4": [
+    {
+      "fr": "des yeux de chair",
+      "heb": "הַעֵינֵי בָשָׂר",
+      "tr": "ha‘ênê vāsār",
+      "note": "Hébreu : des yeux de chair ?"
+    }
+  ],
+  "17:10:5": [
+    {
+      "fr": "Tes jours sont-ils comme les jours de l'homme",
+      "heb": "הֲכִימֵי אֱנוֹשׁ יָמֶיךָ",
+      "tr": "hakîmê ’ĕnôsh yāmêkha",
+      "note": "Hébreu : tes jours sont-ils comme ceux du mortel ?"
+    }
+  ],
+  "17:10:6": [
+    {
+      "fr": "tu recherches mon iniquité",
+      "heb": "תְבַקֵּשׁ לַעֲוֺנִי",
+      "tr": "tevaqqēsh la‘ăvōnî",
+      "note": "Hébreu : tu cherches ma faute"
+    }
+  ],
+  "17:10:7": [
+    {
+      "fr": "je ne suis pas coupable",
+      "heb": "לֹא אֶרְשָׁע",
+      "tr": "lō’ ’ershā‘",
+      "note": "Hébreu : je ne suis pas coupable"
+    }
+  ],
+  "17:10:8": [
+    {
+      "fr": "Tes mains m'ont formé",
+      "heb": "יָדֶיךָ עִצְּבוּנִי",
+      "tr": "yādêkha ‘itstsevûnî",
+      "note": "Hébreu : tes mains m’ont façonné"
+    }
+  ],
+  "17:10:9": [
+    {
+      "fr": "comme de l'argile",
+      "heb": "כַחֹמֶר",
+      "tr": "kaḥōmer",
+      "note": "Hébreu : comme l’argile"
+    }
+  ],
+  "17:10:10": [
+    {
+      "fr": "comme du lait",
+      "heb": "כֶחָלָב",
+      "tr": "keḥālāv",
+      "note": "Hébreu : comme du lait"
+    }
+  ],
+  "17:10:11": [
+    {
+      "fr": "de peau et de chair",
+      "heb": "עוֹר וּבָשָׂר",
+      "tr": "‘ôr ûvāsār",
+      "note": "Hébreu : peau et chair"
+    }
+  ],
+  "17:10:12": [
+    {
+      "fr": "ta grâce avec la vie",
+      "heb": "חַיִּים וָחֶסֶד",
+      "tr": "ḥayyîm vāḥesed",
+      "note": "Hébreu : vie et bonté fidèle"
+    }
+  ],
+  "17:10:13": [
+    {
+      "fr": "tu cachais dans ton coeur",
+      "heb": "צָפַנְתָּ בִלְבָבֶךָ",
+      "tr": "tsāfantā vilvāvekha",
+      "note": "Hébreu : tu as caché dans ton cœur"
+    }
+  ],
+  "17:10:14": [
+    {
+      "fr": "Si je pèche",
+      "heb": "אִם חָטָאתִי",
+      "tr": "’im ḥātā’tî",
+      "note": "Hébreu : si j’ai péché"
+    }
+  ],
+  "17:10:15": [
+    {
+      "fr": "je n'ose lever la tête",
+      "heb": "לֹא אֶשָּׂא רֹאשִׁי",
+      "tr": "lō’ ’essā’ rō’shî",
+      "note": "Hébreu : je ne lève pas ma tête"
+    }
+  ],
+  "17:10:16": [
+    {
+      "fr": "comme un lion",
+      "heb": "כַּשַּׁחַל",
+      "tr": "kashshaḥal",
+      "note": "Hébreu : comme un lion"
+    }
+  ],
+  "17:10:17": [
+    {
+      "fr": "de nouveaux témoins",
+      "heb": "תְּחַדֵּשׁ עֵדֶיךָ נֶגְדִּי",
+      "tr": "teḥaddēsh ‘ēdekha negdî",
+      "note": "Hébreu : tu renouvelles tes témoins contre moi"
+    }
+  ],
+  "17:10:18": [
+    {
+      "fr": "Pourquoi m'as-tu fait sortir",
+      "heb": "וְלָמָּה מֵרֶחֶם הֹצֵאתָנִי",
+      "tr": "velāmmāh mēreḥem hôtsē’tānî",
+      "note": "Hébreu : pourquoi m’as-tu fait sortir du ventre ?"
+    }
+  ],
+  "17:10:19": [
+    {
+      "fr": "comme si je n'eusse pas existé",
+      "heb": "כַּאֲשֶׁר לֹא הָיִיתִי אֶהְיֶה",
+      "tr": "ka’ăsher lō’ hāyîtî ’ehyeh",
+      "note": "Hébreu : je serais comme si je n’avais pas existé"
+    }
+  ],
+  "17:10:20": [
+    {
+      "fr": "que je respire un peu",
+      "heb": "וְאַבְלִיגָה מְּעָט",
+      "tr": "ve’avlîgāh me‘āt",
+      "note": "Hébreu : que j’aie un peu de répit"
+    }
+  ],
+  "17:10:21": [
+    {
+      "fr": "le pays des ténèbres",
+      "heb": "אֶרֶץ חֹשֶׁךְ",
+      "tr": "’erets ḥōshekh",
+      "note": "Hébreu : le pays de l’obscurité"
+    }
+  ],
+  "17:10:22": [
+    {
+      "fr": "la lumière est semblable aux ténèbres",
+      "heb": "וַתֹּפַע כְּמוֹ אֹפֶל",
+      "tr": "vatōfa‘ kemô ’ōfel",
+      "note": "Hébreu : elle brille comme l’obscurité"
+    }
+  ],
+  "17:11:1": [
+    {
+      "fr": "Tsophar de Naama",
+      "heb": "צֹפַר הַנַּעֲמָתִי",
+      "tr": "Tsofar hanNa‘ămātî",
+      "note": "Hébreu : Tsophar le Naamathite"
+    }
+  ],
+  "17:11:2": [
+    {
+      "fr": "Cette multitude de paroles",
+      "heb": "הֲרֹב דְּבָרִים",
+      "tr": "harōv devārîm",
+      "note": "Hébreu : cette abondance de paroles ?"
+    }
+  ],
+  "17:11:3": [
+    {
+      "fr": "Tes vains propos",
+      "heb": "בַּדֶּיךָ",
+      "tr": "baddekha",
+      "note": "Hébreu : tes paroles creuses"
+    }
+  ],
+  "17:11:4": [
+    {
+      "fr": "Ma manière de voir est juste",
+      "heb": "זַךְ לִקְחִי",
+      "tr": "zakh liqḥî",
+      "note": "Hébreu : mon enseignement est pur"
+    }
+  ],
+  "17:11:5": [
+    {
+      "fr": "si Dieu voulait parler",
+      "heb": "מִי יִתֵּן אֱלוֹהַּ דַּבֵּר",
+      "tr": "mî yittēn ’ĕlôah dabbēr",
+      "note": "Hébreu : si seulement Dieu parlait"
+    }
+  ],
+  "17:11:6": [
+    {
+      "fr": "les secrets de sa sagesse",
+      "heb": "תַּעֲלֻמוֹת חָכְמָה",
+      "tr": "ta‘ălumôt ḥokhmāh",
+      "note": "Hébreu : les secrets de sagesse"
+    }
+  ],
+  "17:11:7": [
+    {
+      "fr": "sonder les pensées de Dieu",
+      "heb": "הַחֵקֶר אֱלוֹהַ תִּמְצָא",
+      "tr": "haḥēqer ’ĕlôah timtsā’",
+      "note": "Hébreu : trouver ce qui se sonde de Dieu ?"
+    }
+  ],
+  "17:11:8": [
+    {
+      "fr": "Plus profonde que le séjour des morts",
+      "heb": "עֲמֻקָּה מִשְּׁאוֹל",
+      "tr": "‘ămuqqāh mishshe’ôl",
+      "note": "Hébreu : plus profonde que le shéol"
+    }
+  ],
+  "17:11:9": [
+    {
+      "fr": "plus large que la mer",
+      "heb": "וּרְחָבָה מִנִּי יָם",
+      "tr": "ûreḥāvāh minnî yām",
+      "note": "Hébreu : et plus large que la mer"
+    }
+  ],
+  "17:11:10": [
+    {
+      "fr": "qui s'y opposera",
+      "heb": "וּמִי יְשִׁיבֶנּוּ",
+      "tr": "ûmî yeshîvennû",
+      "note": "Hébreu : et qui le fera revenir ?"
+    }
+  ],
+  "17:11:11": [
+    {
+      "fr": "il connaît les vicieux",
+      "heb": "הוּא יָדַע מְתֵי שָׁוְא",
+      "tr": "hû’ yāda‘ metê shāv’",
+      "note": "Hébreu : il connaît les hommes trompeurs"
+    }
+  ],
+  "17:11:12": [
+    {
+      "fr": "le petit d'un âne sauvage",
+      "heb": "וְעַיִר פֶּרֶא",
+      "tr": "‘ayir pere’",
+      "note": "Hébreu : un petit d’âne sauvage"
+    }
+  ],
+  "17:11:13": [
+    {
+      "fr": "dirige ton coeur",
+      "heb": "הֲכִינוֹתָ לִבֶּךָ",
+      "tr": "hăkhînôtā libbekhā",
+      "note": "Hébreu : tu disposes ton cœur"
+    }
+  ],
+  "17:11:14": [
+    {
+      "fr": "ne laisse pas habiter l'injustice",
+      "heb": "וְאַל תַּשְׁכֵּן בְּאֹהָלֶיךָ עַוְלָה",
+      "tr": "ve’al tashkēn be’ohālêkha ‘avlāh",
+      "note": "Hébreu : ne laisse pas l’injustice habiter dans tes tentes"
+    }
+  ],
+  "17:11:15": [
+    {
+      "fr": "sans crainte",
+      "heb": "וְלֹא תִירָא",
+      "tr": "velō’ tîrā’",
+      "note": "Hébreu : et tu n’auras pas peur"
+    }
+  ],
+  "17:11:16": [
+    {
+      "fr": "comme des eaux écoulées",
+      "heb": "כְּמַיִם עָבְרוּ",
+      "tr": "kemayim ‘āverû",
+      "note": "Hébreu : comme des eaux qui ont passé"
+    }
+  ],
+  "17:11:17": [
+    {
+      "fr": "comme la lumière du matin",
+      "heb": "כַּבֹּקֶר",
+      "tr": "kabbōqer",
+      "note": "Hébreu : comme le matin"
+    }
+  ],
+  "17:11:18": [
+    {
+      "fr": "tu reposeras en sûreté",
+      "heb": "לָבֶטַח תִּשְׁכָּב",
+      "tr": "lāvetaḥ tishkāv",
+      "note": "Hébreu : tu te coucheras en sécurité"
+    }
+  ],
+  "17:11:19": [
+    {
+      "fr": "sans que personne ne te trouble",
+      "heb": "וְאֵין מַחֲרִיד",
+      "tr": "ve’ên maḥărîd",
+      "note": "Hébreu : et personne n’effraie"
+    }
+  ],
+  "17:11:20": [
+    {
+      "fr": "Pour eux point de refuge",
+      "heb": "וּמָנוֹס אָבַד מִנְהֶם",
+      "tr": "ûmānôs ’āvad minhem",
+      "note": "Hébreu : et le refuge disparaît pour eux"
+    }
+  ],
+  "17:12:1": [
+    {
+      "fr": "Job prit la parole",
+      "heb": "וַיַּעַן אִיּוֹב",
+      "tr": "vayya‘an ’Iyyôv",
+      "note": "Hébreu : et Job répondit"
+    }
+  ],
+  "17:12:2": [
+    {
+      "fr": "avec vous doit mourir la sagesse",
+      "heb": "וְעִמָּכֶם תָּמוּת חָכְמָה",
+      "tr": "ve‘immākhem tāmût ḥokhmāh",
+      "note": "Hébreu : et avec vous mourra la sagesse"
+    }
+  ],
+  "17:12:3": [
+    {
+      "fr": "Je ne vous suis point inférieur",
+      "heb": "לֹא נֹפֵל אָנֹכִי מִכֶּם",
+      "tr": "lō’ nōfēl ’ānōkhî mikkem",
+      "note": "Hébreu : je ne vous suis pas inférieur"
+    }
+  ],
+  "17:12:4": [
+    {
+      "fr": "un objet de raillerie",
+      "heb": "שְׂחֹק לְרֵעֵהוּ אֶהְיֶה",
+      "tr": "seḥōq lerē‘ēhû ’ehyeh",
+      "note": "Hébreu : je deviens une risée pour mon proche"
+    }
+  ],
+  "17:12:5": [
+    {
+      "fr": "le pied chancelle",
+      "heb": "לְמוֹעֲדֵי רָגֶל",
+      "tr": "lemô‘ădê rāgel",
+      "note": "Hébreu : pour ceux dont le pied trébuche"
+    }
+  ],
+  "17:12:6": [
+    {
+      "fr": "paix sous la tente des pillards",
+      "heb": "יִשְׁלָיוּ אֹהָלִים לְשֹׁדְדִים",
+      "tr": "yishlāyû ’ohālîm leshodedîm",
+      "note": "Hébreu : les tentes des pillards sont tranquilles"
+    }
+  ],
+  "17:12:7": [
+    {
+      "fr": "Interroge les bêtes",
+      "heb": "שְׁאַל נָא בְהֵמוֹת וְתֹרֶךָּ",
+      "tr": "she’al nā vehēmôt vetōrekkā",
+      "note": "Hébreu : interroge les bêtes, elles t’instruiront"
+    }
+  ],
+  "17:12:8": [
+    {
+      "fr": "Parle à la terre",
+      "heb": "שִׂיחַ לָאָרֶץ",
+      "tr": "sîaḥ lā’ārets",
+      "note": "Hébreu : parle à la terre"
+    }
+  ],
+  "17:12:9": [
+    {
+      "fr": "la main de l'Éternel",
+      "heb": "יַד יְהוָה",
+      "tr": "yad YHWH",
+      "note": "Hébreu : la main du Seigneur"
+    }
+  ],
+  "17:12:10": [
+    {
+      "fr": "tout ce qui vit",
+      "heb": "כָּל חָי",
+      "tr": "kol ḥāy",
+      "note": "Hébreu : tout vivant"
+    }
+  ],
+  "17:12:11": [
+    {
+      "fr": "L'oreille ne discerne-t-elle pas les paroles",
+      "heb": "אֹזֶן מִלִּין תִּבְחָן",
+      "tr": "’ōzen millîn tivḥān",
+      "note": "Hébreu : l’oreille examine les paroles"
+    }
+  ],
+  "17:12:12": [
+    {
+      "fr": "dans une longue vie",
+      "heb": "וְאֹרֶךְ יָמִים",
+      "tr": "ve’ōrekh yāmîm",
+      "note": "Hébreu : et une longueur de jours"
+    }
+  ],
+  "17:12:13": [
+    {
+      "fr": "la sagesse et la puissance",
+      "heb": "חָכְמָה וּגְבוּרָה",
+      "tr": "ḥokhmāh ûgevûrāh",
+      "note": "Hébreu : sagesse et puissance"
+    }
+  ],
+  "17:12:14": [
+    {
+      "fr": "ne sera point rebâti",
+      "heb": "וְלֹא יִבָּנֶה",
+      "tr": "velō’ yibbāneh",
+      "note": "Hébreu : et cela ne sera pas reconstruit"
+    }
+  ],
+  "17:12:15": [
+    {
+      "fr": "Il retient les eaux",
+      "heb": "יַעְצֹר בַּמַּיִם",
+      "tr": "ya‘tsōr bammāyim",
+      "note": "Hébreu : il retient les eaux"
+    }
+  ],
+  "17:12:16": [
+    {
+      "fr": "celui qui s'égare ou fait égarer les autres",
+      "heb": "שֹׁגֵג וּמַשְׁגֶּה",
+      "tr": "shōgēg ûmashgeh",
+      "note": "Hébreu : celui qui s’égare et celui qui égare"
+    }
+  ],
+  "17:12:17": [
+    {
+      "fr": "les conseillers",
+      "heb": "יוֹעֲצִים",
+      "tr": "yô‘ătsîm",
+      "note": "Hébreu : les conseillers"
+    }
+  ],
+  "17:12:18": [
+    {
+      "fr": "la ceinture des rois",
+      "heb": "מוּסַר מְלָכִים",
+      "tr": "mûsar melākhîm",
+      "note": "Hébreu : le lien des rois"
+    }
+  ],
+  "17:12:19": [
+    {
+      "fr": "les sacrificateurs",
+      "heb": "כֹּהֲנִים",
+      "tr": "kōhănîm",
+      "note": "Hébreu : les prêtres"
+    }
+  ],
+  "17:12:20": [
+    {
+      "fr": "les vieillards",
+      "heb": "זְקֵנִים",
+      "tr": "zeqēnîm",
+      "note": "Hébreu : les anciens"
+    }
+  ],
+  "17:12:21": [
+    {
+      "fr": "sur les grands",
+      "heb": "עַל נְדִיבִים",
+      "tr": "‘al nedîvîm",
+      "note": "Hébreu : sur les nobles"
+    }
+  ],
+  "17:12:22": [
+    {
+      "fr": "ce qui est caché dans les ténèbres",
+      "heb": "עֲמֻקוֹת מִנִּי חֹשֶׁךְ",
+      "tr": "‘ămuqqôt minnî ḥōshekh",
+      "note": "Hébreu : les choses profondes hors des ténèbres"
+    }
+  ],
+  "17:12:23": [
+    {
+      "fr": "aux nations",
+      "heb": "לַגּוֹיִם",
+      "tr": "laggôyim",
+      "note": "Hébreu : aux nations"
+    }
+  ],
+  "17:12:24": [
+    {
+      "fr": "dans les déserts sans chemin",
+      "heb": "בְּתֹהוּ לֹא דָרֶךְ",
+      "tr": "betōhû lō’ dārekh",
+      "note": "Hébreu : dans un chaos sans chemin"
+    }
+  ],
+  "17:12:25": [
+    {
+      "fr": "Ils tâtonnent dans les ténèbres",
+      "heb": "יְמַשְׁשׁוּ חֹשֶׁךְ",
+      "tr": "yemashshû ḥōshekh",
+      "note": "Hébreu : ils tâtonnent dans l’obscurité"
+    }
+  ],
+  "17:13:1": [
+    {
+      "fr": "mon oeil a vu",
+      "heb": "רָאֲתָה עֵינִי",
+      "tr": "rā’ătāh ‘ênî",
+      "note": "Hébreu : mon œil a vu"
+    }
+  ],
+  "17:13:2": [
+    {
+      "fr": "Ce que vous savez, je le sais aussi",
+      "heb": "כְּדַעְתְּכֶם יָדַעְתִּי גַם אָנִי",
+      "tr": "keda‘tekhem yāda‘tî gam ’ānî",
+      "note": "Hébreu : ce que vous savez, je le sais aussi"
+    }
+  ],
+  "17:13:3": [
+    {
+      "fr": "parler au Tout-Puissant",
+      "heb": "אֶל שַׁדַּי אֲדַבֵּר",
+      "tr": "’el Shadday ’ădabbēr",
+      "note": "Hébreu : je parlerai au Tout-Puissant"
+    }
+  ],
+  "17:13:4": [
+    {
+      "fr": "des médecins de néant",
+      "heb": "רֹפְאֵי אֱלִל",
+      "tr": "rōfe’ê ’ĕlil",
+      "note": "Hébreu : des médecins sans valeur"
+    }
+  ],
+  "17:13:5": [
+    {
+      "fr": "gardé le silence",
+      "heb": "הַחֲרֵשׁ תַּחֲרִישׁוּן",
+      "tr": "haḥărēsh taḥărîshûn",
+      "note": "Hébreu : si vous vous taisiez vraiment"
+    }
+  ],
+  "17:13:6": [
+    {
+      "fr": "ma défense",
+      "heb": "תוֹכַחְתִּי",
+      "tr": "tôkhaḥtî",
+      "note": "Hébreu : mon argument, ma défense"
+    }
+  ],
+  "17:13:7": [
+    {
+      "fr": "en faveur de Dieu ce qui est injuste",
+      "heb": "הַלְאֵל תְּדַבְּרוּ עַוְלָה",
+      "tr": "hal’ēl tedabberû ‘avlāh",
+      "note": "Hébreu : parlerez-vous injustice pour Dieu ?"
+    }
+  ],
+  "17:13:8": [
+    {
+      "fr": "plaider pour Dieu",
+      "heb": "לָאֵל תְּרִיבוּן",
+      "tr": "lā’ēl terîvûn",
+      "note": "Hébreu : vous disputerez pour Dieu ?"
+    }
+  ],
+  "17:13:9": [
+    {
+      "fr": "S'il vous sonde",
+      "heb": "יַחְקֹר אֶתְכֶם",
+      "tr": "yaḥqōr ’etkhem",
+      "note": "Hébreu : il vous examine"
+    }
+  ],
+  "17:13:10": [
+    {
+      "fr": "en secret",
+      "heb": "בַּסֵּתֶר",
+      "tr": "bassēter",
+      "note": "Hébreu : en secret"
+    }
+  ],
+  "17:13:11": [
+    {
+      "fr": "Sa majesté",
+      "heb": "שְׂאֵתוֹ",
+      "tr": "se’ētô",
+      "note": "Hébreu : sa majesté"
+    }
+  ],
+  "17:13:12": [
+    {
+      "fr": "des sentences de cendre",
+      "heb": "מִשְׁלֵי אֵפֶר",
+      "tr": "mishlê ’ēfer",
+      "note": "Hébreu : des proverbes de cendre"
+    }
+  ],
+  "17:13:13": [
+    {
+      "fr": "je veux parler",
+      "heb": "וַאֲדַבְּרָה אָנִי",
+      "tr": "va’ădabberāh ’ānî",
+      "note": "Hébreu : et moi, je parlerai"
+    }
+  ],
+  "17:13:14": [
+    {
+      "fr": "J'exposerai plutôt ma vie",
+      "heb": "וְנַפְשִׁי אָשִׂים בְּכַפִּי",
+      "tr": "venafshî ’āsîm bekappî",
+      "note": "Hébreu : je mets ma vie dans ma main"
+    }
+  ],
+  "17:13:15": [
+    {
+      "fr": "je défendrai ma conduite",
+      "heb": "דְּרָכַי אֶל פָּנָיו אוֹכִיחַ",
+      "tr": "derākhay ’el pānāv ’ôkhîaḥ",
+      "note": "Hébreu : je défendrai mes voies devant sa face"
+    }
+  ],
+  "17:13:16": [
+    {
+      "fr": "peut servir à mon salut",
+      "heb": "לִי לִישׁוּעָה",
+      "tr": "lî lîshû‘āh",
+      "note": "Hébreu : pour moi en salut"
+    }
+  ],
+  "17:13:17": [
+    {
+      "fr": "Écoutez, écoutez mes paroles",
+      "heb": "שִׁמְעוּ שָׁמוֹעַ מִלָּתִי",
+      "tr": "shim‘û shāmôa‘ millātî",
+      "note": "Hébreu : écoutez bien ma parole"
+    }
+  ],
+  "17:13:18": [
+    {
+      "fr": "prêt à plaider ma cause",
+      "heb": "עָרַכְתִּי מִשְׁפָּט",
+      "tr": "‘ārakhtî mishpāt",
+      "note": "Hébreu : j’ai disposé ma cause"
+    }
+  ],
+  "17:13:19": [
+    {
+      "fr": "Quelqu'un disputera-t-il contre moi",
+      "heb": "מִי הוּא יָרִיב עִמָּדִי",
+      "tr": "mî hû’ yārîv ‘immādî",
+      "note": "Hébreu : qui donc contestera avec moi ?"
+    }
+  ],
+  "17:13:20": [
+    {
+      "fr": "je ne me cacherai pas",
+      "heb": "לֹא אֶסָּתֵר",
+      "tr": "lō’ ’essātēr",
+      "note": "Hébreu : je ne me cacherai pas"
+    }
+  ],
+  "17:13:21": [
+    {
+      "fr": "Retire ta main de dessus moi",
+      "heb": "כַּפְּךָ מֵעָלַי הַרְחַק",
+      "tr": "kappekha mē‘ālay harḥaq",
+      "note": "Hébreu : éloigne ta main de moi"
+    }
+  ],
+  "17:13:22": [
+    {
+      "fr": "si je parle, réponds-moi",
+      "heb": "אוֹ אֲדַבֵּר וַהֲשִׁיבֵנִי",
+      "tr": "’ô ’ădabbēr vahăshîvēnî",
+      "note": "Hébreu : ou je parlerai et réponds-moi"
+    }
+  ],
+  "17:13:23": [
+    {
+      "fr": "Fais-moi connaître",
+      "heb": "הֹדִיעֵנִי",
+      "tr": "hôdî‘ēnî",
+      "note": "Hébreu : fais-moi savoir"
+    }
+  ],
+  "17:13:24": [
+    {
+      "fr": "Pourquoi caches-tu ton visage",
+      "heb": "לָמָּה פָנֶיךָ תַסְתִּיר",
+      "tr": "lāmmāh fānêkha tastîr",
+      "note": "Hébreu : pourquoi caches-tu ta face ?"
+    }
+  ],
+  "17:13:25": [
+    {
+      "fr": "une feuille agitée",
+      "heb": "הֶעָלֶה נִדָּף",
+      "tr": "he‘āleh niddāf",
+      "note": "Hébreu : une feuille poussée par le vent"
+    }
+  ],
+  "17:13:26": [
+    {
+      "fr": "des fautes de jeunesse",
+      "heb": "עֲוֺנוֹת נְעוּרָי",
+      "tr": "‘ăvônôt ne‘ûrāy",
+      "note": "Hébreu : les fautes de ma jeunesse"
+    }
+  ],
+  "17:13:27": [
+    {
+      "fr": "tous mes mouvements",
+      "heb": "כָּל אָרְחוֹתָי",
+      "tr": "kol ’orḥôtāy",
+      "note": "Hébreu : tous mes chemins"
+    }
+  ],
+  "17:13:28": [
+    {
+      "fr": "Comme un vêtement",
+      "heb": "כְּבֶגֶד",
+      "tr": "keveged",
+      "note": "Hébreu : comme un vêtement"
+    }
+  ],
+  "17:6:4": [
+    {
+      "fr": "mon âme",
+      "heb": "רוּחִי",
+      "tr": "ruḥi",
+      "note": "Hébreu : mon souffle"
+    }
+  ],
+  "17:6:5": [
+    {
+      "fr": "L'âne sauvage",
+      "heb": "פֶּרֶא",
+      "tr": "pere",
+      "note": "Hébreu : âne sauvage"
+    }
+  ],
+  "17:6:6": [
+    {
+      "fr": "sans sel",
+      "heb": "מִבְּלִי מֶלַח",
+      "tr": "mibbeli melaḥ",
+      "note": "Hébreu : sans sel"
+    }
+  ],
+  "17:6:7": [
+    {
+      "fr": "ma nourriture",
+      "heb": "לַחְמִי",
+      "tr": "laḥmi",
+      "note": "Hébreu : mon pain"
+    }
+  ],
+  "17:6:8": [
+    {
+      "fr": "mon voeu",
+      "heb": "שֶׁאֱלָתִי",
+      "tr": "she'elati",
+      "note": "Hébreu : ma demande"
+    }
+  ],
+  "17:6:9": [
+    {
+      "fr": "Qu'il plaise à Dieu",
+      "heb": "וְיֹאֵל אֱלוֹהַּ",
+      "tr": "veyo'el eloah",
+      "note": "Hébreu : que Dieu consente"
+    }
+  ],
+  "17:6:10": [
+    {
+      "fr": "une consolation",
+      "heb": "נֶחָמָתִי",
+      "tr": "neḥamati",
+      "note": "Hébreu : ma consolation"
+    }
+  ],
+  "17:6:11": [
+    {
+      "fr": "je n'ai plus de force",
+      "heb": "מַה כֹּחִי",
+      "tr": "mah koḥi",
+      "note": "Hébreu : quelle est ma force ?"
+    }
+  ],
+  "17:6:12": [
+    {
+      "fr": "une force de pierre",
+      "heb": "כֹּחַ אֲבָנִים",
+      "tr": "koaḥ avanim",
+      "note": "Hébreu : force des pierres"
+    }
+  ],
+  "17:6:13": [
+    {
+      "fr": "sans ressource",
+      "heb": "אֵין עֶזְרָתִי בִי",
+      "tr": "en ezrati vi",
+      "note": "Hébreu : je ne trouve pas d'aide en moi"
+    }
+  ],
+  "17:6:14": [
+    {
+      "fr": "la compassion de son ami",
+      "heb": "מֵרֵעֵהוּ חָסֶד",
+      "tr": "mere'ehu ḥesed",
+      "note": "Hébreu : la fidélité bienveillante de son ami"
+    }
+  ],
+  "17:6:15": [
+    {
+      "fr": "comme un torrent",
+      "heb": "כְמוֹ נָחַל",
+      "tr": "kemo naḥal",
+      "note": "Hébreu : comme un torrent"
+    }
+  ],
+  "17:6:16": [
+    {
+      "fr": "La neige",
+      "heb": "שָׁלֶג",
+      "tr": "shaleg",
+      "note": "Hébreu : neige"
+    }
+  ],
+  "17:6:17": [
+    {
+      "fr": "ils tarissent",
+      "heb": "נִצְמָתוּ",
+      "tr": "nitsmatu",
+      "note": "Hébreu : ils disparaissent"
+    }
+  ],
+  "17:6:18": [
+    {
+      "fr": "S'enfoncent dans le désert",
+      "heb": "יַעֲלוּ בַתֹּהוּ",
+      "tr": "ya'alu vattohu",
+      "note": "Hébreu : ils montent dans le désert"
+    }
+  ],
+  "17:6:19": [
+    {
+      "fr": "Les caravanes de Théma",
+      "heb": "אָרְחוֹת תֵּמָא",
+      "tr": "orḥot tema",
+      "note": "Hébreu : les caravanes de Théma"
+    }
+  ],
+  "17:6:20": [
+    {
+      "fr": "d'avoir eu confiance",
+      "heb": "בָטָח",
+      "tr": "vataḥ",
+      "note": "Hébreu : il a eu confiance"
+    }
+  ],
+  "17:6:21": [
+    {
+      "fr": "Vous voyez mon angoisse",
+      "heb": "תִּרְאוּ חֲתַת",
+      "tr": "tir'u ḥatat",
+      "note": "Hébreu : vous voyez l'effroi"
+    }
+  ],
+  "17:6:22": [
+    {
+      "fr": "Donnez-moi quelque chose",
+      "heb": "הָבוּ לִי",
+      "tr": "havu li",
+      "note": "Hébreu : donnez-moi"
+    }
+  ],
+  "17:6:23": [
+    {
+      "fr": "Rachetez-moi",
+      "heb": "תִּפְדּוּנִי",
+      "tr": "tifduni",
+      "note": "Hébreu : rachetez-moi"
+    }
+  ],
+  "17:6:24": [
+    {
+      "fr": "Faites-moi comprendre",
+      "heb": "הָבִינוּ לִי",
+      "tr": "havinu li",
+      "note": "Hébreu : faites-moi comprendre"
+    }
+  ],
+  "17:6:25": [
+    {
+      "fr": "les paroles vraies",
+      "heb": "אִמְרֵי יֹשֶׁר",
+      "tr": "imre yosher",
+      "note": "Hébreu : paroles droites"
+    }
+  ],
+  "17:6:26": [
+    {
+      "fr": "d'un désespéré",
+      "heb": "נֹאָשׁ",
+      "tr": "no'ash",
+      "note": "Hébreu : de celui qui désespère"
+    }
+  ],
+  "17:6:27": [
+    {
+      "fr": "un orphelin",
+      "heb": "יָתוֹם",
+      "tr": "yatom",
+      "note": "Hébreu : orphelin"
+    }
+  ],
+  "17:6:28": [
+    {
+      "fr": "Regardez-moi",
+      "heb": "פְנוּ בִי",
+      "tr": "penu vi",
+      "note": "Hébreu : tournez-vous vers moi"
+    }
+  ],
+  "17:6:29": [
+    {
+      "fr": "ne soyez pas injustes",
+      "heb": "אַל תְּהִי עַוְלָה",
+      "tr": "al tehi avlah",
+      "note": "Hébreu : qu'il n'y ait pas d'injustice"
+    }
+  ],
+  "17:6:30": [
+    {
+      "fr": "sur ma langue",
+      "heb": "בִּלְשׁוֹנִי",
+      "tr": "bilshoni",
+      "note": "Hébreu : sur ma langue"
+    }
+  ],
+  "17:7:1": [
+    {
+      "fr": "ceux d'un mercenaire",
+      "heb": "וְכִימֵי שָׂכִיר יָמָיו",
+      "tr": "vekhime sakhir yamav",
+      "note": "Hébreu : ses jours comme ceux d'un salarié"
+    }
+  ],
+  "17:7:2": [
+    {
+      "fr": "l'ouvrier attend son salaire",
+      "heb": "וּכְשָׂכִיר יְקַוֶּה פָעֳלוֹ",
+      "tr": "ukhesakhir yeqavveh fo'olo",
+      "note": "Hébreu : comme le salarié attend sa rétribution"
+    }
+  ],
+  "17:7:3": [
+    {
+      "fr": "des nuits de souffrance",
+      "heb": "וְלֵילוֹת עָמָל",
+      "tr": "velelot amal",
+      "note": "Hébreu : et des nuits de peine"
+    }
+  ],
+  "17:7:4": [
+    {
+      "fr": "Quand me lèverai-je",
+      "heb": "מָתַי אָקוּם",
+      "tr": "matai aqum",
+      "note": "Hébreu : quand me lèverai-je ?"
+    }
+  ],
+  "17:7:5": [
+    {
+      "fr": "Ma peau",
+      "heb": "עוֹרִי",
+      "tr": "ori",
+      "note": "Hébreu : ma peau"
+    }
+  ],
+  "17:7:6": [
+    {
+      "fr": "plus d'espérance",
+      "heb": "בְּאֶפֶס תִּקְוָה",
+      "tr": "be'efes tiqvah",
+      "note": "Hébreu : faute d'espoir"
+    }
+  ],
+  "17:7:7": [
+    {
+      "fr": "ma vie est un souffle",
+      "heb": "רוּחַ חַיָּי",
+      "tr": "ruaḥ ḥayyai",
+      "note": "Hébreu : ma vie est souffle"
+    }
+  ],
+  "17:7:8": [
+    {
+      "fr": "je ne serai plus",
+      "heb": "וְאֵינֶנִּי",
+      "tr": "ve'eneni",
+      "note": "Hébreu : et je ne serai plus là"
+    }
+  ],
+  "17:7:9": [
+    {
+      "fr": "séjour des morts",
+      "heb": "שְׁאוֹל",
+      "tr": "she'ol",
+      "note": "Hébreu : séjour des morts"
+    }
+  ],
+  "17:7:10": [
+    {
+      "fr": "dans sa maison",
+      "heb": "לְבֵיתוֹ",
+      "tr": "leveto",
+      "note": "Hébreu : vers sa maison"
+    }
+  ],
+  "17:7:11": [
+    {
+      "fr": "je ne retiendrai point ma bouche",
+      "heb": "לֹא אֶחֱשָׂךְ פִּי",
+      "tr": "lo eḥesokh pi",
+      "note": "Hébreu : je ne retiendrai pas ma bouche"
+    }
+  ],
+  "17:7:12": [
+    {
+      "fr": "un monstre marin",
+      "heb": "תַּנִּין",
+      "tr": "tannin",
+      "note": "Hébreu : grand monstre marin"
+    }
+  ],
+  "17:7:13": [
+    {
+      "fr": "Mon lit me soulagera",
+      "heb": "תְּנַחֲמֵנִי עַרְשִׂי",
+      "tr": "tenaḥameni arsi",
+      "note": "Hébreu : mon lit me consolera"
+    }
+  ],
+  "17:7:14": [
+    {
+      "fr": "par des songes",
+      "heb": "בַחֲלֹמוֹת",
+      "tr": "vaḥalomot",
+      "note": "Hébreu : par des rêves"
+    }
+  ],
+  "17:7:15": [
+    {
+      "fr": "Je voudrais la mort",
+      "heb": "נַפְשִׁי מָוֶת",
+      "tr": "nafshi mavet",
+      "note": "Hébreu : mon être préfère la mort"
+    }
+  ],
+  "17:7:16": [
+    {
+      "fr": "Laisse-moi",
+      "heb": "חֲדַל מִמֶּנִּי",
+      "tr": "ḥadal mimmenni",
+      "note": "Hébreu : cesse, laisse-moi tranquille"
+    }
+  ],
+  "17:7:17": [
+    {
+      "fr": "Qu'est-ce que l'homme",
+      "heb": "מָה אֱנוֹשׁ",
+      "tr": "mah enosh",
+      "note": "Hébreu : qu'est-ce qu'un être humain ?"
+    }
+  ],
+  "17:7:18": [
+    {
+      "fr": "à tous les instants",
+      "heb": "לִרְגָעִים",
+      "tr": "lirga'im",
+      "note": "Hébreu : à chaque instant"
+    }
+  ],
+  "17:7:19": [
+    {
+      "fr": "le temps d'avaler ma salive",
+      "heb": "עַד בִּלְעִי רֻקִּי",
+      "tr": "ad bil'i ruqqi",
+      "note": "Hébreu : jusqu'à ce que j'avale ma salive"
+    }
+  ],
+  "17:7:20": [
+    {
+      "fr": "gardien des hommes",
+      "heb": "נֹצֵר הָאָדָם",
+      "tr": "notser ha'adam",
+      "note": "Hébreu : observateur des humains"
+    }
+  ],
+  "17:7:21": [
+    {
+      "fr": "mon iniquité",
+      "heb": "עֲוֺנִי",
+      "tr": "avoni",
+      "note": "Hébreu : ma faute"
+    }
+  ],
+  "17:8:1": [
+    {
+      "fr": "Bildad de Schuach",
+      "heb": "בִּלְדַּד הַשּׁוּחִי",
+      "tr": "bildad hashshuḥi",
+      "note": "Hébreu : Bildad le Shouhite"
+    }
+  ],
+  "17:8:2": [
+    {
+      "fr": "un vent impétueux",
+      "heb": "וְרוּחַ כַּבִּיר",
+      "tr": "veruaḥ kabbir",
+      "note": "Hébreu : et un vent puissant"
+    }
+  ],
+  "17:8:3": [
+    {
+      "fr": "le droit",
+      "heb": "מִשְׁפָּט",
+      "tr": "mishpat",
+      "note": "Hébreu : le jugement juste"
+    }
+  ],
+  "17:8:4": [
+    {
+      "fr": "Si tes fils ont péché",
+      "heb": "אִם בָּנֶיךָ חָטְאוּ",
+      "tr": "im banekha ḥate'u",
+      "note": "Hébreu : si tes fils ont péché"
+    }
+  ],
+  "17:8:5": [
+    {
+      "fr": "tu as recours à Dieu",
+      "heb": "תְּשַׁחֵר אֶל אֵל",
+      "tr": "teshaḥer el el",
+      "note": "Hébreu : tu recherches Dieu"
+    }
+  ],
+  "17:8:6": [
+    {
+      "fr": "juste et droit",
+      "heb": "זַךְ וְיָשָׁר",
+      "tr": "zakh veyashar",
+      "note": "Hébreu : pur et droit"
+    }
+  ],
+  "17:8:7": [
+    {
+      "fr": "sera bien plus grande",
+      "heb": "יִשְׂגֶּה מְאֹד",
+      "tr": "yisgeh me'od",
+      "note": "Hébreu : augmentera beaucoup"
+    }
+  ],
+  "17:8:8": [
+    {
+      "fr": "générations passées",
+      "heb": "לְדֹר רִישׁוֹן",
+      "tr": "ledor rishon",
+      "note": "Hébreu : à la génération ancienne"
+    }
+  ],
+  "17:8:9": [
+    {
+      "fr": "ne sont qu'une ombre",
+      "heb": "צֵל יָמֵינוּ",
+      "tr": "tsel yamenu",
+      "note": "Hébreu : nos jours sont une ombre"
+    }
+  ],
+  "17:8:10": [
+    {
+      "fr": "Ils t'instruiront",
+      "heb": "יוֹרוּךָ",
+      "tr": "yorukha",
+      "note": "Hébreu : ils t'enseigneront"
+    }
+  ],
+  "17:8:11": [
+    {
+      "fr": "sans marais",
+      "heb": "בְּלֹא בִצָּה",
+      "tr": "belo vitsah",
+      "note": "Hébreu : sans marais"
+    }
+  ],
+  "17:8:12": [
+    {
+      "fr": "Encore vert",
+      "heb": "עֹדֶנּוּ בְאִבּוֹ",
+      "tr": "odennu ve'ibbo",
+      "note": "Hébreu : encore dans sa fraîcheur"
+    }
+  ],
+  "17:8:13": [
+    {
+      "fr": "l'espérance de l'impie",
+      "heb": "וְתִקְוַת חָנֵף",
+      "tr": "vetiqvat ḥanef",
+      "note": "Hébreu : et l'espérance de l'impie"
+    }
+  ],
+  "17:8:14": [
+    {
+      "fr": "une toile d'araignée",
+      "heb": "וּבֵית עַכָּבִישׁ",
+      "tr": "uvet akkavish",
+      "note": "Hébreu : et une maison d'araignée"
+    }
+  ],
+  "17:8:15": [
+    {
+      "fr": "elle n'est pas ferme",
+      "heb": "וְלֹא יַעֲמֹד",
+      "tr": "velo ya'amod",
+      "note": "Hébreu : et elle ne tient pas"
+    }
+  ],
+  "17:8:16": [
+    {
+      "fr": "sur son jardin",
+      "heb": "וְעַל גַּנָּתוֹ",
+      "tr": "ve'al gannato",
+      "note": "Hébreu : et sur son jardin"
+    }
+  ],
+  "17:8:17": [
+    {
+      "fr": "ses racines",
+      "heb": "שָׁרָשָׁיו",
+      "tr": "shorashav",
+      "note": "Hébreu : ses racines"
+    }
+  ],
+  "17:8:18": [
+    {
+      "fr": "Je ne t'ai point connu",
+      "heb": "לֹא רְאִיתִיךָ",
+      "tr": "lo re'itikha",
+      "note": "Hébreu : je ne t'ai pas vu"
+    }
+  ],
+  "17:8:19": [
+    {
+      "fr": "d'autres s'élèvent après lui",
+      "heb": "וּמֵעָפָר אַחֵר יִצְמָחוּ",
+      "tr": "ume'afar aḥer yitsmaḥu",
+      "note": "Hébreu : et de la poussière d'autres germeront"
+    }
+  ],
+  "17:8:20": [
+    {
+      "fr": "Dieu ne rejette point l'homme intègre",
+      "heb": "אֵל לֹא יִמְאַס תָּם",
+      "tr": "el lo yim'as tam",
+      "note": "Hébreu : Dieu ne rejette pas l'intègre"
+    }
+  ],
+  "17:8:21": [
+    {
+      "fr": "ta bouche de cris de joie",
+      "heb": "שְׂחוֹק פִּיךָ",
+      "tr": "seḥoq pikha",
+      "note": "Hébreu : rire dans ta bouche"
+    }
+  ],
+  "17:8:22": [
+    {
+      "fr": "seront couverts de honte",
+      "heb": "יִלְבְּשׁוּ בֹשֶׁת",
+      "tr": "yilbeshu voshet",
+      "note": "Hébreu : revêtiront la honte"
+    }
+  ],
+  "17:9:1": [
+    {
+      "fr": "Job prit la parole",
+      "heb": "וַיַּעַן אִיּוֹב",
+      "tr": "vayya'an iyyov",
+      "note": "Hébreu : Job répondit"
+    }
+  ],
+  "17:9:2": [
+    {
+      "fr": "devant Dieu",
+      "heb": "עִם אֵל",
+      "tr": "im el",
+      "note": "Hébreu : avec Dieu, face à Dieu"
+    }
+  ],
+  "17:9:3": [
+    {
+      "fr": "contester avec lui",
+      "heb": "לָרִיב עִמּוֹ",
+      "tr": "lariv immo",
+      "note": "Hébreu : plaider avec lui"
+    }
+  ],
+  "17:9:4": [
+    {
+      "fr": "la sagesse et la toute-puissance",
+      "heb": "חֲכַם לֵבָב וְאַמִּיץ כֹּחַ",
+      "tr": "ḥakham levav ve'ammits koaḥ",
+      "note": "Hébreu : sage de cœur et fort en puissance"
+    }
+  ],
+  "17:9:5": [
+    {
+      "fr": "les montagnes",
+      "heb": "הָרִים",
+      "tr": "harim",
+      "note": "Hébreu : montagnes"
+    }
+  ],
+  "17:9:6": [
+    {
+      "fr": "la terre sur sa base",
+      "heb": "אֶרֶץ מִמְּקוֹמָהּ",
+      "tr": "erets mimmeqomah",
+      "note": "Hébreu : la terre hors de sa place"
+    }
+  ],
+  "17:9:7": [
+    {
+      "fr": "un sceau sur les étoiles",
+      "heb": "כּוֹכָבִים יַחְתֹּם",
+      "tr": "kokhavim yaḥtom",
+      "note": "Hébreu : il scelle les étoiles"
+    }
+  ],
+  "17:9:8": [
+    {
+      "fr": "il étend les cieux",
+      "heb": "נֹטֶה שָׁמַיִם לְבַדּוֹ",
+      "tr": "noteh shamayim levado",
+      "note": "Hébreu : il déploie les cieux seul"
+    }
+  ],
+  "17:9:9": [
+    {
+      "fr": "les Pléiades",
+      "heb": "וְכִימָה",
+      "tr": "vekhimah",
+      "note": "Hébreu : et l'amas appelé Pléiades"
+    }
+  ],
+  "17:9:10": [
+    {
+      "fr": "des choses grandes et insondables",
+      "heb": "גְדֹלוֹת עַד אֵין חֵקֶר",
+      "tr": "gedolot ad en ḥeqer",
+      "note": "Hébreu : de grandes choses sans possibilité de les scruter"
+    }
+  ],
+  "17:9:11": [
+    {
+      "fr": "je ne le vois pas",
+      "heb": "וְלֹא אֶרְאֶה",
+      "tr": "velo er'eh",
+      "note": "Hébreu : et je ne vois pas"
+    }
+  ],
+  "17:9:12": [
+    {
+      "fr": "Que fais-tu",
+      "heb": "מַה תַּעֲשֶׂה",
+      "tr": "mah ta'aseh",
+      "note": "Hébreu : que fais-tu ?"
+    }
+  ],
+  "17:9:13": [
+    {
+      "fr": "les appuis de l'orgueil",
+      "heb": "עֹזְרֵי רָהַב",
+      "tr": "ozre rahav",
+      "note": "Hébreu : les aides de Rahab"
+    }
+  ],
+  "17:9:14": [
+    {
+      "fr": "Quelles paroles choisir",
+      "heb": "אֶבְחֲרָה דְבָרַי",
+      "tr": "evḥarah devarai",
+      "note": "Hébreu : je choisirais mes paroles"
+    }
+  ],
+  "17:9:15": [
+    {
+      "fr": "implorer mon juge",
+      "heb": "לִמְשֹׁפְטִי אֶתְחַנָּן",
+      "tr": "lemshofeti etḥannan",
+      "note": "Hébreu : je supplierais mon juge"
+    }
+  ],
+  "17:9:16": [
+    {
+      "fr": "ma voix",
+      "heb": "קוֹלִי",
+      "tr": "qoli",
+      "note": "Hébreu : ma voix"
+    }
+  ],
+  "17:9:17": [
+    {
+      "fr": "sans raison",
+      "heb": "חִנָּם",
+      "tr": "ḥinnam",
+      "note": "Hébreu : pour rien, sans cause"
+    }
+  ],
+  "17:9:18": [
+    {
+      "fr": "ne me laisse pas respirer",
+      "heb": "לֹא יִתְּנֵנִי הָשֵׁב רוּחִי",
+      "tr": "lo yitteneni hashev ruḥi",
+      "note": "Hébreu : il ne me laisse pas reprendre mon souffle"
+    }
+  ],
+  "17:9:19": [
+    {
+      "fr": "Qui me fera comparaître",
+      "heb": "מִי יוֹעִידֵנִי",
+      "tr": "mi yo'ideni",
+      "note": "Hébreu : qui me convoquerait ?"
+    }
+  ],
+  "17:9:20": [
+    {
+      "fr": "ma bouche me condamnera",
+      "heb": "פִּי יַרְשִׁיעֵנִי",
+      "tr": "pi yarshi'eni",
+      "note": "Hébreu : ma bouche me déclarera coupable"
+    }
+  ],
+  "17:9:21": [
+    {
+      "fr": "Innocent! Je le suis",
+      "heb": "תָּם אָנִי",
+      "tr": "tam ani",
+      "note": "Hébreu : je suis intègre"
+    }
+  ],
+  "17:9:22": [
+    {
+      "fr": "l'innocent comme le coupable",
+      "heb": "תָּם וְרָשָׁע",
+      "tr": "tam verasha",
+      "note": "Hébreu : l'intègre et le coupable"
+    }
+  ],
+  "17:9:23": [
+    {
+      "fr": "des épreuves de l'innocent",
+      "heb": "לְמַסַּת נְקִיִּם",
+      "tr": "lemassat neqiyyim",
+      "note": "Hébreu : à l'épreuve des innocents"
+    }
+  ],
+  "17:9:24": [
+    {
+      "fr": "La terre est livrée aux mains de l'impie",
+      "heb": "אֶרֶץ נִתְּנָה בְיַד רָשָׁע",
+      "tr": "erets nittenah veyad rasha",
+      "note": "Hébreu : la terre est livrée aux mains du méchant"
+    }
+  ],
+  "17:9:25": [
+    {
+      "fr": "plus rapides qu'un courrier",
+      "heb": "קַלּוּ מִנִּי רָץ",
+      "tr": "qallu minni rats",
+      "note": "Hébreu : plus rapides qu'un coureur"
+    }
+  ],
+  "17:9:26": [
+    {
+      "fr": "les navires de jonc",
+      "heb": "אֳנִיּוֹת אֵבֶה",
+      "tr": "oniyyot eveh",
+      "note": "Hébreu : bateaux de roseau"
+    }
+  ],
+  "17:9:27": [
+    {
+      "fr": "oublier mes souffrances",
+      "heb": "אֶשְׁכְּחָה שִׂיחִי",
+      "tr": "eshkeḥah siḥi",
+      "note": "Hébreu : oublier ma plainte"
+    }
+  ],
+  "17:9:28": [
+    {
+      "fr": "toutes mes douleurs",
+      "heb": "כָל עַצְּבֹתָי",
+      "tr": "kol atsevotai",
+      "note": "Hébreu : toutes mes peines"
+    }
+  ],
+  "17:9:29": [
+    {
+      "fr": "Pourquoi me fatiguer en vain",
+      "heb": "לָמָּה זֶּה הֶבֶל אִיגָע",
+      "tr": "lammah zeh hevel iga",
+      "note": "Hébreu : pourquoi peiner ainsi pour rien ?"
+    }
+  ],
+  "17:9:30": [
+    {
+      "fr": "je purifierais mes mains",
+      "heb": "וַהֲזִכּוֹתִי בְּבֹר כַּפָּי",
+      "tr": "vahazikkoti bevor kappai",
+      "note": "Hébreu : et je nettoierais mes mains avec un produit purifiant"
+    }
+  ],
+  "17:14:1": [
+    {
+      "fr": "Sa vie est courte",
+      "heb": "קְצַר יָמִים",
+      "tr": "qetsar yamim",
+      "note": "Hébreu : court de jours"
+    }
+  ],
+  "17:14:2": [
+    {
+      "fr": "comme une ombre",
+      "heb": "כַּצֵּל",
+      "tr": "katstsel",
+      "note": "Hébreu : comme l'ombre"
+    }
+  ],
+  "17:14:3": [
+    {
+      "fr": "tu me fais aller en justice avec toi",
+      "heb": "בְמִשְׁפָּט",
+      "tr": "vemishpat",
+      "note": "Hébreu : en jugement"
+    }
+  ],
+  "17:14:4": [
+    {
+      "fr": "un homme pur",
+      "heb": "טָהוֹר מִטָּמֵא",
+      "tr": "tahor mittame’",
+      "note": "Hébreu : pur issu d'impur"
+    }
+  ],
+  "17:14:5": [
+    {
+      "fr": "le terme qu'il ne saurait franchir",
+      "heb": "וְלֹא יַעֲבוֹר",
+      "tr": "velo’ ya‘avor",
+      "note": "Hébreu : et il ne franchira pas"
+    }
+  ],
+  "17:14:6": [
+    {
+      "fr": "la joie du mercenaire",
+      "heb": "כְּשָׂכִיר",
+      "tr": "kesakhir",
+      "note": "Hébreu : comme un salarié journalier"
+    }
+  ],
+  "17:14:7": [
+    {
+      "fr": "Un arbre a de l'espérance",
+      "heb": "תִּקְוָה",
+      "tr": "tiqvah",
+      "note": "Hébreu : espoir"
+    }
+  ],
+  "17:14:8": [
+    {
+      "fr": "son tronc meurt dans la poussière",
+      "heb": "גִּזְעוֹ",
+      "tr": "giz‘o",
+      "note": "Hébreu : son tronc"
+    }
+  ],
+  "17:14:9": [
+    {
+      "fr": "à l'approche de l'eau",
+      "heb": "מֵרֵיחַ מַיִם",
+      "tr": "merei’aḥ mayim",
+      "note": "Hébreu : au parfum de l'eau"
+    }
+  ],
+  "17:14:10": [
+    {
+      "fr": "L'homme expire, et où est-il?",
+      "heb": "וְאַיּוֹ",
+      "tr": "ve’ayyo",
+      "note": "Hébreu : et où est-il ?"
+    }
+  ],
+  "17:14:11": [
+    {
+      "fr": "Les fleuves tarissent",
+      "heb": "וְנָהָר יֶחֱרַב",
+      "tr": "venahar yeḥerav",
+      "note": "Hébreu : et un fleuve s'assèche"
+    }
+  ],
+  "17:14:12": [
+    {
+      "fr": "Il ne sortira pas de son sommeil",
+      "heb": "מִשְּׁנָתָם",
+      "tr": "mishshenatam",
+      "note": "Hébreu : de leur sommeil"
+    }
+  ],
+  "17:14:13": [
+    {
+      "fr": "tu te souviendras de moi",
+      "heb": "וְתִזְכְּרֵנִי",
+      "tr": "vetizkereni",
+      "note": "Hébreu : et tu te souviendras de moi"
+    }
+  ],
+  "17:14:14": [
+    {
+      "fr": "Si l'homme une fois mort pouvait revivre",
+      "heb": "הֲיִחְיֶה",
+      "tr": "hayiḥyeh",
+      "note": "Hébreu : vivrait-il ?"
+    }
+  ],
+  "17:14:15": [
+    {
+      "fr": "Tu appellerais alors, et je te répondrais",
+      "heb": "וְאָנֹכִי אֶעֱנֶךָּ",
+      "tr": "ve’anokhi ’e‘ennekka",
+      "note": "Hébreu : et moi, je te répondrais"
+    }
+  ],
+  "17:14:16": [
+    {
+      "fr": "tu comptes mes pas",
+      "heb": "צְעָדַי תִּסְפּוֹר",
+      "tr": "tse‘aday tispor",
+      "note": "Hébreu : tu comptes mes pas"
+    }
+  ],
+  "17:14:17": [
+    {
+      "fr": "Mes transgressions sont scellées",
+      "heb": "חָתֻם בִּצְרוֹר",
+      "tr": "ḥatoum bitsror",
+      "note": "Hébreu : scellé dans un sachet"
+    }
+  ],
+  "17:14:18": [
+    {
+      "fr": "La montagne s'écroule",
+      "heb": "הַר נוֹפֵל",
+      "tr": "har nofel",
+      "note": "Hébreu : montagne qui tombe"
+    }
+  ],
+  "17:14:19": [
+    {
+      "fr": "tu détruis l'espérance de l'homme",
+      "heb": "וְתִקְוַת אֱנוֹשׁ",
+      "tr": "vetiqvat ’enosh",
+      "note": "Hébreu : et l'espérance de l'humain"
+    }
+  ],
+  "17:14:20": [
+    {
+      "fr": "Tu le défigures, puis tu le renvoies",
+      "heb": "מְשַׁנֶּה פָנָיו",
+      "tr": "meshanneh fanav",
+      "note": "Hébreu : changeant son visage"
+    }
+  ],
+  "17:14:21": [
+    {
+      "fr": "il n'en sait rien",
+      "heb": "וְלֹא יֵדָע",
+      "tr": "velo’ yeda‘",
+      "note": "Hébreu : et il ne sait pas"
+    }
+  ],
+  "17:14:22": [
+    {
+      "fr": "de la tristesse en son âme",
+      "heb": "וְנַפְשׁוֹ עָלָיו תֶּאֱבָל",
+      "tr": "venafsho ‘alav te’eval",
+      "note": "Hébreu : sa personne s'afflige pour elle-même"
+    }
+  ],
+  "17:15:1": [
+    {
+      "fr": "Eliphaz de Théman prit la parole",
+      "heb": "אֱלִיפַז הַתֵּימָנִי",
+      "tr": "’Elifaz hatteimani",
+      "note": "Hébreu : Eliphaz le Thémanite"
+    }
+  ],
+  "17:15:2": [
+    {
+      "fr": "un vain savoir",
+      "heb": "דַעַת רוּחַ",
+      "tr": "da‘at rouaḥ",
+      "note": "Hébreu : savoir de vent"
+    }
+  ],
+  "17:15:3": [
+    {
+      "fr": "par des discours qui ne servent à rien",
+      "heb": "וּמִלִּים לֹא יוֹעִיל בָּם",
+      "tr": "oumillim lo’ yo‘il bam",
+      "note": "Hébreu : paroles sans utilité"
+    }
+  ],
+  "17:15:4": [
+    {
+      "fr": "tu détruis même la crainte de Dieu",
+      "heb": "תָּפֵר יִרְאָה",
+      "tr": "tafer yir’ah",
+      "note": "Hébreu : tu détruis la crainte"
+    }
+  ],
+  "17:15:5": [
+    {
+      "fr": "tu prends le langage des hommes rusés",
+      "heb": "לְשׁוֹן עֲרוּמִים",
+      "tr": "leshon ‘aroumim",
+      "note": "Hébreu : langage des rusés"
+    }
+  ],
+  "17:15:6": [
+    {
+      "fr": "c'est ta bouche qui te condamne",
+      "heb": "יַרְשִׁיעֲךָ פִיךָ",
+      "tr": "yarshi‘akha fikha",
+      "note": "Hébreu : ta bouche te déclare coupable"
+    }
+  ],
+  "17:15:7": [
+    {
+      "fr": "As-tu été enfanté avant les collines?",
+      "heb": "וְלִפְנֵי גְבָעוֹת",
+      "tr": "velifnei geva‘ot",
+      "note": "Hébreu : et avant les collines"
+    }
+  ],
+  "17:15:8": [
+    {
+      "fr": "les confidences de Dieu",
+      "heb": "הַבְסוֹד אֱלוֹהַ",
+      "tr": "havesod ’eloah",
+      "note": "Hébreu : est-ce dans le conseil de Dieu ?"
+    }
+  ],
+  "17:15:9": [
+    {
+      "fr": "Que sais-tu que nous ne sachions pas?",
+      "heb": "מַה יָּדַעְתָּ",
+      "tr": "mah yada‘ta",
+      "note": "Hébreu : que sais-tu ?"
+    }
+  ],
+  "17:15:10": [
+    {
+      "fr": "Plus riches de jours que ton père",
+      "heb": "כַּבִּיר מֵאָבִיךָ יָמִים",
+      "tr": "kabbir me’avikha yamim",
+      "note": "Hébreu : plus avancé en jours que ton père"
+    }
+  ],
+  "17:15:11": [
+    {
+      "fr": "les consolations de Dieu",
+      "heb": "תַּנְחֻמוֹת אֵל",
+      "tr": "tanḥoumot ’El",
+      "note": "Hébreu : consolations de Dieu"
+    }
+  ],
+  "17:15:12": [
+    {
+      "fr": "Où ton coeur t'entraîne-t-il",
+      "heb": "מַה יִּקָּחֲךָ לִבֶּךָ",
+      "tr": "mah yiqqaḥakha libbekha",
+      "note": "Hébreu : comment ton cœur t'emporte-t-il ?"
+    }
+  ],
+  "17:15:13": [
+    {
+      "fr": "c'est contre Dieu que tu tournes ta colère",
+      "heb": "אֶל אֵל רוּחֶךָ",
+      "tr": "’el ’El rouḥekha",
+      "note": "Hébreu : ton souffle vers Dieu"
+    }
+  ],
+  "17:15:14": [
+    {
+      "fr": "Celui qui est né de la femme peut-il être juste?",
+      "heb": "יְלוּד אִשָּׁה",
+      "tr": "yeloud ’ishshah",
+      "note": "Hébreu : né d'une femme"
+    }
+  ],
+  "17:15:15": [
+    {
+      "fr": "Si les cieux ne sont pas purs devant lui",
+      "heb": "וְשָׁמַיִם לֹא זַכּוּ",
+      "tr": "veshamayim lo’ zakkou",
+      "note": "Hébreu : et les cieux ne sont pas purs"
+    }
+  ],
+  "17:15:16": [
+    {
+      "fr": "qui boit l'iniquité comme l'eau",
+      "heb": "שֹׁתֶה כַמַּיִם עַוְלָה",
+      "tr": "shoteh khammayim ‘avlah",
+      "note": "Hébreu : qui boit l'injustice comme l'eau"
+    }
+  ],
+  "17:15:17": [
+    {
+      "fr": "Je raconterai ce que j'ai vu",
+      "heb": "וְזֶה חָזִיתִי",
+      "tr": "vezeh ḥaziti",
+      "note": "Hébreu : et ceci, je l'ai vu"
+    }
+  ],
+  "17:15:18": [
+    {
+      "fr": "Ce que les sages ont fait connaître",
+      "heb": "חֲכָמִים יַגִּידוּ",
+      "tr": "ḥakhamim yaggidou",
+      "note": "Hébreu : des sages font connaître"
+    }
+  ],
+  "17:15:19": [
+    {
+      "fr": "parmi eux nul étranger",
+      "heb": "זָר בְּתוֹכָם",
+      "tr": "zar betokham",
+      "note": "Hébreu : étranger parmi eux"
+    }
+  ],
+  "17:15:20": [
+    {
+      "fr": "Le méchant passe dans l'angoisse",
+      "heb": "כָּל יְמֵי רָשָׁע",
+      "tr": "kol yemei rasha‘",
+      "note": "Hébreu : tous les jours du méchant"
+    }
+  ],
+  "17:15:21": [
+    {
+      "fr": "La voix de la terreur",
+      "heb": "קוֹל פְּחָדִים",
+      "tr": "qol peḥadim",
+      "note": "Hébreu : bruit de terreurs"
+    }
+  ],
+  "17:15:22": [
+    {
+      "fr": "Il n'espère pas échapper aux ténèbres",
+      "heb": "מִנִּי חֹשֶׁךְ",
+      "tr": "minni ḥoshekh",
+      "note": "Hébreu : hors de l'obscurité"
+    }
+  ],
+  "17:15:23": [
+    {
+      "fr": "pour chercher du pain",
+      "heb": "לַלֶּחֶם",
+      "tr": "lalleḥem",
+      "note": "Hébreu : vers le pain, pour le pain"
+    }
+  ],
+  "17:15:24": [
+    {
+      "fr": "La détresse et l'angoisse l'épouvantent",
+      "heb": "צַר וּמְצוּקָה",
+      "tr": "tsar oumetsouqah",
+      "note": "Hébreu : détresse et oppression"
+    }
+  ],
+  "17:15:25": [
+    {
+      "fr": "Il a bravé le Tout-Puissant",
+      "heb": "וְאֶל שַׁדַּי יִתְגַּבָּר",
+      "tr": "ve’el Shadday yitgabbar",
+      "note": "Hébreu : et il se dresse contre le Tout-Puissant"
+    }
+  ],
+  "17:15:26": [
+    {
+      "fr": "Il a eu l'audace de courir à lui",
+      "heb": "יָרוּץ אֵלָיו",
+      "tr": "yarouts ’elav",
+      "note": "Hébreu : il court vers lui"
+    }
+  ],
+  "17:15:27": [
+    {
+      "fr": "le visage couvert de graisse",
+      "heb": "כִסָּה פָנָיו",
+      "tr": "khissah fanav",
+      "note": "Hébreu : il couvrit son visage"
+    }
+  ],
+  "17:15:28": [
+    {
+      "fr": "Des maisons abandonnées",
+      "heb": "בָּתִּים לֹא יֵשְׁבוּ",
+      "tr": "battim lo’ yeshevou",
+      "note": "Hébreu : maisons non habitées"
+    }
+  ],
+  "17:15:29": [
+    {
+      "fr": "sa fortune ne se relèvera pas",
+      "heb": "וְלֹא יָקוּם חֵילוֹ",
+      "tr": "velo’ yaqoum ḥeilo",
+      "note": "Hébreu : sa richesse ne se relèvera pas"
+    }
+  ],
+  "17:15:30": [
+    {
+      "fr": "La flamme consumera ses rejetons",
+      "heb": "יֹנַקְתּוֹ",
+      "tr": "yonaqto",
+      "note": "Hébreu : son jeune rejeton"
+    }
+  ],
+  "17:15:31": [
+    {
+      "fr": "il se trompe",
+      "heb": "נִתְעָה",
+      "tr": "nit‘ah",
+      "note": "Hébreu : il est égaré"
+    }
+  ],
+  "17:15:32": [
+    {
+      "fr": "son rameau ne verdira plus",
+      "heb": "לֹא רַעֲנָנָה",
+      "tr": "lo’ ra‘ananah",
+      "note": "Hébreu : non verdoyante"
+    }
+  ],
+  "17:15:33": [
+    {
+      "fr": "comme une vigne dépouillée",
+      "heb": "כַּגֶּפֶן",
+      "tr": "kaggefen",
+      "note": "Hébreu : comme la vigne"
+    }
+  ],
+  "17:15:34": [
+    {
+      "fr": "la tente de l'homme corrompu",
+      "heb": "אָהֳלֵי שֹׁחַד",
+      "tr": "’oholei shoḥad",
+      "note": "Hébreu : tentes du pot-de-vin"
+    }
+  ],
+  "17:15:35": [
+    {
+      "fr": "Il conçoit le mal et il enfante le mal",
+      "heb": "הָרֹה עָמָל וְיָלֹד אָוֶן",
+      "tr": "haroh ‘amal veyalod ’aven",
+      "note": "Hébreu : concevoir le trouble et enfanter le mal"
+    }
+  ],
+  "17:16:1": [
+    {
+      "fr": "Job prit la parole",
+      "heb": "וַיַּעַן אִיּוֹב",
+      "tr": "vayya‘an ’Iyyov",
+      "note": "Hébreu : Job répondit"
+    }
+  ],
+  "17:16:2": [
+    {
+      "fr": "Vous êtes tous des consolateurs fâcheux",
+      "heb": "מְנַחֲמֵי עָמָל",
+      "tr": "menaḥamei ‘amal",
+      "note": "Hébreu : consolateurs qui causent du tourment"
+    }
+  ],
+  "17:16:3": [
+    {
+      "fr": "Quand finiront ces discours en l'air?",
+      "heb": "לְדִבְרֵי רוּחַ",
+      "tr": "ledivrei rouaḥ",
+      "note": "Hébreu : aux paroles de vent"
+    }
+  ],
+  "17:16:4": [
+    {
+      "fr": "Si vous étiez à ma place",
+      "heb": "תַּחַת נַפְשִׁי",
+      "tr": "taḥat nafshi",
+      "note": "Hébreu : à ma place"
+    }
+  ],
+  "17:16:5": [
+    {
+      "fr": "Je vous fortifierais de la bouche",
+      "heb": "אֲאַמִּצְכֶם",
+      "tr": "’a’ammitskhem",
+      "note": "Hébreu : je vous fortifierais"
+    }
+  ],
+  "17:16:6": [
+    {
+      "fr": "Si je me tais, en quoi seront-elles moindres?",
+      "heb": "כְּאֵבִי",
+      "tr": "ke’evi",
+      "note": "Hébreu : ma douleur"
+    }
+  ],
+  "17:16:7": [
+    {
+      "fr": "il m'a épuisé",
+      "heb": "הֶלְאָנִי",
+      "tr": "hel’ani",
+      "note": "Hébreu : il m'a épuisé"
+    }
+  ],
+  "17:16:8": [
+    {
+      "fr": "Ma maigreur se lève",
+      "heb": "וַיָּקָם בִּי כַחֲשִׁי",
+      "tr": "vayyaqam bi kaḥashi",
+      "note": "Hébreu : ma maigreur se lève contre moi"
+    }
+  ],
+  "17:16:9": [
+    {
+      "fr": "Il m'attaque et me perce de son regard",
+      "heb": "צָרִי",
+      "tr": "tsari",
+      "note": "Hébreu : mon adversaire"
+    }
+  ],
+  "17:16:10": [
+    {
+      "fr": "Ils m'insultent",
+      "heb": "בְּחֶרְפָּה",
+      "tr": "beḥerpah",
+      "note": "Hébreu : avec outrage"
+    }
+  ],
+  "17:16:11": [
+    {
+      "fr": "Dieu me livre à la merci des impies",
+      "heb": "יַסְגִּירֵנִי אֵל",
+      "tr": "yasgireni ’El",
+      "note": "Hébreu : Dieu me livre"
+    }
+  ],
+  "17:16:12": [
+    {
+      "fr": "J'étais tranquille",
+      "heb": "שָׁלֵו הָיִיתִי",
+      "tr": "shalev hayiti",
+      "note": "Hébreu : j'étais en paix"
+    }
+  ],
+  "17:16:13": [
+    {
+      "fr": "sans pitié",
+      "heb": "וְלֹא יַחְמוֹל",
+      "tr": "velo’ yaḥmol",
+      "note": "Hébreu : et il n'épargne pas"
+    }
+  ],
+  "17:16:14": [
+    {
+      "fr": "brèche sur brèche",
+      "heb": "עַל פְּנֵי פָרֶץ",
+      "tr": "‘al penei farets",
+      "note": "Hébreu : sur une brèche"
+    }
+  ],
+  "17:16:15": [
+    {
+      "fr": "dans la poussière",
+      "heb": "בֶעָפָר",
+      "tr": "ve‘afar",
+      "note": "Hébreu : dans la poussière"
+    }
+  ],
+  "17:16:16": [
+    {
+      "fr": "Les pleurs ont altéré mon visage",
+      "heb": "מִנִּי בֶכִי",
+      "tr": "minni vekhi",
+      "note": "Hébreu : à cause des pleurs"
+    }
+  ],
+  "17:16:17": [
+    {
+      "fr": "Je n'ai pourtant commis aucune violence",
+      "heb": "לֹא חָמָס בְּכַפָּי",
+      "tr": "lo’ ḥamas bekhappay",
+      "note": "Hébreu : pas de violence dans mes mains"
+    }
+  ],
+  "17:16:18": [
+    {
+      "fr": "O terre, ne couvre point mon sang",
+      "heb": "אֶרֶץ אַל תְּכַסִּי דָמִי",
+      "tr": "’erets ’al tekhassi dami",
+      "note": "Hébreu : terre, ne couvre pas mon sang"
+    }
+  ],
+  "17:16:19": [
+    {
+      "fr": "mon témoin est dans le ciel",
+      "heb": "בַשָּׁמַיִם עֵדִי",
+      "tr": "vashamayim ‘edi",
+      "note": "Hébreu : dans les cieux, mon témoin"
+    }
+  ],
+  "17:16:20": [
+    {
+      "fr": "C'est Dieu que j'implore avec larmes",
+      "heb": "דָּלְפָה עֵינִי",
+      "tr": "dalefah ‘eini",
+      "note": "Hébreu : mon œil coule"
+    }
+  ],
+  "17:16:21": [
+    {
+      "fr": "Puisse-t-il donner à l'homme raison contre Dieu",
+      "heb": "וְיוֹכַח לְגֶבֶר",
+      "tr": "veyokhaḥ legever",
+      "note": "Hébreu : qu'il plaide pour un homme"
+    }
+  ],
+  "17:16:22": [
+    {
+      "fr": "un sentier d'où je ne reviendrai pas",
+      "heb": "לֹא אָשׁוּב",
+      "tr": "lo’ ’ashouv",
+      "note": "Hébreu : je ne reviendrai pas"
+    }
+  ],
+  "17:17:1": [
+    {
+      "fr": "Mes jours s'éteignent",
+      "heb": "יָמַי נִזְעָכוּ",
+      "tr": "yamay niz‘akhou",
+      "note": "Hébreu : mes jours se sont éteints"
+    }
+  ],
+  "17:17:2": [
+    {
+      "fr": "Je suis environné de moqueurs",
+      "heb": "הֲתֻלִים עִמָּדִי",
+      "tr": "hatoulim ‘immadi",
+      "note": "Hébreu : des moqueurs sont avec moi"
+    }
+  ],
+  "17:17:3": [
+    {
+      "fr": "qui répondrait pour moi?",
+      "heb": "עָרְבֵנִי עִמָּךְ",
+      "tr": "‘orveni ‘immakh",
+      "note": "Hébreu : garantis-moi auprès de toi"
+    }
+  ],
+  "17:17:4": [
+    {
+      "fr": "tu as fermé leur coeur à l'intelligence",
+      "heb": "מִּשָּׂכֶל",
+      "tr": "missakhel",
+      "note": "Hébreu : loin du discernement"
+    }
+  ],
+  "17:17:5": [
+    {
+      "fr": "On invite ses amis au partage du butin",
+      "heb": "לְחֵלֶק",
+      "tr": "leḥeleq",
+      "note": "Hébreu : pour une part"
+    }
+  ],
+  "17:17:6": [
+    {
+      "fr": "la fable des peuples",
+      "heb": "לִמְשֹׁל עַמִּים",
+      "tr": "limshol ‘ammim",
+      "note": "Hébreu : en proverbe pour les peuples"
+    }
+  ],
+  "17:17:7": [
+    {
+      "fr": "Tous mes membres sont comme une ombre",
+      "heb": "כַּצֵּל כֻּלָּם",
+      "tr": "katstsel koullam",
+      "note": "Hébreu : tous comme l'ombre"
+    }
+  ],
+  "17:17:8": [
+    {
+      "fr": "Les hommes droits en sont stupéfaits",
+      "heb": "יָשֹׁמּוּ יְשָׁרִים",
+      "tr": "yashommou yesharim",
+      "note": "Hébreu : les droits restent stupéfaits"
+    }
+  ],
+  "17:17:9": [
+    {
+      "fr": "Le juste néanmoins demeure ferme dans sa voie",
+      "heb": "צַדִּיק דַּרְכּוֹ",
+      "tr": "tsaddiq darko",
+      "note": "Hébreu : le juste, sa voie"
+    }
+  ],
+  "17:17:10": [
+    {
+      "fr": "je ne trouverai pas un sage parmi vous",
+      "heb": "וְלֹא אֶמְצָא בָכֶם חָכָם",
+      "tr": "velo’ ’emtsa’ vakhem ḥakham",
+      "note": "Hébreu : je ne trouverai pas en vous de sage"
+    }
+  ],
+  "17:17:11": [
+    {
+      "fr": "mes projets sont anéantis",
+      "heb": "זִמֹּתַי נִתְּקוּ",
+      "tr": "zimmotay nitteqou",
+      "note": "Hébreu : mes projets ont été rompus"
+    }
+  ],
+  "17:17:12": [
+    {
+      "fr": "ils prétendent que la nuit c'est le jour",
+      "heb": "לַיְלָה לְיוֹם יָשִׂימוּ",
+      "tr": "laylah leyom yasimou",
+      "note": "Hébreu : ils changent la nuit en jour"
+    }
+  ],
+  "17:17:13": [
+    {
+      "fr": "le séjour des morts que j'attends pour demeure",
+      "heb": "שְׁאוֹל בֵּיתִי",
+      "tr": "she’ol beiti",
+      "note": "Hébreu : le séjour des morts, ma maison"
+    }
+  ],
+  "17:17:14": [
+    {
+      "fr": "Tu es mon père!",
+      "heb": "אָבִי אָתָּה",
+      "tr": "’avi ’attah",
+      "note": "Hébreu : tu es mon père"
+    }
+  ],
+  "17:17:15": [
+    {
+      "fr": "Mon espérance, où donc est-elle?",
+      "heb": "וְאַיֵּה אֵפוֹ תִקְוָתִי",
+      "tr": "ve’ayyeh ’efo tiqvati",
+      "note": "Hébreu : où donc est mon espérance ?"
+    }
+  ],
+  "17:17:16": [
+    {
+      "fr": "reposer dans la poussière",
+      "heb": "עַל עָפָר",
+      "tr": "‘al ‘afar",
+      "note": "Hébreu : sur la poussière"
+    }
+  ],
+  "17:18:1": [
+    {
+      "fr": "Bildad de Schuach prit la parole",
+      "heb": "בִּלְדַּד הַשֻּׁחִי",
+      "tr": "Bildad hashshouḥi",
+      "note": "Hébreu : Bildad le Schuite"
+    }
+  ],
+  "17:18:2": [
+    {
+      "fr": "Ayez de l'intelligence, puis nous parlerons",
+      "heb": "תָּבִינוּ",
+      "tr": "tavinou",
+      "note": "Hébreu : comprenez"
+    }
+  ],
+  "17:18:3": [
+    {
+      "fr": "regardés comme des bêtes",
+      "heb": "כַבְּהֵמָה",
+      "tr": "kavhemah",
+      "note": "Hébreu : comme des bêtes"
+    }
+  ],
+  "17:18:4": [
+    {
+      "fr": "que la terre devienne déserte",
+      "heb": "תֵּעָזַב אָרֶץ",
+      "tr": "te‘azav ’arets",
+      "note": "Hébreu : la terre serait-elle désertée ?"
+    }
+  ],
+  "17:18:5": [
+    {
+      "fr": "La lumière du méchant s'éteindra",
+      "heb": "אוֹר רְשָׁעִים יִדְעָךְ",
+      "tr": "’or resha‘im yid‘akh",
+      "note": "Hébreu : la lumière des méchants s'éteint"
+    }
+  ],
+  "17:18:6": [
+    {
+      "fr": "sa lampe au-dessus de lui s'éteindra",
+      "heb": "וְנֵרוֹ עָלָיו יִדְעָךְ",
+      "tr": "wenerô ʿālāw yidʿākh",
+      "note": "Hébreu : sa lampe s’éteindra au-dessus de lui"
+    }
+  ],
+  "17:18:7": [
+    {
+      "fr": "Ses pas assurés",
+      "heb": "צַעֲדֵי אוֹנוֹ",
+      "tr": "ṣaʿădê ʾônô",
+      "note": "Hébreu : les pas de sa force"
+    }
+  ],
+  "17:18:8": [
+    {
+      "fr": "Il marche dans les mailles",
+      "heb": "וְעַל שְׂבָכָה יִתְהַלָּךְ",
+      "tr": "weʿal śevākhāh yithallēkh",
+      "note": "Hébreu : il marche sur un entrelacs"
+    }
+  ],
+  "17:18:9": [
+    {
+      "fr": "Il est saisi au piège",
+      "heb": "יֹאחֵז בְּעָקֵב פָּח",
+      "tr": "yōʾḥēz beʿāqēv pāḥ",
+      "note": "Hébreu : un piège le saisit au talon"
+    }
+  ],
+  "17:18:10": [
+    {
+      "fr": "sur son sentier",
+      "heb": "עֲלֵי נָתִיב",
+      "tr": "ʿălê nātîv",
+      "note": "Hébreu : sur un chemin"
+    }
+  ],
+  "17:18:11": [
+    {
+      "fr": "Des terreurs",
+      "heb": "בַלָּהוֹת",
+      "tr": "ballāhôt",
+      "note": "Hébreu : des terreurs"
+    }
+  ],
+  "17:18:12": [
+    {
+      "fr": "La misère",
+      "heb": "וְאֵיד",
+      "tr": "weʾêd",
+      "note": "Hébreu : et le désastre"
+    }
+  ],
+  "17:18:13": [
+    {
+      "fr": "le premier-né de la mort",
+      "heb": "בְּכוֹר מָוֶת",
+      "tr": "bekhôr māwet",
+      "note": "Hébreu : le premier-né de la mort"
+    }
+  ],
+  "17:18:14": [
+    {
+      "fr": "où il se croyait en sûreté",
+      "heb": "מִבְטַחוֹ",
+      "tr": "mivṭaḥô",
+      "note": "Hébreu : sa sécurité"
+    }
+  ],
+  "17:18:15": [
+    {
+      "fr": "sa demeure",
+      "heb": "נָוֵהוּ",
+      "tr": "nāwēhû",
+      "note": "Hébreu : son habitation"
+    }
+  ],
+  "17:18:16": [
+    {
+      "fr": "ses racines se dessèchent",
+      "heb": "שָׁרָשָׁיו יִבָשׁוּ",
+      "tr": "šorāšāw yivāšû",
+      "note": "Hébreu : ses racines sèchent"
+    }
+  ],
+  "17:18:17": [
+    {
+      "fr": "Sa mémoire disparaît de la terre",
+      "heb": "זִכְרוֹ אָבַד מִנִּי אָרֶץ",
+      "tr": "zikhro ʾāvad minnî ʾāreṣ",
+      "note": "Hébreu : son souvenir disparaît de la terre"
+    }
+  ],
+  "17:18:18": [
+    {
+      "fr": "de la lumière dans les ténèbres",
+      "heb": "מֵאוֹר אֶל חֹשֶׁךְ",
+      "tr": "mēʾôr ʾel ḥōšekh",
+      "note": "Hébreu : de la lumière vers l’obscurité"
+    }
+  ],
+  "17:18:19": [
+    {
+      "fr": "Ni survivant",
+      "heb": "וְאֵין שָׂרִיד",
+      "tr": "weʾên śārîd",
+      "note": "Hébreu : et il n’y a pas de survivant"
+    }
+  ],
+  "17:18:20": [
+    {
+      "fr": "seront étonnées",
+      "heb": "נָשַׁמּוּ",
+      "tr": "nāšammû",
+      "note": "Hébreu : elles sont saisies de stupeur"
+    }
+  ],
+  "17:18:21": [
+    {
+      "fr": "qui ne connaît pas Dieu",
+      "heb": "לֹא יָדַע אֵל",
+      "tr": "lō yādaʿ ʾēl",
+      "note": "Hébreu : qui ne connaît pas Dieu"
+    }
+  ],
+  "17:19:1": [
+    {
+      "fr": "Job prit la parole et dit",
+      "heb": "וַיַּעַן אִיּוֹב וַיֹּאמַר",
+      "tr": "wayyaʿan ʾIyyôv wayyōʾmar",
+      "note": "Hébreu : Job répondit et dit"
+    }
+  ],
+  "17:19:2": [
+    {
+      "fr": "Jusques à quand",
+      "heb": "עַד אָנָה",
+      "tr": "ʿad ʾānāh",
+      "note": "Hébreu : jusqu’à quand ?"
+    }
+  ],
+  "17:19:3": [
+    {
+      "fr": "vous m'outragez",
+      "heb": "תַּכְלִימוּנִי",
+      "tr": "takhlîmûnî",
+      "note": "Hébreu : vous m’humiliez"
+    }
+  ],
+  "17:19:4": [
+    {
+      "fr": "Si réellement j'ai péché",
+      "heb": "אָמְנָם שָׁגִיתִי",
+      "tr": "ʾomnām šāgîtî",
+      "note": "Hébreu : si vraiment je me suis trompé"
+    }
+  ],
+  "17:19:5": [
+    {
+      "fr": "me traiter avec hauteur",
+      "heb": "עָלַי תַּגְדִּילוּ",
+      "tr": "ʿālay tagdîlû",
+      "note": "Hébreu : vous vous grandissez contre moi"
+    }
+  ],
+  "17:19:6": [
+    {
+      "fr": "son filet",
+      "heb": "וּמְצוּדוֹ",
+      "tr": "ûmeṣûdô",
+      "note": "Hébreu : et son filet"
+    }
+  ],
+  "17:19:7": [
+    {
+      "fr": "point de justice",
+      "heb": "וְאֵין מִשְׁפָּט",
+      "tr": "weʾên mišpāṭ",
+      "note": "Hébreu : et il n’y a pas de justice"
+    }
+  ],
+  "17:19:8": [
+    {
+      "fr": "sur mes sentiers",
+      "heb": "וְעַל נְתִיבוֹתַי",
+      "tr": "weʿal netîvôtay",
+      "note": "Hébreu : et sur mes chemins"
+    }
+  ],
+  "17:19:9": [
+    {
+      "fr": "la couronne de ma tête",
+      "heb": "עֲטֶרֶת רֹאשִׁי",
+      "tr": "ʿăṭeret rōʾšî",
+      "note": "Hébreu : la couronne de ma tête"
+    }
+  ],
+  "17:19:10": [
+    {
+      "fr": "mon espérance comme un arbre",
+      "heb": "כָּעֵץ תִּקְוָתִי",
+      "tr": "kāʿēṣ tiqwātî",
+      "note": "Hébreu : comme un arbre, mon espérance"
+    }
+  ],
+  "17:19:11": [
+    {
+      "fr": "comme l'un de ses ennemis",
+      "heb": "כְצָרָיו",
+      "tr": "kheṣārāw",
+      "note": "Hébreu : comme ses adversaires"
+    }
+  ],
+  "17:19:12": [
+    {
+      "fr": "autour de ma tente",
+      "heb": "סָבִיב לְאָהֳלִי",
+      "tr": "sāvîv leʾoholî",
+      "note": "Hébreu : tout autour de ma tente"
+    }
+  ],
+  "17:19:13": [
+    {
+      "fr": "mes amis se sont détournés",
+      "heb": "וְיֹדְעַי אַךְ זָרוּ מִמֶּנִּי",
+      "tr": "weyōdeʿay ʾakh zārû mimmennî",
+      "note": "Hébreu : et mes connaissances se sont éloignées de moi"
+    }
+  ],
+  "17:19:14": [
+    {
+      "fr": "Je suis oublié de mes intimes",
+      "heb": "וּמְיֻדָּעַי שְׁכֵחוּנִי",
+      "tr": "ûmeyuddāʿay šekhēḥûnî",
+      "note": "Hébreu : et mes intimes m’ont oublié"
+    }
+  ],
+  "17:19:15": [
+    {
+      "fr": "un inconnu",
+      "heb": "נָכְרִי",
+      "tr": "nokhrî",
+      "note": "Hébreu : un étranger"
+    }
+  ],
+  "17:19:16": [
+    {
+      "fr": "il ne répond pas",
+      "heb": "וְלֹא יַעֲנֶה",
+      "tr": "welō yaʿăneh",
+      "note": "Hébreu : et il ne répond pas"
+    }
+  ],
+  "17:19:17": [
+    {
+      "fr": "à ma femme",
+      "heb": "לְאִשְׁתִּי",
+      "tr": "leʾištî",
+      "note": "Hébreu : pour ma femme"
+    }
+  ],
+  "17:19:18": [
+    {
+      "fr": "Je suis méprisé",
+      "heb": "מָאֲסוּ בִי",
+      "tr": "māʾăsû vî",
+      "note": "Hébreu : ils me méprisent"
+    }
+  ],
+  "17:19:19": [
+    {
+      "fr": "Ceux que j'aimais",
+      "heb": "אָהַבְתִּי",
+      "tr": "ʾāhavtî",
+      "note": "Hébreu : j’aimais"
+    }
+  ],
+  "17:19:20": [
+    {
+      "fr": "la peau des dents",
+      "heb": "בְּעוֹר שִׁנָּי",
+      "tr": "beʿôr šinnāy",
+      "note": "Hébreu : avec la peau de mes dents"
+    }
+  ],
+  "17:19:21": [
+    {
+      "fr": "Ayez pitié, ayez pitié de moi",
+      "heb": "חָנֻּנִי חָנֻּנִי",
+      "tr": "ḥānnunî ḥānnunî",
+      "note": "Hébreu : prenez pitié de moi, prenez pitié"
+    }
+  ],
+  "17:19:22": [
+    {
+      "fr": "Pourquoi me poursuivre",
+      "heb": "לָמָּה תִּרְדְּפֻנִי",
+      "tr": "lāmmāh tirdefunî",
+      "note": "Hébreu : pourquoi me poursuivez-vous ?"
+    }
+  ],
+  "17:19:23": [
+    {
+      "fr": "mes paroles fussent écrites",
+      "heb": "וְיִכָּתְבוּן מִלָּי",
+      "tr": "weyikkātevûn millāy",
+      "note": "Hébreu : que mes paroles soient écrites"
+    }
+  ],
+  "17:19:24": [
+    {
+      "fr": "pour toujours gravées dans le roc",
+      "heb": "לָעַד בַּצּוּר יֵחָצְבוּן",
+      "tr": "lāʿad baṣṣûr yēḥāṣevûn",
+      "note": "Hébreu : gravées pour toujours dans le roc"
+    }
+  ],
+  "17:19:25": [
+    {
+      "fr": "mon rédempteur est vivant",
+      "heb": "גֹּאֲלִי חָי",
+      "tr": "gōʾălî ḥāy",
+      "note": "Hébreu : mon défenseur ou rédempteur est vivant"
+    }
+  ],
+  "17:19:26": [
+    {
+      "fr": "je verrai Dieu",
+      "heb": "אֶחֱזֶה אֱלוֹהַּ",
+      "tr": "ʾeḥĕzeh ʾĕlôah",
+      "note": "Hébreu : je contemplerai Dieu"
+    }
+  ],
+  "17:19:27": [
+    {
+      "fr": "Mes yeux le verront",
+      "heb": "וְעֵינַי רָאוּ",
+      "tr": "weʿênay rāʾû",
+      "note": "Hébreu : et mes yeux le verront"
+    }
+  ],
+  "17:19:28": [
+    {
+      "fr": "Pourquoi le poursuivions-nous",
+      "heb": "מַה נִּרְדָּף לוֹ",
+      "tr": "mah nirdef lô",
+      "note": "Hébreu : pourquoi le poursuivons-nous ?"
+    }
+  ],
+  "17:19:29": [
+    {
+      "fr": "Et sachez",
+      "heb": "לְמַעַן תֵּדְעוּן",
+      "tr": "lemaʿan tēdeʿûn",
+      "note": "Hébreu : afin que vous sachiez"
+    }
+  ],
+  "17:20:1": [
+    {
+      "fr": "Tsophar de Naama",
+      "heb": "צֹפַר הַנַּעֲמָתִי",
+      "tr": "Ṣōfar hannaʿămātî",
+      "note": "Hébreu : Tsophar le Naamathite"
+    }
+  ],
+  "17:20:2": [
+    {
+      "fr": "Mes pensées me forcent à répondre",
+      "heb": "שְׂעִפַּי יְשִׁיבוּנִי",
+      "tr": "śeʿippay yešîvûnî",
+      "note": "Hébreu : mes pensées me font répondre"
+    }
+  ],
+  "17:20:3": [
+    {
+      "fr": "des reproches qui m'outragent",
+      "heb": "מוּסַר כְּלִמָּתִי אֶשְׁמָע",
+      "tr": "mûsar kelimmātî ʾešmāʿ",
+      "note": "Hébreu : j’entends un reproche qui m’humilie"
+    }
+  ],
+  "17:20:4": [
+    {
+      "fr": "de tout temps",
+      "heb": "מִנִּי עַד",
+      "tr": "minnî ʿad",
+      "note": "Hébreu : depuis toujours"
+    }
+  ],
+  "17:20:5": [
+    {
+      "fr": "la joie de l'impie momentanée",
+      "heb": "וְשִׂמְחַת חָנֵף עֲדֵי רָגַע",
+      "tr": "weśimḥat ḥānēf ʿădê rāgaʿ",
+      "note": "Hébreu : et la joie de l’impie pour un instant"
+    }
+  ],
+  "17:20:6": [
+    {
+      "fr": "jusqu'aux cieux",
+      "heb": "לַשָּׁמַיִם",
+      "tr": "laššāmayim",
+      "note": "Hébreu : jusqu’aux cieux"
+    }
+  ],
+  "17:20:7": [
+    {
+      "fr": "Où est-il",
+      "heb": "אַיּוֹ",
+      "tr": "ʾayyô",
+      "note": "Hébreu : où est-il ?"
+    }
+  ],
+  "17:20:8": [
+    {
+      "fr": "comme un songe",
+      "heb": "כַּחֲלוֹם",
+      "tr": "kaḥălôm",
+      "note": "Hébreu : comme un rêve"
+    }
+  ],
+  "17:20:9": [
+    {
+      "fr": "Le lieu qu'il habitait",
+      "heb": "מְקוֹמוֹ",
+      "tr": "meqômô",
+      "note": "Hébreu : son lieu"
+    }
+  ],
+  "17:20:10": [
+    {
+      "fr": "ses mains restitueront",
+      "heb": "וְיָדָיו תָּשֵׁבְנָה",
+      "tr": "weyādāw tāšēvnāh",
+      "note": "Hébreu : et ses mains rendront"
+    }
+  ],
+  "17:20:11": [
+    {
+      "fr": "dans la poussière",
+      "heb": "עַל עָפָר",
+      "tr": "ʿal ʿāfār",
+      "note": "Hébreu : sur la poussière"
+    }
+  ],
+  "17:20:12": [
+    {
+      "fr": "doux à sa bouche",
+      "heb": "תַּמְתִּיק בְּפִיו",
+      "tr": "tamṭîq befîw",
+      "note": "Hébreu : rendre doux dans sa bouche"
+    }
+  ],
+  "17:20:13": [
+    {
+      "fr": "sans l'abandonner",
+      "heb": "וְלֹא יַעַזְבֶנָּה",
+      "tr": "welō yaʿazvennāh",
+      "note": "Hébreu : et il ne l’abandonne pas"
+    }
+  ],
+  "17:20:14": [
+    {
+      "fr": "sa nourriture se transformera",
+      "heb": "לַחְמוֹ בְּמֵעָיו נֶהְפָּךְ",
+      "tr": "laḥmô bemeʿāw nehpākh",
+      "note": "Hébreu : sa nourriture se retourne en lui"
+    }
+  ],
+  "17:20:15": [
+    {
+      "fr": "Il a englouti des richesses",
+      "heb": "חַיִל בָּלַע",
+      "tr": "ḥayil bālaʿ",
+      "note": "Hébreu : il a avalé des biens"
+    }
+  ],
+  "17:20:16": [
+    {
+      "fr": "La langue",
+      "heb": "לְשׁוֹן",
+      "tr": "lešôn",
+      "note": "Hébreu : la langue de"
+    }
+  ],
+  "17:20:17": [
+    {
+      "fr": "fleuves de miel",
+      "heb": "נַהֲרֵי נַחֲלֵי דְּבַשׁ",
+      "tr": "nahărê naḥălê devaš",
+      "note": "Hébreu : fleuves et torrents de miel"
+    }
+  ],
+  "17:20:18": [
+    {
+      "fr": "Il rendra ce qu'il a gagné",
+      "heb": "מֵשִׁיב יָגָע",
+      "tr": "mēšîv yāgāʿ",
+      "note": "Hébreu : il rend ce qu’il a amassé par son labeur"
+    }
+  ],
+  "17:20:19": [
+    {
+      "fr": "délaissé les pauvres",
+      "heb": "עָזַב דַּלִּים",
+      "tr": "ʿāzav dallîm",
+      "note": "Hébreu : il a abandonné les pauvres"
+    }
+  ],
+  "17:20:20": [
+    {
+      "fr": "Son avidité",
+      "heb": "יָדַע שָׁלֵו בְּבִטְנוֹ",
+      "tr": "yādaʿ šālēw beviṭnô",
+      "note": "Hébreu : connaître le repos en lui"
+    }
+  ],
+  "17:20:21": [
+    {
+      "fr": "son bien-être ne durera pas",
+      "heb": "לֹא יָחִיל טוּבוֹ",
+      "tr": "lō yāḥîl ṭûvô",
+      "note": "Hébreu : sa prospérité ne persistera pas"
+    }
+  ],
+  "17:20:22": [
+    {
+      "fr": "Au milieu de l'abondance",
+      "heb": "בִּמְלֹאות שִׂפְקוֹ",
+      "tr": "bimlōʾt śifqô",
+      "note": "Hébreu : dans la plénitude de ses ressources"
+    }
+  ],
+  "17:20:23": [
+    {
+      "fr": "sa colère",
+      "heb": "חֲרוֹן אַפּוֹ",
+      "tr": "ḥărôn ʾappô",
+      "note": "Hébreu : l’ardeur de sa colère"
+    }
+  ],
+  "17:20:24": [
+    {
+      "fr": "S'il échappe",
+      "heb": "יִבְרַח",
+      "tr": "yivraḥ",
+      "note": "Hébreu : il fuit"
+    }
+  ],
+  "17:20:25": [
+    {
+      "fr": "il est en proie aux terreurs",
+      "heb": "יַהֲלֹךְ עָלָיו אֵמִים",
+      "tr": "yahălōkh ʿālāw ʾēmîm",
+      "note": "Hébreu : des terreurs viennent sur lui"
+    }
+  ],
+  "17:20:26": [
+    {
+      "fr": "dans sa tente",
+      "heb": "בְּאָהֳלוֹ",
+      "tr": "beʾoholô",
+      "note": "Hébreu : dans sa tente"
+    }
+  ],
+  "17:20:27": [
+    {
+      "fr": "Les cieux dévoileront son iniquité",
+      "heb": "יְגַלּוּ שָׁמַיִם עֲוֺנוֹ",
+      "tr": "yegallû šāmayim ʿăwōnô",
+      "note": "Hébreu : les cieux dévoileront son tort"
+    }
+  ],
+  "17:20:28": [
+    {
+      "fr": "Les revenus de sa maison",
+      "heb": "יְבוּל בֵּיתוֹ",
+      "tr": "yevûl bêtô",
+      "note": "Hébreu : le revenu de sa maison"
+    }
+  ],
+  "17:20:29": [
+    {
+      "fr": "Telle est la part",
+      "heb": "זֶה חֵלֶק",
+      "tr": "zeh ḥēleq",
+      "note": "Hébreu : voici la part"
+    }
+  ],
+  "17:21:1": [
+    {
+      "fr": "Job prit la parole et dit",
+      "heb": "וַיַּעַן אִיּוֹב וַיֹּאמַר",
+      "tr": "wayyaʿan ʾIyyôv wayyōʾmar",
+      "note": "Hébreu : Job répondit et dit"
+    }
+  ],
+  "17:21:2": [
+    {
+      "fr": "Écoutez, écoutez mes paroles",
+      "heb": "שִׁמְעוּ שָׁמוֹעַ מִלָּתִי",
+      "tr": "šimʿû šāmôaʿ millātî",
+      "note": "Hébreu : écoutez bien ma parole"
+    }
+  ],
+  "17:21:3": [
+    {
+      "fr": "Laissez-moi parler",
+      "heb": "שָׂאוּנִי וְאָנֹכִי אֲדַבֵּר",
+      "tr": "śāʾûnî weʾānōkhî ʾădabbēr",
+      "note": "Hébreu : supportez-moi et je parlerai"
+    }
+  ],
+  "17:21:4": [
+    {
+      "fr": "ma plainte",
+      "heb": "שִׂיחִי",
+      "tr": "śîḥî",
+      "note": "Hébreu : ma plainte ou ma méditation"
+    }
+  ],
+  "17:21:5": [
+    {
+      "fr": "mettez la main sur la bouche",
+      "heb": "וְשִׂימוּ יָד עַל פֶּה",
+      "tr": "weśîmû yād ʿal peh",
+      "note": "Hébreu : posez la main sur la bouche"
+    }
+  ],
+  "17:21:6": [
+    {
+      "fr": "un tremblement saisit mon corps",
+      "heb": "וְאָחַז בְּשָׂרִי פַּלָּצוּת",
+      "tr": "weʾāḥaz bivśārî pallāṣût",
+      "note": "Hébreu : un frisson saisit ma chair"
+    }
+  ],
+  "17:21:7": [
+    {
+      "fr": "Pourquoi les méchants vivent-ils",
+      "heb": "מַדּוּעַ רְשָׁעִים יִחְיוּ",
+      "tr": "maddûaʿ rešāʿîm yiḥyû",
+      "note": "Hébreu : pourquoi les méchants vivent-ils ?"
+    }
+  ],
+  "17:21:8": [
+    {
+      "fr": "Leurs rejetons prospèrent sous leurs yeux",
+      "heb": "וְצֶאֱצָאֵיהֶם לְעֵינֵיהֶם",
+      "tr": "weṣeʾĕṣāʾêhem leʿênêhem",
+      "note": "Hébreu : et leurs descendants sous leurs yeux"
+    }
+  ],
+  "17:21:9": [
+    {
+      "fr": "Dans leurs maisons règne la paix",
+      "heb": "בָּתֵּיהֶם שָׁלוֹם",
+      "tr": "bāttêhem šālôm",
+      "note": "Hébreu : leurs maisons sont en paix"
+    }
+  ],
+  "17:21:10": [
+    {
+      "fr": "Leurs génisses",
+      "heb": "פָּרָתוֹ",
+      "tr": "pārātô",
+      "note": "Hébreu : sa vache"
+    }
+  ],
+  "17:21:11": [
+    {
+      "fr": "comme des brebis",
+      "heb": "כַצֹּאן",
+      "tr": "kaṣṣōʾn",
+      "note": "Hébreu : comme un troupeau"
+    }
+  ],
+  "17:21:12": [
+    {
+      "fr": "Ils se réjouissent",
+      "heb": "וְיִשְׂמְחוּ",
+      "tr": "weyiśmeḥû",
+      "note": "Hébreu : et ils se réjouissent"
+    }
+  ],
+  "17:21:13": [
+    {
+      "fr": "au séjour des morts",
+      "heb": "שְׁאוֹל",
+      "tr": "šeʾôl",
+      "note": "Hébreu : le séjour des morts"
+    }
+  ],
+  "17:21:14": [
+    {
+      "fr": "Retire-toi de nous",
+      "heb": "סוּר מִמֶּנּוּ",
+      "tr": "sûr mimmennû",
+      "note": "Hébreu : éloigne-toi de nous"
+    }
+  ],
+  "17:21:15": [
+    {
+      "fr": "Que gagnerons-nous",
+      "heb": "וּמַה נּוֹעִיל",
+      "tr": "ûmah nôʿîl",
+      "note": "Hébreu : et quel bénéfice aurons-nous ?"
+    }
+  ],
+  "17:21:16": [
+    {
+      "fr": "Loin de moi le conseil des méchants",
+      "heb": "עֲצַת רְשָׁעִים רָחֲקָה מֶנִּי",
+      "tr": "ʿăṣat rešāʿîm rāḥăqāh mimmennî",
+      "note": "Hébreu : le conseil des méchants est loin de moi"
+    }
+  ],
+  "17:21:17": [
+    {
+      "fr": "que leur lampe s'éteigne",
+      "heb": "נֵר רְשָׁעִים יִדְעָךְ",
+      "tr": "nēr rešāʿîm yidʿākh",
+      "note": "Hébreu : la lampe des méchants s’éteint"
+    }
+  ],
+  "17:21:18": [
+    {
+      "fr": "comme la paille emportée par le vent",
+      "heb": "כְּתֶבֶן לִפְנֵי רוּחַ",
+      "tr": "keteven lifnê rûaḥ",
+      "note": "Hébreu : comme la paille devant le vent"
+    }
+  ],
+  "17:21:19": [
+    {
+      "fr": "pour les fils",
+      "heb": "לְבָנָיו",
+      "tr": "levānāw",
+      "note": "Hébreu : pour ses fils"
+    }
+  ],
+  "17:21:20": [
+    {
+      "fr": "sa propre ruine",
+      "heb": "כִּידוֹ",
+      "tr": "kîdô",
+      "note": "Hébreu : son propre désastre"
+    }
+  ],
+  "17:21:21": [
+    {
+      "fr": "sa maison après lui",
+      "heb": "בְּבֵיתוֹ אַחֲרָיו",
+      "tr": "bevêtô ʾaḥărāw",
+      "note": "Hébreu : pour sa maison après lui"
+    }
+  ],
+  "17:21:22": [
+    {
+      "fr": "à Dieu qu'on donnera de la science",
+      "heb": "הַלְאֵל יְלַמֶּד דָּעַת",
+      "tr": "halʾēl yelammēd daʿat",
+      "note": "Hébreu : enseignera-t-on le savoir à Dieu ?"
+    }
+  ],
+  "17:21:23": [
+    {
+      "fr": "au sein du bien-être",
+      "heb": "בְּעֶצֶם תֻּמּוֹ",
+      "tr": "beʿeṣem tummô",
+      "note": "Hébreu : en pleine vigueur"
+    }
+  ],
+  "17:21:24": [
+    {
+      "fr": "la moelle des os",
+      "heb": "וּמֹחַ עַצְמוֹתָיו",
+      "tr": "ûmōaḥ ʿaṣmôtāw",
+      "note": "Hébreu : et la moelle de ses os"
+    }
+  ],
+  "17:21:25": [
+    {
+      "fr": "l'amertume dans l'âme",
+      "heb": "בְּנֶפֶשׁ מָרָה",
+      "tr": "benefesh mārāh",
+      "note": "Hébreu : dans une âme amère"
+    }
+  ],
+  "17:21:26": [
+    {
+      "fr": "tous deux se couchent dans la poussière",
+      "heb": "יַחַד עַל עָפָר יִשְׁכָּבוּ",
+      "tr": "yaḥad ʿal ʿāfār yiškāvû",
+      "note": "Hébreu : ensemble ils se couchent dans la poussière"
+    }
+  ],
+  "17:1:13": [
+    {
+      "fr": "les fils et les filles de Job",
+      "heb": "וּבָנָיו וּבְנֹתָיו",
+      "tr": "uvanav uvenotav",
+      "note": "Hébreu : ses fils et ses filles"
+    }
+  ],
+  "17:1:14": [
+    {
+      "fr": "un messager",
+      "heb": "וּמַלְאָךְ",
+      "tr": "u-mal’akh",
+      "note": "Hébreu : Et un messager : le terme désigne ici le porteur d’une nouvelle."
+    }
+  ],
+  "17:1:15": [
+    {
+      "fr": "je me suis échappé moi seul",
+      "heb": "רַק־אֲנִי לְבַדִּי",
+      "tr": "raq-ani levaddi",
+      "note": "Hébreu : moi seul"
+    }
+  ],
+  "17:1:16": [
+    {
+      "fr": "Le feu de Dieu",
+      "heb": "אֵשׁ אֱלֹהִים",
+      "tr": "esh elohim",
+      "note": "Hébreu : feu de Dieu"
+    }
+  ],
+  "17:1:17": [
+    {
+      "fr": "Il parlait encore",
+      "heb": "עוֹד זֶה מְדַבֵּר",
+      "tr": "‘od zeh medabber",
+      "note": "Hébreu : celui-ci parlait encore"
+    }
+  ],
+  "17:1:18": [
+    {
+      "fr": "Tes fils et tes filles",
+      "heb": "בָּנֶיךָ וּבְנוֹתֶיךָ",
+      "tr": "banekha uvenotekha",
+      "note": "Hébreu : tes fils et tes filles"
+    }
+  ],
+  "17:1:19": [
+    {
+      "fr": "et ils sont morts",
+      "heb": "וַיָּמוּתוּ",
+      "tr": "vayyamutu",
+      "note": "Hébreu : et ils moururent"
+    }
+  ],
+  "17:1:20": [
+    {
+      "fr": "déchira son manteau",
+      "heb": "וַיִּקְרַע אֶת־מְעִלוֹ",
+      "tr": "vayyiqra‘ et-me‘ilo",
+      "note": "Hébreu : il déchira son manteau"
+    }
+  ],
+  "17:1:21": [
+    {
+      "fr": "que le nom de l'Éternel soit béni",
+      "heb": "יְהִי שֵׁם יְהוָה מְבֹרָךְ",
+      "tr": "yehi shem YHWH mevorakh",
+      "note": "Hébreu : que le nom de l’Éternel soit béni"
+    }
+  ],
+  "17:1:22": [
+    {
+      "fr": "Job ne pécha point",
+      "heb": "לֹא־חָטָא אִיּוֹב",
+      "tr": "lo-ḥata Iyyov",
+      "note": "Hébreu : Job ne pécha pas"
+    }
+  ],
+  "17:2:1": [
+    {
+      "fr": "les fils de Dieu",
+      "heb": "בְּנֵי הָאֱלֹהִים",
+      "tr": "benei ha’elohim",
+      "note": "Hébreu : les fils de Dieu, êtres célestes"
+    }
+  ],
+  "17:2:2": [
+    {
+      "fr": "D'où viens-tu?",
+      "heb": "אֵי מִזֶּה תָּבֹא",
+      "tr": "ei mizzeh tavo",
+      "note": "Hébreu : d’où viens-tu ?"
+    }
+  ],
+  "17:2:3": [
+    {
+      "fr": "sans motif",
+      "heb": "חִנָּם",
+      "tr": "ḥinnam",
+      "note": "Hébreu : sans raison imputable, gratuitement"
+    }
+  ],
+  "17:2:4": [
+    {
+      "fr": "Peau pour peau",
+      "heb": "עוֹר בְּעַד־עוֹר",
+      "tr": "‘or be‘ad-‘or",
+      "note": "Hébreu : peau en échange de peau"
+    }
+  ],
+  "17:2:5": [
+    {
+      "fr": "je suis sûr",
+      "heb": "אִם־לֹא",
+      "tr": "im-lo",
+      "note": "Hébreu : certainement, dans cette formule de serment"
+    }
+  ],
+  "17:2:6": [
+    {
+      "fr": "épargne sa vie",
+      "heb": "אֶת־נַפְשׁוֹ שְׁמֹר",
+      "tr": "et-nafsho shemor",
+      "note": "Hébreu : garde sa vie"
+    }
+  ],
+  "17:2:7": [
+    {
+      "fr": "d'un ulcère malin",
+      "heb": "בִּשְׁחִין רָע",
+      "tr": "bishḥin ra‘",
+      "note": "Hébreu : d’une affection cutanée douloureuse"
+    }
+  ],
+  "17:2:8": [
+    {
+      "fr": "s'assit sur la cendre",
+      "heb": "יֹשֵׁב בְּתוֹךְ־הָאֵפֶר",
+      "tr": "yoshev betokh-ha’efer",
+      "note": "Hébreu : assis au milieu de la cendre"
+    }
+  ],
+  "17:2:9": [
+    {
+      "fr": "Tu demeures ferme dans ton intégrité",
+      "heb": "מַחֲזִיק בְּתֻמָּתֶךָ",
+      "tr": "maḥaziq betummatekha",
+      "note": "Hébreu : tu tiens à ton intégrité"
+    }
+  ],
+  "17:2:10": [
+    {
+      "fr": "Job ne pécha point par ses lèvres",
+      "heb": "לֹא־חָטָא אִיּוֹב בִּשְׂפָתָיו",
+      "tr": "lo-ḥata Iyyov bisfatav",
+      "note": "Hébreu : Job ne pécha pas par ses lèvres"
+    }
+  ],
+  "17:2:11": [
+    {
+      "fr": "pour aller le plaindre et le consoler",
+      "heb": "לָנוּד־לוֹ וּלְנַחֲמוֹ",
+      "tr": "lanud-lo ulenaḥamo",
+      "note": "Hébreu : pour compatir et le consoler"
+    }
+  ],
+  "17:2:12": [
+    {
+      "fr": "ils ne le reconnurent pas",
+      "heb": "וְלֹא הִכִּירֻהוּ",
+      "tr": "ve-lo hikkiruhu",
+      "note": "Hébreu : Et ils ne le reconnurent pas : les amis voient de loin combien son apparence a changé."
+    }
+  ],
+  "17:2:13": [
+    {
+      "fr": "sans lui dire une parole",
+      "heb": "וְאֵין דֹּבֵר אֵלָיו דָּבָר",
+      "tr": "ve-ein dover elav davar",
+      "note": "Hébreu : Et personne ne lui disait un mot."
+    }
+  ],
+  "17:3:1": [
+    {
+      "fr": "Job ouvrit la bouche",
+      "heb": "פָּתַח אִיּוֹב אֶת־פִּיהוּ",
+      "tr": "pataḥ Iyyov et-pihu",
+      "note": "Hébreu : Job ouvrit la bouche"
+    }
+  ],
+  "17:3:2": [
+    {
+      "fr": "Il prit la parole et dit",
+      "heb": "וַיַּעַן אִיּוֹב וַיֹּאמַר",
+      "tr": "vayya‘an Iyyov vayyo’mer",
+      "note": "Hébreu : Job prit la parole et dit"
+    }
+  ],
+  "17:3:3": [
+    {
+      "fr": "le jour où je suis né",
+      "heb": "יוֹם אִוָּלֶד בּוֹ",
+      "tr": "yom ivvaled bo",
+      "note": "Hébreu : le jour où je suis né"
+    }
+  ],
+  "17:3:4": [
+    {
+      "fr": "qu'il se change en ténèbres",
+      "heb": "יְהִי חֹשֶׁךְ",
+      "tr": "yehi ḥoshekh",
+      "note": "Hébreu : que ce soit la ténèbre"
+    }
+  ],
+  "17:3:5": [
+    {
+      "fr": "l'ombre de la mort",
+      "heb": "וְצַלְמָוֶת",
+      "tr": "ve-tsalmavet",
+      "note": "Hébreu : Et l’obscurité profonde, rendue aussi par « ombre de la mort »."
+    }
+  ],
+  "17:3:6": [
+    {
+      "fr": "parmi les mois",
+      "heb": "בְּמִסְפַּר יְרָחִים",
+      "tr": "bemispar yeraḥim",
+      "note": "Hébreu : dans le compte des mois"
+    }
+  ],
+  "17:3:7": [
+    {
+      "fr": "Que l'allégresse en soit bannie",
+      "heb": "אַל־תָּבֹא רְנָנָה בוֹ",
+      "tr": "al-tavo renanah vo",
+      "note": "Hébreu : qu’aucun chant de joie n’y entre"
+    }
+  ],
+  "17:3:8": [
+    {
+      "fr": "le léviathan",
+      "heb": "לִוְיָתָן",
+      "tr": "livyatan",
+      "note": "Hébreu : Léviathan"
+    }
+  ],
+  "17:3:9": [
+    {
+      "fr": "les paupières de l'aurore",
+      "heb": "בְּעַפְעַפֵּי־שָׁחַר",
+      "tr": "be‘af‘appei-shaḥar",
+      "note": "Hébreu : aux paupières de l’aube"
+    }
+  ],
+  "17:3:10": [
+    {
+      "fr": "la souffrance à mes regards",
+      "heb": "עָמָל מֵעֵינָי",
+      "tr": "‘amal me‘einay",
+      "note": "Hébreu : la peine, loin de mes yeux"
+    }
+  ],
+  "17:3:11": [
+    {
+      "fr": "au sortir de ses entrailles",
+      "heb": "מִבֶּטֶן יָצָאתִי",
+      "tr": "mibbeten yatsati",
+      "note": "Hébreu : je suis sorti du ventre"
+    }
+  ],
+  "17:3:12": [
+    {
+      "fr": "des genoux pour me recevoir",
+      "heb": "קִדְּמוּנִי בִרְכָּיִם",
+      "tr": "qiddemuni virkayim",
+      "note": "Hébreu : des genoux m’ont accueilli"
+    }
+  ],
+  "17:3:13": [
+    {
+      "fr": "je reposerais",
+      "heb": "יָנוּחַ לִי",
+      "tr": "yanuaḥ li",
+      "note": "Hébreu : il y aurait du repos pour moi"
+    }
+  ],
+  "17:3:14": [
+    {
+      "fr": "les rois et les grands de la terre",
+      "heb": "מְלָכִים וְיֹעֲצֵי אָרֶץ",
+      "tr": "melakhim veyo‘atsei arets",
+      "note": "Hébreu : rois et conseillers de la terre"
+    }
+  ],
+  "17:3:15": [
+    {
+      "fr": "qui avaient de l'or",
+      "heb": "זָהָב לָהֶם",
+      "tr": "zahav lahem",
+      "note": "Hébreu : à eux était l’or"
+    }
+  ],
+  "17:3:16": [
+    {
+      "fr": "n'ont pas vu la lumière",
+      "heb": "לֹא־רָאוּ אוֹר",
+      "tr": "lo-ra’u or",
+      "note": "Hébreu : ils n’ont pas vu la lumière"
+    }
+  ],
+  "17:3:17": [
+    {
+      "fr": "ceux qui sont fatigués et sans force",
+      "heb": "יְגִיעֵי כֹחַ",
+      "tr": "yegi‘ei khoaḥ",
+      "note": "Hébreu : ceux dont la force est épuisée"
+    }
+  ],
+  "17:3:18": [
+    {
+      "fr": "la voix de l'oppresseur",
+      "heb": "קוֹל נֹגֵשׂ",
+      "tr": "qol noges",
+      "note": "Hébreu : voix du surveillant oppresseur"
+    }
+  ],
+  "17:3:19": [
+    {
+      "fr": "Le petit et le grand",
+      "heb": "קָטֹן וְגָדוֹל",
+      "tr": "qaton vegadol",
+      "note": "Hébreu : petit et grand"
+    }
+  ],
+  "17:3:20": [
+    {
+      "fr": "l'amertume dans l'âme",
+      "heb": "לְמָרֵי נָפֶשׁ",
+      "tr": "le-marei nafesh",
+      "note": "Hébreu : À ceux dont l’être est rempli d’amertume."
+    }
+  ],
+  "17:3:21": [
+    {
+      "fr": "plus qu'un trésor",
+      "heb": "מִמַּטְמוֹנִים",
+      "tr": "mimmatmonim",
+      "note": "Hébreu : plus que des trésors cachés"
+    }
+  ],
+  "17:3:22": [
+    {
+      "fr": "transportés de joie",
+      "heb": "הַשְּׂמֵחִים אֱלֵי־גִיל",
+      "tr": "hassemeḥim elei-gil",
+      "note": "Hébreu : ceux qui déborderaient de joie"
+    }
+  ],
+  "17:3:23": [
+    {
+      "fr": "qui ne sait où aller",
+      "heb": "דַּרְכּוֹ נִסְתָּרָה",
+      "tr": "darko nistarah",
+      "note": "Hébreu : son chemin est caché"
+    }
+  ],
+  "17:3:24": [
+    {
+      "fr": "mes cris se répandent comme l'eau",
+      "heb": "וַיִּתְּכוּ כַמַּיִם שַׁאֲגֹתָי",
+      "tr": "vayyittekhu khammayim sha’agotay",
+      "note": "Hébreu : mes cris coulent comme l’eau"
+    }
+  ],
+  "17:3:25": [
+    {
+      "fr": "Ce que je crains",
+      "heb": "פַחַד פָּחַדְתִּי",
+      "tr": "paḥad paḥadti",
+      "note": "Hébreu : une peur que j’ai redoutée"
+    }
+  ],
+  "17:3:26": [
+    {
+      "fr": "ni tranquillité, ni paix, ni repos",
+      "heb": "לֹא שָׁלַוְתִּי וְלֹא שָׁקַטְתִּי וְלֹא־נָחְתִּי",
+      "tr": "lo shalavti velo shaqateti velo-naḥti",
+      "note": "Hébreu : ni tranquillité, ni calme, ni repos"
+    }
+  ],
+  "17:4:1": [
+    {
+      "fr": "Eliphaz de Théman",
+      "heb": "אֱלִיפַז הַתֵּימָנִי",
+      "tr": "Elifaz hatteimani",
+      "note": "Hébreu : Éliphaz le Thémanite"
+    }
+  ],
+  "17:4:2": [
+    {
+      "fr": "qui pourrait garder le silence?",
+      "heb": "וַעְצֹר בְּמִלִּין מִי יוּכָל",
+      "tr": "va‘atsor bemillin mi yukhal",
+      "note": "Hébreu : qui pourrait retenir des paroles ?"
+    }
+  ],
+  "17:4:3": [
+    {
+      "fr": "tu as souvent enseigné les autres",
+      "heb": "יִסַּרְתָּ רַבִּים",
+      "tr": "yissarta rabbim",
+      "note": "Hébreu : tu as instruit beaucoup de gens"
+    }
+  ],
+  "17:4:4": [
+    {
+      "fr": "Tes paroles ont relevé",
+      "heb": "יְקִימוּן מִלֶּיךָ",
+      "tr": "yeqimun millekha",
+      "note": "Hébreu : tes paroles relevaient"
+    }
+  ],
+  "17:4:5": [
+    {
+      "fr": "tu te troubles",
+      "heb": "וַתִּבָּהֵל",
+      "tr": "vattibbahel",
+      "note": "Hébreu : tu es bouleversé"
+    }
+  ],
+  "17:4:6": [
+    {
+      "fr": "ton intégrité",
+      "heb": "וְתֹם דְּרָכֶיךָ",
+      "tr": "ve-tom derakhekha",
+      "note": "Hébreu : Et l’intégrité de ta conduite : Éliphaz reprend un trait connu de Job."
+    }
+  ],
+  "17:4:7": [
+    {
+      "fr": "quel est l'innocent qui a péri?",
+      "heb": "מִי הוּא נָקִי אָבָד",
+      "tr": "mi hu naqi avad",
+      "note": "Hébreu : quel innocent a péri ?"
+    }
+  ],
+  "17:4:8": [
+    {
+      "fr": "je l'ai vu",
+      "heb": "רָאִיתִי",
+      "tr": "ra’iti",
+      "note": "Hébreu : j’ai vu"
+    }
+  ],
+  "17:4:9": [
+    {
+      "fr": "par le souffle de Dieu",
+      "heb": "מִנִּשְׁמַת אֱלוֹהַ",
+      "tr": "minnishmat Eloah",
+      "note": "Hébreu : par le souffle de Dieu"
+    }
+  ],
+  "17:4:10": [
+    {
+      "fr": "Le rugissement des lions",
+      "heb": "שַׁאֲגַת אַרְיֵה",
+      "tr": "sha’agat aryeh",
+      "note": "Hébreu : rugissement de lion"
+    }
+  ],
+  "17:4:11": [
+    {
+      "fr": "les petits de la lionne se dispersent",
+      "heb": "וּבְנֵי לָבִיא יִתְפָּרָדוּ",
+      "tr": "u-vnei lavi yitparedu",
+      "note": "Hébreu : Et les petits du lion se dispersent : Éliphaz conclut ici son image."
+    }
+  ],
+  "17:4:12": [
+    {
+      "fr": "Une parole est arrivée furtivement",
+      "heb": "דָּבָר יְגֻנָּב",
+      "tr": "davar yegunnav",
+      "note": "Hébreu : une parole arriva en secret"
+    }
+  ],
+  "17:4:13": [
+    {
+      "fr": "les visions de la nuit",
+      "heb": "מֵחֶזְיֹנוֹת לָיְלָה",
+      "tr": "me-ḥezyonot laylah",
+      "note": "Hébreu : De visions de la nuit : Éliphaz situe ainsi son propre récit."
+    }
+  ],
+  "17:4:14": [
+    {
+      "fr": "de frayeur et d'épouvante",
+      "heb": "פַּחַד קְרָאַנִי וּרְעָדָה",
+      "tr": "paḥad qera’ani ure‘adah",
+      "note": "Hébreu : frayeur et tremblement m’atteignirent"
+    }
+  ],
+  "17:4:15": [
+    {
+      "fr": "Un esprit",
+      "heb": "וְרוּחַ",
+      "tr": "veruaḥ",
+      "note": "Hébreu : et un souffle ou un esprit"
+    }
+  ],
+  "17:4:16": [
+    {
+      "fr": "d'un aspect inconnu",
+      "heb": "וְלֹא אַכִּיר מַרְאֵהוּ",
+      "tr": "ve-lo akkir mar’ehu",
+      "note": "Hébreu : Et je ne reconnaissais pas son apparence : le locuteur dit lui-même ce qu’il ne distingue pas."
+    }
+  ],
+  "17:4:17": [
+    {
+      "fr": "juste devant Dieu?",
+      "heb": "מֵאֱלוֹהַ יִצְדָּק",
+      "tr": "me’Eloah yitsdaq",
+      "note": "Hébreu : être juste devant Dieu, ou plus juste que Dieu"
+    }
+  ],
+  "17:4:18": [
+    {
+      "fr": "chez ses anges",
+      "heb": "וּבְמַלְאָכָיו",
+      "tr": "uvemal’akhav",
+      "note": "Hébreu : et chez ses messagers"
+    }
+  ],
+  "17:4:19": [
+    {
+      "fr": "des maisons d'argile",
+      "heb": "בָתֵּי־חֹמֶר",
+      "tr": "vattei-ḥomer",
+      "note": "Hébreu : maisons d’argile"
+    }
+  ],
+  "17:4:20": [
+    {
+      "fr": "nul n'y prend garde",
+      "heb": "מִבְּלִי מֵשִׂים",
+      "tr": "mibbeli mesim",
+      "note": "Hébreu : sans que personne y prête attention"
+    }
+  ],
+  "17:4:21": [
+    {
+      "fr": "ils n'ont pas acquis la sagesse",
+      "heb": "וְלֹא בְחָכְמָה",
+      "tr": "velo veḥokhmah",
+      "note": "Hébreu : et sans sagesse"
+    }
+  ],
+  "17:5:1": [
+    {
+      "fr": "Qui te répondra?",
+      "heb": "הֲיֵשׁ עוֹנֶךָּ",
+      "tr": "hayesh ‘onekka",
+      "note": "Hébreu : y a-t-il quelqu’un qui te répond ?"
+    }
+  ],
+  "17:5:2": [
+    {
+      "fr": "dans sa colère",
+      "heb": "כָּעַשׂ",
+      "tr": "ka‘as",
+      "note": "Hébreu : irritation, colère"
+    }
+  ],
+  "17:5:3": [
+    {
+      "fr": "prendre racine",
+      "heb": "מַשְׁרִישׁ",
+      "tr": "mashrish",
+      "note": "Hébreu : prenant racine"
+    }
+  ],
+  "17:5:4": [
+    {
+      "fr": "personne qui les délivre",
+      "heb": "וְאֵין מַצִּיל",
+      "tr": "ve’ein matstsil",
+      "note": "Hébreu : et personne pour délivrer"
+    }
+  ],
+  "17:5:5": [
+    {
+      "fr": "Sa moisson",
+      "heb": "קְצִירוֹ",
+      "tr": "qetsiro",
+      "note": "Hébreu : sa moisson"
+    }
+  ],
+  "17:5:6": [
+    {
+      "fr": "la souffrance ne germe pas du sol",
+      "heb": "וּמֵאֲדָמָה לֹא יִצְמַח עָמָל",
+      "tr": "u-me’adamah lo yitsmaḥ ʿamal",
+      "note": "Hébreu : Et de la terre ne germe pas la peine : c’est l’image employée par Éliphaz."
+    }
+  ],
+  "17:5:7": [
+    {
+      "fr": "L'homme naît pour souffrir",
+      "heb": "אָדָם לְעָמָל יוּלָּד",
+      "tr": "adam le‘amal yullad",
+      "note": "Hébreu : l’humain naît pour la peine"
+    }
+  ],
+  "17:5:8": [
+    {
+      "fr": "j'aurais recours à Dieu",
+      "heb": "אֲנִי אֶדְרֹשׁ אֶל־אֵל",
+      "tr": "ani edrosh el-El",
+      "note": "Hébreu : moi, je chercherais Dieu"
+    }
+  ],
+  "17:5:9": [
+    {
+      "fr": "Des merveilles sans nombre",
+      "heb": "נִפְלָאוֹת עַד־אֵין מִסְפָּר",
+      "tr": "nifla’ot ‘ad-ein mispar",
+      "note": "Hébreu : des merveilles qui ne se comptent pas"
+    }
+  ],
+  "17:5:10": [
+    {
+      "fr": "Il répand la pluie",
+      "heb": "הַנֹּתֵן מָטָר",
+      "tr": "hannoten matar",
+      "note": "Hébreu : celui qui donne la pluie"
+    }
+  ],
+  "17:5:11": [
+    {
+      "fr": "Il relève les humbles",
+      "heb": "לָשׂוּם שְׁפָלִים לְמָרוֹם",
+      "tr": "lasum shefalim lemarom",
+      "note": "Hébreu : placer en haut ceux qui sont abaissés"
+    }
+  ],
+  "17:5:12": [
+    {
+      "fr": "les projets des hommes rusés",
+      "heb": "מַחְשְׁבוֹת עֲרוּמִים",
+      "tr": "maḥshevot ‘arumim",
+      "note": "Hébreu : projets des rusés"
+    }
+  ],
+  "17:5:13": [
+    {
+      "fr": "dans leur propre ruse",
+      "heb": "בְּעָרְמָם",
+      "tr": "be‘ormam",
+      "note": "Hébreu : dans leur ruse"
+    }
+  ],
+  "17:5:14": [
+    {
+      "fr": "en plein midi",
+      "heb": "בַצָּהֳרָיִם",
+      "tr": "vatsohorayim",
+      "note": "Hébreu : en plein midi"
+    }
+  ],
+  "17:5:15": [
+    {
+      "fr": "de la main des puissants",
+      "heb": "וּמִיַּד חָזָק",
+      "tr": "u-miyyad ḥazaq",
+      "note": "Hébreu : Et de la main du puissant : la main figure l’emprise."
+    }
+  ],
+  "17:5:16": [
+    {
+      "fr": "l'espérance soutient le malheureux",
+      "heb": "לַדַּל תִּקְוָה",
+      "tr": "laddal tiqvah",
+      "note": "Hébreu : pour le faible, une espérance"
+    }
+  ],
+  "17:5:17": [
+    {
+      "fr": "la correction du Tout-Puissant",
+      "heb": "וּמוּסַר שַׁדַּי",
+      "tr": "u-musar Shaddai",
+      "note": "Hébreu : Et la correction du Tout-Puissant, selon la manière dont Éliphaz présente l’épreuve."
+    }
+  ],
+  "17:5:18": [
+    {
+      "fr": "et il la bande",
+      "heb": "וְיֶחְבָּשׁ",
+      "tr": "veyeḥbash",
+      "note": "Hébreu : et il panse"
+    }
+  ],
+  "17:5:19": [
+    {
+      "fr": "il te délivrera de l'angoisse",
+      "heb": "צָרוֹת יַצִּילֶךָּ",
+      "tr": "tsarot yatstsilekka",
+      "note": "Hébreu : de détresses il te délivrera"
+    }
+  ],
+  "17:5:20": [
+    {
+      "fr": "pendant la famine",
+      "heb": "בְּרָעָב",
+      "tr": "bera‘av",
+      "note": "Hébreu : dans la famine"
+    }
+  ],
+  "17:5:21": [
+    {
+      "fr": "du fléau de la langue",
+      "heb": "בְּשׁוֹט לָשׁוֹן",
+      "tr": "beshot lashon",
+      "note": "Hébreu : du fouet de la langue"
+    }
+  ],
+  "17:5:22": [
+    {
+      "fr": "Tu te riras de la dévastation",
+      "heb": "לְשֹׁד וּלְכָפָן תִּשְׂחָק",
+      "tr": "leshod ulekhafan tisḥaq",
+      "note": "Hébreu : tu riras de la dévastation et de la faim"
+    }
+  ],
+  "17:5:23": [
+    {
+      "fr": "alliance avec les pierres des champs",
+      "heb": "עִם־אַבְנֵי הַשָּׂדֶה בְרִיתֶךָ",
+      "tr": "‘im-avnei hassadeh veritekha",
+      "note": "Hébreu : ton alliance avec les pierres du champ"
+    }
+  ],
+  "17:5:24": [
+    {
+      "fr": "sous ta tente",
+      "heb": "שָׁלוֹם אָהֳלֶךָ",
+      "tr": "shalom oholekha",
+      "note": "Hébreu : la paix de ta tente"
+    }
+  ],
+  "17:5:25": [
+    {
+      "fr": "ta postérité s'accroître",
+      "heb": "רַב זַרְעֶךָ",
+      "tr": "rav zar‘ekha",
+      "note": "Hébreu : ta descendance nombreuse"
+    }
+  ],
+  "17:5:26": [
+    {
+      "fr": "Comme on emporte une gerbe en son temps",
+      "heb": "כַּעֲלוֹת גָּדִישׁ בְּעִתּוֹ",
+      "tr": "ka‘alot gadish be‘itto",
+      "note": "Hébreu : comme une gerbe portée en son temps"
+    }
+  ],
+  "17:5:27": [
+    {
+      "fr": "ce que nous avons reconnu",
+      "heb": "זֹאת חֲקַרְנוּהָ",
+      "tr": "zot ḥaqarnuha",
+      "note": "Hébreu : cela, nous l’avons examiné"
+    }
+  ],
+  "17:6:1": [
+    {
+      "fr": "Job prit la parole et dit",
+      "heb": "וַיַּעַן אִיּוֹב וַיֹּאמַר",
+      "tr": "vayya‘an Iyyov vayyo’mer",
+      "note": "Hébreu : Job répondit et dit"
+    }
+  ],
+  "17:6:2": [
+    {
+      "fr": "peser ma douleur",
+      "heb": "שָׁקוֹל יִשָּׁקֵל כַּעְשִׂי",
+      "tr": "shaqol yishshaqel ka‘si",
+      "note": "Hébreu : que mon tourment soit vraiment pesé"
+    }
+  ],
+  "17:6:3": [
+    {
+      "fr": "le sable de la mer",
+      "heb": "מֵחוֹל יַמִּים",
+      "tr": "meḥol yammim",
+      "note": "Hébreu : plus que le sable des mers"
+    }
+  ],
+  "17:21:27": [
+    {
+      "fr": "vos pensées",
+      "heb": "מַחְשְׁבוֹתֵיכֶם",
+      "tr": "maḥshevoteikhem",
+      "note": "Hébreu : vos pensées"
+    }
+  ],
+  "17:21:28": [
+    {
+      "fr": "la maison de l'homme puissant",
+      "heb": "בֵית נָדִיב",
+      "tr": "veit nadiv",
+      "note": "Hébreu : maison d’un notable"
+    }
+  ],
+  "17:21:29": [
+    {
+      "fr": "interrogé les voyageurs",
+      "heb": "שְׁאֶלְתֶּם עוֹבְרֵי דָרֶךְ",
+      "tr": "she’eltem ‘ovrei darekh",
+      "note": "Hébreu : vous avez interrogé les passants"
+    }
+  ],
+  "17:21:30": [
+    {
+      "fr": "le méchant est épargné",
+      "heb": "יֵחָשֶׂךְ רָע",
+      "tr": "yeḥasekh ra‘",
+      "note": "Hébreu : le méchant est épargné"
+    }
+  ],
+  "17:21:31": [
+    {
+      "fr": "Qui lui rend ce qu'il a fait",
+      "heb": "מִי יְשַׁלֶּם לוֹ",
+      "tr": "mi yeshallem lo",
+      "note": "Hébreu : qui lui rendra ?"
+    }
+  ],
+  "17:21:32": [
+    {
+      "fr": "dans un sépulcre",
+      "heb": "לִקְבָרוֹת",
+      "tr": "liqvarot",
+      "note": "Hébreu : vers les tombes"
+    }
+  ],
+  "17:21:33": [
+    {
+      "fr": "Les mottes de la vallée",
+      "heb": "רִגְבֵי נָחַל",
+      "tr": "rigvei naḥal",
+      "note": "Hébreu : les mottes du vallon"
+    }
+  ],
+  "17:21:34": [
+    {
+      "fr": "de vaines consolations",
+      "heb": "תְּנַחֲמוּנִי הָבֶל",
+      "tr": "tenaḥamuni havel",
+      "note": "Hébreu : vous me consolez en vain"
+    }
+  ],
+  "17:22:1": [
+    {
+      "fr": "Eliphaz de Théman",
+      "heb": "אֱלִיפַז הַתֵּמָנִי",
+      "tr": "elifaz hattemani",
+      "note": "Hébreu : Éliphaz le Thémanite"
+    }
+  ],
+  "17:22:2": [
+    {
+      "fr": "Un homme peut-il être utile à Dieu",
+      "heb": "הַלְאֵל יִסְכָּן גָּבֶר",
+      "tr": "hale’el yiskan gaver",
+      "note": "Hébreu : un homme profite-t-il à Dieu ?"
+    }
+  ],
+  "17:22:3": [
+    {
+      "fr": "à l'avantage du Tout-Puissant",
+      "heb": "הַחֵפֶץ לְשַׁדַּי",
+      "tr": "haḥefets leshaddai",
+      "note": "Hébreu : quel intérêt pour le Tout-Puissant ?"
+    }
+  ],
+  "17:22:4": [
+    {
+      "fr": "entre en jugement avec toi",
+      "heb": "יָבוֹא עִמְּךָ בַּמִּשְׁפָּט",
+      "tr": "yavo ‘immekha bammishpat",
+      "note": "Hébreu : il vient en jugement avec toi"
+    }
+  ],
+  "17:22:5": [
+    {
+      "fr": "Tes iniquités ne sont-elles pas infinies",
+      "heb": "וְאֵין קֵץ לַעֲוֺנֹתֶיךָ",
+      "tr": "ve’ein qets la‘avonoteikha",
+      "note": "Hébreu : tes fautes n’ont pas de fin"
+    }
+  ],
+  "17:22:6": [
+    {
+      "fr": "sans motif",
+      "heb": "חִנָּם",
+      "tr": "ḥinnam",
+      "note": "Hébreu : sans raison"
+    }
+  ],
+  "17:22:7": [
+    {
+      "fr": "Tu refusais du pain",
+      "heb": "תִּמְנַע לָחֶם",
+      "tr": "timna‘ laḥem",
+      "note": "Hébreu : tu retiens du pain"
+    }
+  ],
+  "17:22:8": [
+    {
+      "fr": "Et le puissant s'y établissait",
+      "heb": "וּנְשׂוּא פָנִים יֵשֶׁב בָּהּ",
+      "tr": "unesu fanim yeshev bah",
+      "note": "Hébreu : l’homme considéré y habite"
+    }
+  ],
+  "17:22:9": [
+    {
+      "fr": "les veuves à vide",
+      "heb": "אַלְמָנוֹת שִׁלַּחְתָּ רֵיקָם",
+      "tr": "almanot shillaḥta reiqam",
+      "note": "Hébreu : tu as renvoyé les veuves les mains vides"
+    }
+  ],
+  "17:22:10": [
+    {
+      "fr": "C'est pour cela",
+      "heb": "עַל כֵּן",
+      "tr": "‘al ken",
+      "note": "Hébreu : c’est pourquoi"
+    }
+  ],
+  "17:22:11": [
+    {
+      "fr": "Ces eaux débordées",
+      "heb": "וְשִׁפְעַת מַיִם",
+      "tr": "veshif‘at mayim",
+      "note": "Hébreu : et une abondance d’eaux"
+    }
+  ],
+  "17:22:12": [
+    {
+      "fr": "en haut dans les cieux",
+      "heb": "גֹּבַהּ שָׁמָיִם",
+      "tr": "govah shamayim",
+      "note": "Hébreu : hauteur des cieux"
+    }
+  ],
+  "17:22:13": [
+    {
+      "fr": "Qu'est-ce que Dieu sait",
+      "heb": "מַה יָּדַע אֵל",
+      "tr": "mah yada‘ el",
+      "note": "Hébreu : que sait Dieu ?"
+    }
+  ],
+  "17:22:14": [
+    {
+      "fr": "la voûte des cieux",
+      "heb": "וְחוּג שָׁמַיִם",
+      "tr": "veḥug shamayim",
+      "note": "Hébreu : et le cercle des cieux"
+    }
+  ],
+  "17:22:15": [
+    {
+      "fr": "l'ancienne route",
+      "heb": "הַאֹרַח עוֹלָם",
+      "tr": "ha’oraḥ ‘olam",
+      "note": "Hébreu : l’ancien chemin"
+    }
+  ],
+  "17:22:16": [
+    {
+      "fr": "avant le temps",
+      "heb": "וְלֹא עֵת",
+      "tr": "velo ‘et",
+      "note": "Hébreu : et non au temps prévu"
+    }
+  ],
+  "17:22:17": [
+    {
+      "fr": "Retire-toi de nous",
+      "heb": "סוּר מִמֶּנּוּ",
+      "tr": "sur mimmennu",
+      "note": "Hébreu : éloigne-toi de nous"
+    }
+  ],
+  "17:22:18": [
+    {
+      "fr": "avait rempli de biens leurs maisons",
+      "heb": "מִלֵּא בָתֵּיהֶם טוֹב",
+      "tr": "mille vateihem tov",
+      "note": "Hébreu : il remplit leurs maisons de biens"
+    }
+  ],
+  "17:22:19": [
+    {
+      "fr": "Les justes, témoins de leur chute, se réjouiront",
+      "heb": "יִרְאוּ צַדִּיקִים וְיִשְׂמָחוּ",
+      "tr": "yir’u tsaddiqim veyismaḥu",
+      "note": "Hébreu : les justes verront et se réjouiront"
+    }
+  ],
+  "17:22:20": [
+    {
+      "fr": "nos adversaires",
+      "heb": "קִימָנוּ",
+      "tr": "qimanu",
+      "note": "Hébreu : ceux qui s’élèvent contre nous"
+    }
+  ],
+  "17:22:21": [
+    {
+      "fr": "Attache-toi donc à Dieu",
+      "heb": "הַסְכֶּן נָא עִמּוֹ",
+      "tr": "hasken na ‘immo",
+      "note": "Hébreu : réconcilie-toi donc avec lui"
+    }
+  ],
+  "17:22:22": [
+    {
+      "fr": "l'instruction",
+      "heb": "תּוֹרָה",
+      "tr": "torah",
+      "note": "Hébreu : enseignement, instruction"
+    }
+  ],
+  "17:22:23": [
+    {
+      "fr": "si tu reviens au Tout-Puissant",
+      "heb": "אִם תָּשׁוּב עַד שַׁדַּי",
+      "tr": "im tashuv ‘ad shaddai",
+      "note": "Hébreu : si tu reviens au Tout-Puissant"
+    }
+  ],
+  "17:22:24": [
+    {
+      "fr": "L'or d'Ophir",
+      "heb": "אוֹפִיר",
+      "tr": "ofir",
+      "note": "Hébreu : Ophir, évoquant un or précieux"
+    }
+  ],
+  "17:22:25": [
+    {
+      "fr": "le Tout-Puissant sera ton or",
+      "heb": "וְהָיָה שַׁדַּי בְּצָרֶיךָ",
+      "tr": "vehayah shaddai betsareikha",
+      "note": "Hébreu : le Tout-Puissant sera ton trésor"
+    }
+  ],
+  "17:22:26": [
+    {
+      "fr": "tes délices",
+      "heb": "תִּתְעַנָּג",
+      "tr": "tit‘annag",
+      "note": "Hébreu : tu trouveras ta joie"
+    }
+  ],
+  "17:22:27": [
+    {
+      "fr": "Tu le prieras, et il t'exaucera",
+      "heb": "תַּעְתִּיר אֵלָיו וְיִשְׁמָעֶךָּ",
+      "tr": "ta‘tir elav veyishma‘ekka",
+      "note": "Hébreu : tu le supplieras et il t’écoutera"
+    }
+  ],
+  "17:22:28": [
+    {
+      "fr": "brillera la lumière",
+      "heb": "נָגַהּ אוֹר",
+      "tr": "nagah or",
+      "note": "Hébreu : la lumière brillera"
+    }
+  ],
+  "17:22:29": [
+    {
+      "fr": "celui dont le regard est abattu",
+      "heb": "וְשַׁח עֵינַיִם",
+      "tr": "veshaḥ ‘einayim",
+      "note": "Hébreu : l’homme aux yeux baissés"
+    }
+  ],
+  "17:22:30": [
+    {
+      "fr": "la pureté de tes mains",
+      "heb": "בְּבֹר כַּפֶּיךָ",
+      "tr": "bevor kappeikha",
+      "note": "Hébreu : par la pureté de tes mains"
+    }
+  ],
+  "17:23:1": [
+    {
+      "fr": "Job prit la parole",
+      "heb": "וַיַּעַן אִיּוֹב",
+      "tr": "vayya‘an iyyov",
+      "note": "Hébreu : Job répondit"
+    }
+  ],
+  "17:23:2": [
+    {
+      "fr": "ma plainte est une révolte",
+      "heb": "מְרִי שִׂחִי",
+      "tr": "meri siḥi",
+      "note": "Hébreu : ma plainte est rebelle ou amère"
+    }
+  ],
+  "17:23:3": [
+    {
+      "fr": "où le trouver",
+      "heb": "וְאֶמְצָאֵהוּ",
+      "tr": "ve’emtsa’ehu",
+      "note": "Hébreu : et je le trouverais"
+    }
+  ],
+  "17:23:4": [
+    {
+      "fr": "Je plaiderais ma cause devant lui",
+      "heb": "אֶעֶרְכָה לְפָנָיו מִשְׁפָּט",
+      "tr": "e‘erkhah lefanav mishpat",
+      "note": "Hébreu : j’exposerais devant lui un procès"
+    }
+  ],
+  "17:23:5": [
+    {
+      "fr": "ce qu'il peut avoir à me dire",
+      "heb": "מַה יֹּאמַר לִי",
+      "tr": "mah yomar li",
+      "note": "Hébreu : ce qu’il me dira"
+    }
+  ],
+  "17:23:6": [
+    {
+      "fr": "toute sa force",
+      "heb": "כֹּחַ",
+      "tr": "koaḥ",
+      "note": "Hébreu : force"
+    }
+  ],
+  "17:23:7": [
+    {
+      "fr": "un homme droit",
+      "heb": "יָשָׁר",
+      "tr": "yashar",
+      "note": "Hébreu : droit, intègre"
+    }
+  ],
+  "17:23:8": [
+    {
+      "fr": "je ne le trouve pas",
+      "heb": "וְלֹא אָבִין לוֹ",
+      "tr": "velo avin lo",
+      "note": "Hébreu : et je ne le perçois pas"
+    }
+  ],
+  "17:23:9": [
+    {
+      "fr": "je ne puis le voir",
+      "heb": "וְלֹא אָחַז",
+      "tr": "velo aḥaz",
+      "note": "Hébreu : et je ne l’aperçois pas"
+    }
+  ],
+  "17:23:10": [
+    {
+      "fr": "pur comme l'or",
+      "heb": "כַּזָּהָב אֵצֵא",
+      "tr": "kazzahav etse",
+      "note": "Hébreu : je sortirai comme l’or"
+    }
+  ],
+  "17:23:11": [
+    {
+      "fr": "J'ai gardé sa voie",
+      "heb": "דַּרְכּוֹ שָׁמַרְתִּי",
+      "tr": "darko shamarti",
+      "note": "Hébreu : j’ai gardé son chemin"
+    }
+  ],
+  "17:23:12": [
+    {
+      "fr": "aux paroles de sa bouche",
+      "heb": "אִמְרֵי פִיו",
+      "tr": "imrei fiv",
+      "note": "Hébreu : les paroles de sa bouche"
+    }
+  ],
+  "17:23:13": [
+    {
+      "fr": "qui s'y opposera",
+      "heb": "וּמִי יְשִׁיבֶנּוּ",
+      "tr": "umi yeshivennu",
+      "note": "Hébreu : et qui le fera revenir ?"
+    }
+  ],
+  "17:23:14": [
+    {
+      "fr": "ses desseins à mon égard",
+      "heb": "חֻקִּי",
+      "tr": "ḥuqqi",
+      "note": "Hébreu : ce qui m’est fixé"
+    }
+  ],
+  "17:23:15": [
+    {
+      "fr": "j'ai peur de lui",
+      "heb": "וְאֶפְחַד מִמֶּנּוּ",
+      "tr": "ve’efḥad mimmennu",
+      "note": "Hébreu : et je le crains"
+    }
+  ],
+  "17:23:16": [
+    {
+      "fr": "Dieu a brisé mon courage",
+      "heb": "וְאֵל הֵרַךְ לִבִּי",
+      "tr": "ve’el herakh libbi",
+      "note": "Hébreu : Dieu a rendu mon cœur défaillant"
+    }
+  ],
+  "17:23:17": [
+    {
+      "fr": "les ténèbres",
+      "heb": "חֹשֶׁךְ",
+      "tr": "ḥoshekh",
+      "note": "Hébreu : obscurité"
+    }
+  ],
+  "17:24:1": [
+    {
+      "fr": "des temps en réserve",
+      "heb": "נִצְפְּנוּ עִתִּים",
+      "tr": "nits-penu ‘ittim",
+      "note": "Hébreu : des temps mis en réserve"
+    }
+  ],
+  "17:24:2": [
+    {
+      "fr": "On déplace les bornes",
+      "heb": "גְּבֻלוֹת יַשִּׂיגוּ",
+      "tr": "gevulot yassigu",
+      "note": "Hébreu : on déplace des limites"
+    }
+  ],
+  "17:24:3": [
+    {
+      "fr": "le boeuf de la veuve",
+      "heb": "שׁוֹר אַלְמָנָה",
+      "tr": "shor almanah",
+      "note": "Hébreu : le bœuf d’une veuve"
+    }
+  ],
+  "17:24:4": [
+    {
+      "fr": "On repousse du chemin les indigents",
+      "heb": "יַטּוּ אֶבְיוֹנִים מִדָּרֶךְ",
+      "tr": "yattu evyonim middarekh",
+      "note": "Hébreu : on écarte les pauvres du chemin"
+    }
+  ],
+  "17:24:5": [
+    {
+      "fr": "le pain de leurs enfants",
+      "heb": "לֶחֶם לַנְּעָרִים",
+      "tr": "leḥem lanne‘arim",
+      "note": "Hébreu : pain pour les enfants"
+    }
+  ],
+  "17:24:6": [
+    {
+      "fr": "dans la vigne de l'impie",
+      "heb": "וְכֶרֶם רָשָׁע",
+      "tr": "vekherem rasha‘",
+      "note": "Hébreu : et la vigne d’un méchant"
+    }
+  ],
+  "17:24:7": [
+    {
+      "fr": "Sans couverture contre le froid",
+      "heb": "וְאֵין כְּסוּת בַּקָּרָה",
+      "tr": "ve’ein kesut baqqarah",
+      "note": "Hébreu : sans couverture dans le froid"
+    }
+  ],
+  "17:24:8": [
+    {
+      "fr": "comme unique refuge",
+      "heb": "וּמִבְּלִי מַחְסֶה",
+      "tr": "umibbeli maḥseh",
+      "note": "Hébreu : et faute d’abri"
+    }
+  ],
+  "17:24:9": [
+    {
+      "fr": "On prend des gages sur le pauvre",
+      "heb": "וְעַל עָנִי יַחְבֹּלוּ",
+      "tr": "ve‘al ‘ani yaḥbolu",
+      "note": "Hébreu : et l’on prend un gage sur le pauvre"
+    }
+  ],
+  "17:24:10": [
+    {
+      "fr": "ils portent les gerbes",
+      "heb": "נָשְׂאוּ עֹמֶר",
+      "tr": "nas’u ‘omer",
+      "note": "Hébreu : ils portent une gerbe"
+    }
+  ],
+  "17:24:11": [
+    {
+      "fr": "ils ont soif",
+      "heb": "וַיִּצְמָאוּ",
+      "tr": "vayyitsma’u",
+      "note": "Hébreu : et ils ont soif"
+    }
+  ],
+  "17:24:12": [
+    {
+      "fr": "ne prend pas garde",
+      "heb": "לֹא יָשִׂים תִּפְלָה",
+      "tr": "lo yasim tiflah",
+      "note": "Hébreu : ne retient pas l’infamie, selon Segond"
+    }
+  ],
+  "17:24:13": [
+    {
+      "fr": "ennemis de la lumière",
+      "heb": "בְּמֹרְדֵי אוֹר",
+      "tr": "bemordei or",
+      "note": "Hébreu : parmi les rebelles à la lumière"
+    }
+  ],
+  "17:24:14": [
+    {
+      "fr": "le pauvre et l'indigent",
+      "heb": "עָנִי וְאֶבְיוֹן",
+      "tr": "‘ani ve’evyon",
+      "note": "Hébreu : pauvre et démuni"
+    }
+  ],
+  "17:24:15": [
+    {
+      "fr": "Personne ne me verra",
+      "heb": "לֹא תְשׁוּרֵנִי עָיִן",
+      "tr": "lo teshureni ‘ayin",
+      "note": "Hébreu : nul œil ne me verra"
+    }
+  ],
+  "17:24:16": [
+    {
+      "fr": "Ils ne connaissent pas la lumière",
+      "heb": "לֹא יָדְעוּ אוֹר",
+      "tr": "lo yad‘u or",
+      "note": "Hébreu : ils ne connaissent pas la lumière"
+    }
+  ],
+  "17:24:17": [
+    {
+      "fr": "le matin c'est l'ombre de la mort",
+      "heb": "בֹּקֶר לָמוֹ צַלְמָוֶת",
+      "tr": "boqer lamo tsalmavet",
+      "note": "Hébreu : le matin est pour eux une obscurité profonde"
+    }
+  ],
+  "17:24:18": [
+    {
+      "fr": "sur la face des eaux",
+      "heb": "עַל פְּנֵי מַיִם",
+      "tr": "‘al penei mayim",
+      "note": "Hébreu : à la surface de l’eau"
+    }
+  ],
+  "17:24:19": [
+    {
+      "fr": "le séjour des morts",
+      "heb": "שְׁאוֹל",
+      "tr": "she’ol",
+      "note": "Hébreu : séjour des morts"
+    }
+  ],
+  "17:24:20": [
+    {
+      "fr": "On ne se souvient plus de lui",
+      "heb": "עוֹד לֹא יִזָּכֵר",
+      "tr": "‘od lo yizzakher",
+      "note": "Hébreu : il ne sera plus rappelé"
+    }
+  ],
+  "17:24:21": [
+    {
+      "fr": "sur la veuve",
+      "heb": "וְאַלְמָנָה",
+      "tr": "ve’almanah",
+      "note": "Hébreu : et une veuve"
+    }
+  ],
+  "17:24:22": [
+    {
+      "fr": "les jours des violents",
+      "heb": "אַבִּירִים",
+      "tr": "abbirim",
+      "note": "Hébreu : les puissants, les violents"
+    }
+  ],
+  "17:24:23": [
+    {
+      "fr": "de la sécurité",
+      "heb": "לָבֶטַח",
+      "tr": "lavetaḥ",
+      "note": "Hébreu : en sécurité"
+    }
+  ],
+  "17:24:24": [
+    {
+      "fr": "en un instant ils ne sont plus",
+      "heb": "מְּעַט וְאֵינֶנּוּ",
+      "tr": "me‘at ve’einennu",
+      "note": "Hébreu : un peu de temps, et ce n’est plus"
+    }
+  ],
+  "17:24:25": [
+    {
+      "fr": "qui me démentira",
+      "heb": "מִי יַכְזִיבֵנִי",
+      "tr": "mi yakhziveni",
+      "note": "Hébreu : qui me démontrera que je me trompe ?"
+    }
+  ],
+  "17:25:1": [
+    {
+      "fr": "Bildad de Schuach",
+      "heb": "בִּלְדַּד הַשֻּׁחִי",
+      "tr": "bildad hashshuḥi",
+      "note": "Hébreu : Bildad le Schuchite"
+    }
+  ],
+  "17:25:2": [
+    {
+      "fr": "Il fait régner la paix",
+      "heb": "עֹשֶׂה שָׁלוֹם",
+      "tr": "‘oseh shalom",
+      "note": "Hébreu : il établit la paix"
+    }
+  ],
+  "17:25:3": [
+    {
+      "fr": "sa lumière",
+      "heb": "אוֹרֵהוּ",
+      "tr": "orehu",
+      "note": "Hébreu : sa lumière"
+    }
+  ],
+  "17:25:4": [
+    {
+      "fr": "juste devant Dieu",
+      "heb": "וּמַה יִּצְדַּק אֱנוֹשׁ עִם אֵל",
+      "tr": "umah yitsdaq enosh ‘im el",
+      "note": "Hébreu : un humain sera-t-il juste devant Dieu ?"
+    }
+  ],
+  "17:25:5": [
+    {
+      "fr": "les étoiles",
+      "heb": "וְכוֹכָבִים",
+      "tr": "vekhokhavim",
+      "note": "Hébreu : et les étoiles"
+    }
+  ],
+  "17:25:6": [
+    {
+      "fr": "Le fils de l'homme",
+      "heb": "וּבֶן אָדָם",
+      "tr": "uven adam",
+      "note": "Hébreu : et le fils d’humain"
+    }
+  ],
+  "17:26:1": [
+    {
+      "fr": "Job prit la parole et dit",
+      "heb": "וַיַּעַן אִיּוֹב וַיֹּאמַר",
+      "tr": "vayya‘an iyyov vayomar",
+      "note": "Hébreu : Job répondit et dit"
+    }
+  ],
+  "17:26:2": [
+    {
+      "fr": "venir en aide à la faiblesse",
+      "heb": "עָזַרְתָּ לְלֹא כֹחַ",
+      "tr": "‘azarta lelo koaḥ",
+      "note": "Hébreu : tu as aidé celui qui n’avait pas de force"
+    }
+  ],
+  "17:26:3": [
+    {
+      "fr": "Quels bons conseils tu donnes",
+      "heb": "מַה יָּעַצְתָּ",
+      "tr": "mah ya‘atsta",
+      "note": "Hébreu : quel conseil as-tu donné ?"
+    }
+  ],
+  "17:26:4": [
+    {
+      "fr": "qui est-ce qui t'inspire",
+      "heb": "וְנִשְׁמַת מִי",
+      "tr": "venishmat mi",
+      "note": "Hébreu : et le souffle de qui ?"
+    }
+  ],
+  "17:26:5": [
+    {
+      "fr": "les ombres tremblent",
+      "heb": "הָרְפָאִים יְחוֹלָלוּ",
+      "tr": "harefa’im yeḥolalu",
+      "note": "Hébreu : les ombres des morts tremblent"
+    }
+  ],
+  "17:26:6": [
+    {
+      "fr": "le séjour des morts est nu",
+      "heb": "עָרוֹם שְׁאוֹל",
+      "tr": "‘arom she’ol",
+      "note": "Hébreu : le séjour des morts est à nu"
+    }
+  ],
+  "17:26:7": [
+    {
+      "fr": "Il suspend la terre sur le néant",
+      "heb": "תֹּלֶה אֶרֶץ עַל בְּלִי מָה",
+      "tr": "toleh erets ‘al beli mah",
+      "note": "Hébreu : il suspend la terre sur rien"
+    }
+  ],
+  "17:26:8": [
+    {
+      "fr": "dans ses nuages",
+      "heb": "בְּעָבָיו",
+      "tr": "be‘avav",
+      "note": "Hébreu : dans ses nuages"
+    }
+  ],
+  "17:26:9": [
+    {
+      "fr": "la face de son trône",
+      "heb": "פְּנֵי כִסֵּה",
+      "tr": "penei khisseh",
+      "note": "Hébreu : la face du trône, lecture de Segond"
+    }
+  ],
+  "17:26:10": [
+    {
+      "fr": "entre la lumière et les ténèbres",
+      "heb": "אוֹר עִם חֹשֶׁךְ",
+      "tr": "or ‘im ḥoshekh",
+      "note": "Hébreu : lumière avec obscurité"
+    }
+  ],
+  "17:26:11": [
+    {
+      "fr": "Les colonnes du ciel",
+      "heb": "עַמּוּדֵי שָׁמַיִם",
+      "tr": "‘ammudei shamayim",
+      "note": "Hébreu : les colonnes des cieux"
+    }
+  ],
+  "17:26:12": [
+    {
+      "fr": "Par sa force",
+      "heb": "בְּכֹחוֹ",
+      "tr": "bekhoḥo",
+      "note": "Hébreu : par sa force"
+    }
+  ],
+  "17:26:13": [
+    {
+      "fr": "le serpent fuyard",
+      "heb": "נָחָשׁ בָּרִיחַ",
+      "tr": "naḥash bariaḥ",
+      "note": "Hébreu : serpent fuyard"
+    }
+  ],
+  "17:26:14": [
+    {
+      "fr": "le bruit léger",
+      "heb": "שֵּׁמֶץ דָּבָר",
+      "tr": "shemets davar",
+      "note": "Hébreu : un murmure de parole"
+    }
   ]
 }

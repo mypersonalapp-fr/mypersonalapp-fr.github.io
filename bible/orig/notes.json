@@ -128570,5 +128570,4805 @@
       "tr": "vayedabberu itto mishpat",
       "note": "Hébreu : ils prononcèrent un jugement contre lui"
     }
+  ],
+  "12:1:1": [
+    {
+      "fr": "Adam",
+      "heb": "אָדָם",
+      "tr": "Adam",
+      "note": "Hébreu : Adam"
+    }
+  ],
+  "12:1:2": [
+    {
+      "fr": "Jéred",
+      "heb": "יָרֶד",
+      "tr": "Yared",
+      "note": "Hébreu : Jéred"
+    }
+  ],
+  "12:1:3": [
+    {
+      "fr": "Hénoc",
+      "heb": "חֲנוֹךְ",
+      "tr": "Ḥanokh",
+      "note": "Hébreu : Hénoc"
+    }
+  ],
+  "12:1:4": [
+    {
+      "fr": "Noé",
+      "heb": "נֹחַ",
+      "tr": "Noaḥ",
+      "note": "Hébreu : Noé"
+    }
+  ],
+  "12:1:5": [
+    {
+      "fr": "Fils de Japhet",
+      "heb": "בְּנֵי יֶפֶת",
+      "tr": "benei Yefet",
+      "note": "Hébreu : descendants de Japhet"
+    }
+  ],
+  "12:1:6": [
+    {
+      "fr": "Gomer",
+      "heb": "גֹּמֶר",
+      "tr": "Gomer",
+      "note": "Hébreu : Gomer"
+    }
+  ],
+  "12:1:7": [
+    {
+      "fr": "Kittim",
+      "heb": "כִּתִּים",
+      "tr": "Kittim",
+      "note": "Hébreu : Kittim"
+    }
+  ],
+  "12:1:8": [
+    {
+      "fr": "Canaan",
+      "heb": "וּכְנָעַן",
+      "tr": "u-Khenaʿan",
+      "note": "Hébreu : Et Canaan, nommé parmi les fils de Cham."
+    }
+  ],
+  "12:1:9": [
+    {
+      "fr": "Raema",
+      "heb": "רַעְמָא",
+      "tr": "Ra‘ma",
+      "note": "Hébreu : Raema"
+    }
+  ],
+  "12:1:10": [
+    {
+      "fr": "Nimrod",
+      "heb": "נִמְרוֹד",
+      "tr": "Nimrod",
+      "note": "Hébreu : Nimrod"
+    }
+  ],
+  "12:1:11": [
+    {
+      "fr": "les Ananim",
+      "heb": "עֲנָמִים",
+      "tr": "‘Anamim",
+      "note": "Hébreu : les Ananim"
+    }
+  ],
+  "12:1:12": [
+    {
+      "fr": "les Philistins",
+      "heb": "פְּלִשְׁתִּים",
+      "tr": "Pelishtim",
+      "note": "Hébreu : les Philistins"
+    }
+  ],
+  "12:1:13": [
+    {
+      "fr": "Sidon, son premier-né",
+      "heb": "צִידוֹן בְּכֹרוֹ",
+      "tr": "Tsidon bekhoro",
+      "note": "Hébreu : Sidon, son premier-né"
+    }
+  ],
+  "12:1:14": [
+    {
+      "fr": "les Jébusiens",
+      "heb": "הַיְבוּסִי",
+      "tr": "hayyevusi",
+      "note": "Hébreu : le Jébusien, collectif"
+    }
+  ],
+  "12:1:15": [
+    {
+      "fr": "les Arkiens",
+      "heb": "הַעַרְקִי",
+      "tr": "ha‘arqi",
+      "note": "Hébreu : l’Arkien, collectif"
+    }
+  ],
+  "12:1:16": [
+    {
+      "fr": "les Hamathiens",
+      "heb": "הַחֲמָתִי",
+      "tr": "haḥamati",
+      "note": "Hébreu : le Hamathien, collectif"
+    }
+  ],
+  "12:1:17": [
+    {
+      "fr": "Fils de Sem",
+      "heb": "בְּנֵי שֵׁם",
+      "tr": "benei Shem",
+      "note": "Hébreu : descendants de Sem"
+    }
+  ],
+  "12:1:18": [
+    {
+      "fr": "Schélach",
+      "heb": "שָׁלַח",
+      "tr": "Shalaḥ",
+      "note": "Hébreu : Schélach"
+    }
+  ],
+  "12:1:19": [
+    {
+      "fr": "la terre fut partagée",
+      "heb": "נִפְלְגָה הָאָרֶץ",
+      "tr": "niflegah ha’arets",
+      "note": "Hébreu : la terre fut divisée"
+    }
+  ],
+  "12:1:20": [
+    {
+      "fr": "Jokthan engendra",
+      "heb": "וְיָקְטָן יָלַד",
+      "tr": "ve-Yoqtan yalad",
+      "note": "Hébreu : Et Jokthan engendra : la liste se poursuit par sa descendance."
+    }
+  ],
+  "12:1:21": [
+    {
+      "fr": "Uzal",
+      "heb": "אוּזָל",
+      "tr": "Uzal",
+      "note": "Hébreu : Uzal"
+    }
+  ],
+  "12:1:22": [
+    {
+      "fr": "Séba",
+      "heb": "שְׁבָא",
+      "tr": "Sheva",
+      "note": "Hébreu : Séba"
+    }
+  ],
+  "12:1:23": [
+    {
+      "fr": "Tous ceux-là furent fils de Jokthan",
+      "heb": "כָּל־אֵלֶּה בְּנֵי יָקְטָן",
+      "tr": "kol-elleh benei Yoqtan",
+      "note": "Hébreu : tous ceux-là sont fils de Jokthan"
+    }
+  ],
+  "12:1:24": [
+    {
+      "fr": "Sem, Arpacschad, Schélach",
+      "heb": "שֵׁם אַרְפַּכְשַׁד שָׁלַח",
+      "tr": "Shem Arpakhshad Shalaḥ",
+      "note": "Hébreu : Sem, Arpacschad, Schélach"
+    }
+  ],
+  "12:1:25": [
+    {
+      "fr": "Héber, Péleg, Rehu",
+      "heb": "עֵבֶר פֶּלֶג רְעוּ",
+      "tr": "‘Ever Peleg Re‘u",
+      "note": "Hébreu : Héber, Péleg, Rehu"
+    }
+  ],
+  "12:1:26": [
+    {
+      "fr": "Térach",
+      "heb": "תָּרַח",
+      "tr": "Taraḥ",
+      "note": "Hébreu : Térach"
+    }
+  ],
+  "12:1:27": [
+    {
+      "fr": "Abram, qui est Abraham",
+      "heb": "אַבְרָם הוּא אַבְרָהָם",
+      "tr": "Avram hu Avraham",
+      "note": "Hébreu : Abram, c’est Abraham"
+    }
+  ],
+  "12:1:28": [
+    {
+      "fr": "Isaac et Ismaël",
+      "heb": "יִצְחָק וְיִשְׁמָעֵאל",
+      "tr": "Yitsḥaq veYishma‘el",
+      "note": "Hébreu : Isaac et Ismaël"
+    }
+  ],
+  "12:1:29": [
+    {
+      "fr": "Nebajoth, premier-né d'Ismaël",
+      "heb": "בְּכוֹר יִשְׁמָעֵאל נְבָיוֹת",
+      "tr": "bekhor Yishma‘el Nevayot",
+      "note": "Hébreu : Nebajoth, premier-né d’Ismaël"
+    }
+  ],
+  "12:1:30": [
+    {
+      "fr": "Téma",
+      "heb": "וְתֵימָא",
+      "tr": "ve-Teima",
+      "note": "Hébreu : Et Théma, nommé parmi les fils d’Ismaël."
+    }
+  ],
+  "12:1:31": [
+    {
+      "fr": "Ce sont là les fils d'Ismaël",
+      "heb": "אֵלֶּה הֵם בְּנֵי יִשְׁמָעֵאל",
+      "tr": "elleh hem benei Yishma‘el",
+      "note": "Hébreu : ce sont là les fils d’Ismaël"
+    }
+  ],
+  "12:1:32": [
+    {
+      "fr": "Elle enfanta",
+      "heb": "יָלְדָה",
+      "tr": "yaledah",
+      "note": "Hébreu : elle enfanta"
+    }
+  ],
+  "12:1:33": [
+    {
+      "fr": "Fils de Madian",
+      "heb": "וּבְנֵי מִדְיָן",
+      "tr": "u-vnei Midyan",
+      "note": "Hébreu : Et les fils de Madian, dans la branche de Ketura."
+    }
+  ],
+  "12:1:34": [
+    {
+      "fr": "Ésaü et Israël",
+      "heb": "עֵשָׂו וְיִשְׂרָאֵל",
+      "tr": "‘Esav veYisra’el",
+      "note": "Hébreu : Ésaü et Israël"
+    }
+  ],
+  "12:1:35": [
+    {
+      "fr": "Fils d'Ésaü",
+      "heb": "בְּנֵי עֵשָׂו",
+      "tr": "benei ‘Esav",
+      "note": "Hébreu : fils d’Ésaü"
+    }
+  ],
+  "12:1:36": [
+    {
+      "fr": "Thimna et Amalek",
+      "heb": "וְתִמְנָע וַעֲמָלֵק",
+      "tr": "vetimna‘ va‘Amaleq",
+      "note": "Hébreu : Thimna et Amalek"
+    }
+  ],
+  "12:1:37": [
+    {
+      "fr": "Nahath",
+      "heb": "נַחַת",
+      "tr": "Naḥat",
+      "note": "Hébreu : Nahath"
+    }
+  ],
+  "12:1:38": [
+    {
+      "fr": "Fils de Séir",
+      "heb": "וּבְנֵי שֵׂעִיר",
+      "tr": "uvenei Se‘ir",
+      "note": "Hébreu : et les fils de Séir"
+    }
+  ],
+  "12:1:39": [
+    {
+      "fr": "Soeur de Lothan",
+      "heb": "וַאֲחוֹת לוֹטָן",
+      "tr": "va’aḥot Lotan",
+      "note": "Hébreu : et sœur de Lothan"
+    }
+  ],
+  "12:1:40": [
+    {
+      "fr": "Fils de Tsibeon",
+      "heb": "וּבְנֵי צִבְעוֹן",
+      "tr": "u-vnei Tsivʿon",
+      "note": "Hébreu : Et les fils de Tsibeon : le texte passe à une autre branche."
+    }
+  ],
+  "12:1:41": [
+    {
+      "fr": "Fils de Dischon",
+      "heb": "וּבְנֵי דִישׁוֹן",
+      "tr": "u-vnei Dishon",
+      "note": "Hébreu : Et les fils de Dischon : la formule introduit ses descendants."
+    }
+  ],
+  "12:1:42": [
+    {
+      "fr": "Uts et Aran",
+      "heb": "עוּץ וַאֲרָן",
+      "tr": "‘Uts va’Aran",
+      "note": "Hébreu : Uts et Aran"
+    }
+  ],
+  "12:1:43": [
+    {
+      "fr": "les rois qui ont régné",
+      "heb": "הַמְּלָכִים אֲשֶׁר מָלְכוּ",
+      "tr": "hammelakhim asher malekhu",
+      "note": "Hébreu : les rois qui ont régné"
+    }
+  ],
+  "12:1:44": [
+    {
+      "fr": "Jobab, fils de Zérach",
+      "heb": "יוֹבָב בֶּן־זֶרַח",
+      "tr": "Yovav ben-Zeraḥ",
+      "note": "Hébreu : Jobab, fils de Zérach"
+    }
+  ],
+  "12:1:45": [
+    {
+      "fr": "du pays des Thémanites",
+      "heb": "מֵאֶרֶץ הַתֵּימָנִי",
+      "tr": "me’erets hatteimani",
+      "note": "Hébreu : du pays du Thémanite"
+    }
+  ],
+  "12:1:46": [
+    {
+      "fr": "Hadad, fils de Bedad",
+      "heb": "הֲדַד בֶּן־בְּדַד",
+      "tr": "Hadad ben-Bedad",
+      "note": "Hébreu : Hadad, fils de Bedad"
+    }
+  ],
+  "12:1:47": [
+    {
+      "fr": "Samla, de Masréka",
+      "heb": "שַׂמְלָה מִמַּשְׂרֵקָה",
+      "tr": "Samlah miMasreqah",
+      "note": "Hébreu : Samla, de Masréka"
+    }
+  ],
+  "12:1:48": [
+    {
+      "fr": "Saül, de Rehoboth sur le fleuve",
+      "heb": "שָׁאוּל מֵרְחֹבוֹת הַנָּהָר",
+      "tr": "Sha’ul meReḥovot hannahar",
+      "note": "Hébreu : Saül, de Rehoboth du Fleuve"
+    }
+  ],
+  "12:1:49": [
+    {
+      "fr": "Baal-Hanan, fils d'Acbor",
+      "heb": "בַּעַל חָנָן בֶּן־עַכְבּוֹר",
+      "tr": "Ba‘al Ḥanan ben-‘Akhbor",
+      "note": "Hébreu : Baal-Hanan, fils d’Acbor"
+    }
+  ],
+  "12:1:50": [
+    {
+      "fr": "Mehéthabeel",
+      "heb": "מְהֵיטַבְאֵל",
+      "tr": "Meheitav’el",
+      "note": "Hébreu : Mehéthabeel"
+    }
+  ],
+  "12:1:51": [
+    {
+      "fr": "Les chefs d'Édom",
+      "heb": "אַלּוּפֵי אֱדוֹם",
+      "tr": "allufei Edom",
+      "note": "Hébreu : les chefs d’Édom"
+    }
+  ],
+  "12:1:52": [
+    {
+      "fr": "le chef Oholibama",
+      "heb": "אַלּוּף אָהֳלִיבָמָה",
+      "tr": "alluf Oholivamah",
+      "note": "Hébreu : le chef Oholibama"
+    }
+  ],
+  "12:1:53": [
+    {
+      "fr": "le chef Théman",
+      "heb": "אַלּוּף תֵּימָן",
+      "tr": "alluf Teman",
+      "note": "Hébreu : le chef Théman"
+    }
+  ],
+  "12:1:54": [
+    {
+      "fr": "Ce sont là des chefs d'Édom",
+      "heb": "אֵלֶּה אַלּוּפֵי אֱדוֹם",
+      "tr": "elleh allufei Edom",
+      "note": "Hébreu : ce sont les chefs d’Édom"
+    }
+  ],
+  "12:2:1": [
+    {
+      "fr": "Voici les fils d'Israël",
+      "heb": "אֵלֶּה בְּנֵי יִשְׂרָאֵל",
+      "tr": "elleh benei Yisra’el",
+      "note": "Hébreu : voici les fils d’Israël"
+    }
+  ],
+  "12:2:2": [
+    {
+      "fr": "Dan, Joseph, Benjamin",
+      "heb": "דָּן יוֹסֵף וּבִנְיָמִן",
+      "tr": "Dan Yosef uVinyamin",
+      "note": "Hébreu : Dan, Joseph et Benjamin"
+    }
+  ],
+  "12:2:3": [
+    {
+      "fr": "la Cananéenne",
+      "heb": "הַכְּנַעֲנִית",
+      "tr": "hakena‘anit",
+      "note": "Hébreu : la Cananéenne"
+    }
+  ],
+  "12:2:4": [
+    {
+      "fr": "Tamar, belle-fille de Juda",
+      "heb": "וְתָמָר כַּלָּתוֹ",
+      "tr": "ve-Tamar kallato",
+      "note": "Hébreu : Et Tamar, sa belle-fille : le suffixe désigne la relation avec Juda."
+    }
+  ],
+  "12:2:5": [
+    {
+      "fr": "Hetsron et Hamul",
+      "heb": "חֶצְרוֹן וְחָמוּל",
+      "tr": "Ḥetsron veḤamul",
+      "note": "Hébreu : Hetsron et Hamul"
+    }
+  ],
+  "12:2:6": [
+    {
+      "fr": "Fils de Zérach",
+      "heb": "וּבְנֵי זֶרַח",
+      "tr": "u-vnei Zeraḥ",
+      "note": "Hébreu : Et les fils de Zérach : la liste suit cette branche de Juda."
+    }
+  ],
+  "12:2:7": [
+    {
+      "fr": "Acar, qui troubla Israël",
+      "heb": "עָכָר עוֹכֵר יִשְׂרָאֵל",
+      "tr": "‘Akhar ‘okher Yisra’el",
+      "note": "Hébreu : Acar, qui troubla Israël"
+    }
+  ],
+  "12:2:8": [
+    {
+      "fr": "Fils d'Ethan: Azaria",
+      "heb": "וּבְנֵי אֵיתָן עֲזַרְיָה",
+      "tr": "u-vnei Eitan ʿAzarya",
+      "note": "Hébreu : Et les fils d’Éthan : Azaria. La rubrique peut introduire ici un seul nom."
+    }
+  ],
+  "12:2:9": [
+    {
+      "fr": "Jerachmeel, Ram et Kelubaï",
+      "heb": "יְרַחְמְאֵל",
+      "tr": "Yeraḥme’el",
+      "note": "Hébreu : Jerachmeel"
+    }
+  ],
+  "12:2:10": [
+    {
+      "fr": "prince des fils de Juda",
+      "heb": "נְשִׂיא בְּנֵי יְהוּדָה",
+      "tr": "nesi benei Yehudah",
+      "note": "Hébreu : chef des fils de Juda"
+    }
+  ],
+  "12:2:11": [
+    {
+      "fr": "Salma engendra Boaz",
+      "heb": "וְשַׂלְמָא הוֹלִיד אֶת בֹּעַז",
+      "tr": "ve-Salma holid et Boʿaz",
+      "note": "Hébreu : Et Salma engendra Boaz : la liste nomme une étape de la lignée."
+    }
+  ],
+  "12:2:12": [
+    {
+      "fr": "Boaz engendra Obed",
+      "heb": "וּבֹעַז הוֹלִיד אֶת עוֹבֵד",
+      "tr": "u-Voʿaz holid et ʿOved",
+      "note": "Hébreu : Et Boaz engendra Obed, qui engendra ensuite Isaï."
+    }
+  ],
+  "12:2:13": [
+    {
+      "fr": "Eliab, son premier-né",
+      "heb": "אֱלִיאָב",
+      "tr": "Eli’av",
+      "note": "Hébreu : Eliab"
+    }
+  ],
+  "12:2:14": [
+    {
+      "fr": "Raddaï le cinquième",
+      "heb": "רַדַּי הַחֲמִישִׁי",
+      "tr": "Radday haḥamishi",
+      "note": "Hébreu : Raddaï le cinquième"
+    }
+  ],
+  "12:2:15": [
+    {
+      "fr": "David le septième",
+      "heb": "דָּוִיד הַשְּׁבִעִי",
+      "tr": "David hashshevi‘i",
+      "note": "Hébreu : David le septième"
+    }
+  ],
+  "12:2:16": [
+    {
+      "fr": "Tseruja et Abigaïl",
+      "heb": "צְרוּיָה וַאֲבִיגָיִל",
+      "tr": "Tseruyah va’Avigayil",
+      "note": "Hébreu : Tseruja et Abigaïl"
+    }
+  ],
+  "12:2:17": [
+    {
+      "fr": "Jéther, l'Ismaélite",
+      "heb": "יֶתֶר הַיִּשְׁמְעֵאלִי",
+      "tr": "Yeter hayyishme‘eli",
+      "note": "Hébreu : Jéther, l’Ismaélite"
+    }
+  ],
+  "12:2:18": [
+    {
+      "fr": "Caleb, fils de Hetsron",
+      "heb": "וְכָלֵב בֶּן חֶצְרוֹן",
+      "tr": "ve-Khalev ben Ḥetsron",
+      "note": "Hébreu : Et Caleb, fils de Hetsron : le père est nommé pour situer ce Caleb."
+    }
+  ],
+  "12:2:19": [
+    {
+      "fr": "Azuba mourut",
+      "heb": "וַתָּמָת עֲזוּבָה",
+      "tr": "vattamat ‘Azuvah",
+      "note": "Hébreu : et Azuba mourut"
+    }
+  ],
+  "12:2:20": [
+    {
+      "fr": "Uri engendra Betsaleel",
+      "heb": "וְאוּרִי הוֹלִיד אֶת בְּצַלְאֵל",
+      "tr": "ve-Ouri holid et Betsalel",
+      "note": "Hébreu : Et Uri engendra Betsaleel, que l’Exode présente comme artisan du sanctuaire."
+    }
+  ],
+  "12:2:21": [
+    {
+      "fr": "la fille de Makir",
+      "heb": "בַּת־מָכִיר",
+      "tr": "bat-Makhir",
+      "note": "Hébreu : fille de Makir"
+    }
+  ],
+  "12:2:22": [
+    {
+      "fr": "dans le pays de Galaad",
+      "heb": "בְּאֶרֶץ הַגִּלְעָד",
+      "tr": "be’erets haggil‘ad",
+      "note": "Hébreu : au pays de Galaad"
+    }
+  ],
+  "12:5:1": [
+    {
+      "fr": "premier-né d'Israël",
+      "heb": "בְּכוֹר יִשְׂרָאֵל",
+      "tr": "bekhôr Yisrā’ēl",
+      "note": "Hébreu : premier-né d’Israël"
+    }
+  ],
+  "12:5:2": [
+    {
+      "fr": "de lui est issu un prince",
+      "heb": "וּלְנָגִיד מִמֶּנּוּ",
+      "tr": "ûlenāgîd mimmennû",
+      "note": "Hébreu : et de lui un chef"
+    }
+  ],
+  "12:5:3": [
+    {
+      "fr": "Hénoc, Pallu",
+      "heb": "חֲנוֹךְ וּפַלּוּא",
+      "tr": "Ḥănôkh ûFallû’",
+      "note": "Hébreu : Hénoc et Pallu"
+    }
+  ],
+  "12:5:4": [
+    {
+      "fr": "Gog, son fils",
+      "heb": "גּוֹג בְּנוֹ",
+      "tr": "Gôg benô",
+      "note": "Hébreu : Gog son fils"
+    }
+  ],
+  "12:5:5": [
+    {
+      "fr": "Baal, son fils",
+      "heb": "בַּעַל בְּנוֹ",
+      "tr": "Ba‘al benô",
+      "note": "Hébreu : Baal son fils"
+    }
+  ],
+  "12:5:6": [
+    {
+      "fr": "prince des Rubénites",
+      "heb": "נָשִׂיא לָראוּבֵנִי",
+      "tr": "nāsî’ lārā’ûvēnî",
+      "note": "Hébreu : chef des Rubénites"
+    }
+  ],
+  "12:5:7": [
+    {
+      "fr": "selon leurs générations",
+      "heb": "לְתֹלְדוֹתָם",
+      "tr": "letōledôtām",
+      "note": "Hébreu : selon leurs générations"
+    }
+  ],
+  "12:5:8": [
+    {
+      "fr": "Béla habitait à Aroër",
+      "heb": "הוּא יוֹשֵׁב בַּעֲרֹעֵר",
+      "tr": "hû’ yôshēv ba‘Ărō‘ēr",
+      "note": "Hébreu : il habitait à Aroër"
+    }
+  ],
+  "12:5:9": [
+    {
+      "fr": "leurs troupeaux étaient nombreux",
+      "heb": "מִקְנֵיהֶם רָבוּ",
+      "tr": "miqnêhem rābû",
+      "note": "Hébreu : leurs troupeaux se multiplièrent"
+    }
+  ],
+  "12:5:10": [
+    {
+      "fr": "temps de Saül",
+      "heb": "וּבִימֵי שָׁאוּל",
+      "tr": "ûvîmê Shā’ûl",
+      "note": "Hébreu : au temps de Saül"
+    }
+  ],
+  "12:5:11": [
+    {
+      "fr": "vis-à-vis d'eux",
+      "heb": "לְנֶגְדָּם",
+      "tr": "lenegdām",
+      "note": "Hébreu : en face d’eux"
+    }
+  ],
+  "12:5:12": [
+    {
+      "fr": "Joël, le premier",
+      "heb": "יוֹאֵל הָרֹאשׁ",
+      "tr": "Yô’ēl hārō’sh",
+      "note": "Hébreu : Joël le chef"
+    }
+  ],
+  "12:5:13": [
+    {
+      "fr": "d'après les maisons de leurs pères",
+      "heb": "לְבֵית אֲבוֹתֵיהֶם",
+      "tr": "levêt ’ăvôtêhem",
+      "note": "Hébreu : selon leurs maisons paternelles"
+    }
+  ],
+  "12:5:14": [
+    {
+      "fr": "fils de Galaad",
+      "heb": "בֶּן גִּלְעָד",
+      "tr": "ben Gil‘ād",
+      "note": "Hébreu : fils de Galaad"
+    }
+  ],
+  "12:5:15": [
+    {
+      "fr": "chef des maisons de leurs pères",
+      "heb": "רֹאשׁ לְבֵית אֲבוֹתָם",
+      "tr": "rō’sh levêt ’ăvôtām",
+      "note": "Hébreu : chef de leur maison paternelle"
+    }
+  ],
+  "12:5:16": [
+    {
+      "fr": "en Galaad, en Basan",
+      "heb": "בַּגִּלְעָד בַּבָּשָׁן",
+      "tr": "baGil‘ād baBāshān",
+      "note": "Hébreu : en Galaad, en Basan"
+    }
+  ],
+  "12:5:17": [
+    {
+      "fr": "enregistrés dans les généalogies",
+      "heb": "הִתְיַחְשׂוּ",
+      "tr": "hityaḥśû",
+      "note": "Hébreu : ils furent enregistrés par filiation"
+    }
+  ],
+  "12:5:18": [
+    {
+      "fr": "la demi-tribu de Manassé",
+      "heb": "וַחֲצִי שֵׁבֶט מְנַשֶּׁה",
+      "tr": "vaḥătsî shēvet Menashsheh",
+      "note": "Hébreu : et la demi-tribu de Manassé"
+    }
+  ],
+  "12:5:19": [
+    {
+      "fr": "aux Hagaréniens",
+      "heb": "עִם הַהַגְרִיאִים",
+      "tr": "‘im haHagrî’îm",
+      "note": "Hébreu : avec les Hagaréniens"
+    }
+  ],
+  "12:5:20": [
+    {
+      "fr": "parce qu'ils s'étaient confiés en lui",
+      "heb": "כִּי בָטְחוּ בוֹ",
+      "tr": "kî vāteḥû vô",
+      "note": "Hébreu : car ils eurent confiance en lui"
+    }
+  ],
+  "12:5:21": [
+    {
+      "fr": "Ils prirent leurs troupeaux",
+      "heb": "וַיִּשְׁבּוּ מִקְנֵיהֶם",
+      "tr": "vayyishbû miqnêhem",
+      "note": "Hébreu : ils s’emparèrent de leurs troupeaux"
+    }
+  ],
+  "12:5:22": [
+    {
+      "fr": "jusqu'au temps où ils furent emmenés captifs",
+      "heb": "עַד הַגֹּלָה",
+      "tr": "‘ad haggōlāh",
+      "note": "Hébreu : jusqu’à la déportation"
+    }
+  ],
+  "12:5:23": [
+    {
+      "fr": "à la montagne d'Hermon",
+      "heb": "וְהַר חֶרְמוֹן",
+      "tr": "vehar Ḥermôn",
+      "note": "Hébreu : et le mont Hermon"
+    }
+  ],
+  "12:5:24": [
+    {
+      "fr": "gens de renom",
+      "heb": "אַנְשֵׁי שֵׁמוֹת",
+      "tr": "’anshê shēmôt",
+      "note": "Hébreu : hommes connus par leur nom"
+    }
+  ],
+  "12:5:25": [
+    {
+      "fr": "le Dieu de leurs pères",
+      "heb": "בֵּאלֹהֵי אֲבוֹתֵיהֶם",
+      "tr": "bē’lōhê ’ăvôtêhem",
+      "note": "Hébreu : contre le Dieu de leurs pères"
+    }
+  ],
+  "12:5:26": [
+    {
+      "fr": "jusqu'à ce jour",
+      "heb": "עַד הַיּוֹם הַזֶּה",
+      "tr": "‘ad hayyôm hazzeh",
+      "note": "Hébreu : jusqu’à ce jour-là"
+    }
+  ],
+  "12:6:1": [
+    {
+      "fr": "Fils de Lévi",
+      "heb": "בְּנֵי לֵוִי",
+      "tr": "benê Lēvî",
+      "note": "Hébreu : fils de Lévi Numérotation WLC : 5:27."
+    }
+  ],
+  "12:6:2": [
+    {
+      "fr": "Fils de Kehath",
+      "heb": "וּבְנֵי קְהָת",
+      "tr": "ûvenê Qehāt",
+      "note": "Hébreu : et fils de Kehath Numérotation WLC : 5:28."
+    }
+  ],
+  "12:6:3": [
+    {
+      "fr": "et Marie",
+      "heb": "וּמִרְיָם",
+      "tr": "ûMiryām",
+      "note": "Hébreu : et Miryam, Marie Numérotation WLC : 5:29."
+    }
+  ],
+  "12:6:4": [
+    {
+      "fr": "Éléazar engendra Phinées",
+      "heb": "אֶלְעָזָר הוֹלִיד אֶת פִּינְחָס",
+      "tr": "’El‘āzār hôlîd ’et Pîneḥās",
+      "note": "Hébreu : Éléazar engendra Phinées Numérotation WLC : 5:30."
+    }
+  ],
+  "12:6:5": [
+    {
+      "fr": "Bukki engendra Uzzi",
+      "heb": "וּבֻקִּי הוֹלִיד אֶת עֻזִּי",
+      "tr": "ûVuqqî hôlîd ’et ‘Uzzî",
+      "note": "Hébreu : et Bukki engendra Uzzi Numérotation WLC : 5:31."
+    }
+  ],
+  "12:6:6": [
+    {
+      "fr": "Uzzi engendra Zerachja",
+      "heb": "וְעֻזִּי הוֹלִיד אֶת זְרַחְיָה",
+      "tr": "ve‘Uzzî hôlîd ’et Zeraḥyāh",
+      "note": "Hébreu : et Uzzi engendra Zerachja Numérotation WLC : 5:32."
+    }
+  ],
+  "12:6:7": [
+    {
+      "fr": "Merajoth engendra Amaria",
+      "heb": "מְרָיוֹת הוֹלִיד אֶת אֲמַרְיָה",
+      "tr": "Merāyôt hôlîd ’et ’Ămaryāh",
+      "note": "Hébreu : Merajoth engendra Amaria Numérotation WLC : 5:33."
+    }
+  ],
+  "12:6:8": [
+    {
+      "fr": "Tsadok engendra Achimaats",
+      "heb": "וְצָדוֹק הוֹלִיד אֶת אֲחִימָעַץ",
+      "tr": "veTsādôq hôlîd ’et ’Ăḥîma‘ats",
+      "note": "Hébreu : et Tsadok engendra Achimaats Numérotation WLC : 5:34."
+    }
+  ],
+  "12:6:9": [
+    {
+      "fr": "Azaria engendra Jochanan",
+      "heb": "וַעֲזַרְיָה הוֹלִיד אֶת יוֹחָנָן",
+      "tr": "va‘Ăzaryāh hôlîd ’et Yôḥānān",
+      "note": "Hébreu : et Azaria engendra Jochanan Numérotation WLC : 5:35."
+    }
+  ],
+  "12:6:10": [
+    {
+      "fr": "dans la maison que Salomon bâtit",
+      "heb": "בַּבַּיִת אֲשֶׁר בָּנָה שְׁלֹמֹה",
+      "tr": "babbayit ’asher bānāh Shelōmōh",
+      "note": "Hébreu : dans la maison que bâtit Salomon Numérotation WLC : 5:36."
+    }
+  ],
+  "12:6:11": [
+    {
+      "fr": "Azaria engendra Amaria",
+      "heb": "וַיּוֹלֶד עֲזַרְיָה אֶת אֲמַרְיָה",
+      "tr": "vayyôled ‘Ăzaryāh ’et ’Ămaryāh",
+      "note": "Hébreu : Azaria engendra Amaria Numérotation WLC : 5:37."
+    }
+  ],
+  "12:6:12": [
+    {
+      "fr": "Tsadok engendra Schallum",
+      "heb": "וְצָדוֹק הוֹלִיד אֶת שַׁלּוּם",
+      "tr": "veTsādôq hôlîd ’et Shallûm",
+      "note": "Hébreu : et Tsadok engendra Schallum Numérotation WLC : 5:38."
+    }
+  ],
+  "12:6:13": [
+    {
+      "fr": "Schallum engendra Hilkija",
+      "heb": "וְשַׁלּוּם הוֹלִיד אֶת חִלְקִיָּה",
+      "tr": "veShallûm hôlîd ’et Ḥilqiyyāh",
+      "note": "Hébreu : et Schallum engendra Hilkija Numérotation WLC : 5:39."
+    }
+  ],
+  "12:6:14": [
+    {
+      "fr": "Seraja engendra Jehotsadak",
+      "heb": "וּשְׂרָיָה הוֹלִיד אֶת יְהוֹצָדָק",
+      "tr": "ûSerāyāh hôlîd ’et Yehôtsādāq",
+      "note": "Hébreu : et Seraja engendra Jehotsadak Numérotation WLC : 5:40."
+    }
+  ],
+  "12:6:15": [
+    {
+      "fr": "Jehotsadak s'en alla",
+      "heb": "וִיהוֹצָדָק הָלַךְ",
+      "tr": "vîhôtsādāq hālakh",
+      "note": "Hébreu : et Jehotsadak partit Numérotation WLC : 5:41."
+    }
+  ],
+  "12:6:16": [
+    {
+      "fr": "Guerschom, Kehath et Merari",
+      "heb": "גֵּרְשֹׁם קְהָת וּמְרָרִי",
+      "tr": "Gērshōm Qehāt ûMerārî",
+      "note": "Hébreu : Guerschom, Kehath et Merari Numérotation WLC : 6:1."
+    }
+  ],
+  "12:6:17": [
+    {
+      "fr": "Libni et Schimeï",
+      "heb": "לִבְנִי וְשִׁמְעִי",
+      "tr": "Livnî veShim‘î",
+      "note": "Hébreu : Libni et Schimeï Numérotation WLC : 6:2."
+    }
+  ],
+  "12:6:18": [
+    {
+      "fr": "Amram, Jitsehar, Hébron et Uziel",
+      "heb": "עַמְרָם וְיִצְהָר וְחֶבְרוֹן וְעֻזִּיאֵל",
+      "tr": "‘Amrām veYitshār veḤevrôn ve‘Uzzî’ēl",
+      "note": "Hébreu : Amram, Jitsehar, Hébron et Uziel Numérotation WLC : 6:3."
+    }
+  ],
+  "12:6:19": [
+    {
+      "fr": "selon leurs pères",
+      "heb": "לַאֲבוֹתֵיהֶם",
+      "tr": "la’ăvôtêhem",
+      "note": "Hébreu : selon leurs pères Numérotation WLC : 6:4."
+    }
+  ],
+  "12:6:20": [
+    {
+      "fr": "Jachath, son fils",
+      "heb": "יַחַת בְּנוֹ",
+      "tr": "Yaḥat benô",
+      "note": "Hébreu : Jachath son fils Numérotation WLC : 6:5."
+    }
+  ],
+  "12:6:21": [
+    {
+      "fr": "Jeathraï, son fils",
+      "heb": "יְאָתְרַי בְּנוֹ",
+      "tr": "Ye’ātray benô",
+      "note": "Hébreu : Jeathraï son fils Numérotation WLC : 6:6."
+    }
+  ],
+  "12:6:22": [
+    {
+      "fr": "Koré, son fils",
+      "heb": "קֹרַח בְּנוֹ",
+      "tr": "Qōraḥ benô",
+      "note": "Hébreu : Koré son fils Numérotation WLC : 6:7."
+    }
+  ],
+  "12:6:23": [
+    {
+      "fr": "Ebjasaph, son fils",
+      "heb": "וְאֶבְיָסָף בְּנוֹ",
+      "tr": "ve’Evyāsāf benô",
+      "note": "Hébreu : et Ebjasaph son fils Numérotation WLC : 6:8."
+    }
+  ],
+  "12:6:24": [
+    {
+      "fr": "Saül, son fils",
+      "heb": "וְשָׁאוּל בְּנוֹ",
+      "tr": "veShā’ûl benô",
+      "note": "Hébreu : et Saül son fils Numérotation WLC : 6:9."
+    }
+  ],
+  "12:6:25": [
+    {
+      "fr": "Amasaï et Achimoth",
+      "heb": "עֲמָשַׂי וַאֲחִימוֹת",
+      "tr": "‘Ămāsay va’Ăḥîmôt",
+      "note": "Hébreu : Amasaï et Achimoth Numérotation WLC : 6:10."
+    }
+  ],
+  "12:6:26": [
+    {
+      "fr": "Elkana Tsophaï",
+      "heb": "אֶלְקָנָה צוֹפַי",
+      "tr": "’Elqānāh Tsôfay",
+      "note": "Hébreu : Elkana Tsophaï Numérotation WLC : 6:11."
+    }
+  ],
+  "12:6:27": [
+    {
+      "fr": "Jerocham, son fils",
+      "heb": "יְרֹחָם בְּנוֹ",
+      "tr": "Yeroḥām benô",
+      "note": "Hébreu : Jerocham son fils Numérotation WLC : 6:12."
+    }
+  ],
+  "12:6:28": [
+    {
+      "fr": "les fils de Samuel",
+      "heb": "שְׁמוּאֵל",
+      "tr": "Shemû’ēl",
+      "note": "Hébreu : Samuel Numérotation WLC : 6:13."
+    }
+  ],
+  "12:6:29": [
+    {
+      "fr": "Fils de Merari",
+      "heb": "בְּנֵי מְרָרִי",
+      "tr": "benê Merārî",
+      "note": "Hébreu : fils de Merari Numérotation WLC : 6:14."
+    }
+  ],
+  "12:6:30": [
+    {
+      "fr": "Asaja, son fils",
+      "heb": "עֲשָׂיָה בְנוֹ",
+      "tr": "‘Ăsāyāh venô",
+      "note": "Hébreu : Asaja son fils Numérotation WLC : 6:15."
+    }
+  ],
+  "12:6:31": [
+    {
+      "fr": "la direction du chant",
+      "heb": "עַל יְדֵי שִׁיר",
+      "tr": "‘al yedê shîr",
+      "note": "Hébreu : à la charge du chant Numérotation WLC : 6:16."
+    }
+  ],
+  "12:6:32": [
+    {
+      "fr": "d'après la règle qui leur était prescrite",
+      "heb": "כְמִשְׁפָּטָם",
+      "tr": "khemishpātām",
+      "note": "Hébreu : selon leur règle Numérotation WLC : 6:17."
+    }
+  ],
+  "12:6:33": [
+    {
+      "fr": "Héman, le chantre",
+      "heb": "הֵימָן הַמְשׁוֹרֵר",
+      "tr": "Hêmān hameshôrēr",
+      "note": "Hébreu : Héman le chanteur Numérotation WLC : 6:18."
+    }
+  ],
+  "12:6:34": [
+    {
+      "fr": "fils de Jerocham",
+      "heb": "בֶּן יְרֹחָם",
+      "tr": "ben Yeroḥām",
+      "note": "Hébreu : fils de Jerocham Numérotation WLC : 6:19."
+    }
+  ],
+  "12:6:35": [
+    {
+      "fr": "fils de Machath",
+      "heb": "בֶּן מַחַת",
+      "tr": "ven Maḥat",
+      "note": "Hébreu : fils de Machath Numérotation WLC : 6:20."
+    }
+  ],
+  "12:6:36": [
+    {
+      "fr": "fils de Sophonie",
+      "heb": "בֶּן צְפַנְיָה",
+      "tr": "ben Tsefanyāh",
+      "note": "Hébreu : fils de Sophonie Numérotation WLC : 6:21."
+    }
+  ],
+  "12:6:37": [
+    {
+      "fr": "fils d'Ebjasaph, fils de Koré",
+      "heb": "בֶּן אֶבְיָסָף בֶּן קֹרַח",
+      "tr": "ben ’Evyāsāf ben Qōraḥ",
+      "note": "Hébreu : fils d’Ebjasaph, fils de Koré Numérotation WLC : 6:22."
+    }
+  ],
+  "12:6:38": [
+    {
+      "fr": "fils de Lévi, fils d'Israël",
+      "heb": "בֶּן לֵוִי בֶּן יִשְׂרָאֵל",
+      "tr": "ben Lēvî ben Yisrā’ēl",
+      "note": "Hébreu : fils de Lévi, fils d’Israël Numérotation WLC : 6:23."
+    }
+  ],
+  "12:6:39": [
+    {
+      "fr": "Son frère Asaph",
+      "heb": "וְאָחִיו אָסָף",
+      "tr": "ve’āḥîv ’Āsāf",
+      "note": "Hébreu : et son frère Asaph Numérotation WLC : 6:24."
+    }
+  ],
+  "12:6:40": [
+    {
+      "fr": "fils de Baaséja",
+      "heb": "בֶּן בַּעֲשֵׂיָה",
+      "tr": "ben Ba‘ăsēyāh",
+      "note": "Hébreu : fils de Baaséja Numérotation WLC : 6:25."
+    }
+  ],
+  "12:6:41": [
+    {
+      "fr": "fils d'Ethni",
+      "heb": "בֶּן אֶתְנִי",
+      "tr": "ben ’Etnî",
+      "note": "Hébreu : fils d’Ethni Numérotation WLC : 6:26."
+    }
+  ],
+  "12:6:42": [
+    {
+      "fr": "fils d'Ethan",
+      "heb": "בֶּן אֵיתָן",
+      "tr": "ben ’Êtān",
+      "note": "Hébreu : fils d’Ethan Numérotation WLC : 6:27."
+    }
+  ],
+  "12:6:43": [
+    {
+      "fr": "fils de Guerschom, fils de Lévi",
+      "heb": "בֶּן גֵּרְשֹׁם בֶּן לֵוִי",
+      "tr": "ben Gērshōm ben Lēvî",
+      "note": "Hébreu : fils de Guerschom, fils de Lévi Numérotation WLC : 6:28."
+    }
+  ],
+  "12:6:44": [
+    {
+      "fr": "Ethan, fils de Kischi",
+      "heb": "אֵיתָן בֶּן קִישִׁי",
+      "tr": "’Êtān ben Qîshî",
+      "note": "Hébreu : Ethan fils de Kischi Numérotation WLC : 6:29."
+    }
+  ],
+  "12:6:45": [
+    {
+      "fr": "fils d'Amatsia",
+      "heb": "בֶן אֲמַצְיָה",
+      "tr": "ven ’Ămatsyāh",
+      "note": "Hébreu : fils d’Amatsia Numérotation WLC : 6:30."
+    }
+  ],
+  "12:6:46": [
+    {
+      "fr": "fils d'Amtsi",
+      "heb": "בֶּן אַמְצִי",
+      "tr": "ben ’Amtsî",
+      "note": "Hébreu : fils d’Amtsi Numérotation WLC : 6:31."
+    }
+  ],
+  "12:6:47": [
+    {
+      "fr": "fils de Merari, fils de Lévi",
+      "heb": "בֶּן מְרָרִי בֶּן לֵוִי",
+      "tr": "ben Merārî ben Lēvî",
+      "note": "Hébreu : fils de Merari, fils de Lévi Numérotation WLC : 6:32."
+    }
+  ],
+  "12:6:48": [
+    {
+      "fr": "tout le service du tabernacle",
+      "heb": "לְכָל עֲבוֹדַת מִשְׁכַּן",
+      "tr": "lekhol ‘ăvôdat mishkan",
+      "note": "Hébreu : pour tout le service de la demeure Numérotation WLC : 6:33."
+    }
+  ],
+  "12:6:49": [
+    {
+      "fr": "faisaient l'expiation pour Israël",
+      "heb": "וּלְכַפֵּר עַל יִשְׂרָאֵל",
+      "tr": "ûlekhappēr ‘al Yisrā’ēl",
+      "note": "Hébreu : pour faire l’expiation en faveur d’Israël Numérotation WLC : 6:34."
+    }
+  ],
+  "12:6:50": [
+    {
+      "fr": "les fils d'Aaron",
+      "heb": "בְּנֵי אַהֲרֹן",
+      "tr": "benê ’Ahărōn",
+      "note": "Hébreu : fils d’Aaron Numérotation WLC : 6:35."
+    }
+  ],
+  "12:6:51": [
+    {
+      "fr": "Zerachja, son fils",
+      "heb": "זְרַחְיָה בְנוֹ",
+      "tr": "Zeraḥyāh venô",
+      "note": "Hébreu : Zerachja son fils Numérotation WLC : 6:36."
+    }
+  ],
+  "12:6:52": [
+    {
+      "fr": "Achithub, son fils",
+      "heb": "אֲחִיטוּב בְּנוֹ",
+      "tr": "’Ăḥîtûv benô",
+      "note": "Hébreu : Achithub son fils Numérotation WLC : 6:37."
+    }
+  ],
+  "12:6:53": [
+    {
+      "fr": "Tsadok, son fils; Achimaats, son fils",
+      "heb": "צָדוֹק בְּנוֹ אֲחִימַעַץ בְּנוֹ",
+      "tr": "Tsādôq benô ’Ăḥîma‘ats benô",
+      "note": "Hébreu : Tsadok son fils, Achimaats son fils Numérotation WLC : 6:38."
+    }
+  ],
+  "12:6:54": [
+    {
+      "fr": "selon leurs enclos",
+      "heb": "לְטִירוֹתָם",
+      "tr": "letîrôtām",
+      "note": "Hébreu : selon leurs campements ou enclos Numérotation WLC : 6:39."
+    }
+  ],
+  "12:6:55": [
+    {
+      "fr": "Hébron, dans le pays de Juda",
+      "heb": "חֶבְרוֹן בְּאֶרֶץ יְהוּדָה",
+      "tr": "Ḥevrôn be’erets Yehûdāh",
+      "note": "Hébreu : Hébron dans le pays de Juda Numérotation WLC : 6:40."
+    }
+  ],
+  "12:6:56": [
+    {
+      "fr": "à Caleb, fils de Jephunné",
+      "heb": "לְכָלֵב בֶּן יְפֻנֶּה",
+      "tr": "leKhālēv ben Yefunneh",
+      "note": "Hébreu : à Caleb fils de Jephunné Numérotation WLC : 6:41."
+    }
+  ],
+  "12:6:57": [
+    {
+      "fr": "la ville de refuge Hébron",
+      "heb": "אֶת עָרֵי הַמִּקְלָט אֶת חֶבְרוֹן",
+      "tr": "’et ‘ārê hammiqlāt ’et Ḥevrôn",
+      "note": "Hébreu : les villes de refuge, Hébron Numérotation WLC : 6:42."
+    }
+  ],
+  "12:6:58": [
+    {
+      "fr": "Debir et sa banlieue",
+      "heb": "דְּבִיר וְאֶת מִגְרָשֶׁיהָ",
+      "tr": "Devîr ve’et migrāshehā",
+      "note": "Hébreu : Debir et ses terrains attenants Numérotation WLC : 6:43."
+    }
+  ],
+  "12:6:59": [
+    {
+      "fr": "Beth-Schémesch et sa banlieue",
+      "heb": "בֵּית שֶׁמֶשׁ וְאֶת מִגְרָשֶׁיהָ",
+      "tr": "Bêt Shemesh ve’et migrāshehā",
+      "note": "Hébreu : Beth-Schémesch et ses terrains attenants Numérotation WLC : 6:44."
+    }
+  ],
+  "12:6:60": [
+    {
+      "fr": "Anathoth et sa banlieue",
+      "heb": "עֲנָתוֹת וְאֶת מִגְרָשֶׁיהָ",
+      "tr": "‘Ănātôt ve’et migrāshehā",
+      "note": "Hébreu : Anathoth et ses terrains attenants Numérotation WLC : 6:45."
+    }
+  ],
+  "12:6:61": [
+    {
+      "fr": "Les autres fils de Kehath",
+      "heb": "וְלִבְנֵי קְהָת הַנּוֹתָרִים",
+      "tr": "velivnê Qehāt hannôtārîm",
+      "note": "Hébreu : et les fils restants de Kehath Numérotation WLC : 6:46."
+    }
+  ],
+  "12:6:62": [
+    {
+      "fr": "de Manassé en Basan",
+      "heb": "מְנַשֶּׁה בַּבָּשָׁן",
+      "tr": "Menashsheh babBāshān",
+      "note": "Hébreu : Manassé en Basan Numérotation WLC : 6:47."
+    }
+  ],
+  "12:6:63": [
+    {
+      "fr": "de la tribu de Gad",
+      "heb": "וּמִמַּטֵּה גָד",
+      "tr": "ûmimmatēh Gād",
+      "note": "Hébreu : et de la tribu de Gad Numérotation WLC : 6:48."
+    }
+  ],
+  "12:6:64": [
+    {
+      "fr": "les villes et leurs banlieues",
+      "heb": "הֶעָרִים וְאֶת מִגְרְשֵׁיהֶם",
+      "tr": "he‘ārîm ve’et migrêshêhem",
+      "note": "Hébreu : les villes et leurs terrains attenants Numérotation WLC : 6:49."
+    }
+  ],
+  "12:6:65": [
+    {
+      "fr": "qu'ils désignèrent nominativement",
+      "heb": "אֲשֶׁר יִקְרְאוּ אֶתְהֶם בְּשֵׁמוֹת",
+      "tr": "’asher yiqre’û ’ethem beshēmôt",
+      "note": "Hébreu : qu’ils appellent par leurs noms Numérotation WLC : 6:50."
+    }
+  ],
+  "12:6:66": [
+    {
+      "fr": "de la tribu d'Éphraïm",
+      "heb": "מִמַּטֵּה אֶפְרָיִם",
+      "tr": "mimmatēh ’Efrāyim",
+      "note": "Hébreu : de la tribu d’Éphraïm Numérotation WLC : 6:51."
+    }
+  ],
+  "12:6:67": [
+    {
+      "fr": "la ville de refuge Sichem",
+      "heb": "עָרֵי הַמִּקְלָט אֶת שְׁכֶם",
+      "tr": "‘ārê hammiqlāt ’et Shekhem",
+      "note": "Hébreu : les villes de refuge, Sichem Numérotation WLC : 6:52."
+    }
+  ],
+  "12:6:68": [
+    {
+      "fr": "Beth-Horon et sa banlieue",
+      "heb": "בֵּית חוֹרוֹן וְאֶת מִגְרָשֶׁיהָ",
+      "tr": "Bêt Ḥôrôn ve’et migrāshehā",
+      "note": "Hébreu : Beth-Horon et ses terrains Numérotation WLC : 6:53."
+    }
+  ],
+  "12:6:69": [
+    {
+      "fr": "Ajalon et sa banlieue",
+      "heb": "אַיָּלוֹן וְאֶת מִגְרָשֶׁיהָ וְאֶת",
+      "tr": "’Ayyālôn ve’et migrāshehā",
+      "note": "Hébreu : Ajalon et ses terrains Numérotation WLC : 6:54."
+    }
+  ],
+  "12:6:70": [
+    {
+      "fr": "la famille des autres fils de Kehath",
+      "heb": "לְמִשְׁפַּחַת לִבְנֵי קְהָת הַנּוֹתָרִים",
+      "tr": "lemishpaḥat livnê Qehāt hannôtārîm",
+      "note": "Hébreu : pour la famille des fils restants de Kehath Numérotation WLC : 6:55."
+    }
+  ],
+  "12:6:71": [
+    {
+      "fr": "Golan en Basan",
+      "heb": "גּוֹלָן בַּבָּשָׁן",
+      "tr": "Gôlān babBāshān",
+      "note": "Hébreu : Golan en Basan Numérotation WLC : 6:56."
+    }
+  ],
+  "12:6:72": [
+    {
+      "fr": "Dobrath et sa banlieue",
+      "heb": "דָּבְרַת וְאֶת מִגְרָשֶׁיהָ",
+      "tr": "Dāverat ve’et migrāshehā",
+      "note": "Hébreu : Dobrath et ses terrains Numérotation WLC : 6:57."
+    }
+  ],
+  "12:6:73": [
+    {
+      "fr": "Anem et sa banlieue",
+      "heb": "עָנֵם וְאֶת מִגְרָשֶׁיהָ",
+      "tr": "‘Ānēm ve’et migrāshehā",
+      "note": "Hébreu : Anem et ses terrains Numérotation WLC : 6:58."
+    }
+  ],
+  "12:6:74": [
+    {
+      "fr": "Maschal et sa banlieue",
+      "heb": "מָשָׁל וְאֶת מִגְרָשֶׁיהָ וְאֶת",
+      "tr": "Māshāl ve’et migrāshehā",
+      "note": "Hébreu : Maschal et ses terrains Numérotation WLC : 6:59."
+    }
+  ],
+  "12:2:23": [
+    {
+      "fr": "fils de Makir",
+      "heb": "בְּנֵי מָכִיר",
+      "tr": "bene makhir",
+      "note": "Hébreu : fils de Makir"
+    }
+  ],
+  "12:2:24": [
+    {
+      "fr": "père de Tekoa",
+      "heb": "אֲבִי תְקוֹעַ",
+      "tr": "avi teqoa",
+      "note": "Hébreu : père de Tekoa"
+    }
+  ],
+  "12:2:25": [
+    {
+      "fr": "premier-né de Hetsron",
+      "heb": "בְּכוֹר חֶצְרוֹן",
+      "tr": "bekhor ḥetsron",
+      "note": "Hébreu : premier-né de Hetsron"
+    }
+  ],
+  "12:2:26": [
+    {
+      "fr": "mère d'Onam",
+      "heb": "אֵם אוֹנָם",
+      "tr": "em onam",
+      "note": "Hébreu : mère d'Onam"
+    }
+  ],
+  "12:2:27": [
+    {
+      "fr": "Les fils de Ram",
+      "heb": "בְנֵי רָם",
+      "tr": "vene ram",
+      "note": "Hébreu : fils de Ram"
+    }
+  ],
+  "12:2:28": [
+    {
+      "fr": "Les fils d'Onam",
+      "heb": "בְנֵי אוֹנָם",
+      "tr": "vene onam",
+      "note": "Hébreu : fils d'Onam"
+    }
+  ],
+  "12:2:29": [
+    {
+      "fr": "Abichaïl",
+      "heb": "אֲבִיהָיִל",
+      "tr": "aviḥayil",
+      "note": "Hébreu : Abichaïl"
+    }
+  ],
+  "12:2:30": [
+    {
+      "fr": "Séled mourut sans fils",
+      "heb": "וַיָּמָת סֶלֶד לֹא בָנִים",
+      "tr": "vayyamat seled lo vanim",
+      "note": "Hébreu : Séled mourut sans fils"
+    }
+  ],
+  "12:2:31": [
+    {
+      "fr": "Fils de Schéschan",
+      "heb": "וּבְנֵי שֵׁשָׁן",
+      "tr": "uvene sheshan",
+      "note": "Hébreu : descendance de Schéschan"
+    }
+  ],
+  "12:2:32": [
+    {
+      "fr": "frère de Schammaï",
+      "heb": "אֲחִי שַׁמַּי",
+      "tr": "aḥi shammai",
+      "note": "Hébreu : frère de Schammaï"
+    }
+  ],
+  "12:2:33": [
+    {
+      "fr": "les fils de Jerachmeel",
+      "heb": "בְּנֵי יְרַחְמְאֵל",
+      "tr": "bene yeraḥme'el",
+      "note": "Hébreu : descendants de Jerachmeel"
+    }
+  ],
+  "12:2:34": [
+    {
+      "fr": "mais il eut des filles",
+      "heb": "כִּי אִם בָּנוֹת",
+      "tr": "ki im banot",
+      "note": "Hébreu : mais seulement des filles"
+    }
+  ],
+  "12:2:35": [
+    {
+      "fr": "à qui elle enfanta Attaï",
+      "heb": "וַתֵּלֶד לוֹ אֶת עַתָּי",
+      "tr": "vatteled lo et attai",
+      "note": "Hébreu : elle lui enfanta Attaï"
+    }
+  ],
+  "12:2:36": [
+    {
+      "fr": "Attaï engendra Nathan",
+      "heb": "וְעַתַּי הֹלִיד אֶת נָתָן",
+      "tr": "ve'attai holid et natan",
+      "note": "Hébreu : Attaï engendra Nathan"
+    }
+  ],
+  "12:2:37": [
+    {
+      "fr": "Ephlal engendra Obed",
+      "heb": "וְאֶפְלָל הוֹלִיד אֶת עוֹבֵד",
+      "tr": "ve'eflal holid et oved",
+      "note": "Hébreu : Ephlal engendra Obed"
+    }
+  ],
+  "12:2:38": [
+    {
+      "fr": "Obed engendra Jéhu",
+      "heb": "וְעוֹבֵד הוֹלִיד אֶת יֵהוּא",
+      "tr": "ve'oved holid et yehu",
+      "note": "Hébreu : Obed engendra Jéhu"
+    }
+  ],
+  "12:2:39": [
+    {
+      "fr": "Halets engendra Elasa",
+      "heb": "וְחֶלֶץ הֹלִיד אֶת אֶלְעָשָׂה",
+      "tr": "veḥelets holid et el'asah",
+      "note": "Hébreu : Halets engendra Elasa"
+    }
+  ],
+  "12:2:40": [
+    {
+      "fr": "Sismaï engendra Schallum",
+      "heb": "וְסִסְמַי הֹלִיד אֶת שַׁלּוּם",
+      "tr": "vesismai holid et shallum",
+      "note": "Hébreu : Sismaï engendra Schallum"
+    }
+  ],
+  "12:2:41": [
+    {
+      "fr": "Jekamja engendra Elischama",
+      "heb": "וִיקַמְיָה הֹלִיד אֶת אֱלִישָׁמָע",
+      "tr": "viqamiah holid et elishama",
+      "note": "Hébreu : Jekamja engendra Elischama"
+    }
+  ],
+  "12:2:42": [
+    {
+      "fr": "frère de Jerachmeel",
+      "heb": "אֲחִי יְרַחְמְאֵל",
+      "tr": "aḥi yeraḥme'el",
+      "note": "Hébreu : frère de Jerachmeel"
+    }
+  ],
+  "12:2:43": [
+    {
+      "fr": "Fils d'Hébron",
+      "heb": "וּבְנֵי חֶבְרוֹן",
+      "tr": "uvene ḥevron",
+      "note": "Hébreu : fils d'Hébron"
+    }
+  ],
+  "12:2:44": [
+    {
+      "fr": "Rékem engendra Schammaï",
+      "heb": "וְרֶקֶם הוֹלִיד אֶת שַׁמָּי",
+      "tr": "vereqem holid et shammai",
+      "note": "Hébreu : Rékem engendra Schammaï"
+    }
+  ],
+  "12:2:45": [
+    {
+      "fr": "père de Beth-Tsur",
+      "heb": "אֲבִי בֵית צוּר",
+      "tr": "avi vet tsur",
+      "note": "Hébreu : père de Beth-Tsur"
+    }
+  ],
+  "12:2:46": [
+    {
+      "fr": "Haran engendra Gazez",
+      "heb": "וְחָרָן הֹלִיד אֶת גָּזֵז",
+      "tr": "veḥaran holid et gazez",
+      "note": "Hébreu : Haran engendra Gazez"
+    }
+  ],
+  "12:2:47": [
+    {
+      "fr": "Fils de Jahdaï",
+      "heb": "וּבְנֵי יָהְדָּי",
+      "tr": "uvene yahdai",
+      "note": "Hébreu : fils de Jahdaï"
+    }
+  ],
+  "12:2:48": [
+    {
+      "fr": "Maaca, concubine de Caleb",
+      "heb": "פִּלֶגֶשׁ כָּלֵב מַעֲכָה",
+      "tr": "pilegesh kalev ma'akhah",
+      "note": "Hébreu : Maaca, concubine de Caleb"
+    }
+  ],
+  "12:2:49": [
+    {
+      "fr": "La fille de Caleb était Acsa",
+      "heb": "וּבַת כָּלֵב עַכְסָה",
+      "tr": "uvat kalev akhsah",
+      "note": "Hébreu : et la fille de Caleb, Acsa"
+    }
+  ],
+  "12:2:50": [
+    {
+      "fr": "premier-né d'Éphrata",
+      "heb": "בְּכוֹר אֶפְרָתָה",
+      "tr": "bekhor efratah",
+      "note": "Hébreu : premier-né d'Éphrata"
+    }
+  ],
+  "12:2:51": [
+    {
+      "fr": "père de Beth-Gader",
+      "heb": "אֲבִי בֵית גָּדֵר",
+      "tr": "avi vet gader",
+      "note": "Hébreu : père de Beth-Gader"
+    }
+  ],
+  "12:2:52": [
+    {
+      "fr": "Les fils de Schobal",
+      "heb": "בָנִים לְשׁוֹבָל",
+      "tr": "vanim leshoval",
+      "note": "Hébreu : des descendants de Schobal"
+    }
+  ],
+  "12:2:53": [
+    {
+      "fr": "Les familles de Kirjath-Jearim",
+      "heb": "וּמִשְׁפְּחוֹת קִרְיַת יְעָרִים",
+      "tr": "umishpeḥot qiryat ye'arim",
+      "note": "Hébreu : familles de Kirjath-Jearim"
+    }
+  ],
+  "12:2:54": [
+    {
+      "fr": "Fils de Salma",
+      "heb": "בְּנֵי שַׂלְמָא",
+      "tr": "bene salma",
+      "note": "Hébreu : descendants de Salma"
+    }
+  ],
+  "12:2:55": [
+    {
+      "fr": "les familles des scribes",
+      "heb": "וּמִשְׁפְּחוֹת סֹפְרִים",
+      "tr": "umishpeḥot soferim",
+      "note": "Hébreu : les familles des scribes"
+    }
+  ],
+  "12:3:1": [
+    {
+      "fr": "le second, Daniel",
+      "heb": "שֵׁנִי דָּנִיֵּאל",
+      "tr": "sheni daniyel",
+      "note": "Hébreu : le deuxième, Daniel"
+    }
+  ],
+  "12:3:2": [
+    {
+      "fr": "fille de Talmaï",
+      "heb": "בַּת תַּלְמַי",
+      "tr": "bat talmai",
+      "note": "Hébreu : fille de Talmaï"
+    }
+  ],
+  "12:3:3": [
+    {
+      "fr": "d'Egla, sa femme",
+      "heb": "לְעֶגְלָה אִשְׁתּוֹ",
+      "tr": "le'eglah ishto",
+      "note": "Hébreu : d'Egla, sa femme"
+    }
+  ],
+  "12:3:4": [
+    {
+      "fr": "naquirent à Hébron",
+      "heb": "נוֹלַד לוֹ בְחֶבְרוֹן",
+      "tr": "nolad lo veḥevron",
+      "note": "Hébreu : lui naquirent à Hébron"
+    }
+  ],
+  "12:3:5": [
+    {
+      "fr": "quatre de Bath-Schua",
+      "heb": "אַרְבָּעָה לְבַת שׁוּעַ",
+      "tr": "arba'ah levat shua",
+      "note": "Hébreu : quatre de Bath-Schua"
+    }
+  ],
+  "12:3:6": [
+    {
+      "fr": "Jibhar",
+      "heb": "וְיִבְחָר",
+      "tr": "veyivḥar",
+      "note": "Hébreu : et Jibhar"
+    }
+  ],
+  "12:3:7": [
+    {
+      "fr": "Noga",
+      "heb": "וְנֹגַהּ",
+      "tr": "venogah",
+      "note": "Hébreu : et Noga"
+    }
+  ],
+  "12:3:8": [
+    {
+      "fr": "Elischama, Eliada et Eliphéleth",
+      "heb": "וֶאֱלִישָׁמָע וְאֶלְיָדָע וֶאֱלִיפֶלֶט",
+      "tr": "ve'elishama ve'elyada ve'elifelet",
+      "note": "Hébreu : Elischama, Eliada et Eliphéleth"
+    }
+  ],
+  "12:3:9": [
+    {
+      "fr": "Et Tamar était leur soeur",
+      "heb": "וְתָמָר אֲחוֹתָם",
+      "tr": "vetamar aḥotam",
+      "note": "Hébreu : et Tamar, leur sœur"
+    }
+  ],
+  "12:3:10": [
+    {
+      "fr": "Fils de Salomon: Roboam",
+      "heb": "וּבֶן שְׁלֹמֹה רְחַבְעָם",
+      "tr": "uven shelomoh reḥav'am",
+      "note": "Hébreu : le fils de Salomon, Roboam"
+    }
+  ],
+  "12:3:11": [
+    {
+      "fr": "Joas, son fils",
+      "heb": "יוֹאָשׁ בְּנוֹ",
+      "tr": "yo'ash beno",
+      "note": "Hébreu : Joas, son fils"
+    }
+  ],
+  "12:3:12": [
+    {
+      "fr": "Azaria, son fils",
+      "heb": "עֲזַרְיָה בְנוֹ",
+      "tr": "azaryah beno",
+      "note": "Hébreu : Azaria, son fils"
+    }
+  ],
+  "12:3:13": [
+    {
+      "fr": "Ezéchias, son fils",
+      "heb": "חִזְקִיָּהוּ בְנוֹ",
+      "tr": "ḥizqiyyahu beno",
+      "note": "Hébreu : Ézéchias, son fils"
+    }
+  ],
+  "12:3:14": [
+    {
+      "fr": "Josias, son fils",
+      "heb": "יֹאשִׁיָּהוּ בְנוֹ",
+      "tr": "yoshiyyahu beno",
+      "note": "Hébreu : Josias, son fils"
+    }
+  ],
+  "12:3:15": [
+    {
+      "fr": "le premier-né, Jochanan",
+      "heb": "הַבְּכוֹר יוֹחָנָן",
+      "tr": "habbekhor yoḥanan",
+      "note": "Hébreu : le premier-né, Jochanan"
+    }
+  ],
+  "12:3:16": [
+    {
+      "fr": "Sédécias, son fils",
+      "heb": "צִדְקִיָּה בְנוֹ",
+      "tr": "tsidqiyyah beno",
+      "note": "Hébreu : Sédécias son fils"
+    }
+  ],
+  "12:3:17": [
+    {
+      "fr": "Fils de Jéconias: Assir",
+      "heb": "וּבְנֵי יְכָנְיָה אַסִּר",
+      "tr": "uvene yekhonyah assir",
+      "note": "Hébreu : descendance de Jéconias, Assir ou le captif"
+    }
+  ],
+  "12:3:18": [
+    {
+      "fr": "Pedaja",
+      "heb": "וּפְדָיָה",
+      "tr": "ufedayah",
+      "note": "Hébreu : et Pedaja"
+    }
+  ],
+  "12:3:19": [
+    {
+      "fr": "Fils de Pedaja: Zorobabel",
+      "heb": "וּבְנֵי פְדָיָה זְרֻבָּבֶל",
+      "tr": "uvene fedayah zerubbavel",
+      "note": "Hébreu : fils de Pedaja : Zorobabel"
+    }
+  ],
+  "12:3:20": [
+    {
+      "fr": "Juschab-Hésed",
+      "heb": "יוּשַׁב חֶסֶד",
+      "tr": "yushav ḥesed",
+      "note": "Hébreu : Juschab-Hésed"
+    }
+  ],
+  "12:3:21": [
+    {
+      "fr": "les fils de Schecania",
+      "heb": "בְּנֵי שְׁכַנְיָה",
+      "tr": "bene shekhanyah",
+      "note": "Hébreu : les fils de Schecania"
+    }
+  ],
+  "12:3:22": [
+    {
+      "fr": "Fils de Schemaeja",
+      "heb": "וּבְנֵי שְׁמַעְיָה",
+      "tr": "uvene shema'yah",
+      "note": "Hébreu : et les fils de Schemaeja"
+    }
+  ],
+  "12:3:23": [
+    {
+      "fr": "Fils de Nearia",
+      "heb": "וּבֶן נְעַרְיָה",
+      "tr": "uven ne'aryah",
+      "note": "Hébreu : et les descendants de Nearia"
+    }
+  ],
+  "12:3:24": [
+    {
+      "fr": "Delaja et Anani",
+      "heb": "וּדְלָיָה וַעֲנָנִי",
+      "tr": "udelaiyah va'anani",
+      "note": "Hébreu : et Delaja et Anani"
+    }
+  ],
+  "12:4:1": [
+    {
+      "fr": "Fils de Juda",
+      "heb": "בְּנֵי יְהוּדָה",
+      "tr": "bene yehudah",
+      "note": "Hébreu : descendants de Juda"
+    }
+  ],
+  "12:4:2": [
+    {
+      "fr": "les familles des Tsoreathiens",
+      "heb": "מִשְׁפְּחוֹת הַצָּרְעָתִי",
+      "tr": "mishpeḥot hatsor'ati",
+      "note": "Hébreu : clans des Tsoreathiens"
+    }
+  ],
+  "12:4:3": [
+    {
+      "fr": "Hatselelponi",
+      "heb": "הַצְלֶלְפּוֹנִי",
+      "tr": "hatslelponi",
+      "note": "Hébreu : Hatselelponi"
+    }
+  ],
+  "12:4:4": [
+    {
+      "fr": "premier-né d'Éphrata",
+      "heb": "בְּכוֹר אֶפְרָתָה",
+      "tr": "bekhor efratah",
+      "note": "Hébreu : premier-né d'Éphrata"
+    }
+  ],
+  "12:4:5": [
+    {
+      "fr": "Hélea et Naara",
+      "heb": "חֶלְאָה וְנַעֲרָה",
+      "tr": "ḥel'ah vena'arah",
+      "note": "Hébreu : Hélea et Naara"
+    }
+  ],
+  "12:4:6": [
+    {
+      "fr": "les fils de Naara",
+      "heb": "בְּנֵי נַעֲרָה",
+      "tr": "bene na'arah",
+      "note": "Hébreu : les fils de Naara"
+    }
+  ],
+  "12:4:7": [
+    {
+      "fr": "Fils de Hélea",
+      "heb": "וּבְנֵי חֶלְאָה",
+      "tr": "uvene ḥel'ah",
+      "note": "Hébreu : et les fils de Hélea"
+    }
+  ],
+  "12:4:8": [
+    {
+      "fr": "les familles d'Acharchel",
+      "heb": "וּמִשְׁפְּחוֹת אֲחַרְחֵל",
+      "tr": "umishpeḥot aḥarḥel",
+      "note": "Hébreu : clans d'Acharchel"
+    }
+  ],
+  "12:4:9": [
+    {
+      "fr": "avec douleur",
+      "heb": "בְּעֹצֶב",
+      "tr": "be'otsev",
+      "note": "Hébreu : dans la douleur"
+    }
+  ],
+  "12:4:10": [
+    {
+      "fr": "si ta main est avec moi",
+      "heb": "וְהָיְתָה יָדְךָ עִמִּי",
+      "tr": "vehayetah yadkha immi",
+      "note": "Hébreu : et que ta main soit avec moi"
+    }
+  ],
+  "12:4:11": [
+    {
+      "fr": "frère de Schucha",
+      "heb": "אֲחִי שׁוּחָה",
+      "tr": "aḥi shuḥah",
+      "note": "Hébreu : frère de Schucha"
+    }
+  ],
+  "12:4:12": [
+    {
+      "fr": "la maison de Rapha",
+      "heb": "בֵּית רָפָא",
+      "tr": "bet rafa",
+      "note": "Hébreu : maison de Rapha"
+    }
+  ],
+  "12:4:13": [
+    {
+      "fr": "Fils d'Othniel",
+      "heb": "וּבְנֵי עָתְנִיאֵל",
+      "tr": "uvene otni'el",
+      "note": "Hébreu : les fils d'Othniel"
+    }
+  ],
+  "12:4:14": [
+    {
+      "fr": "la vallée des ouvriers",
+      "heb": "גֵּיא חֲרָשִׁים",
+      "tr": "ge ḥarashim",
+      "note": "Hébreu : vallée des artisans"
+    }
+  ],
+  "12:4:15": [
+    {
+      "fr": "Caleb, fils de Jephunné",
+      "heb": "כָּלֵב בֶּן יְפֻנֶּה",
+      "tr": "kalev ben yefunneh",
+      "note": "Hébreu : Caleb fils de Jephunné"
+    }
+  ],
+  "12:4:16": [
+    {
+      "fr": "Fils de Jehalléleel",
+      "heb": "וּבְנֵי יְהַלֶּלְאֵל",
+      "tr": "uvene yehallel'el",
+      "note": "Hébreu : les fils de Jehalléleel"
+    }
+  ],
+  "12:4:17": [
+    {
+      "fr": "Miriam, Schammaï",
+      "heb": "מִרְיָם וְאֶת שַׁמַּי",
+      "tr": "miryam ve'et shammai",
+      "note": "Hébreu : Miriam et Schammaï"
+    }
+  ],
+  "12:4:18": [
+    {
+      "fr": "Bithja, fille de Pharaon",
+      "heb": "בִּתְיָה בַת פַּרְעֹה",
+      "tr": "bityah vat par'oh",
+      "note": "Hébreu : Bithja fille de Pharaon"
+    }
+  ],
+  "12:4:19": [
+    {
+      "fr": "soeur de Nacham",
+      "heb": "אֲחוֹת נַחַם",
+      "tr": "aḥot naḥam",
+      "note": "Hébreu : sœur de Nacham"
+    }
+  ],
+  "12:4:20": [
+    {
+      "fr": "Fils de Jischeï",
+      "heb": "וּבְנֵי יִשְׁעִי",
+      "tr": "uvene yish'i",
+      "note": "Hébreu : et les fils de Jischeï"
+    }
+  ],
+  "12:4:21": [
+    {
+      "fr": "où l'on travaille le byssus",
+      "heb": "עֲבֹדַת הַבֻּץ",
+      "tr": "avodat habbuts",
+      "note": "Hébreu : travail de la toile fine"
+    }
+  ],
+  "12:4:22": [
+    {
+      "fr": "Ces choses sont anciennes",
+      "heb": "וְהַדְּבָרִים עַתִּיקִים",
+      "tr": "vehaddevarim attiqim",
+      "note": "Hébreu : et ces faits sont anciens"
+    }
+  ],
+  "12:4:23": [
+    {
+      "fr": "les potiers",
+      "heb": "הַיּוֹצְרִים",
+      "tr": "hayyotserim",
+      "note": "Hébreu : les potiers, ceux qui façonnent"
+    }
+  ],
+  "12:4:24": [
+    {
+      "fr": "Fils de Siméon",
+      "heb": "בְּנֵי שִׁמְעוֹן",
+      "tr": "bene shim'on",
+      "note": "Hébreu : fils de Siméon"
+    }
+  ],
+  "12:4:25": [
+    {
+      "fr": "Schallum. Mibsam",
+      "heb": "שַׁלֻּם בְּנוֹ מִבְשָׂם",
+      "tr": "shallum beno mivsam",
+      "note": "Hébreu : Schallum son fils, Mibsam"
+    }
+  ],
+  "12:4:26": [
+    {
+      "fr": "Fils de Mischma",
+      "heb": "וּבְנֵי מִשְׁמָע",
+      "tr": "uvene mishma",
+      "note": "Hébreu : et les descendants de Mischma"
+    }
+  ],
+  "12:4:27": [
+    {
+      "fr": "six filles",
+      "heb": "וּבָנוֹת שֵׁשׁ",
+      "tr": "uvanot shesh",
+      "note": "Hébreu : et six filles"
+    }
+  ],
+  "12:4:28": [
+    {
+      "fr": "à Beer-Schéba",
+      "heb": "בִּבְאֵר שֶׁבַע",
+      "tr": "biv'er sheva",
+      "note": "Hébreu : à Beer-Schéba"
+    }
+  ],
+  "12:4:29": [
+    {
+      "fr": "à Tholad",
+      "heb": "וּבְתוֹלָד",
+      "tr": "uvetolad",
+      "note": "Hébreu : et à Tholad"
+    }
+  ],
+  "12:4:30": [
+    {
+      "fr": "à Tsiklag",
+      "heb": "וּבְצִיקְלָג",
+      "tr": "uvetsiqlag",
+      "note": "Hébreu : et à Tsiklag"
+    }
+  ],
+  "12:4:31": [
+    {
+      "fr": "jusqu'au règne de David",
+      "heb": "עַד מְלֹךְ דָּוִיד",
+      "tr": "ad melokh david",
+      "note": "Hébreu : jusqu'à ce que David règne"
+    }
+  ],
+  "12:4:32": [
+    {
+      "fr": "cinq villes",
+      "heb": "עָרִים חָמֵשׁ",
+      "tr": "arim ḥamesh",
+      "note": "Hébreu : cinq villes"
+    }
+  ],
+  "12:4:33": [
+    {
+      "fr": "leurs habitations et leur généalogie",
+      "heb": "מוֹשְׁבֹתָם וְהִתְיַחְשָׂם לָהֶם",
+      "tr": "moshevotam vehityaḥsam lahem",
+      "note": "Hébreu : leurs habitations et leur inscription généalogique"
+    }
+  ],
+  "12:4:34": [
+    {
+      "fr": "Joscha, fils d'Amatsia",
+      "heb": "וְיוֹשָׁה בֶּן אֲמַצְיָה",
+      "tr": "veyoshah ben amatsyah",
+      "note": "Hébreu : et Joscha fils d'Amatsia"
+    }
+  ],
+  "12:4:35": [
+    {
+      "fr": "Jéhu, fils de Joschibia",
+      "heb": "וְיֵהוּא בֶּן יוֹשִׁבְיָה",
+      "tr": "veyehu ben yoshivyah",
+      "note": "Hébreu : et Jéhu fils de Joschibia"
+    }
+  ],
+  "12:4:36": [
+    {
+      "fr": "Benaja",
+      "heb": "וּבְנָיָה",
+      "tr": "uvenayah",
+      "note": "Hébreu : et Benaja"
+    }
+  ],
+  "12:4:37": [
+    {
+      "fr": "Ziza, fils de Schipheï",
+      "heb": "וְזִיזָא בֶן שִׁפְעִי",
+      "tr": "veziza ven shif'i",
+      "note": "Hébreu : et Ziza fils de Schipheï"
+    }
+  ],
+  "12:4:38": [
+    {
+      "fr": "désignés par leurs noms",
+      "heb": "הַבָּאִים בְּשֵׁמוֹת",
+      "tr": "habba'im beshemot",
+      "note": "Hébreu : ceux qui viennent d'être nommés"
+    }
+  ],
+  "12:4:39": [
+    {
+      "fr": "chercher des pâturages",
+      "heb": "לְבַקֵּשׁ מִרְעֶה",
+      "tr": "levaqqesh mir'eh",
+      "note": "Hébreu : chercher du pâturage"
+    }
+  ],
+  "12:4:40": [
+    {
+      "fr": "tranquille et paisible",
+      "heb": "וְשֹׁקֶטֶת וּשְׁלֵוָה",
+      "tr": "veshoqetet ushelevah",
+      "note": "Hébreu : calme et paisible"
+    }
+  ],
+  "12:4:41": [
+    {
+      "fr": "ils s'établirent à leur place",
+      "heb": "וַיֵּשְׁבוּ תַּחְתֵּיהֶם",
+      "tr": "vayyeshevu taḥtehem",
+      "note": "Hébreu : ils habitèrent à leur place"
+    }
+  ],
+  "12:4:42": [
+    {
+      "fr": "fils de Jischeï",
+      "heb": "בְּנֵי יִשְׁעִי",
+      "tr": "bene yish'i",
+      "note": "Hébreu : les fils de Jischeï"
+    }
+  ],
+  "12:4:43": [
+    {
+      "fr": "ils s'établirent là",
+      "heb": "וַיֵּשְׁבוּ שָׁם",
+      "tr": "vayyeshevu sham",
+      "note": "Hébreu : ils habitèrent là"
+    }
+  ],
+  "11:25:7": [
+    {
+      "fr": "on le mena à Babylone",
+      "heb": "וַיְבִאֵהוּ בָּבֶל",
+      "tr": "vayvi’ehu Bavel",
+      "note": "Hébreu : on l’emmena à Babylone"
+    }
+  ],
+  "11:25:8": [
+    {
+      "fr": "entra dans Jérusalem",
+      "heb": "יְרוּשָׁלִָם",
+      "tr": "Yerushalayim",
+      "note": "Hébreu : Jérusalem"
+    }
+  ],
+  "11:25:9": [
+    {
+      "fr": "la maison de l'Éternel",
+      "heb": "בֵּית־יְהוָה",
+      "tr": "beit-YHWH",
+      "note": "Hébreu : maison de l’Éternel"
+    }
+  ],
+  "11:25:10": [
+    {
+      "fr": "les murailles",
+      "heb": "חוֹמֹת",
+      "tr": "ḥomot",
+      "note": "Hébreu : murailles"
+    }
+  ],
+  "11:25:11": [
+    {
+      "fr": "emmena captifs",
+      "heb": "הֶגְלָה",
+      "tr": "heglah",
+      "note": "Hébreu : déporta"
+    }
+  ],
+  "11:25:12": [
+    {
+      "fr": "des plus pauvres du pays",
+      "heb": "וּמִדַּלַּת הָאָרֶץ",
+      "tr": "u-middallat ha’arets",
+      "note": "Hébreu : Et parmi les plus pauvres du pays."
+    }
+  ],
+  "11:25:13": [
+    {
+      "fr": "la mer d'airain",
+      "heb": "יָם הַנְּחֹשֶׁת",
+      "tr": "yam hanneḥoshet",
+      "note": "Hébreu : mer de bronze"
+    }
+  ],
+  "11:25:14": [
+    {
+      "fr": "avec lesquels on faisait le service",
+      "heb": "אֲשֶׁר יְשָׁרְתוּ־בָם",
+      "tr": "asher yesheretu-vam",
+      "note": "Hébreu : avec lesquels on servait"
+    }
+  ],
+  "11:25:15": [
+    {
+      "fr": "ce qui était d'or",
+      "heb": "זָהָב",
+      "tr": "zahav",
+      "note": "Hébreu : or"
+    }
+  ],
+  "11:25:16": [
+    {
+      "fr": "un poids inconnu",
+      "heb": "לֹא־הָיָה מִשְׁקָל",
+      "tr": "lo-hayah mishqal",
+      "note": "Hébreu : le poids n’était pas établi"
+    }
+  ],
+  "11:25:17": [
+    {
+      "fr": "un treillis et des grenades",
+      "heb": "וּשְׂבָכָה וְרִמֹּנִים",
+      "tr": "usevakhah verimmonim",
+      "note": "Hébreu : un treillis et des grenades"
+    }
+  ],
+  "11:25:18": [
+    {
+      "fr": "le souverain sacrificateur",
+      "heb": "כֹּהֵן הָרֹאשׁ",
+      "tr": "kohen harosh",
+      "note": "Hébreu : le prêtre en chef"
+    }
+  ],
+  "11:25:19": [
+    {
+      "fr": "hommes du peuple du pays",
+      "heb": "אִישׁ מֵעַם הָאָרֶץ",
+      "tr": "ish me‘am ha’arets",
+      "note": "Hébreu : des hommes du peuple du pays"
+    }
+  ],
+  "11:25:20": [
+    {
+      "fr": "le roi de Babylone",
+      "heb": "מֶלֶךְ בָּבֶל",
+      "tr": "melekh Bavel",
+      "note": "Hébreu : roi de Babylone"
+    }
+  ],
+  "11:25:21": [
+    {
+      "fr": "Juda fut emmené captif loin de son pays",
+      "heb": "וַיִּגֶל יְהוּדָה מֵעַל אַדְמָתוֹ",
+      "tr": "vayyigel Yehudah me‘al admato",
+      "note": "Hébreu : Juda fut exilé de son sol"
+    }
+  ],
+  "11:25:22": [
+    {
+      "fr": "le reste du peuple",
+      "heb": "וְהָעָם הַנִּשְׁאָר",
+      "tr": "ve-haʿam hannish’ar",
+      "note": "Hébreu : Et le peuple qui était resté en Juda."
+    }
+  ],
+  "11:25:23": [
+    {
+      "fr": "auprès de Guedalia à Mitspa",
+      "heb": "אֶל־גְּדַלְיָהוּ הַמִּצְפָּה",
+      "tr": "el-Gedalyahu hammitspah",
+      "note": "Hébreu : vers Guedalia à Mitspa"
+    }
+  ],
+  "11:25:24": [
+    {
+      "fr": "demeurez dans le pays",
+      "heb": "שְׁבוּ בָאָרֶץ",
+      "tr": "shevu va’arets",
+      "note": "Hébreu : restez dans le pays"
+    }
+  ],
+  "11:25:25": [
+    {
+      "fr": "de la race royale",
+      "heb": "מִזֶּרַע הַמְּלוּכָה",
+      "tr": "mizzera‘ hammelukhah",
+      "note": "Hébreu : de la descendance royale"
+    }
+  ],
+  "11:25:26": [
+    {
+      "fr": "parce qu'ils avaient peur",
+      "heb": "כִּי יָרְאוּ",
+      "tr": "ki yare’u",
+      "note": "Hébreu : car ils eurent peur"
+    }
+  ],
+  "11:25:27": [
+    {
+      "fr": "le tira de prison",
+      "heb": "מִבֵּית כֶּלֶא",
+      "tr": "mibbeit kele",
+      "note": "Hébreu : hors de prison"
+    }
+  ],
+  "11:25:28": [
+    {
+      "fr": "Il lui parla avec bonté",
+      "heb": "וַיְדַבֵּר אִתּוֹ טֹבוֹת",
+      "tr": "vayedabber itto tovot",
+      "note": "Hébreu : il lui parla avec bienveillance"
+    }
+  ],
+  "11:25:29": [
+    {
+      "fr": "ses vêtements de prison",
+      "heb": "בִּגְדֵי כִלְאוֹ",
+      "tr": "bigdei khil’o",
+      "note": "Hébreu : les habits de sa prison"
+    }
+  ],
+  "11:25:30": [
+    {
+      "fr": "son entretien journalier",
+      "heb": "דְּבַר־יוֹם בְּיוֹמוֹ",
+      "tr": "devar-yom beyomo",
+      "note": "Hébreu : la part de chaque jour"
+    }
+  ],
+  "12:9:14": [
+    {
+      "fr": "des fils de Merari",
+      "heb": "מִן בְּנֵי מְרָרִי",
+      "tr": "min benê Merārî",
+      "note": "Hébreu : des descendants de Merari"
+    }
+  ],
+  "12:9:15": [
+    {
+      "fr": "fils d'Asaph",
+      "heb": "בֶּן אָסָף",
+      "tr": "ben ʾĀsāf",
+      "note": "Hébreu : descendant d’Asaph"
+    }
+  ],
+  "12:9:16": [
+    {
+      "fr": "dans les villages des Nethophathiens",
+      "heb": "בְּחַצְרֵי נְטוֹפָתִי",
+      "tr": "beḥaṣrê Neṭôfātî",
+      "note": "Hébreu : dans les villages des Nethophathiens"
+    }
+  ],
+  "12:9:17": [
+    {
+      "fr": "Schallum était le chef",
+      "heb": "שַׁלּוּם הָרֹאשׁ",
+      "tr": "Šallûm hārōʾš",
+      "note": "Hébreu : Schallum, le chef"
+    }
+  ],
+  "12:9:18": [
+    {
+      "fr": "à la porte du roi",
+      "heb": "בְּשַׁעַר הַמֶּלֶךְ",
+      "tr": "bešaʿar hammelekh",
+      "note": "Hébreu : à la porte du roi"
+    }
+  ],
+  "12:9:19": [
+    {
+      "fr": "gardiens des seuils de la tente",
+      "heb": "שֹׁמְרֵי הַסִּפִּים לָאֹהֶל",
+      "tr": "šōmerê hassippîm lāʾōhel",
+      "note": "Hébreu : gardiens des seuils de la tente"
+    }
+  ],
+  "12:9:20": [
+    {
+      "fr": "l'Éternel était avec lui",
+      "heb": "יְהוָה עִמּוֹ",
+      "tr": "YHWH ʿimmô",
+      "note": "Hébreu : l’Éternel était avec lui"
+    }
+  ],
+  "12:9:21": [
+    {
+      "fr": "à l'entrée de la tente d'assignation",
+      "heb": "פֶּתַח לְאֹהֶל מוֹעֵד",
+      "tr": "petaḥ leʾōhel môʿēd",
+      "note": "Hébreu : à l’entrée de la tente de la rencontre"
+    }
+  ],
+  "12:9:22": [
+    {
+      "fr": "dans leurs fonctions",
+      "heb": "בֶּאֱמוּנָתָם",
+      "tr": "beʾĕmûnātām",
+      "note": "Hébreu : dans leur charge de confiance"
+    }
+  ],
+  "12:9:23": [
+    {
+      "fr": "Eux et leurs enfants",
+      "heb": "וְהֵם וּבְנֵיהֶם",
+      "tr": "wehēm ûvenêhem",
+      "note": "Hébreu : eux et leurs descendants"
+    }
+  ],
+  "12:9:24": [
+    {
+      "fr": "aux quatre vents",
+      "heb": "לְאַרְבַּע רוּחוֹת",
+      "tr": "leʾarbaʿ rûḥôt",
+      "note": "Hébreu : dans les quatre directions"
+    }
+  ],
+  "12:9:25": [
+    {
+      "fr": "de temps à autre",
+      "heb": "מֵעֵת אֶל עֵת",
+      "tr": "mēʿēt ʾel ʿēt",
+      "note": "Hébreu : de période en période"
+    }
+  ],
+  "12:9:26": [
+    {
+      "fr": "des chambres et des trésors",
+      "heb": "הַלְּשָׁכוֹת וְעַל הָאֹצְרוֹת",
+      "tr": "hallešākhôt weʿal hāʾōṣārôt",
+      "note": "Hébreu : les pièces et les réserves"
+    }
+  ],
+  "12:9:27": [
+    {
+      "fr": "ouvrir chaque matin",
+      "heb": "הַמַּפְתֵּחַ וְלַבֹּקֶר לַבֹּקֶר",
+      "tr": "hammaftēaḥ welabbōqer labbōqer",
+      "note": "Hébreu : l’ouverture, chaque matin"
+    }
+  ],
+  "12:9:28": [
+    {
+      "fr": "en les comptant",
+      "heb": "בְמִסְפָּר",
+      "tr": "vemispār",
+      "note": "Hébreu : par nombre"
+    }
+  ],
+  "12:9:29": [
+    {
+      "fr": "la fleur de farine",
+      "heb": "הַסֹּלֶת",
+      "tr": "hassōlet",
+      "note": "Hébreu : la farine fine"
+    }
+  ],
+  "12:9:30": [
+    {
+      "fr": "des fils de sacrificateurs",
+      "heb": "בְּנֵי הַכֹּהֲנִים",
+      "tr": "benê hakkōhănîm",
+      "note": "Hébreu : des fils de prêtres"
+    }
+  ],
+  "12:9:31": [
+    {
+      "fr": "premier-né de Schallum",
+      "heb": "הַבְּכוֹר לְשַׁלֻּם",
+      "tr": "habbekhôr leŠallum",
+      "note": "Hébreu : le premier-né de Schallum"
+    }
+  ],
+  "12:9:32": [
+    {
+      "fr": "les pains de proposition",
+      "heb": "לֶחֶם הַמַּעֲרָכֶת",
+      "tr": "leḥem hammaʿărekhet",
+      "note": "Hébreu : les pains disposés"
+    }
+  ],
+  "12:9:33": [
+    {
+      "fr": "jour et nuit",
+      "heb": "יוֹמָם וָלַיְלָה",
+      "tr": "yômām wālaylāh",
+      "note": "Hébreu : de jour et de nuit"
+    }
+  ],
+  "12:9:34": [
+    {
+      "fr": "selon leurs générations",
+      "heb": "לְתֹלְדוֹתָם",
+      "tr": "letôledôtām",
+      "note": "Hébreu : selon leurs lignées"
+    }
+  ],
+  "12:9:35": [
+    {
+      "fr": "le nom de sa femme était Maaca",
+      "heb": "וְשֵׁם אִשְׁתּוֹ מַעֲכָה",
+      "tr": "wešēm ʾištô Maʿăkhāh",
+      "note": "Hébreu : et le nom de sa femme était Maaca"
+    }
+  ],
+  "12:9:36": [
+    {
+      "fr": "son fils premier-né",
+      "heb": "וּבְנוֹ הַבְּכוֹר",
+      "tr": "ûvenô habbekhôr",
+      "note": "Hébreu : et son fils aîné"
+    }
+  ],
+  "12:9:37": [
+    {
+      "fr": "Zacharie et Mikloth",
+      "heb": "וּזְכַרְיָה וּמִקְלוֹת",
+      "tr": "ûZekharyāh ûMiqlôt",
+      "note": "Hébreu : et Zacharie et Mikloth"
+    }
+  ],
+  "12:9:38": [
+    {
+      "fr": "près de leurs frères",
+      "heb": "נֶגֶד אֲחֵיהֶם",
+      "tr": "neged ʾăḥêhem",
+      "note": "Hébreu : près de leurs frères"
+    }
+  ],
+  "12:9:39": [
+    {
+      "fr": "Kis engendra Saül",
+      "heb": "וְקִישׁ הוֹלִיד אֶת שָׁאוּל",
+      "tr": "weQîš hôlîd ʾet Šāʾûl",
+      "note": "Hébreu : et Kis engendra Saül"
+    }
+  ],
+  "12:9:40": [
+    {
+      "fr": "Fils de Jonathan",
+      "heb": "וּבֶן יְהוֹנָתָן",
+      "tr": "ûven Yehônātān",
+      "note": "Hébreu : et le fils de Jonathan"
+    }
+  ],
+  "12:9:41": [
+    {
+      "fr": "Fils de Michée",
+      "heb": "וּבְנֵי מִיכָה",
+      "tr": "ûvenê Mîkhāh",
+      "note": "Hébreu : et les fils de Michée"
+    }
+  ],
+  "12:9:42": [
+    {
+      "fr": "Zimri engendra Motsa",
+      "heb": "וְזִמְרִי הוֹלִיד אֶת מוֹצָא",
+      "tr": "weZimrî hôlîd ʾet Môṣāʾ",
+      "note": "Hébreu : et Zimri engendra Motsa"
+    }
+  ],
+  "12:9:43": [
+    {
+      "fr": "Atsel, son fils",
+      "heb": "אָצֵל בְּנוֹ",
+      "tr": "ʾĀṣēl benô",
+      "note": "Hébreu : Atsel, son fils"
+    }
+  ],
+  "12:9:44": [
+    {
+      "fr": "dont voici les noms",
+      "heb": "וְאֵלֶּה שְׁמוֹתָם",
+      "tr": "weʾēlleh šemôtām",
+      "note": "Hébreu : et voici leurs noms"
+    }
+  ],
+  "12:10:1": [
+    {
+      "fr": "la montagne de Guilboa",
+      "heb": "בְּהַר גִּלְבֹּעַ",
+      "tr": "behar Gilbōaʿ",
+      "note": "Hébreu : sur le mont Guilboa"
+    }
+  ],
+  "12:10:2": [
+    {
+      "fr": "fils de Saül",
+      "heb": "בְּנֵי שָׁאוּל",
+      "tr": "benê Šāʾûl",
+      "note": "Hébreu : les fils de Saül"
+    }
+  ],
+  "12:10:3": [
+    {
+      "fr": "porta sur Saül",
+      "heb": "עַל שָׁאוּל",
+      "tr": "ʿal Šāʾûl",
+      "note": "Hébreu : sur Saül"
+    }
+  ],
+  "12:10:4": [
+    {
+      "fr": "ne voulut pas",
+      "heb": "וְלֹא אָבָה",
+      "tr": "welō ʾāvāh",
+      "note": "Hébreu : et il refusa"
+    }
+  ],
+  "12:10:5": [
+    {
+      "fr": "le voyant mort",
+      "heb": "כִּי מֵת שָׁאוּל",
+      "tr": "kî mēt Šāʾûl",
+      "note": "Hébreu : que Saül était mort"
+    }
+  ],
+  "12:10:6": [
+    {
+      "fr": "toute sa maison",
+      "heb": "וְכָל בֵּיתוֹ",
+      "tr": "wekhol bêtô",
+      "note": "Hébreu : et toute sa maison"
+    }
+  ],
+  "12:10:7": [
+    {
+      "fr": "abandonnèrent leurs villes",
+      "heb": "וַיַּעַזְבוּ עָרֵיהֶם",
+      "tr": "wayyaʿazvû ʿārêhem",
+      "note": "Hébreu : ils abandonnèrent leurs villes"
+    }
+  ],
+  "12:10:8": [
+    {
+      "fr": "ils trouvèrent Saül",
+      "heb": "וַיִּמְצְאוּ אֶת שָׁאוּל",
+      "tr": "wayyimṣeʾû ʾet Šāʾûl",
+      "note": "Hébreu : ils trouvèrent Saül"
+    }
+  ],
+  "12:10:9": [
+    {
+      "fr": "à leurs idoles et au peuple",
+      "heb": "עֲצַבֵּיהֶם וְאֶת הָעָם",
+      "tr": "ʿăṣabbêhem weʾet hāʿām",
+      "note": "Hébreu : leurs idoles et le peuple"
+    }
+  ],
+  "12:10:10": [
+    {
+      "fr": "dans le temple de Dagon",
+      "heb": "בֵּית דָּגוֹן",
+      "tr": "bêt Dāgôn",
+      "note": "Hébreu : dans la maison de Dagon"
+    }
+  ],
+  "12:10:11": [
+    {
+      "fr": "Tout Jabès en Galaad",
+      "heb": "כֹּל יָבֵישׁ גִּלְעָד",
+      "tr": "kol Yāvēš Gilʿād",
+      "note": "Hébreu : tout Jabès de Galaad"
+    }
+  ],
+  "12:10:12": [
+    {
+      "fr": "Ils enterrèrent leurs os",
+      "heb": "וַיִּקְבְּרוּ אֶת עַצְמוֹתֵיהֶם",
+      "tr": "wayyiqberû ʾet ʿaṣmôtêhem",
+      "note": "Hébreu : ils enterrèrent leurs os"
+    }
+  ],
+  "12:10:13": [
+    {
+      "fr": "d'infidélité",
+      "heb": "בְּמַעֲלוֹ",
+      "tr": "bemaʿălô",
+      "note": "Hébreu : dans son infidélité"
+    }
+  ],
+  "12:10:14": [
+    {
+      "fr": "Il ne consulta point l'Éternel",
+      "heb": "וְלֹא דָרַשׁ בַּיהוָה",
+      "tr": "welō dāraš baYHWH",
+      "note": "Hébreu : et il ne rechercha pas l’Éternel"
+    }
+  ],
+  "12:11:1": [
+    {
+      "fr": "tes os et ta chair",
+      "heb": "עַצְמְךָ וּבְשָׂרְךָ",
+      "tr": "ʿaṣmekhā ûveśārekhā",
+      "note": "Hébreu : tes os et ta chair"
+    }
+  ],
+  "12:11:2": [
+    {
+      "fr": "Tu paîtras mon peuple",
+      "heb": "תִרְעֶה אֶת עַמִּי",
+      "tr": "tirʿeh ʾet ʿammî",
+      "note": "Hébreu : tu feras paître mon peuple"
+    }
+  ],
+  "12:11:3": [
+    {
+      "fr": "David fit alliance avec eux",
+      "heb": "וַיִּכְרֹת לָהֶם דָּוִיד בְּרִית",
+      "tr": "wayyikhrōt lāhem Dāwîd berît",
+      "note": "Hébreu : David conclut une alliance avec eux"
+    }
+  ],
+  "12:11:4": [
+    {
+      "fr": "qui est Jebus",
+      "heb": "הִיא יְבוּס",
+      "tr": "hîʾ Yevûs",
+      "note": "Hébreu : c’est Jebus"
+    }
+  ],
+  "12:11:5": [
+    {
+      "fr": "la cité de David",
+      "heb": "עִיר דָּוִיד",
+      "tr": "ʿîr Dāwîd",
+      "note": "Hébreu : la ville de David"
+    }
+  ],
+  "12:11:6": [
+    {
+      "fr": "il devint chef",
+      "heb": "וַיְהִי לְרֹאשׁ",
+      "tr": "wayhî lerōʾš",
+      "note": "Hébreu : il devint chef"
+    }
+  ],
+  "12:11:7": [
+    {
+      "fr": "David s'établit",
+      "heb": "וַיֵּשֶׁב דָּוִיד",
+      "tr": "wayyēšev Dāwîd",
+      "note": "Hébreu : David s’installa"
+    }
+  ],
+  "12:11:8": [
+    {
+      "fr": "Joab répara le reste de la ville",
+      "heb": "וְיוֹאָב יְחַיֶּה אֶת שְׁאָר הָעִיר",
+      "tr": "weYôʾāv yeḥayyeh ʾet šeʾār hāʿîr",
+      "note": "Hébreu : Joab restaura le reste de la ville"
+    }
+  ],
+  "12:11:9": [
+    {
+      "fr": "était avec lui",
+      "heb": "עִמּוֹ",
+      "tr": "ʿimmô",
+      "note": "Hébreu : avec lui"
+    }
+  ],
+  "12:11:10": [
+    {
+      "fr": "selon la parole de l'Éternel",
+      "heb": "כִּדְבַר יְהוָה",
+      "tr": "kidvar YHWH",
+      "note": "Hébreu : selon la parole de l’Éternel"
+    }
+  ],
+  "12:11:11": [
+    {
+      "fr": "Jaschobeam, fils de Hacmoni",
+      "heb": "יָשָׁבְעָם בֶּן חַכְמוֹנִי",
+      "tr": "Yāšovʿām ben Ḥakhmônî",
+      "note": "Hébreu : Jaschobeam, fils de Hacmoni"
+    }
+  ],
+  "12:11:12": [
+    {
+      "fr": "Éléazar, fils de Dodo",
+      "heb": "אֶלְעָזָר בֶּן דּוֹדוֹ",
+      "tr": "ʾElʿāzār ben Dôdô",
+      "note": "Hébreu : Éléazar fils de Dodo"
+    }
+  ],
+  "12:11:13": [
+    {
+      "fr": "une pièce de terre remplie d'orge",
+      "heb": "חֶלְקַת הַשָּׂדֶה מְלֵאָה שְׂעוֹרִים",
+      "tr": "ḥelqat haśśādeh melēʾāh śeʿôrîm",
+      "note": "Hébreu : une parcelle de champ pleine d’orge"
+    }
+  ],
+  "12:11:14": [
+    {
+      "fr": "une grande délivrance",
+      "heb": "תְּשׁוּעָה גְדוֹלָה",
+      "tr": "tešûʿāh gedôlāh",
+      "note": "Hébreu : une grande délivrance"
+    }
+  ],
+  "12:11:15": [
+    {
+      "fr": "dans la caverne d'Adullam",
+      "heb": "אֶל מְעָרַת עֲדֻלָּם",
+      "tr": "ʾel meʿārat ʿĂdullām",
+      "note": "Hébreu : vers la grotte d’Adullam"
+    }
+  ],
+  "12:11:16": [
+    {
+      "fr": "à Bethléhem",
+      "heb": "בְּבֵית לָחֶם",
+      "tr": "bevêt Lāḥem",
+      "note": "Hébreu : à Bethléhem"
+    }
+  ],
+  "12:11:17": [
+    {
+      "fr": "Qui me fera boire",
+      "heb": "מִי יַשְׁקֵנִי",
+      "tr": "mî yašqēnî",
+      "note": "Hébreu : qui me donnera à boire ?"
+    }
+  ],
+  "12:11:18": [
+    {
+      "fr": "il la répandit devant l'Éternel",
+      "heb": "וַיְנַסֵּךְ אֹתָם לַיהוָה",
+      "tr": "waynassēkh ʾōtām laYHWH",
+      "note": "Hébreu : il la versa pour l’Éternel"
+    }
+  ],
+  "12:11:19": [
+    {
+      "fr": "au péril de leur vie",
+      "heb": "בְנַפְשׁוֹתָם",
+      "tr": "venafšôtām",
+      "note": "Hébreu : au risque de leurs vies"
+    }
+  ],
+  "12:11:20": [
+    {
+      "fr": "Abischaï, frère de Joab",
+      "heb": "וְאַבְשַׁי אֲחִי יוֹאָב",
+      "tr": "waʾAvšay ʾăḥî Yôʾāv",
+      "note": "Hébreu : et Abischaï, frère de Joab"
+    }
+  ],
+  "12:11:21": [
+    {
+      "fr": "il fut leur chef",
+      "heb": "וַיְהִי לָהֶם לְשָׂר",
+      "tr": "wayhî lāhem leśār",
+      "note": "Hébreu : il fut leur chef"
+    }
+  ],
+  "12:11:22": [
+    {
+      "fr": "célèbre par ses exploits",
+      "heb": "רַב פְּעָלִים",
+      "tr": "rav peʿālîm",
+      "note": "Hébreu : riche en actions"
+    }
+  ],
+  "12:11:23": [
+    {
+      "fr": "un Égyptien",
+      "heb": "הָאִישׁ הַמִּצְרִי",
+      "tr": "hāʾîš hammiṣrî",
+      "note": "Hébreu : l’homme égyptien"
+    }
+  ],
+  "12:11:24": [
+    {
+      "fr": "il eut du renom",
+      "heb": "וְלוֹ שֵׁם",
+      "tr": "welô šēm",
+      "note": "Hébreu : il eut un nom"
+    }
+  ],
+  "12:11:25": [
+    {
+      "fr": "David l'admit",
+      "heb": "וַיְשִׂימֵהוּ דָוִיד",
+      "tr": "wayśîmēhû Dāwîd",
+      "note": "Hébreu : et David l’établit"
+    }
+  ],
+  "12:11:26": [
+    {
+      "fr": "Asaël, frère de Joab",
+      "heb": "עֲשָׂה אֵל אֲחִי יוֹאָב",
+      "tr": "ʿĂśāh ʾĒl ʾăḥî Yôʾāv",
+      "note": "Hébreu : Asaël, frère de Joab"
+    }
+  ],
+  "12:11:27": [
+    {
+      "fr": "Schammoth, d'Haror",
+      "heb": "שַׁמּוֹת הַהֲרוֹרִי",
+      "tr": "Šammôt hahărôrî",
+      "note": "Hébreu : Schammoth le Harorite"
+    }
+  ],
+  "12:11:28": [
+    {
+      "fr": "Ira, fils d'Ikkesch",
+      "heb": "עִירָא בֶן עִקֵּשׁ",
+      "tr": "ʿÎrāʾ ven ʿIqqēš",
+      "note": "Hébreu : Ira fils d’Ikkesch"
+    }
+  ],
+  "12:11:29": [
+    {
+      "fr": "Sibbecaï, le Huschatite",
+      "heb": "סִבְּכַי הַחֻשָׁתִי",
+      "tr": "Sibbekhay haḥušātî",
+      "note": "Hébreu : Sibbecaï le Huschatite"
+    }
+  ],
+  "12:11:30": [
+    {
+      "fr": "Héled, fils de Baana",
+      "heb": "חֵלֶד בֶּן בַּעֲנָה",
+      "tr": "Ḥēled ben Baʿănāh",
+      "note": "Hébreu : Héled fils de Baana"
+    }
+  ],
+  "12:11:31": [
+    {
+      "fr": "Benaja, de Pirathon",
+      "heb": "בְּנָיָה הַפִּרְעָתֹנִי",
+      "tr": "Benāyāh happirʿātōnî",
+      "note": "Hébreu : Benaja le Pirathonite"
+    }
+  ],
+  "12:11:32": [
+    {
+      "fr": "de Nachalé-Gaasch",
+      "heb": "מִנַּחֲלֵי גָעַשׁ",
+      "tr": "minnaḥălê Gāʿaš",
+      "note": "Hébreu : des ravins ou torrents de Gaasch"
+    }
+  ],
+  "12:11:33": [
+    {
+      "fr": "Azmaveth, de Bacharum",
+      "heb": "עַזְמָוֶת הַבַּחֲרוּמִי",
+      "tr": "ʿAzmāwet habbaḥărûmî",
+      "note": "Hébreu : Azmaveth le Bacharumite"
+    }
+  ],
+  "12:11:34": [
+    {
+      "fr": "Jonathan, fils de Schagué",
+      "heb": "יוֹנָתָן בֶּן שָׁגֵה",
+      "tr": "Yônātān ben Šāgēh",
+      "note": "Hébreu : Jonathan fils de Schagué"
+    }
+  ],
+  "12:11:35": [
+    {
+      "fr": "Achiam, fils de Sacar",
+      "heb": "אֲחִיאָם בֶּן שָׂכָר",
+      "tr": "ʾĂḥîʾām ben Śākhār",
+      "note": "Hébreu : Achiam fils de Sacar"
+    }
+  ],
+  "12:11:36": [
+    {
+      "fr": "Achija, de Palon",
+      "heb": "אֲחִיָּה הַפְּלֹנִי",
+      "tr": "ʾĂḥiyyāh happelōnî",
+      "note": "Hébreu : Achija le Palonite"
+    }
+  ],
+  "12:11:37": [
+    {
+      "fr": "Hetsro, de Carmel",
+      "heb": "חֶצְרוֹ הַכַּרְמְלִי",
+      "tr": "Ḥeṣrô hakkarmelî",
+      "note": "Hébreu : Hetsro le Carmélite"
+    }
+  ],
+  "12:11:38": [
+    {
+      "fr": "Joël, frère de Nathan",
+      "heb": "יוֹאֵל אֲחִי נָתָן",
+      "tr": "Yôʾēl ʾăḥî Nātān",
+      "note": "Hébreu : Joël, frère de Nathan"
+    }
+  ],
+  "12:11:39": [
+    {
+      "fr": "Tsélek, l'Ammonite",
+      "heb": "צֶלֶק הָעַמּוֹנִי",
+      "tr": "Ṣeleq hāʿammônî",
+      "note": "Hébreu : Tsélek l’Ammonite"
+    }
+  ],
+  "12:11:40": [
+    {
+      "fr": "Gareb, de Jéther",
+      "heb": "גָּרֵב הַיִּתְרִי",
+      "tr": "Gārēv hayyitrî",
+      "note": "Hébreu : Gareb le Jéthrite"
+    }
+  ],
+  "12:11:41": [
+    {
+      "fr": "Urie, le Héthien",
+      "heb": "אוּרִיָּה הַחִתִּי",
+      "tr": "ʾÛriyyāh haḥittî",
+      "note": "Hébreu : Urie le Héthien"
+    }
+  ],
+  "12:11:42": [
+    {
+      "fr": "chef des Rubénites",
+      "heb": "רֹאשׁ לָראוּבֵנִי",
+      "tr": "rōʾš lāRĕʾûvēnî",
+      "note": "Hébreu : chef pour les Rubénites"
+    }
+  ],
+  "12:11:43": [
+    {
+      "fr": "Hanan, fils de Maaca",
+      "heb": "חָנָן בֶּן מַעֲכָה",
+      "tr": "Ḥānān ben Maʿăkhāh",
+      "note": "Hébreu : Hanan fils de Maaca"
+    }
+  ],
+  "12:11:44": [
+    {
+      "fr": "fils de Hotham",
+      "heb": "בְּנֵי חוֹתָם",
+      "tr": "benê Ḥôtām",
+      "note": "Hébreu : fils de Hotham"
+    }
+  ],
+  "12:11:45": [
+    {
+      "fr": "Jocha, son frère",
+      "heb": "וְיֹחָא אָחִיו",
+      "tr": "weYôḥāʾ ʾāḥîw",
+      "note": "Hébreu : et Jocha, son frère"
+    }
+  ],
+  "12:11:46": [
+    {
+      "fr": "Jithma, le Moabite",
+      "heb": "וְיִתְמָה הַמּוֹאָבִי",
+      "tr": "weYitmāh hammôʾāvî",
+      "note": "Hébreu : et Jithma le Moabite"
+    }
+  ],
+  "12:11:47": [
+    {
+      "fr": "Eliel, Obed",
+      "heb": "אֱלִיאֵל וְעוֹבֵד",
+      "tr": "ʾĔlîʾēl weʿÔvēd",
+      "note": "Hébreu : Eliel et Obed"
+    }
+  ],
+  "12:12:1": [
+    {
+      "fr": "auprès de David à Tsiklag",
+      "heb": "אֶל דָּוִיד לְצִיקְלַג",
+      "tr": "ʾel Dāwîd leṢîqlag",
+      "note": "Hébreu : auprès de David à Tsiklag"
+    }
+  ],
+  "12:12:2": [
+    {
+      "fr": "du nombre des frères de Saül",
+      "heb": "מֵאֲחֵי שָׁאוּל",
+      "tr": "mēʾăḥê Šāʾûl",
+      "note": "Hébreu : parmi les proches de Saül"
+    }
+  ],
+  "12:12:3": [
+    {
+      "fr": "Le chef Achiézer",
+      "heb": "הָרֹאשׁ אֲחִיעֶזֶר",
+      "tr": "hārōʾš ʾĂḥîʿezer",
+      "note": "Hébreu : Achiézer, le chef"
+    }
+  ],
+  "12:12:4": [
+    {
+      "fr": "Jischmaeja, de Gabaon",
+      "heb": "וְיִשְׁמַעְיָה הַגִּבְעוֹנִי",
+      "tr": "weYišmaʿyāh haggivʿônî",
+      "note": "Hébreu : et Jischmaeja le Gabaonite (app 12:4 couvre WLC 12:4–5; extrait WLC 12:4)"
+    }
+  ],
+  "12:12:5": [
+    {
+      "fr": "Schemaria",
+      "heb": "וּשְׁמַרְיָהוּ",
+      "tr": "ûŠemaryāhû",
+      "note": "Hébreu : et Schemaria (WLC 12:6)"
+    }
+  ],
+  "12:12:6": [
+    {
+      "fr": "Koréites",
+      "heb": "הַקָּרְחִים",
+      "tr": "haqqārḥîm",
+      "note": "Hébreu : les Koréites (WLC 12:7)"
+    }
+  ],
+  "12:12:7": [
+    {
+      "fr": "fils de Jerocham",
+      "heb": "בְּנֵי יְרֹחָם",
+      "tr": "benê Yeroḥām",
+      "note": "Hébreu : fils de Jerocham (WLC 12:8)"
+    }
+  ],
+  "12:12:8": [
+    {
+      "fr": "Parmi les Gadites",
+      "heb": "וּמִן הַגָּדִי",
+      "tr": "ûmin haggādî",
+      "note": "Hébreu : et parmi les Gadites (WLC 12:9)"
+    }
+  ],
+  "12:6:75": [
+    {
+      "fr": "Hukok et sa banlieue",
+      "heb": "חוּקֹק",
+      "tr": "Ḥouqoq",
+      "note": "Hébreu : Hukok (WLC 6:60)"
+    }
+  ],
+  "12:6:76": [
+    {
+      "fr": "Kédesch en Galilée",
+      "heb": "קֶדֶשׁ בַּגָּלִיל",
+      "tr": "Qedesh baggalil",
+      "note": "Hébreu : Kédesch en Galilée (WLC 6:61)"
+    }
+  ],
+  "12:6:77": [
+    {
+      "fr": "aux fils de Merari",
+      "heb": "לִבְנֵי מְרָרִי",
+      "tr": "livnei Merari",
+      "note": "Hébreu : aux fils de Merari (WLC 6:62)"
+    }
+  ],
+  "12:6:78": [
+    {
+      "fr": "Betser au désert",
+      "heb": "בֶּצֶר בַּמִּדְבָּר",
+      "tr": "Betser bammidbar",
+      "note": "Hébreu : Betser au désert (WLC 6:63)"
+    }
+  ],
+  "12:6:79": [
+    {
+      "fr": "Kedémoth et sa banlieue",
+      "heb": "קְדֵמוֹת",
+      "tr": "Qedemot",
+      "note": "Hébreu : Kedémoth (WLC 6:64)"
+    }
+  ],
+  "12:6:80": [
+    {
+      "fr": "Ramoth en Galaad",
+      "heb": "רָאמוֹת בַּגִּלְעָד",
+      "tr": "Ramot bagGil‘ad",
+      "note": "Hébreu : Ramoth en Galaad (WLC 6:65)"
+    }
+  ],
+  "12:6:81": [
+    {
+      "fr": "Hesbon et sa banlieue",
+      "heb": "חֶשְׁבּוֹן",
+      "tr": "Ḥeshbon",
+      "note": "Hébreu : Hesbon (WLC 6:66)"
+    }
+  ],
+  "12:7:1": [
+    {
+      "fr": "Fils d'Issacar",
+      "heb": "וְלִבְנֵי יִשָׂשכָר",
+      "tr": "velivnei Yissakhar",
+      "note": "Hébreu : et aux fils d'Issacar"
+    }
+  ],
+  "12:7:2": [
+    {
+      "fr": "du temps de David",
+      "heb": "בִּימֵי דָוִיד",
+      "tr": "bimei David",
+      "note": "Hébreu : aux jours de David"
+    }
+  ],
+  "12:7:3": [
+    {
+      "fr": "Fils de Jizrachja",
+      "heb": "וּבְנֵי יִזְרַחְיָה",
+      "tr": "ouvenei Yizraḥyah",
+      "note": "Hébreu : et les fils de Jizrachja"
+    }
+  ],
+  "12:7:4": [
+    {
+      "fr": "selon les maisons de leurs pères",
+      "heb": "לְבֵית אֲבוֹתָם",
+      "tr": "leveit ’avotam",
+      "note": "Hébreu : par maison de leurs pères"
+    }
+  ],
+  "12:7:5": [
+    {
+      "fr": "toutes les familles d'Issacar",
+      "heb": "מִשְׁפְּחוֹת יִשָׂשכָר",
+      "tr": "mishpeḥot Yissakhar",
+      "note": "Hébreu : familles d'Issacar"
+    }
+  ],
+  "12:7:6": [
+    {
+      "fr": "Béla, Béker et Jediaël",
+      "heb": "בֶּלַע וָבֶכֶר וִידִיעֲאֵל",
+      "tr": "Bela‘ vaVekher viYdi‘a’el",
+      "note": "Hébreu : Béla, Béker et Jediaël"
+    }
+  ],
+  "12:7:7": [
+    {
+      "fr": "Fils de Béla: Etsbon, Uzzi",
+      "heb": "אֶצְבּוֹן וְעֻזִּי",
+      "tr": "’Etsbon ve‘Ouzzi",
+      "note": "Hébreu : Etsbon et Uzzi"
+    }
+  ],
+  "12:7:8": [
+    {
+      "fr": "tous ceux-là fils de Béker",
+      "heb": "כָּל אֵלֶּה בְּנֵי בָכֶר",
+      "tr": "kol ’elleh benei Vakher",
+      "note": "Hébreu : tous ceux-là, fils de Béker"
+    }
+  ],
+  "12:7:9": [
+    {
+      "fr": "selon leurs générations",
+      "heb": "לְתֹלְדוֹתָם",
+      "tr": "letoldotam",
+      "note": "Hébreu : selon leurs générations"
+    }
+  ],
+  "12:7:10": [
+    {
+      "fr": "Fils de Jediaël: Bilhan",
+      "heb": "וּבְנֵי יְדִיעֲאֵל בִּלְהָן",
+      "tr": "ouvenei Yedi‘a’el Bilhan",
+      "note": "Hébreu : fils de Jediaël : Bilhan"
+    }
+  ],
+  "12:7:11": [
+    {
+      "fr": "tous ceux-là fils de Jediaël",
+      "heb": "כָּל אֵלֶּה בְּנֵי יְדִיעֲאֵל",
+      "tr": "kol ’elleh benei Yedi‘a’el",
+      "note": "Hébreu : tous ceux-là, fils de Jediaël"
+    }
+  ],
+  "12:7:12": [
+    {
+      "fr": "Schuppim et Huppim",
+      "heb": "וְשֻׁפִּם וְחֻפִּם",
+      "tr": "veShouppim veḤouppim",
+      "note": "Hébreu : Schuppim et Huppim"
+    }
+  ],
+  "12:7:13": [
+    {
+      "fr": "fils de Bilha",
+      "heb": "בְּנֵי בִלְהָה",
+      "tr": "benei Vilhah",
+      "note": "Hébreu : descendants de Bilha"
+    }
+  ],
+  "12:7:14": [
+    {
+      "fr": "sa concubine syrienne",
+      "heb": "פִּילַגְשׁוֹ הָאֲרַמִּיָּה",
+      "tr": "pilagsho ha’aramiyyah",
+      "note": "Hébreu : sa concubine araméenne"
+    }
+  ],
+  "12:7:15": [
+    {
+      "fr": "Tselophchad eut des filles",
+      "heb": "לִצְלָפְחָד בָּנוֹת",
+      "tr": "liTselofḥad banot",
+      "note": "Hébreu : à Tselophchad, des filles"
+    }
+  ],
+  "12:7:16": [
+    {
+      "fr": "Maaca, femme de Makir",
+      "heb": "מַעֲכָה אֵשֶׁת מָכִיר",
+      "tr": "Ma‘akhah ’eshet Makhir",
+      "note": "Hébreu : Maaca, épouse de Makir"
+    }
+  ],
+  "12:7:17": [
+    {
+      "fr": "Bedan",
+      "heb": "בְּדָן",
+      "tr": "Bedan",
+      "note": "Hébreu : Bedan"
+    }
+  ],
+  "12:7:18": [
+    {
+      "fr": "Sa soeur Hammoléketh",
+      "heb": "וַאֲחֹתוֹ הַמֹּלֶכֶת",
+      "tr": "va’aḥoto Hammolekhet",
+      "note": "Hébreu : et sa sœur Hammoléketh"
+    }
+  ],
+  "12:7:19": [
+    {
+      "fr": "Les fils de Schemida",
+      "heb": "בְּנֵי שְׁמִידָע",
+      "tr": "benei Shemida‘",
+      "note": "Hébreu : fils de Schemida"
+    }
+  ],
+  "12:7:20": [
+    {
+      "fr": "Fils d'Éphraïm: Schutélach",
+      "heb": "וּבְנֵי אֶפְרַיִם",
+      "tr": "ouvenei ’Efrayim",
+      "note": "Hébreu : et les fils d'Éphraïm"
+    }
+  ],
+  "12:7:21": [
+    {
+      "fr": "Les hommes de Gath, nés dans le pays, les tuèrent",
+      "heb": "אַנְשֵׁי גַת",
+      "tr": "’anshei Gat",
+      "note": "Hébreu : les hommes de Gath"
+    }
+  ],
+  "12:7:22": [
+    {
+      "fr": "ses frères vinrent pour le consoler",
+      "heb": "לְנַחֲמוֹ",
+      "tr": "lenaḥamo",
+      "note": "Hébreu : pour le consoler"
+    }
+  ],
+  "12:7:23": [
+    {
+      "fr": "parce que le malheur était dans sa maison",
+      "heb": "בְרָעָה",
+      "tr": "vera‘ah",
+      "note": "Hébreu : dans le malheur"
+    }
+  ],
+  "12:7:24": [
+    {
+      "fr": "Schééra, qui bâtit",
+      "heb": "שֶׁאֱרָה וַתִּבֶן",
+      "tr": "She’erah vattiven",
+      "note": "Hébreu : Schééra, et elle bâtit"
+    }
+  ],
+  "12:7:25": [
+    {
+      "fr": "Thélach, son fils",
+      "heb": "וְתֶלַח בְּנוֹ",
+      "tr": "veTelaḥ beno",
+      "note": "Hébreu : et Thélach, son fils"
+    }
+  ],
+  "12:7:26": [
+    {
+      "fr": "Ammihud, son fils",
+      "heb": "עַמִּיהוּד בְּנוֹ",
+      "tr": "‘Ammihoud beno",
+      "note": "Hébreu : Ammihud, son fils"
+    }
+  ],
+  "12:7:27": [
+    {
+      "fr": "Josué, son fils",
+      "heb": "יְהוֹשֻׁעַ בְּנוֹ",
+      "tr": "Yehoshoua‘ beno",
+      "note": "Hébreu : Josué, son fils"
+    }
+  ],
+  "12:7:28": [
+    {
+      "fr": "Béthel et les villes de son ressort",
+      "heb": "בֵּית אֵל וּבְנֹתֶיהָ",
+      "tr": "Beit ’El ouvenoteha",
+      "note": "Hébreu : Béthel et ses villes dépendantes"
+    }
+  ],
+  "12:7:29": [
+    {
+      "fr": "les fils de Joseph, fils d'Israël",
+      "heb": "בְּנֵי יוֹסֵף בֶּן יִשְׂרָאֵל",
+      "tr": "benei Yosef ben Yisra’el",
+      "note": "Hébreu : les descendants de Joseph fils d'Israël"
+    }
+  ],
+  "12:7:30": [
+    {
+      "fr": "Sérach, leur soeur",
+      "heb": "וְשֶׂרַח אֲחוֹתָם",
+      "tr": "ve-Seraḥ aḥotam",
+      "note": "Hébreu : Et Sérach, leur sœur, est citée à côté de ses frères."
+    }
+  ],
+  "12:7:31": [
+    {
+      "fr": "Malkiel fut père",
+      "heb": "הוּא אֲבִי",
+      "tr": "hou’ ’avi",
+      "note": "Hébreu : il fut père de"
+    }
+  ],
+  "12:7:32": [
+    {
+      "fr": "Schua, leur soeur",
+      "heb": "שׁוּעָא אֲחוֹתָם",
+      "tr": "Shou‘a’ ’aḥotam",
+      "note": "Hébreu : Schua, leur sœur"
+    }
+  ],
+  "12:7:33": [
+    {
+      "fr": "Ce sont là les fils de Japhleth",
+      "heb": "אֵלֶּה בְּנֵי יַפְלֵט",
+      "tr": "’elleh benei Yaflet",
+      "note": "Hébreu : voici les fils de Japhleth"
+    }
+  ],
+  "12:7:34": [
+    {
+      "fr": "Fils de Schamer: Achi",
+      "heb": "וּבְנֵי שָׁמֶר אֲחִי",
+      "tr": "ouvenei Shamer ’Aḥi",
+      "note": "Hébreu : fils de Schamer : Achi"
+    }
+  ],
+  "12:7:35": [
+    {
+      "fr": "Fils d'Hélem, son frère",
+      "heb": "הֵלֶם אָחִיו",
+      "tr": "Helem ’aḥiv",
+      "note": "Hébreu : Hélem, son frère"
+    }
+  ],
+  "12:7:36": [
+    {
+      "fr": "Fils de Tsophach: Suach",
+      "heb": "בְּנֵי צוֹפָח סוּחַ",
+      "tr": "benei Tsofaḥ Souaḥ",
+      "note": "Hébreu : fils de Tsophach : Suach"
+    }
+  ],
+  "12:7:37": [
+    {
+      "fr": "Jithran et Beéra",
+      "heb": "וְיִתְרָן וּבְאֵרָא",
+      "tr": "veYitran ouVe’era’",
+      "note": "Hébreu : et Jithran et Beéra"
+    }
+  ],
+  "12:7:38": [
+    {
+      "fr": "Fils de Jéther: Jephunné",
+      "heb": "וּבְנֵי יֶתֶר יְפֻנֶּה",
+      "tr": "ouvenei Yeter Yefounneh",
+      "note": "Hébreu : et les fils de Jéther : Jephunné"
+    }
+  ],
+  "12:7:39": [
+    {
+      "fr": "Hanniel et Ritsja",
+      "heb": "וְחַנִּיאֵל וְרִצְיָא",
+      "tr": "veḤanni’el veRitsya’",
+      "note": "Hébreu : et Hanniel et Ritsja"
+    }
+  ],
+  "12:7:40": [
+    {
+      "fr": "Tous ceux-là étaient fils d'Aser",
+      "heb": "כָּל אֵלֶּה בְנֵי אָשֵׁר",
+      "tr": "kol ’elleh venei ’Asher",
+      "note": "Hébreu : tous ceux-là, descendants d'Aser"
+    }
+  ],
+  "12:8:1": [
+    {
+      "fr": "Béla, son premier-né",
+      "heb": "בֶּלַע בְּכֹרוֹ",
+      "tr": "Bela‘ bekhoro",
+      "note": "Hébreu : Béla son premier-né"
+    }
+  ],
+  "12:8:2": [
+    {
+      "fr": "Rapha le cinquième",
+      "heb": "וְרָפָא הַחֲמִישִׁי",
+      "tr": "ve-Rafa haḥamishi",
+      "note": "Hébreu : Et Rapha, le cinquième dans la liste."
+    }
+  ],
+  "12:8:3": [
+    {
+      "fr": "Les fils de Béla furent: Addar",
+      "heb": "בָנִים לְבָלַע אַדָּר",
+      "tr": "vanim leVala‘ ’Addar",
+      "note": "Hébreu : des fils à Béla : Addar"
+    }
+  ],
+  "12:8:4": [
+    {
+      "fr": "Abischua, Naaman, Achoach",
+      "heb": "וַאֲבִישׁוּעַ וְנַעֲמָן וַאֲחוֹחַ",
+      "tr": "va’Avishoua‘ veNa‘aman va’Aḥoaḥ",
+      "note": "Hébreu : Abischua, Naaman et Achoach"
+    }
+  ],
+  "12:8:5": [
+    {
+      "fr": "Schephuphan et Huram",
+      "heb": "וּשְׁפוּפָן וְחוּרָם",
+      "tr": "ouShefoufan veḤouram",
+      "note": "Hébreu : Schephuphan et Huram"
+    }
+  ],
+  "12:8:6": [
+    {
+      "fr": "chefs de famille parmi les habitants de Guéba",
+      "heb": "רָאשֵׁי אָבוֹת",
+      "tr": "rashei ’avot",
+      "note": "Hébreu : chefs de maisons paternelles"
+    }
+  ],
+  "12:8:7": [
+    {
+      "fr": "Guéra, qui les transporta",
+      "heb": "הוּא הֶגְלָם",
+      "tr": "hou’ heglam",
+      "note": "Hébreu : c'est lui qui les déplaça"
+    }
+  ],
+  "12:8:8": [
+    {
+      "fr": "Huschim et Baara, ses femmes",
+      "heb": "בַּעֲרָא נָשָׁיו",
+      "tr": "Ba‘ara’ nashav",
+      "note": "Hébreu : Baara, ses femmes"
+    }
+  ],
+  "12:8:9": [
+    {
+      "fr": "de Hodesch, sa femme",
+      "heb": "מִן חֹדֶשׁ אִשְׁתּוֹ",
+      "tr": "min Ḥodesh ’ishto",
+      "note": "Hébreu : de Hodesch son épouse"
+    }
+  ],
+  "12:8:10": [
+    {
+      "fr": "Jeuts, Schocja et Mirma",
+      "heb": "יְעוּץ וְאֶת שָׂכְיָה וְאֶת מִרְמָה",
+      "tr": "Ye‘outs ve’et Sokhyah ve’et Mirmah",
+      "note": "Hébreu : Jeuts, Schocja et Mirma"
+    }
+  ],
+  "12:8:11": [
+    {
+      "fr": "Abithub et Elpaal",
+      "heb": "אֲבִיטוּב וְאֶת אֶלְפָּעַל",
+      "tr": "’Avitouv ve’et ’Elpa‘al",
+      "note": "Hébreu : Abithub et Elpaal"
+    }
+  ],
+  "12:8:12": [
+    {
+      "fr": "qui bâtit Ono, Lod et les villes de son ressort",
+      "heb": "הוּא בָּנָה",
+      "tr": "hou’ banah",
+      "note": "Hébreu : lui, il bâtit"
+    }
+  ],
+  "12:8:13": [
+    {
+      "fr": "parmi les habitants d'Ajalon",
+      "heb": "לְיוֹשְׁבֵי אַיָּלוֹן",
+      "tr": "leyoshevei ’Ayyalon",
+      "note": "Hébreu : pour les habitants d'Ajalon"
+    }
+  ],
+  "12:8:14": [
+    {
+      "fr": "Achjo, Schaschak, Jerémoth",
+      "heb": "וְאַחְיוֹ שָׁשָׁק וִירֵמוֹת",
+      "tr": "ve’Aḥyo Shashaq viYremot",
+      "note": "Hébreu : Achjo, Schaschak et Jerémoth"
+    }
+  ],
+  "12:8:15": [
+    {
+      "fr": "Zebadja, Arad, Eder",
+      "heb": "וּזְבַדְיָה וַעֲרָד וָעָדֶר",
+      "tr": "ouZevadyah va‘Arad va‘Ader",
+      "note": "Hébreu : Zebadja, Arad et Eder"
+    }
+  ],
+  "12:8:16": [
+    {
+      "fr": "étaient fils de Beria",
+      "heb": "בְּנֵי בְרִיעָה",
+      "tr": "benei Veri‘ah",
+      "note": "Hébreu : fils de Beria"
+    }
+  ],
+  "12:8:17": [
+    {
+      "fr": "Meschullam, Hizki, Héber",
+      "heb": "וּמְשֻׁלָּם וְחִזְקִי וָחָבֶר",
+      "tr": "ouMeshoullam veḤizqi vaḤaver",
+      "note": "Hébreu : Meschullam, Hizki et Héber"
+    }
+  ],
+  "12:8:18": [
+    {
+      "fr": "étaient fils d'Elpaal",
+      "heb": "בְּנֵי אֶלְפָּעַל",
+      "tr": "benei ’Elpa‘al",
+      "note": "Hébreu : fils d'Elpaal"
+    }
+  ],
+  "12:8:19": [
+    {
+      "fr": "Jakim, Zicri, Zabdi",
+      "heb": "וְיָקִים וְזִכְרִי וְזַבְדִּי",
+      "tr": "veYaqim veZikhri veZavdi",
+      "note": "Hébreu : Jakim, Zicri et Zabdi"
+    }
+  ],
+  "12:8:20": [
+    {
+      "fr": "Eliénaï, Tsilthaï, Eliel",
+      "heb": "וֶאֱלִיעֵנַי וְצִלְּתַי וֶאֱלִיאֵל",
+      "tr": "ve’Eli‘enay veTsilletay ve’Eli’el",
+      "note": "Hébreu : Eliénaï, Tsilthaï et Eliel"
+    }
+  ],
+  "12:8:21": [
+    {
+      "fr": "étaient fils de Schimeï",
+      "heb": "בְּנֵי שִׁמְעִי",
+      "tr": "benei Shim‘i",
+      "note": "Hébreu : fils de Schimeï"
+    }
+  ],
+  "12:8:22": [
+    {
+      "fr": "Jischpan, Eber, Eliel",
+      "heb": "וְיִשְׁפָּן וָעֵבֶר וֶאֱלִיאֵל",
+      "tr": "veYishpan va‘Ever ve’Eli’el",
+      "note": "Hébreu : Jischpan, Eber et Eliel"
+    }
+  ],
+  "12:8:23": [
+    {
+      "fr": "Abdon, Zicri, Hanan",
+      "heb": "וְעַבְדּוֹן וְזִכְרִי וְחָנָן",
+      "tr": "ve‘Avdon veZikhri veḤanan",
+      "note": "Hébreu : Abdon, Zicri et Hanan"
+    }
+  ],
+  "12:8:24": [
+    {
+      "fr": "Hanania, Elam, Anthothija",
+      "heb": "וַחֲנַנְיָה וְעֵילָם וְעַנְתֹתִיָּה",
+      "tr": "vaḤananyah ve‘Elam ve‘Antotiyyah",
+      "note": "Hébreu : Hanania, Elam et Anthothija"
+    }
+  ],
+  "12:8:25": [
+    {
+      "fr": "fils de Schaschak",
+      "heb": "בְּנֵי שָׁשָׁק",
+      "tr": "benei Shashaq",
+      "note": "Hébreu : fils de Schaschak"
+    }
+  ],
+  "12:8:26": [
+    {
+      "fr": "Schamscheraï, Schecharia, Athalia",
+      "heb": "וְשַׁמְשְׁרַי וּשְׁחַרְיָה וַעֲתַלְיָה",
+      "tr": "veShamshray ousheḤaryah va‘Atalyah",
+      "note": "Hébreu : Schamscheraï, Schecharia et Athalia"
+    }
+  ],
+  "12:8:27": [
+    {
+      "fr": "étaient fils de Jerocham",
+      "heb": "בְּנֵי יְרֹחָם",
+      "tr": "benei Yeroḥam",
+      "note": "Hébreu : fils de Jerocham"
+    }
+  ],
+  "12:8:28": [
+    {
+      "fr": "Ils habitaient à Jérusalem",
+      "heb": "יָשְׁבוּ בִירוּשָׁלִָם",
+      "tr": "yashvou viYroushalayim",
+      "note": "Hébreu : ils résidèrent à Jérusalem"
+    }
+  ],
+  "12:8:29": [
+    {
+      "fr": "le nom de sa femme était Maaca",
+      "heb": "וְשֵׁם אִשְׁתּוֹ מַעֲכָה",
+      "tr": "ve-shem ishto Maʿakha",
+      "note": "Hébreu : Et le nom de sa femme était Maaca."
+    }
+  ],
+  "12:8:30": [
+    {
+      "fr": "Abdon, son fils premier-né",
+      "heb": "הַבְּכוֹר עַבְדּוֹן",
+      "tr": "habbekhor ‘Avdon",
+      "note": "Hébreu : le premier-né, Abdon"
+    }
+  ],
+  "12:8:31": [
+    {
+      "fr": "Guedor, Achjo, et Zéker",
+      "heb": "וּגְדוֹר וְאַחְיוֹ וָזָכֶר",
+      "tr": "ouGuedor ve’Aḥyo vaZakher",
+      "note": "Hébreu : Guedor, Achjo et Zéker"
+    }
+  ],
+  "12:8:32": [
+    {
+      "fr": "près de leurs frères, avec leurs frères",
+      "heb": "עִם אֲחֵיהֶם",
+      "tr": "‘im ’aḥeihem",
+      "note": "Hébreu : avec leurs frères"
+    }
+  ],
+  "12:8:33": [
+    {
+      "fr": "Kis engendra Saül",
+      "heb": "וְקִישׁ הוֹלִיד אֶת שָׁאוּל",
+      "tr": "veQish holid ’et Sha’oul",
+      "note": "Hébreu : Kis engendra Saül"
+    }
+  ],
+  "12:8:34": [
+    {
+      "fr": "Fils de Jonathan: Merib-Baal",
+      "heb": "וּבֶן יְהוֹנָתָן מְרִיב בָּעַל",
+      "tr": "ouven Yehonatan Meriv Ba‘al",
+      "note": "Hébreu : et le fils de Jonathan : Merib-Baal"
+    }
+  ],
+  "12:8:35": [
+    {
+      "fr": "Fils de Michée: Pithon",
+      "heb": "וּבְנֵי מִיכָה פִּיתוֹן",
+      "tr": "ouvenei Mikhah Piton",
+      "note": "Hébreu : et les fils de Michée : Pithon"
+    }
+  ],
+  "12:8:36": [
+    {
+      "fr": "Zimri engendra Motsa",
+      "heb": "וְזִמְרִי הוֹלִיד אֶת מוֹצָא",
+      "tr": "veZimri holid ’et Motsa’",
+      "note": "Hébreu : Zimri engendra Motsa"
+    }
+  ],
+  "12:8:37": [
+    {
+      "fr": "Motsa engendra Binea",
+      "heb": "וּמוֹצָא הוֹלִיד אֶת בִּנְעָא",
+      "tr": "ouMotsa’ holid ’et Bin‘a’",
+      "note": "Hébreu : et Motsa engendra Binea"
+    }
+  ],
+  "12:8:38": [
+    {
+      "fr": "dont voici les noms",
+      "heb": "וְאֵלֶּה שְׁמוֹתָם",
+      "tr": "ve’elleh shemotam",
+      "note": "Hébreu : et voici leurs noms"
+    }
+  ],
+  "12:8:39": [
+    {
+      "fr": "Ulam, son premier-né",
+      "heb": "אוּלָם בְּכֹרוֹ",
+      "tr": "’Oulam bekhoro",
+      "note": "Hébreu : Ulam son premier-né"
+    }
+  ],
+  "12:8:40": [
+    {
+      "fr": "Tous ceux-là sont des fils de Benjamin",
+      "heb": "כָּל אֵלֶּה מִבְּנֵי בִנְיָמִן",
+      "tr": "kol ’elleh mibenei Vinyamin",
+      "note": "Hébreu : tous issus des descendants de Benjamin"
+    }
+  ],
+  "12:9:1": [
+    {
+      "fr": "Juda fut emmené captif à Babylone",
+      "heb": "הָגְלוּ לְבָבֶל",
+      "tr": "hoglou leVavel",
+      "note": "Hébreu : ils furent déportés à Babylone"
+    }
+  ],
+  "12:9:2": [
+    {
+      "fr": "les Lévites, et les Néthiniens",
+      "heb": "הַלְוִיִּם וְהַנְּתִינִים",
+      "tr": "halleviyyim vehannetinim",
+      "note": "Hébreu : les Lévites et les serviteurs du temple"
+    }
+  ],
+  "12:9:3": [
+    {
+      "fr": "des fils d'Éphraïm et de Manassé",
+      "heb": "אֶפְרַיִם וּמְנַשֶּׁה",
+      "tr": "’Efrayim ouMenashsheh",
+      "note": "Hébreu : Éphraïm et Manassé"
+    }
+  ],
+  "12:9:4": [
+    {
+      "fr": "Uthaï, fils d'Ammihud",
+      "heb": "עוּתַי בֶּן עַמִּיהוּד",
+      "tr": "‘Outay ben ‘Ammihoud",
+      "note": "Hébreu : Uthaï fils d'Ammihud"
+    }
+  ],
+  "12:9:5": [
+    {
+      "fr": "Asaja, le premier-né",
+      "heb": "עֲשָׂיָה הַבְּכוֹר",
+      "tr": "‘Asayah habbekhor",
+      "note": "Hébreu : Asaja le premier-né"
+    }
+  ],
+  "12:9:6": [
+    {
+      "fr": "Des fils de Zérach: Jeuel",
+      "heb": "בְּנֵי זֶרַח יְעוּאֵל",
+      "tr": "benei Zeraḥ Ye‘ou’el",
+      "note": "Hébreu : fils de Zérach : Jeuel"
+    }
+  ],
+  "12:9:7": [
+    {
+      "fr": "Sallu, fils de Meschullam",
+      "heb": "סַלּוּא בֶּן מְשֻׁלָּם",
+      "tr": "Sallou’ ben Meshoullam",
+      "note": "Hébreu : Sallu fils de Meschullam"
+    }
+  ],
+  "12:9:8": [
+    {
+      "fr": "Jibneja, fils de Jerocham",
+      "heb": "וְיִבְנְיָה בֶּן יְרֹחָם",
+      "tr": "veYivneyah ben Yeroḥam",
+      "note": "Hébreu : et Jibneja, fils de Jerocham"
+    }
+  ],
+  "12:9:9": [
+    {
+      "fr": "chefs de famille dans les maisons de leurs pères",
+      "heb": "רָאשֵׁי אָבוֹת לְבֵית אֲבֹתֵיהֶם",
+      "tr": "rashei ’avot leveit ’avoteihem",
+      "note": "Hébreu : chefs selon leurs maisons paternelles"
+    }
+  ],
+  "12:9:10": [
+    {
+      "fr": "Jedaeja; Jehojarib; Jakin",
+      "heb": "יְדַעְיָה וִיהוֹיָרִיב וְיָכִין",
+      "tr": "Yeda‘yah viYehoyariv veYakhin",
+      "note": "Hébreu : Jedaeja, Jehojarib et Jakin"
+    }
+  ],
+  "12:9:11": [
+    {
+      "fr": "prince de la maison de Dieu",
+      "heb": "נְגִיד בֵּית הָאֱלֹהִים",
+      "tr": "negid beit ha’elohim",
+      "note": "Hébreu : responsable de la maison de Dieu"
+    }
+  ],
+  "12:9:12": [
+    {
+      "fr": "fils de Paschhur, fils de Malkija",
+      "heb": "בֶּן פַּשְׁחוּר בֶּן מַלְכִּיָּה",
+      "tr": "ben Pashḥour ben Malkiyyah",
+      "note": "Hébreu : fils de Paschhur, fils de Malkija"
+    }
+  ],
+  "12:9:13": [
+    {
+      "fr": "occupés au service de la maison de Dieu",
+      "heb": "עֲבוֹדַת בֵּית הָאֱלֹהִים",
+      "tr": "‘avodat beit ha’elohim",
+      "note": "Hébreu : service de la maison de Dieu"
+    }
+  ],
+  "12:12:9": [
+    {
+      "fr": "Ezer, le chef",
+      "heb": "עֵזֶר הָרֹאשׁ",
+      "tr": "‘ezer harosh",
+      "note": "Hébreu : Ézer, le chef (WLC 12:10)"
+    }
+  ],
+  "12:12:10": [
+    {
+      "fr": "Mischmanna, le quatrième",
+      "heb": "מִשְׁמַנָּה הָרְבִיעִי",
+      "tr": "mishmannah harevi‘i",
+      "note": "Hébreu : Mischmanna, le quatrième (WLC 12:11)"
+    }
+  ],
+  "12:12:11": [
+    {
+      "fr": "Attaï, le sixième",
+      "heb": "עַתַּי הַשִּׁשִּׁי",
+      "tr": "‘attay hashshishshi",
+      "note": "Hébreu : Attaï, le sixième (WLC 12:12)"
+    }
+  ],
+  "12:12:12": [
+    {
+      "fr": "Elzabad, le neuvième",
+      "heb": "אֶלְזָבָד הַתְּשִׁיעִי",
+      "tr": "elzavad hatteshi‘i",
+      "note": "Hébreu : Elzabad, le neuvième (WLC 12:13)"
+    }
+  ],
+  "12:12:13": [
+    {
+      "fr": "Jérémie, le dixième",
+      "heb": "יִרְמְיָהוּ הָעֲשִׂירִי",
+      "tr": "yirmeyahu ha‘asiri",
+      "note": "Hébreu : Jérémie, le dixième (WLC 12:14)"
+    }
+  ],
+  "12:12:14": [
+    {
+      "fr": "des fils de Gad",
+      "heb": "מִבְּנֵי גָד",
+      "tr": "mibbenei gad",
+      "note": "Hébreu : parmi les fils de Gad (WLC 12:15)"
+    }
+  ],
+  "12:12:15": [
+    {
+      "fr": "passèrent le Jourdain",
+      "heb": "עָבְרוּ אֶת הַיַּרְדֵּן",
+      "tr": "‘avru et hayyarden",
+      "note": "Hébreu : ils traversèrent le Jourdain (WLC 12:16)"
+    }
+  ],
+  "12:12:16": [
+    {
+      "fr": "des fils de Benjamin et de Juda",
+      "heb": "בְּנֵי בִנְיָמִן וִיהוּדָה",
+      "tr": "benei vinyamin vihudah",
+      "note": "Hébreu : fils de Benjamin et de Juda (WLC 12:17)"
+    }
+  ],
+  "12:12:17": [
+    {
+      "fr": "mon coeur s'unira à vous",
+      "heb": "לֵבָב לְיָחַד",
+      "tr": "levav leyaḥad",
+      "note": "Hébreu : un cœur pour s’unir (WLC 12:18)"
+    }
+  ],
+  "12:12:18": [
+    {
+      "fr": "Paix, paix à toi",
+      "heb": "שָׁלוֹם שָׁלוֹם לְךָ",
+      "tr": "shalom shalom lekha",
+      "note": "Hébreu : paix, paix à toi (WLC 12:19)"
+    }
+  ],
+  "12:12:19": [
+    {
+      "fr": "les princes des Philistins renvoyèrent David",
+      "heb": "שִׁלְּחֻהוּ סַרְנֵי פְלִשְׁתִּים",
+      "tr": "shilleḥuhu sarnei felishtim",
+      "note": "Hébreu : les chefs philistins le renvoyèrent (WLC 12:20)"
+    }
+  ],
+  "12:12:20": [
+    {
+      "fr": "Quand il retourna à Tsiklag",
+      "heb": "בְּלֶכְתּוֹ אֶל צִיקְלַג",
+      "tr": "belekhto el tsiqlag",
+      "note": "Hébreu : quand il alla vers Tsiklag (WLC 12:21)"
+    }
+  ],
+  "12:12:21": [
+    {
+      "fr": "Ils prêtèrent leur secours à David",
+      "heb": "וְהֵמָּה עָזְרוּ עִם דָּוִיד",
+      "tr": "vehemmah ‘azru ‘im david",
+      "note": "Hébreu : ils apportèrent leur aide avec David (WLC 12:22)"
+    }
+  ],
+  "12:12:22": [
+    {
+      "fr": "de jour en jour",
+      "heb": "יוֹם בְּיוֹם",
+      "tr": "yom beyom",
+      "note": "Hébreu : jour après jour (WLC 12:23)"
+    }
+  ],
+  "12:12:23": [
+    {
+      "fr": "transférer la royauté de Saül",
+      "heb": "לְהָסֵב מַלְכוּת שָׁאוּל",
+      "tr": "lehasev malkhut sha’ul",
+      "note": "Hébreu : transférer la royauté de Saül (WLC 12:24)"
+    }
+  ],
+  "12:12:24": [
+    {
+      "fr": "Fils de Juda",
+      "heb": "בְּנֵי יְהוּדָה",
+      "tr": "benei yehudah",
+      "note": "Hébreu : fils de Juda (WLC 12:25)"
+    }
+  ],
+  "12:12:25": [
+    {
+      "fr": "Des fils de Siméon",
+      "heb": "מִן בְּנֵי שִׁמְעוֹן",
+      "tr": "min benei shim‘on",
+      "note": "Hébreu : parmi les fils de Siméon (WLC 12:26)"
+    }
+  ],
+  "12:12:26": [
+    {
+      "fr": "Des fils de Lévi",
+      "heb": "מִן בְּנֵי הַלֵּוִי",
+      "tr": "min benei hallevi",
+      "note": "Hébreu : parmi les fils de Lévi (WLC 12:27)"
+    }
+  ],
+  "12:12:27": [
+    {
+      "fr": "Jehojada, prince d'Aaron",
+      "heb": "וִיהוֹיָדָע הַנָּגִיד לְאַהֲרֹן",
+      "tr": "vihoyada‘ hannagid le’aharon",
+      "note": "Hébreu : Jehojada, responsable du groupe d’Aaron (WLC 12:28)"
+    }
+  ],
+  "12:12:28": [
+    {
+      "fr": "Tsadok, vaillant jeune homme",
+      "heb": "וְצָדוֹק נַעַר גִּבּוֹר חָיִל",
+      "tr": "vetsadoq na‘ar gibbor ḥayil",
+      "note": "Hébreu : Tsadok, jeune homme vaillant (WLC 12:29)"
+    }
+  ],
+  "12:12:29": [
+    {
+      "fr": "fidèles à la maison de Saül",
+      "heb": "מִשְׁמֶרֶת בֵּית שָׁאוּל",
+      "tr": "mishmeret beit sha’ul",
+      "note": "Hébreu : le service de la maison de Saül (WLC 12:30)"
+    }
+  ],
+  "12:12:30": [
+    {
+      "fr": "gens de renom",
+      "heb": "אַנְשֵׁי שֵׁמוֹת",
+      "tr": "anshei shemot",
+      "note": "Hébreu : personnes connues de nom (WLC 12:31)"
+    }
+  ],
+  "12:12:31": [
+    {
+      "fr": "nominativement désignés",
+      "heb": "נִקְּבוּ בְּשֵׁמוֹת",
+      "tr": "niqqevu beshemot",
+      "note": "Hébreu : désignés par leurs noms (WLC 12:32)"
+    }
+  ],
+  "12:12:32": [
+    {
+      "fr": "l'intelligence des temps",
+      "heb": "בִינָה לַעִתִּים",
+      "tr": "vinah la‘ittim",
+      "note": "Hébreu : discernement des temps (WLC 12:33)"
+    }
+  ],
+  "12:12:33": [
+    {
+      "fr": "d'un coeur résolu",
+      "heb": "בְּלֹא לֵב וָלֵב",
+      "tr": "belo lev valev",
+      "note": "Hébreu : sans cœur partagé (WLC 12:34)"
+    }
+  ],
+  "12:12:34": [
+    {
+      "fr": "De Nephthali",
+      "heb": "וּמִנַּפְתָּלִי",
+      "tr": "uminnaftali",
+      "note": "Hébreu : et de Nephthali (WLC 12:35)"
+    }
+  ],
+  "12:12:35": [
+    {
+      "fr": "Des Danites",
+      "heb": "וּמִן הַדָּנִי",
+      "tr": "umin haddani",
+      "note": "Hébreu : et parmi les Danites (WLC 12:36)"
+    }
+  ],
+  "12:12:36": [
+    {
+      "fr": "D'Aser",
+      "heb": "וּמֵאָשֵׁר",
+      "tr": "ume’asher",
+      "note": "Hébreu : et d’Aser (WLC 12:37)"
+    }
+  ],
+  "12:12:37": [
+    {
+      "fr": "de l'autre côté du Jourdain",
+      "heb": "וּמֵעֵבֶר לַיַּרְדֵּן",
+      "tr": "ume‘ever layyarden",
+      "note": "Hébreu : et d’au-delà du Jourdain (WLC 12:38)"
+    }
+  ],
+  "12:12:38": [
+    {
+      "fr": "en sincérité de coeur",
+      "heb": "בְּלֵבָב שָׁלֵם",
+      "tr": "belevav shalem",
+      "note": "Hébreu : d’un cœur entier (WLC 12:39)"
+    }
+  ],
+  "12:12:39": [
+    {
+      "fr": "leurs frères leur avaient préparé des vivres",
+      "heb": "כִּי הֵכִינוּ לָהֶם אֲחֵיהֶם",
+      "tr": "ki hekhinu lahem aḥeihem",
+      "note": "Hébreu : car leurs frères avaient préparé pour eux (WLC 12:40)"
+    }
+  ],
+  "12:12:40": [
+    {
+      "fr": "Israël était dans la joie",
+      "heb": "שִׂמְחָה בְּיִשְׂרָאֵל",
+      "tr": "simḥah beyisra’el",
+      "note": "Hébreu : joie en Israël (WLC 12:41)"
+    }
+  ],
+  "12:13:1": [
+    {
+      "fr": "David tint conseil",
+      "heb": "וַיִּוָּעַץ דָּוִיד",
+      "tr": "vayyiwwa‘ats david",
+      "note": "Hébreu : David consulta"
+    }
+  ],
+  "12:13:2": [
+    {
+      "fr": "Si vous le trouvez bon",
+      "heb": "אִם עֲלֵיכֶם טוֹב",
+      "tr": "im ‘aleikhem tov",
+      "note": "Hébreu : si cela vous paraît bon"
+    }
+  ],
+  "12:13:3": [
+    {
+      "fr": "l'arche de notre Dieu",
+      "heb": "אֲרוֹן אֱלֹהֵינוּ",
+      "tr": "aron eloheinu",
+      "note": "Hébreu : arche de notre Dieu"
+    }
+  ],
+  "12:13:4": [
+    {
+      "fr": "la chose parut convenable",
+      "heb": "יָשַׁר הַדָּבָר",
+      "tr": "yashar haddavar",
+      "note": "Hébreu : la chose parut droite"
+    }
+  ],
+  "12:13:5": [
+    {
+      "fr": "de Kirjath-Jearim",
+      "heb": "מִקִּרְיַת יְעָרִים",
+      "tr": "miqqiryat ye‘arim",
+      "note": "Hébreu : depuis Kirjath-Jearim"
+    }
+  ],
+  "12:13:6": [
+    {
+      "fr": "entre les chérubins",
+      "heb": "יוֹשֵׁב הַכְּרוּבִים",
+      "tr": "yoshev hakkeruvim",
+      "note": "Hébreu : siégeant auprès des chérubins"
+    }
+  ],
+  "12:13:7": [
+    {
+      "fr": "sur un char neuf",
+      "heb": "עַל עֲגָלָה חֲדָשָׁה",
+      "tr": "‘al ‘agalah ḥadashah",
+      "note": "Hébreu : sur un chariot neuf"
+    }
+  ],
+  "12:13:8": [
+    {
+      "fr": "de toute leur force",
+      "heb": "בְּכָל עֹז",
+      "tr": "bekhol ‘oz",
+      "note": "Hébreu : avec toute leur force"
+    }
+  ],
+  "12:13:9": [
+    {
+      "fr": "pour saisir l'arche",
+      "heb": "לֶאֱחֹז אֶת הָאָרוֹן",
+      "tr": "le’eḥoz et ha’aron",
+      "note": "Hébreu : pour retenir l’arche"
+    }
+  ],
+  "12:13:10": [
+    {
+      "fr": "devant Dieu",
+      "heb": "לִפְנֵי אֱלֹהִים",
+      "tr": "lifnei elohim",
+      "note": "Hébreu : devant Dieu"
+    }
+  ],
+  "12:13:11": [
+    {
+      "fr": "Pérets-Uzza",
+      "heb": "פֶּרֶץ עֻזָּא",
+      "tr": "perets ‘uzza",
+      "note": "Hébreu : rupture d’Uzza"
+    }
+  ],
+  "12:13:12": [
+    {
+      "fr": "Comment ferais-je entrer",
+      "heb": "הֵיךְ אָבִיא אֵלַי",
+      "tr": "heikh avi elai",
+      "note": "Hébreu : comment ferais-je venir vers moi ?"
+    }
+  ],
+  "12:13:13": [
+    {
+      "fr": "dans la maison d'Obed-Édom",
+      "heb": "אֶל בֵּית עֹבֵד אֱדֹם",
+      "tr": "el beit ‘oved edom",
+      "note": "Hébreu : vers la maison d’Obed-Édom"
+    }
+  ],
+  "12:13:14": [
+    {
+      "fr": "bénit la maison d'Obed-Édom",
+      "heb": "וַיְבָרֶךְ יְהוָה אֶת בֵּית עֹבֵד אֱדֹם",
+      "tr": "vayevarekh YHWH et beit ‘oved edom",
+      "note": "Hébreu : l’Éternel bénit la maison d’Obed-Édom"
+    }
+  ],
+  "12:14:1": [
+    {
+      "fr": "pour lui bâtir une maison",
+      "heb": "לִבְנוֹת לוֹ בָּיִת",
+      "tr": "livnot lo bayit",
+      "note": "Hébreu : afin de lui construire une maison"
+    }
+  ],
+  "12:14:2": [
+    {
+      "fr": "à cause de son peuple d'Israël",
+      "heb": "בַּעֲבוּר עַמּוֹ יִשְׂרָאֵל",
+      "tr": "ba‘avur ‘ammo yisra’el",
+      "note": "Hébreu : pour son peuple Israël"
+    }
+  ],
+  "12:14:3": [
+    {
+      "fr": "des fils et des filles",
+      "heb": "בָּנִים וּבָנוֹת",
+      "tr": "banim uvanot",
+      "note": "Hébreu : des fils et des filles"
+    }
+  ],
+  "12:14:4": [
+    {
+      "fr": "Nathan, Salomon",
+      "heb": "נָתָן וּשְׁלֹמֹה",
+      "tr": "natan ushelomoh",
+      "note": "Hébreu : Nathan et Salomon"
+    }
+  ],
+  "12:14:5": [
+    {
+      "fr": "Elischua",
+      "heb": "וֶאֱלִישׁוּעַ",
+      "tr": "ve’elishu‘a",
+      "note": "Hébreu : et Elischua"
+    }
+  ],
+  "12:14:6": [
+    {
+      "fr": "Noga",
+      "heb": "וְנֹגַהּ",
+      "tr": "venogah",
+      "note": "Hébreu : et Noga"
+    }
+  ],
+  "12:14:7": [
+    {
+      "fr": "Beéliada",
+      "heb": "וּבְעֶלְיָדָע",
+      "tr": "uve‘elyada‘",
+      "note": "Hébreu : et Beéliada"
+    }
+  ],
+  "12:14:8": [
+    {
+      "fr": "avait été oint",
+      "heb": "נִמְשַׁח דָּוִיד",
+      "tr": "nimshaḥ david",
+      "note": "Hébreu : David avait été oint"
+    }
+  ],
+  "12:14:9": [
+    {
+      "fr": "dans la vallée des Rephaïm",
+      "heb": "בְּעֵמֶק רְפָאִים",
+      "tr": "be‘emeq refa’im",
+      "note": "Hébreu : dans la vallée des Rephaïm"
+    }
+  ],
+  "12:14:10": [
+    {
+      "fr": "David consulta Dieu",
+      "heb": "וַיִּשְׁאַל דָּוִיד בֵּאלֹהִים",
+      "tr": "vayyish’al david be’elohim",
+      "note": "Hébreu : David interrogea Dieu"
+    }
+  ],
+  "12:14:11": [
+    {
+      "fr": "comme des eaux qui s'écoulent",
+      "heb": "כְּפֶרֶץ מָיִם",
+      "tr": "keferets mayim",
+      "note": "Hébreu : comme une irruption d’eau"
+    }
+  ],
+  "12:14:12": [
+    {
+      "fr": "Ils laissèrent là leurs dieux",
+      "heb": "וַיַּעַזְבוּ שָׁם אֶת אֱלֹהֵיהֶם",
+      "tr": "vayya‘azvu sham et eloheihem",
+      "note": "Hébreu : ils y laissèrent leurs dieux"
+    }
+  ],
+  "12:14:13": [
+    {
+      "fr": "de nouveau dans la vallée",
+      "heb": "עוֹד",
+      "tr": "‘od",
+      "note": "Hébreu : de nouveau"
+    }
+  ],
+  "12:14:14": [
+    {
+      "fr": "David consulta encore Dieu",
+      "heb": "וַיִּשְׁאַל עוֹד דָּוִיד בֵּאלֹהִים",
+      "tr": "vayyish’al ‘od david be’elohim",
+      "note": "Hébreu : David interrogea de nouveau Dieu"
+    }
+  ],
+  "12:14:15": [
+    {
+      "fr": "Dieu qui marche devant toi",
+      "heb": "יָצָא הָאֱלֹהִים לְפָנֶיךָ",
+      "tr": "yatsa ha’elohim lefanekha",
+      "note": "Hébreu : Dieu est sorti devant toi"
+    }
+  ],
+  "12:14:16": [
+    {
+      "fr": "David fit ce que Dieu lui avait ordonné",
+      "heb": "וַיַּעַשׂ דָּוִיד כַּאֲשֶׁר צִוָּהוּ הָאֱלֹהִים",
+      "tr": "vayya‘as david ka’asher tsivvahu ha’elohim",
+      "note": "Hébreu : David fit comme Dieu le lui avait ordonné"
+    }
+  ],
+  "12:14:17": [
+    {
+      "fr": "La renommée de David",
+      "heb": "שֵׁם דָּוִיד",
+      "tr": "shem david",
+      "note": "Hébreu : le nom, la réputation de David"
+    }
+  ],
+  "12:15:1": [
+    {
+      "fr": "il prépara une place",
+      "heb": "וַיָּכֶן מָקוֹם",
+      "tr": "vayyakhen maqom",
+      "note": "Hébreu : il prépara un lieu"
+    }
+  ],
+  "12:15:2": [
+    {
+      "fr": "que par les Lévites",
+      "heb": "כִּי אִם הַלְוִיִּם",
+      "tr": "ki im halviyyim",
+      "note": "Hébreu : mais uniquement les Lévites"
+    }
+  ],
+  "12:15:3": [
+    {
+      "fr": "à la place qu'il lui avait préparée",
+      "heb": "אֶל מְקוֹמוֹ אֲשֶׁר הֵכִין לוֹ",
+      "tr": "el meqomo asher hekhin lo",
+      "note": "Hébreu : vers le lieu qu’il lui avait préparé"
+    }
+  ],
+  "12:15:4": [
+    {
+      "fr": "les fils d'Aaron et les Lévites",
+      "heb": "בְּנֵי אַהֲרֹן וְאֶת הַלְוִיִּם",
+      "tr": "benei aharon ve’et halviyyim",
+      "note": "Hébreu : les fils d’Aaron et les Lévites"
+    }
+  ],
+  "12:15:5": [
+    {
+      "fr": "Uriel le chef",
+      "heb": "אוּרִיאֵל הַשָּׂר",
+      "tr": "uri’el hassar",
+      "note": "Hébreu : Uriel le responsable"
+    }
+  ],
+  "12:15:6": [
+    {
+      "fr": "Asaja le chef",
+      "heb": "עֲשָׂיָה הַשָּׂר",
+      "tr": "‘asayah hassar",
+      "note": "Hébreu : Asaja le responsable"
+    }
+  ],
+  "12:15:7": [
+    {
+      "fr": "des fils de Guerschom",
+      "heb": "לִבְנֵי גֵּרְשׁוֹם",
+      "tr": "livnei gereshom",
+      "note": "Hébreu : pour les fils de Guerschom"
+    }
+  ],
+  "12:15:8": [
+    {
+      "fr": "Schemaeja le chef",
+      "heb": "שְׁמַעְיָה הַשָּׂר",
+      "tr": "shema‘yah hassar",
+      "note": "Hébreu : Schemaeja le responsable"
+    }
+  ],
+  "12:15:9": [
+    {
+      "fr": "des fils d'Hébron",
+      "heb": "לִבְנֵי חֶבְרוֹן",
+      "tr": "livnei ḥevron",
+      "note": "Hébreu : pour les fils d’Hébron"
+    }
+  ],
+  "12:15:10": [
+    {
+      "fr": "Amminadab le chef",
+      "heb": "עַמִּינָדָב הַשָּׂר",
+      "tr": "‘amminadav hassar",
+      "note": "Hébreu : Amminadab le responsable"
+    }
+  ],
+  "12:15:11": [
+    {
+      "fr": "les sacrificateurs Tsadok et Abiathar",
+      "heb": "לְצָדוֹק וּלְאֶבְיָתָר הַכֹּהֲנִים",
+      "tr": "letsadoq ule’evyatar hakkohanim",
+      "note": "Hébreu : à Tsadok et Abiathar, les prêtres"
+    }
+  ],
+  "12:15:12": [
+    {
+      "fr": "sanctifiez-vous, vous et vos frères",
+      "heb": "הִתְקַדְּשׁוּ אַתֶּם וַאֲחֵיכֶם",
+      "tr": "hitqaddeshu attem va’aḥeikhem",
+      "note": "Hébreu : consacrez-vous, vous et vos frères"
+    }
+  ],
+  "12:15:13": [
+    {
+      "fr": "nous ne l'avons pas cherché selon la loi",
+      "heb": "לֹא דְרַשְׁנֻהוּ כַּמִּשְׁפָּט",
+      "tr": "lo derashnuhu kammishpat",
+      "note": "Hébreu : nous ne l’avons pas cherché selon la règle"
+    }
+  ],
+  "12:15:14": [
+    {
+      "fr": "Les sacrificateurs et les Lévites se sanctifièrent",
+      "heb": "וַיִּתְקַדְּשׁוּ הַכֹּהֲנִים וְהַלְוִיִּם",
+      "tr": "vayitqaddeshu hakkohanim vehalviyyim",
+      "note": "Hébreu : les prêtres et les Lévites se consacrèrent"
+    }
+  ],
+  "12:15:15": [
+    {
+      "fr": "comme Moïse l'avait ordonné",
+      "heb": "כַּאֲשֶׁר צִוָּה מֹשֶׁה",
+      "tr": "ka’asher tsivvah mosheh",
+      "note": "Hébreu : selon ce que Moïse avait ordonné"
+    }
+  ],
+  "12:15:16": [
+    {
+      "fr": "en signe de réjouissance",
+      "heb": "לְשִׂמְחָה",
+      "tr": "lesimḥah",
+      "note": "Hébreu : pour la joie"
+    }
+  ],
+  "12:15:17": [
+    {
+      "fr": "Héman, fils de Joël",
+      "heb": "הֵימָן בֶּן יוֹאֵל",
+      "tr": "heman ben yo’el",
+      "note": "Hébreu : Héman, fils de Joël"
+    }
+  ],
+  "12:15:18": [
+    {
+      "fr": "leurs frères du second ordre",
+      "heb": "אֲחֵיהֶם הַמִּשְׁנִים",
+      "tr": "aḥeihem hammishnim",
+      "note": "Hébreu : leurs frères du second rang"
+    }
+  ],
+  "12:15:19": [
+    {
+      "fr": "des cymbales d'airain",
+      "heb": "בִּמְצִלְתַּיִם נְחֹשֶׁת",
+      "tr": "bimtsiltayim neḥoshet",
+      "note": "Hébreu : avec des cymbales de bronze"
+    }
+  ],
+  "12:15:20": [
+    {
+      "fr": "sur alamoth",
+      "heb": "עַל עֲלָמוֹת",
+      "tr": "‘al ‘alamot",
+      "note": "Hébreu : selon alamoth, indication musicale"
+    }
+  ],
+  "12:15:21": [
+    {
+      "fr": "pour conduire le chant",
+      "heb": "לְנַצֵּחַ",
+      "tr": "lenatstseaḥ",
+      "note": "Hébreu : pour diriger"
+    }
+  ],
+  "12:15:22": [
+    {
+      "fr": "car il était habile",
+      "heb": "כִּי מֵבִין הוּא",
+      "tr": "ki mevin hu",
+      "note": "Hébreu : car il avait du savoir-faire"
+    }
+  ],
+  "12:15:23": [
+    {
+      "fr": "portiers de l'arche",
+      "heb": "שֹׁעֲרִים לָאָרוֹן",
+      "tr": "sho‘arim la’aron",
+      "note": "Hébreu : gardiens auprès de l’arche"
+    }
+  ],
+  "12:15:24": [
+    {
+      "fr": "devant l'arche de Dieu",
+      "heb": "לִפְנֵי אֲרוֹן הָאֱלֹהִים",
+      "tr": "lifnei aron ha’elohim",
+      "note": "Hébreu : devant l’arche de Dieu"
+    }
+  ],
+  "12:15:25": [
+    {
+      "fr": "au milieu des réjouissances",
+      "heb": "בְּשִׂמְחָה",
+      "tr": "besimḥah",
+      "note": "Hébreu : avec joie"
+    }
+  ],
+  "12:15:26": [
+    {
+      "fr": "avec l'assistance de Dieu",
+      "heb": "בֶּעְזֹר הָאֱלֹהִים",
+      "tr": "be‘ezor ha’elohim",
+      "note": "Hébreu : avec l’aide de Dieu"
+    }
+  ],
+  "12:15:27": [
+    {
+      "fr": "un éphod de lin",
+      "heb": "אֵפוֹד בָּד",
+      "tr": "efod bad",
+      "note": "Hébreu : un éphod de lin"
+    }
+  ],
+  "12:15:28": [
+    {
+      "fr": "avec des cris de joie",
+      "heb": "בִּתְרוּעָה",
+      "tr": "bitru‘ah",
+      "note": "Hébreu : avec une acclamation"
+    }
+  ],
+  "12:15:29": [
+    {
+      "fr": "elle le méprisa dans son coeur",
+      "heb": "וַתִּבֶז לוֹ בְּלִבָּהּ",
+      "tr": "vattivez lo belibbah",
+      "note": "Hébreu : elle le méprisa dans son cœur"
+    }
+  ],
+  "12:16:1": [
+    {
+      "fr": "au milieu de la tente",
+      "heb": "בְּתוֹךְ הָאֹהֶל",
+      "tr": "betokh ha’ohel",
+      "note": "Hébreu : au milieu de la tente"
+    }
+  ],
+  "12:16:2": [
+    {
+      "fr": "il bénit le peuple",
+      "heb": "וַיְבָרֶךְ אֶת הָעָם",
+      "tr": "vayevarekh et ha‘am",
+      "note": "Hébreu : il bénit le peuple"
+    }
+  ],
+  "12:16:3": [
+    {
+      "fr": "hommes et femmes",
+      "heb": "מֵאִישׁ וְעַד אִשָּׁה",
+      "tr": "me’ish ve‘ad ishshah",
+      "note": "Hébreu : de l’homme à la femme"
+    }
+  ],
+  "12:16:4": [
+    {
+      "fr": "d'invoquer, de louer et de célébrer",
+      "heb": "וּלְהַזְכִּיר וּלְהוֹדוֹת וּלְהַלֵּל",
+      "tr": "ulehazkir ulehodot ulehallel",
+      "note": "Hébreu : rappeler, remercier et louer"
+    }
+  ],
+  "12:16:5": [
+    {
+      "fr": "Asaph, le chef",
+      "heb": "אָסָף הָרֹאשׁ",
+      "tr": "asaf harosh",
+      "note": "Hébreu : Asaph, le responsable"
+    }
+  ],
+  "12:16:6": [
+    {
+      "fr": "continuellement",
+      "heb": "תָּמִיד",
+      "tr": "tamid",
+      "note": "Hébreu : de manière régulière"
+    }
+  ],
+  "12:16:7": [
+    {
+      "fr": "Asaph et ses frères",
+      "heb": "אָסָף וְאֶחָיו",
+      "tr": "asaf ve’eḥav",
+      "note": "Hébreu : Asaph et ses frères"
+    }
+  ],
+  "12:16:8": [
+    {
+      "fr": "Faites connaître parmi les peuples ses hauts faits",
+      "heb": "הוֹדִיעוּ בָעַמִּים עֲלִילֹתָיו",
+      "tr": "hodi‘u va‘ammim ‘alilotav",
+      "note": "Hébreu : faites connaître ses actes chez les peuples"
+    }
   ]
 }

@@ -6260,6 +6260,255 @@
       "c": "Que sait-on d’Ahihud ici ? Il a la charge de représenter Aser, dans la règle commune d’un responsable par tribu. Le récit ne décrit ni ses opinions ni sa manière de négocier.",
       "ch": "Nombres 34:18 donne la raison d’être de cette liste de représentants.",
       "auj": "Puis-je nommer le rôle d’une personne clairement sans lui inventer des intentions ?"
+    },
+    "28": {
+      "c": "Qui représente Nephthali ? Pedahel clôt la liste des responsables du partage, avec son père pour repère d’identité.",
+      "ch": "Nombres 1:15 nomme Ahira pour un autre recensement.",
+      "auj": "Ai-je vérifié qu’une ancienne liste décrit bien la même mission ?"
+    },
+    "29": {
+      "c": "À quoi servait cette liste ? À nommer les personnes chargées du partage du pays, et non à refaire le compte des tribus.",
+      "ch": "Nombres 34:17 associe les représentants à Éléazar et Josué.",
+      "auj": "Quand j’annonce des noms, ai-je dit de quoi chacun est responsable ?"
+    }
+  },
+  "35": {
+    "1": {
+      "c": "Où Moïse entend-il ces instructions ? Près du Jourdain, avant l’installation. Le récit prépare la manière dont le futur territoire sera habité.",
+      "ch": "Nombres 33:50 donne le même cadre.",
+      "auj": "Qu’est-il utile de prévoir avant un déménagement plutôt qu’une fois installé ?"
+    },
+    "2": {
+      "c": "D’où viennent les villes des Lévites ? Des territoires reçus par les autres tribus. Leur logement est prévu dans un partage impliquant l’ensemble du peuple.",
+      "ch": "Josué 21:1-3 montre cette demande mise en œuvre.",
+      "auj": "Dans une répartition, ai-je réservé une place à ceux qui n’en obtiendraient pas autrement ?"
+    },
+    "3": {
+      "c": "Pourquoi prévoir aussi des terrains autour des villes ? Le texte distingue le logement et les espaces nécessaires aux biens et aux animaux. « Banlieue » désigne ici ce terrain attenant.",
+      "ch": "Lévitique 25:34 traite de ces terrains des villes lévitiques.",
+      "auj": "Mon plan couvre-t-il les besoins quotidiens en plus du logement ?"
+    },
+    "4": {
+      "c": "D’où part la mesure ? Du mur de la ville vers l’extérieur. Le verset suivant parle de deux mille par côté ; le tracé exact n’est pas détaillé.",
+      "ch": "Nombres 35:5 décrit une mesure par côté, avec la ville au milieu.",
+      "auj": "Quand je donne une distance, ai-je précisé son point de départ ?"
+    },
+    "5": {
+      "c": "Qu’ajoute ce verset au précédent ? Il décrit quatre côtés de deux mille coudées autour de la ville. Certains y lisent des côtés de périmètre et non un deuxième rayon ; le texte laisse la géométrie précise ouverte.",
+      "ch": "Comparer Nombres 35:4 et 5 fait apparaître leurs formulations différentes.",
+      "auj": "Puis-je signaler une différence de mesure sans prétendre résoudre ce que je ne sais pas ?"
+    },
+    "6": {
+      "c": "Toutes les villes lévitiques sont-elles des refuges ? Non, six ont cette fonction précise ; quarante-deux autres s’y ajoutent.",
+      "ch": "Nombres 35:11-12 explique le rôle protecteur des six villes.",
+      "auj": "Ai-je distingué le nombre total des lieux et le sous-groupe qui offre un service particulier ?"
+    },
+    "7": {
+      "c": "Comment retrouve-t-on le total ? Six refuges plus quarante-deux autres villes donnent quarante-huit, avec leurs terrains attenants.",
+      "ch": "Josué 21:41 reprend ce total.",
+      "auj": "Quel sous-total montrer pour rendre mon chiffre final facile à vérifier ?"
+    },
+    "8": {
+      "c": "Faut-il que tous donnent le même nombre de villes ? Non : les tribus les mieux dotées donnent davantage. Le partage tient compte de ce que chacun a reçu.",
+      "ch": "Nombres 26:54 prévoyait aussi une répartition proportionnée, cette fois des terres.",
+      "auj": "Une contribution identique pour tous serait-elle vraiment équitable dans ma situation ?"
+    },
+    "9": {
+      "c": "Qu’annonce cette nouvelle parole ? Après le décompte des villes, la suite explique la fonction judiciaire de celles qui servent de refuge.",
+      "ch": "Nombres 35:12 en donne la finalité immédiate.",
+      "auj": "Puis-je distinguer le moment où un dispositif est annoncé de celui où son usage est expliqué ?"
+    },
+    "10": {
+      "c": "Quand mettre la règle en œuvre ? Le texte la situe à l’arrivée sur le territoire, et non comme une procédure déjà suivie dans le camp du désert.",
+      "ch": "Josué 20:1-3 donne la consigne d’établir ces refuges après la traversée.",
+      "auj": "Quels préparatifs doivent être prêts dès mon arrivée, et non après le premier problème ?"
+    },
+    "11": {
+      "c": "Qui doit pouvoir se réfugier ? Celui qui a causé une mort sans intention. Ici « meurtrier » dans la Segond ne correspond pas encore à une conclusion sur son intention.",
+      "ch": "Nombres 35:22-24 décrit l’examen des circonstances.",
+      "auj": "Dans un conflit, est-ce que je qualifie déjà la personne avant d’avoir entendu les faits ?"
+    },
+    "12": {
+      "c": "Pourquoi existe-t-il un refuge ? Pour protéger une personne contre la vengeance avant que l’assemblée n’examine son cas. Le refuge n’est pas encore un verdict.",
+      "ch": "Deutéronome 19:4-6 précise aussi cette protection contre la vengeance.",
+      "auj": "Quelle protection temporaire puis-je préserver pendant que les faits restent à établir ?"
+    },
+    "13": {
+      "c": "Pourquoi répéter le chiffre six ? Le texte parle maintenant de cette fonction particulière, au sein du total des villes lévitiques déjà fixé.",
+      "ch": "Nombres 35:6-7 donnait six refuges sur quarante-huit villes.",
+      "auj": "Ai-je identifié le nombre de lieux réellement disponibles pour le besoin qui m’intéresse ?"
+    },
+    "14": {
+      "c": "Comment les refuges sont-ils répartis ? Trois de chaque côté du fleuve. Le texte ne les concentre pas dans une seule partie du territoire.",
+      "ch": "Josué 20:7-8 donne les lieux des deux groupes de trois.",
+      "auj": "Une aide répartie sur plusieurs lieux serait-elle plus accessible qu’un seul point central ?"
+    },
+    "15": {
+      "c": "À qui le droit de refuge s’étend-il ? Il est aussi prévu pour les résidents qui ne sont pas Israélites. Le critère rappelé est la mort causée involontairement.",
+      "ch": "Josué 20:9 reprend cette ouverture au résident étranger.",
+      "auj": "La marche à suivre est-elle aussi claire pour quelqu’un qui vient d’arriver que pour les habitués ?"
+    },
+    "16": {
+      "c": "De quel type de règle s’agit-il ? Le texte classe un cas de mort violente comme meurtre. Il appartient au droit ancien du chapitre, qui distingue ensuite plusieurs situations et ne mandate pas la violence aujourd’hui.",
+      "ch": "Nombres 35:24 confie l’examen à l’assemblée.",
+      "auj": "Puis-je distinguer le résultat grave d’un acte et la qualification qui doit être examinée ?"
+    },
+    "17": {
+      "c": "Pourquoi lire cette qualification avec la suite ? Le chapitre expose plusieurs cas avant d’examiner l’acte involontaire : une conséquence mortelle ne dispense pas de regarder les circonstances.",
+      "ch": "Nombres 35:23 oppose un cas sans intention de nuire.",
+      "auj": "Est-ce que je lis la suite d’une règle avant de m’en servir pour juger un cas différent ?"
+    },
+    "18": {
+      "c": "Que souligne la répétition ? Le récit juridique maintient la gravité de la mort causée, sous différents cas de figure. Il ne propose pas une peine à exercer de sa propre initiative aujourd’hui.",
+      "ch": "Nombres 35:30 fixe une exigence de témoignages pour une condamnation.",
+      "auj": "Quand une conséquence est grave, suis-je d’autant plus attentif à ce qui est réellement établi ?"
+    },
+    "19": {
+      "c": "Que décrit cette expression ? Un rôle familial reconnu dans l’ancien système. Le refuge et l’examen par l’assemblée encadrent ce rôle : le passage ne donne pas un droit actuel aux représailles.",
+      "ch": "Nombres 35:12,24-25 fait intervenir le jugement et la protection.",
+      "auj": "Quand un tort me touche personnellement, puis-je chercher une instance impartiale plutôt qu’agir sous le choc ?"
+    },
+    "20": {
+      "c": "À quoi le verset invite-t-il les juges à prêter attention ? À l’hostilité et à la préméditation, pas uniquement au résultat. Le verset suivant poursuit le même cas.",
+      "ch": "Nombres 35:22 oppose l’absence d’hostilité et de préméditation.",
+      "auj": "Qu’est-ce qui établit réellement une intention, au-delà de mon impression ?"
+    },
+    "21": {
+      "c": "Pourquoi l’inimitié est-elle nommée ? Elle contribue à qualifier le cas comme intentionnel dans le droit ancien décrit ici. Ni cette qualification ni la sanction décrite ne légitiment la vengeance personnelle aujourd’hui.",
+      "ch": "Deutéronome 19:11-13 distingue aussi l’hostilité du cas involontaire.",
+      "auj": "Puis-je décrire une relation conflictuelle sans transformer une supposition en preuve ?"
+    },
+    "22": {
+      "c": "Que change le « mais » ? Le verset introduit le cas d’un acte soudain sans inimitié ni préméditation. L’examen ne s’arrête pas à la gravité de la conséquence.",
+      "ch": "Nombres 35:20 nommait la haine et la préméditation dans le cas opposé.",
+      "auj": "Ai-je laissé une place aux circonstances qui peuvent contredire ma première lecture ?"
+    },
+    "23": {
+      "c": "Quel autre indice le texte demande-t-il de considérer ? L’absence d’hostilité et de dessein de nuire. Cela ne minimise pas la mort ; cela change la qualification du cas.",
+      "ch": "Nombres 35:24 confie l’appréciation de ce cas à l’assemblée.",
+      "auj": "Puis-je reconnaître le tort subi sans supposer que la personne l’a voulu ?"
+    },
+    "24": {
+      "c": "Qui tranche ? L’assemblée juge entre les parties selon les règles annoncées. Le texte ne laisse pas la qualification du cas à l’un des intéressés.",
+      "ch": "Nombres 35:12 prévoyait déjà la comparution devant elle.",
+      "auj": "Dans un conflit où je suis impliqué, qui pourrait examiner la situation avec plus de recul que moi ?"
+    },
+    "25": {
+      "c": "Que décide l’assemblée dans le cas involontaire ? Elle protège la personne et la renvoie au refuge jusqu’à la mort du grand prêtre. Cette protection a donc une limite dans le temps.",
+      "ch": "Josué 20:6 reprend cette échéance et autorise ensuite le retour.",
+      "auj": "Puis-je distinguer une mesure de protection d’une absence de toute responsabilité ?"
+    },
+    "26": {
+      "c": "Pourquoi mentionner les limites ? Le droit ancien attachait la protection à un lieu déterminé. La phrase ouvre un cas conditionnel qui n’est complet qu’au verset suivant.",
+      "ch": "Nombres 35:28 redonne la durée de résidence attendue.",
+      "auj": "Quand une protection est promise, ses conditions sont-elles connues de celui qui en dépend ?"
+    },
+    "27": {
+      "c": "Que rapporte cette phrase difficile ? Une limite de la responsabilité du vengeur dans ce cadre ancien, hors du refuge. Ce texte n’autorise personne aujourd’hui à poursuivre ou punir une autre personne.",
+      "ch": "Nombres 35:12,25 montre pourquoi un refuge et un jugement étaient nécessaires.",
+      "auj": "Face à un texte ancien sévère, puis-je expliquer son cadre sans le convertir en conseil d’action ?"
+    },
+    "28": {
+      "c": "Quand le retour devient-il possible ? Après la mort du grand prêtre. Le texte fixe cette échéance sans expliquer ici pourquoi cet événement y met fin.",
+      "ch": "Josué 20:6 confirme le retour dans sa ville et sa maison.",
+      "auj": "Dans une mesure temporaire, ai-je clairement posé ce qui permettra d’y mettre fin ?"
+    },
+    "29": {
+      "c": "La règle ne vaut-elle que pour les auditeurs de Moïse ? Le texte l’adresse aussi à leurs descendants et à leurs lieux d’habitation. Il présente un cadre durable pour Israël.",
+      "ch": "Nombres 35:34 explique ce cadre par la présence de Dieu au milieu du peuple.",
+      "auj": "Quelle règle commune vaut la peine d’être expliquée afin qu’elle ne soit pas perdue à la génération suivante ?"
+    },
+    "30": {
+      "c": "Que protège cette limite ? Dans le droit décrit, un seul témoignage ne suffit pas pour une condamnation à mort. Le texte impose une exigence de preuve face à une décision irréversible.",
+      "ch": "Deutéronome 19:15 formule aussi une règle de pluralité des témoins.",
+      "auj": "Avant de relayer une accusation grave, ai-je cherché une confirmation indépendante ?"
+    },
+    "31": {
+      "c": "Qu’est-ce qui est refusé ? Dans le cas du meurtre jugé, l’argent ne peut remplacer la sanction prévue par ce droit ancien. La richesse ne permet pas de modifier ce type de verdict.",
+      "ch": "Nombres 35:30 situait la décision dans une procédure de témoignage.",
+      "auj": "Une personne influente peut-elle obtenir dans mon groupe un traitement auquel d’autres n’auraient pas accès ?"
+    },
+    "32": {
+      "c": "Pourquoi interdire aussi un paiement dans ce cas ? Les mots hébreux relient la date à la durée du séjour : on ne peut payer pour rentrer avant le terme fixé. Le verset 28 éclaire la formulation française.",
+      "ch": "Nombres 35:28 distingue la période au refuge et le retour permis ensuite.",
+      "auj": "Ai-je vérifié le passage qui explique une échéance avant de donner une interprétation ?"
+    },
+    "33": {
+      "c": "Pourquoi parler du pays lui-même ? Le texte souligne que le sang versé atteint la communauté et son rapport à la terre habitée par Dieu. Il l’exprime dans le droit ancien d’Israël, pas comme un mandat de représailles.",
+      "ch": "Genèse 4:10 associe aussi la terre au sang d’Abel qui crie vers Dieu.",
+      "auj": "Comment reconnaître qu’un tort grave atteint plus de personnes que celles qui l’ont vu ?"
+    },
+    "34": {
+      "c": "Pourquoi la responsabilité est-elle si forte ? Dieu dit qu’il habite au milieu d’Israël. Le chapitre rattache ainsi la manière de traiter une mort à la présence divine et pas seulement à la procédure.",
+      "ch": "Exode 25:8 donne le même motif pour le sanctuaire.",
+      "auj": "Quelle responsabilité envers mon prochain prends-je plus au sérieux si je crois que Dieu n’est pas absent de nos relations ?"
+    }
+  },
+  "36": {
+    "1": {
+      "c": "Qui ouvre le dernier débat ? Des chefs de la famille de Galaad, issue de Manassé, présentent leur inquiétude aux responsables. Leur voix ne doit pas être confondue avec celle des cinq filles.",
+      "ch": "Nombres 27:1-2 montrait au contraire les filles plaidant elles-mêmes.",
+      "auj": "Quand une règle touche plusieurs groupes, de qui ai-je entendu le point de vue ?"
+    },
+    "2": {
+      "c": "Quels acquis les chefs rappellent-ils ? Le pays devait être partagé par tirage au sort et les filles de Tselophchad devaient recevoir l’héritage de leur père. Ils partent de ces deux décisions.",
+      "ch": "Nombres 27:7 confirme leur droit à cette part.",
+      "auj": "Avant de demander un changement, ai-je identifié le droit déjà reconnu qu’il faut préserver ?"
+    },
+    "3": {
+      "c": "Quel risque les chefs avancent-ils ? Ils craignent qu’un mariage hors de la tribu fasse passer la part à une autre tribu. C’est leur préoccupation, non une parole attribuée aux filles.",
+      "ch": "Nombres 36:6-7 donne la réponse qui suivra.",
+      "auj": "Puis-je exposer un risque sans le présenter comme une conséquence déjà constatée ?"
+    },
+    "4": {
+      "c": "Pourquoi invoquer le jubilé ? Les chefs estiment que même cette échéance ne leur restituerait pas la part passée à une autre tribu. Le verset rapporte leur argument.",
+      "ch": "Lévitique 25:13 décrit le retour habituel de chacun à sa propriété au jubilé.",
+      "auj": "Cette exception affecte-t-elle une règle que je pensais suffisante pour régler le problème ?"
+    },
+    "5": {
+      "c": "Quel avis Moïse transmet-il ? Il reconnaît la validité du problème soulevé. Cela ne retire pas encore aux filles leur héritage : la solution est formulée ensuite.",
+      "ch": "Nombres 27:7 et 36:5 donnent raison à des personnes différentes sur deux questions distinctes.",
+      "auj": "Puis-je reconnaître une nouvelle difficulté sans renier la décision juste déjà prise ?"
+    },
+    "6": {
+      "c": "Quelle liberté le texte conserve-t-il et quelle limite pose-t-il ? Les filles choisissent leur époux, mais à l’intérieur de la tribu de leur père. Cette règle foncière ancienne n’autorise pas à forcer un mariage aujourd’hui.",
+      "ch": "Nombres 36:7 donne le but patrimonial de la restriction.",
+      "auj": "Comment puis-je distinguer une liberté reconnue d’une limite qui la réduit réellement ?"
+    },
+    "7": {
+      "c": "Quel principe justifie l’arrangement ? Le texte entend garder les parts territoriales dans les tribus qui les ont reçues. Il ne retire pas aux filles la part reconnue.",
+      "ch": "Nombres 36:12 rapporte que leur héritage est resté dans la tribu.",
+      "auj": "Quel objectif une règle poursuit-elle, et quelles personnes doivent en porter la contrainte ?"
+    },
+    "8": {
+      "c": "L’énoncé s’étend-il à toutes les femmes sans distinction ? Il vise ici les filles qui possèdent un héritage dans ce régime tribal. Ce n’est pas une règle universelle du mariage.",
+      "ch": "Nombres 27:8 avait prévu la transmission à une fille lorsqu’il n’y a pas de fils.",
+      "auj": "Avant de généraliser une règle, ai-je repéré le cas précis qu’elle énonce ?"
+    },
+    "9": {
+      "c": "Pourquoi répéter que la part ne change pas de tribu ? Le texte conclut l’énoncé général en revenant au maintien des héritages tribaux, puis racontera le cas des cinq filles.",
+      "ch": "Nombres 36:10-12 passe du principe à ce que les filles ont fait.",
+      "auj": "Puis-je identifier où un texte cesse d’établir un principe et commence à rapporter un choix ?"
+    },
+    "10": {
+      "c": "Que sait-on de leur réponse ? Le récit dit qu’elles se conforment à la règle. Il ne rapporte ni leur avis sur cette limite ni les motifs personnels de leurs choix.",
+      "ch": "Nombres 36:11 précise leurs mariages sans citer leurs paroles.",
+      "auj": "Puis-je laisser ouverte la question de ce qu’une personne a ressenti quand le récit ne me le dit pas ?"
+    },
+    "11": {
+      "c": "Pourquoi nommer chacune ? Elles restent cinq personnes distinctes, déjà actrices de leur demande, et ne disparaissent pas dans la règle générale sur les héritières.",
+      "ch": "Nombres 27:1 les nomme déjà, dans un ordre différent.",
+      "auj": "Quand je résume une décision qui touche plusieurs personnes, est-ce que je peux encore les nommer ?"
+    },
+    "12": {
+      "c": "Que vérifie le dernier verset de l’affaire ? Les filles gardent leur part et celle-ci reste dans la tribu de leur père. Le récit donne le résultat foncier de l’arrangement, pas un jugement sur tous les mariages.",
+      "ch": "Josué 17:3-6 confirme qu’elles reçoivent leur part parmi les descendants de Manassé.",
+      "auj": "Quand un compromis est mis en œuvre, ai-je vérifié qu’il préserve le droit qu’il devait respecter ?"
+    },
+    "13": {
+      "c": "Quel lieu le livre rappelle-t-il en se terminant ? Moab, près du Jourdain et en face de Jéricho. Israël est encore au seuil du pays et la parole passe par Moïse.",
+      "ch": "Deutéronome 1:5 ouvre le discours suivant dans le pays de Moab.",
+      "auj": "À la fin d’une lecture, puis-je dire où le peuple se trouve et ce qui reste encore devant lui ?"
     }
   }
 }

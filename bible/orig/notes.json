@@ -76258,5 +76258,437 @@
       "tr": "behar Sinaï",
       "note": "Hébreu : Sur le mont Sinaï."
     }
+  ],
+  "3:1:1": [
+    {
+      "fr": "dans le désert de Sinaï",
+      "heb": "בְּמִדְבַּר סִינַי",
+      "tr": "bemidbar Sinaï",
+      "note": "Hébreu : Dans le désert du Sinaï."
+    }
+  ],
+  "3:1:2": [
+    {
+      "fr": "les noms de tous les mâles",
+      "heb": "בְּמִסְפַּר שֵׁמוֹת",
+      "tr": "bemispar shemot",
+      "note": "Hébreu : Par le compte des noms."
+    }
+  ],
+  "3:1:3": [
+    {
+      "fr": "depuis l'âge de vingt ans",
+      "heb": "מִבֶּן עֶשְׂרִים שָׁנָה",
+      "tr": "mibben esrim shanah",
+      "note": "Hébreu : À partir de l’âge de vingt ans."
+    }
+  ],
+  "3:1:4": [
+    {
+      "fr": "un homme par tribu",
+      "heb": "אִישׁ אִישׁ לַמַּטֶּה",
+      "tr": "ish ish lammatteh",
+      "note": "Hébreu : Un homme pour chaque tribu."
+    }
+  ],
+  "3:1:5": [
+    {
+      "fr": "Pour Ruben",
+      "heb": "לִרְאוּבֵן",
+      "tr": "lirouven",
+      "note": "Hébreu : Pour Ruben."
+    }
+  ],
+  "3:1:6": [
+    {
+      "fr": "pour Siméon",
+      "heb": "לְשִׁמְעוֹן",
+      "tr": "leshim’on",
+      "note": "Hébreu : Pour Siméon."
+    }
+  ],
+  "3:1:7": [
+    {
+      "fr": "Nachschon, fils d'Amminadab",
+      "heb": "נַחְשׁוֹן בֶּן עַמִּינָדָב",
+      "tr": "naḥshon ben amminadav",
+      "note": "Hébreu : Nachschon, fils d’Amminadab."
+    }
+  ],
+  "3:1:8": [
+    {
+      "fr": "fils de Tsuar",
+      "heb": "בֶּן צוּעָר",
+      "tr": "ben tsouar",
+      "note": "Hébreu : Fils de Tsuar."
+    }
+  ],
+  "3:1:9": [
+    {
+      "fr": "pour Zabulon",
+      "heb": "לִזְבוּלֻן",
+      "tr": "lizvouloun",
+      "note": "Hébreu : Pour Zabulon."
+    }
+  ],
+  "3:1:10": [
+    {
+      "fr": "pour les fils de Joseph",
+      "heb": "לִבְנֵי יוֹסֵף",
+      "tr": "livnei Yosef",
+      "note": "Hébreu : Pour les fils de Joseph."
+    }
+  ],
+  "3:1:11": [
+    {
+      "fr": "pour Benjamin",
+      "heb": "לְבִנְיָמִן",
+      "tr": "levinyamin",
+      "note": "Hébreu : Pour Benjamin."
+    }
+  ],
+  "3:1:12": [
+    {
+      "fr": "pour Dan",
+      "heb": "לְדָן",
+      "tr": "ledan",
+      "note": "Hébreu : Pour Dan."
+    }
+  ],
+  "3:1:13": [
+    {
+      "fr": "pour Aser",
+      "heb": "לְאָשֵׁר",
+      "tr": "leasher",
+      "note": "Hébreu : Pour Aser."
+    }
+  ],
+  "3:1:14": [
+    {
+      "fr": "pour Gad",
+      "heb": "לְגָד",
+      "tr": "legad",
+      "note": "Hébreu : Pour Gad."
+    }
+  ],
+  "3:1:15": [
+    {
+      "fr": "pour Nephthali",
+      "heb": "לְנַפְתָּלִי",
+      "tr": "lenaftali",
+      "note": "Hébreu : Pour Nephthali."
+    }
+  ],
+  "3:1:16": [
+    {
+      "fr": "princes des tribus",
+      "heb": "נְשִׂיאֵי מַטּוֹת",
+      "tr": "nesiei mattot",
+      "note": "Hébreu : Responsables des tribus."
+    }
+  ],
+  "3:1:17": [
+    {
+      "fr": "désignés par leurs noms",
+      "heb": "נִקְּבוּ בְּשֵׁמוֹת",
+      "tr": "niqqevou beshemot",
+      "note": "Hébreu : Désignés par leurs noms."
+    }
+  ],
+  "3:1:18": [
+    {
+      "fr": "le premier jour du second mois",
+      "heb": "בְּאֶחָד לַחֹדֶשׁ הַשֵּׁנִי",
+      "tr": "beeḥad laḥodesh hasheni",
+      "note": "Hébreu : Le premier jour du deuxième mois."
+    }
+  ],
+  "3:1:19": [
+    {
+      "fr": "comme l'Éternel le lui avait ordonné",
+      "heb": "כַּאֲשֶׁר צִוָּה יְהוָה",
+      "tr": "kaasher tsivvah Adonaï",
+      "note": "Hébreu : Comme l’Éternel avait ordonné."
+    }
+  ],
+  "3:1:20": [
+    {
+      "fr": "premier-né d'Israël",
+      "heb": "בְּכֹר יִשְׂרָאֵל",
+      "tr": "bekhor Yisrael",
+      "note": "Hébreu : Premier-né d’Israël."
+    }
+  ],
+  "3:1:21": [
+    {
+      "fr": "quarante-six mille cinq cents",
+      "heb": "לְמַטֵּה רְאוּבֵן",
+      "tr": "lematteh Reouven",
+      "note": "Hébreu : Pour la tribu de Ruben."
+    }
+  ],
+  "3:1:22": [
+    {
+      "fr": "en comptant par tête",
+      "heb": "לְגֻלְגְּלֹתָם",
+      "tr": "legoulgelotam",
+      "note": "Hébreu : Personne par personne, littéralement par tête."
+    }
+  ],
+  "3:1:23": [
+    {
+      "fr": "cinquante-neuf mille trois cents",
+      "heb": "לְמַטֵּה שִׁמְעוֹן",
+      "tr": "lematteh Shim’on",
+      "note": "Hébreu : Pour la tribu de Siméon."
+    }
+  ],
+  "3:1:24": [
+    {
+      "fr": "les fils de Gad",
+      "heb": "לִבְנֵי גָד",
+      "tr": "livnei Gad",
+      "note": "Hébreu : Pour les fils de Gad."
+    }
+  ],
+  "3:1:25": [
+    {
+      "fr": "quarante-cinq mille six cent cinquante",
+      "heb": "וַחֲמִשִּׁים",
+      "tr": "vaḥamishim",
+      "note": "Hébreu : Et cinquante."
+    }
+  ],
+  "3:1:26": [
+    {
+      "fr": "les fils de Juda",
+      "heb": "לִבְנֵי יְהוּדָה",
+      "tr": "livnei Yehoudah",
+      "note": "Hébreu : Pour les fils de Juda."
+    }
+  ],
+  "3:1:27": [
+    {
+      "fr": "soixante-quatorze mille six cents",
+      "heb": "לְמַטֵּה יְהוּדָה",
+      "tr": "lematteh Yehoudah",
+      "note": "Hébreu : Pour la tribu de Juda."
+    }
+  ],
+  "3:1:28": [
+    {
+      "fr": "les fils d'Issacar",
+      "heb": "לִבְנֵי יִשָּׂשכָר",
+      "tr": "livnei Yissakhar",
+      "note": "Hébreu : Pour les fils d’Issacar."
+    }
+  ],
+  "3:1:29": [
+    {
+      "fr": "cinquante-quatre mille quatre cents",
+      "heb": "לְמַטֵּה יִשָּׂשכָר",
+      "tr": "lematteh Yissakhar",
+      "note": "Hébreu : Pour la tribu d’Issacar."
+    }
+  ],
+  "3:1:30": [
+    {
+      "fr": "les fils de Zabulon",
+      "heb": "לִבְנֵי זְבוּלֻן",
+      "tr": "livnei Zevouloun",
+      "note": "Hébreu : Pour les fils de Zabulon."
+    }
+  ],
+  "3:1:31": [
+    {
+      "fr": "cinquante-sept mille quatre cents",
+      "heb": "לְמַטֵּה זְבוּלֻן",
+      "tr": "lematteh Zevouloun",
+      "note": "Hébreu : Pour la tribu de Zabulon."
+    }
+  ],
+  "3:1:32": [
+    {
+      "fr": "d'entre les fils de Joseph",
+      "heb": "לִבְנֵי יוֹסֵף",
+      "tr": "livnei Yosef",
+      "note": "Hébreu : Pour les fils de Joseph."
+    }
+  ],
+  "3:1:33": [
+    {
+      "fr": "quarante mille cinq cents",
+      "heb": "לְמַטֵּה אֶפְרָיִם",
+      "tr": "lematteh Efrayim",
+      "note": "Hébreu : Pour la tribu d’Éphraïm."
+    }
+  ],
+  "3:1:34": [
+    {
+      "fr": "les fils de Manassé",
+      "heb": "לִבְנֵי מְנַשֶּׁה",
+      "tr": "livnei Menashsheh",
+      "note": "Hébreu : Pour les fils de Manassé."
+    }
+  ],
+  "3:1:35": [
+    {
+      "fr": "trente-deux mille deux cents",
+      "heb": "לְמַטֵּה מְנַשֶּׁה",
+      "tr": "lematteh Menashsheh",
+      "note": "Hébreu : Pour la tribu de Manassé."
+    }
+  ],
+  "3:1:36": [
+    {
+      "fr": "les fils de Benjamin",
+      "heb": "לִבְנֵי בִנְיָמִן",
+      "tr": "livnei Vinyamin",
+      "note": "Hébreu : Pour les fils de Benjamin."
+    }
+  ],
+  "3:1:37": [
+    {
+      "fr": "trente-cinq mille quatre cents",
+      "heb": "לְמַטֵּה בִנְיָמִן",
+      "tr": "lematteh Vinyamin",
+      "note": "Hébreu : Pour la tribu de Benjamin."
+    }
+  ],
+  "3:1:38": [
+    {
+      "fr": "les fils de Dan",
+      "heb": "לִבְנֵי דָן",
+      "tr": "livnei Dan",
+      "note": "Hébreu : Pour les fils de Dan."
+    }
+  ],
+  "3:1:39": [
+    {
+      "fr": "soixante-deux mille sept cents",
+      "heb": "לְמַטֵּה דָן",
+      "tr": "lematteh Dan",
+      "note": "Hébreu : Pour la tribu de Dan."
+    }
+  ],
+  "3:1:40": [
+    {
+      "fr": "les fils d'Aser",
+      "heb": "לִבְנֵי אָשֵׁר",
+      "tr": "livnei Asher",
+      "note": "Hébreu : Pour les fils d’Aser."
+    }
+  ],
+  "3:1:41": [
+    {
+      "fr": "quarante et un mille cinq cents",
+      "heb": "לְמַטֵּה אָשֵׁר",
+      "tr": "lematteh Asher",
+      "note": "Hébreu : Pour la tribu d’Aser."
+    }
+  ],
+  "3:1:42": [
+    {
+      "fr": "les fils de Nephthali",
+      "heb": "בְּנֵי נַפְתָּלִי",
+      "tr": "benei Naftali",
+      "note": "Hébreu : Les fils de Nephthali."
+    }
+  ],
+  "3:1:43": [
+    {
+      "fr": "cinquante-trois mille quatre cents",
+      "heb": "לְמַטֵּה נַפְתָּלִי",
+      "tr": "lematteh Naftali",
+      "note": "Hébreu : Pour la tribu de Nephthali."
+    }
+  ],
+  "3:1:44": [
+    {
+      "fr": "par les douze hommes",
+      "heb": "שְׁנֵים עָשָׂר אִישׁ",
+      "tr": "sheneim asar ish",
+      "note": "Hébreu : Douze hommes."
+    }
+  ],
+  "3:1:45": [
+    {
+      "fr": "tous ceux d'Israël en état de porter les armes",
+      "heb": "כָּל יֹצֵא צָבָא בְּיִשְׂרָאֵל",
+      "tr": "kol yotse tsava beYisrael",
+      "note": "Hébreu : Tous ceux qui sont aptes à sortir pour le service militaire en Israël."
+    }
+  ],
+  "3:1:46": [
+    {
+      "fr": "six cent trois mille cinq cent cinquante",
+      "heb": "כָּל הַפְּקֻדִים",
+      "tr": "kol happeqoudim",
+      "note": "Hébreu : Tous ceux qui ont été recensés."
+    }
+  ],
+  "3:1:47": [
+    {
+      "fr": "Les Lévites",
+      "heb": "וְהַלְוִיִּם",
+      "tr": "vehalviyyim",
+      "note": "Hébreu : Et les Lévites."
+    }
+  ],
+  "3:1:48": [
+    {
+      "fr": "parla à Moïse",
+      "heb": "אֶל מֹשֶׁה",
+      "tr": "el Moshé",
+      "note": "Hébreu : À Moïse."
+    }
+  ],
+  "3:1:49": [
+    {
+      "fr": "la tribu de Lévi",
+      "heb": "מַטֵּה לֵוִי",
+      "tr": "matteh Levi",
+      "note": "Hébreu : La tribu de Lévi."
+    }
+  ],
+  "3:1:50": [
+    {
+      "fr": "du témoignage",
+      "heb": "מִשְׁכַּן הָעֵדֻת",
+      "tr": "mishkan haedout",
+      "note": "Hébreu : La demeure du Témoignage."
+    }
+  ],
+  "3:1:51": [
+    {
+      "fr": "l'étranger qui en approchera",
+      "heb": "וְהַזָּר הַקָּרֵב",
+      "tr": "vehazzar haqqarev",
+      "note": "Hébreu : La personne non autorisée qui s’approche."
+    }
+  ],
+  "3:1:52": [
+    {
+      "fr": "chacun près de sa bannière",
+      "heb": "וְאִישׁ עַל דִּגְלוֹ",
+      "tr": "ve-ish al diglo",
+      "note": "Hébreu : Chacun auprès de sa bannière."
+    }
+  ],
+  "3:1:53": [
+    {
+      "fr": "la garde du tabernacle",
+      "heb": "אֶת מִשְׁמֶרֶת",
+      "tr": "et mishmeret",
+      "note": "Hébreu : La garde, la charge de veiller sur."
+    }
+  ],
+  "3:1:54": [
+    {
+      "fr": "ils firent ainsi",
+      "heb": "כֵּן עָשׂוּ",
+      "tr": "ken asou",
+      "note": "Hébreu : Ainsi ils firent."
+    }
   ]
 }

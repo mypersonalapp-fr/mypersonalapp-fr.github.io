@@ -74186,5 +74186,197 @@
       "tr": "ve-ish o ishsha",
       "note": "Hébreu : Et un homme ou une femme."
     }
+  ],
+  "2:21:1": [
+    {
+      "fr": "aux sacrificateurs",
+      "heb": "אֶל הַכֹּהֲנִים",
+      "tr": "el hakohanim",
+      "note": "Hébreu : Aux prêtres."
+    }
+  ],
+  "2:21:2": [
+    {
+      "fr": "ses plus proches parents",
+      "heb": "לִשְׁאֵרוֹ הַקָּרֹב אֵלָיו",
+      "tr": "lish’ero haqqarov elav",
+      "note": "Hébreu : Pour son parent proche."
+    }
+  ],
+  "2:21:3": [
+    {
+      "fr": "lorsqu'elle n'est pas mariée",
+      "heb": "אֲשֶׁר לֹא הָיְתָה לְאִישׁ",
+      "tr": "asher lo hayetah le-ish",
+      "note": "Hébreu : Qui n’a pas été mariée."
+    }
+  ],
+  "2:21:4": [
+    {
+      "fr": "Chef parmi son peuple",
+      "heb": "בַּעַל בְּעַמָּיו",
+      "tr": "baal beammav",
+      "note": "Hébreu : Formule difficile : « maître » ou « mari » parmi les siens."
+    }
+  ],
+  "2:21:5": [
+    {
+      "fr": "les coins de leur barbe",
+      "heb": "וּפְאַת זְקָנָם",
+      "tr": "ouf’at zeqanam",
+      "note": "Hébreu : Et le bord de leur barbe."
+    }
+  ],
+  "2:21:6": [
+    {
+      "fr": "l'aliment de leur Dieu",
+      "heb": "לֶחֶם אֱלֹהֵיהֶם",
+      "tr": "leḥem eloheihem",
+      "note": "Hébreu : Le pain, ou la nourriture, de leur Dieu."
+    }
+  ],
+  "2:21:7": [
+    {
+      "fr": "une femme répudiée par son mari",
+      "heb": "וְאִשָּׁה גְּרוּשָׁה מֵאִישָׁהּ",
+      "tr": "ve-ishsha guerousha me-ishah",
+      "note": "Hébreu : Et une femme renvoyée par son mari."
+    }
+  ],
+  "2:21:8": [
+    {
+      "fr": "il sera saint pour toi",
+      "heb": "קָדֹשׁ יִהְיֶה לָּךְ",
+      "tr": "qadosh yihyeh lakh",
+      "note": "Hébreu : Il sera saint pour toi."
+    }
+  ],
+  "2:21:9": [
+    {
+      "fr": "la fille d'un sacrificateur",
+      "heb": "וּבַת אִישׁ כֹּהֵן",
+      "tr": "ouvat ish kohen",
+      "note": "Hébreu : Et la fille d’un prêtre."
+    }
+  ],
+  "2:21:10": [
+    {
+      "fr": "l'huile d'onction",
+      "heb": "שֶׁמֶן הַמִּשְׁחָה",
+      "tr": "shemen hammishḥah",
+      "note": "Hébreu : L’huile de l’onction, signe de consécration."
+    }
+  ],
+  "2:21:11": [
+    {
+      "fr": "ni pour son père, ni pour sa mère",
+      "heb": "לְאָבִיו וּלְאִמּוֹ",
+      "tr": "leaviv oule-immo",
+      "note": "Hébreu : Pour son père et pour sa mère."
+    }
+  ],
+  "2:21:12": [
+    {
+      "fr": "est une couronne sur lui",
+      "heb": "נֵזֶר שֶׁמֶן",
+      "tr": "nezer shemen",
+      "note": "Hébreu : La consécration, ou couronne, liée à l’huile."
+    }
+  ],
+  "2:21:13": [
+    {
+      "fr": "Il prendra pour femme une vierge",
+      "heb": "אִשָּׁה בִבְתוּלֶיהָ",
+      "tr": "ishsha vivtouleiha",
+      "note": "Hébreu : Une femme dans sa virginité."
+    }
+  ],
+  "2:21:14": [
+    {
+      "fr": "ni une veuve",
+      "heb": "אַלְמָנָה",
+      "tr": "almanah",
+      "note": "Hébreu : Une veuve."
+    }
+  ],
+  "2:21:15": [
+    {
+      "fr": "sa postérité",
+      "heb": "זַרְעוֹ",
+      "tr": "zaro",
+      "note": "Hébreu : Sa descendance."
+    }
+  ],
+  "2:21:16": [
+    {
+      "fr": "parla à Moïse",
+      "heb": "אֶל מֹשֶׁה",
+      "tr": "el Moshé",
+      "note": "Hébreu : À Moïse."
+    }
+  ],
+  "2:21:17": [
+    {
+      "fr": "parmi tes descendants",
+      "heb": "מִזַּרְעֲךָ",
+      "tr": "mizzarakha",
+      "note": "Hébreu : De ta descendance."
+    }
+  ],
+  "2:21:18": [
+    {
+      "fr": "un homme aveugle",
+      "heb": "אִישׁ עִוֵּר",
+      "tr": "ish ivver",
+      "note": "Hébreu : Un homme aveugle."
+    }
+  ],
+  "2:21:19": [
+    {
+      "fr": "une fracture au pied ou à la main",
+      "heb": "שֶׁבֶר רָגֶל אוֹ שֶׂבֶר יָד",
+      "tr": "shever raguel o shever yad",
+      "note": "Hébreu : Fracture du pied ou fracture de la main."
+    }
+  ],
+  "2:21:20": [
+    {
+      "fr": "une tache à l'oeil",
+      "heb": "תְּבַלֻּל בְּעֵינוֹ",
+      "tr": "teballoul be-eino",
+      "note": "Hébreu : Une altération de l’œil ; la traduction Segond dit « tache »."
+    }
+  ],
+  "2:21:21": [
+    {
+      "fr": "de la race du sacrificateur Aaron",
+      "heb": "מִזֶּרַע אַהֲרֹן הַכֹּהֵן",
+      "tr": "mizzera Aharon hakohen",
+      "note": "Hébreu : De la descendance d’Aaron, le prêtre."
+    }
+  ],
+  "2:21:22": [
+    {
+      "fr": "Il pourra manger",
+      "heb": "יֹאכֵל",
+      "tr": "yokhel",
+      "note": "Hébreu : Il mangera, ou il pourra manger."
+    }
+  ],
+  "2:21:23": [
+    {
+      "fr": "vers le voile",
+      "heb": "אֶל הַפָּרֹכֶת",
+      "tr": "el happarokhet",
+      "note": "Hébreu : Vers le voile intérieur."
+    }
+  ],
+  "2:21:24": [
+    {
+      "fr": "à Aaron et à ses fils",
+      "heb": "אֶל אַהֲרֹן וְאֶל בָּנָיו",
+      "tr": "el Aharon ve-el banav",
+      "note": "Hébreu : À Aaron et à ses fils."
+    }
   ]
 }

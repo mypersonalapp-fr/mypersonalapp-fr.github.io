@@ -3123,6 +3123,992 @@
       "c": "L’engagement abolit-il la séparation ? Non : David reste sur place et Jonathan rentre chez lui. Chacun repart avec une parole qui ne dépend plus de sa présence quotidienne.",
       "ch": "1 Samuel 20:42 formule déjà leur fidélité malgré la séparation.",
       "auj": "Quel geste concret pourrait exprimer la fidélité à une personne que je ne peux pas accompagner physiquement ?"
+    },
+    "19": {
+      "c": "Qui parle à Saül ? Des gens de Ziph signalent David; le narrateur ne précise pas leurs raisons.",
+      "ch": "1 Samuel 26:1",
+      "auj": "En relayant une information sur une personne menacée, qui pourrais-je mettre en danger ?"
+    },
+    "20": {
+      "c": "Que promettent les Ziphiens ? Ils mettent leur aide au service du désir du roi, sans interroger le bien-fondé de la poursuite.",
+      "ch": "1 Samuel 22:9–10",
+      "auj": "Quelle demande d'un supérieur mérite que j'en vérifie d'abord les effets ?"
+    },
+    "21": {
+      "c": "Comment Saül raconte-t-il la situation ? Il se voit comme celui dont on a enfin pitié; sa bénédiction ne rend pas sa poursuite juste.",
+      "ch": "1 Samuel 22:8",
+      "auj": "Quand je me sens seul, comment distinguer soutien véritable et approbation automatique ?"
+    },
+    "22": {
+      "c": "Que sait réellement Saül du caractère de David ? Il reprend le jugement d'une voix non nommée; le récit ne confirme pas cette étiquette.",
+      "ch": "1 Samuel 24:9",
+      "auj": "À qui ai-je collé une étiquette à partir d'un récit indirect ?"
+    },
+    "23": {
+      "c": "La certitude recherchée rend-elle le projet juste ? Non : Saül veut savoir davantage pour continuer à poursuivre David. Les moyens de connaître et la fin poursuivie restent distincts.",
+      "ch": "1 Samuel 26:4",
+      "auj": "Même si mon information est fiable, à quoi va-t-elle servir ?"
+    },
+    "24": {
+      "c": "David est-il seul à être exposé ? Non, le récit mentionne les personnes qui l'accompagnent; les décisions de Saül affectent plus que son rival.",
+      "ch": "1 Samuel 22:2",
+      "auj": "Qui subirait avec moi les conséquences d'un conflit que je crois personnel ?"
+    },
+    "25": {
+      "c": "Qui prévient David ? Le texte ne nomme pas les personnes qui lui font parvenir la nouvelle. Leur aide compte sans qu'elles occupent le premier plan.",
+      "ch": "1 Samuel 19:11",
+      "auj": "Quel renseignement utile puis-je confier discrètement à une personne concernée sans le répandre ?"
+    },
+    "26": {
+      "c": "Le futur roi échappe-t-il à tout danger ? Non, David cherche à échapper à une menace imminente, et ses compagnons sont exposés avec lui.",
+      "ch": "1 Samuel 23:14",
+      "auj": "À quel endroit sûr puis-je me rendre plutôt que de rester dans une situation menaçante ?"
+    },
+    "27": {
+      "c": "Pourquoi la poursuite s'interrompt-elle ? Un messager met Saül face à une crise qui concerne le pays et change sa priorité.",
+      "ch": "1 Samuel 23:28",
+      "auj": "Quel problème collectif est-ce que je néglige à force de me concentrer sur un différend ?"
+    },
+    "28": {
+      "c": "L'arrêt est-il une réconciliation ? Le récit le relie à la nouvelle apportée par le messager. Il ne rapporte ni excuses ni changement durable chez Saül.",
+      "ch": "1 Samuel 24:1",
+      "auj": "Ai-je pris une simple pause dans un conflit pour un changement déjà acquis ?"
+    },
+    "29": {
+      "c": "Cette pause ramène-t-elle David chez lui ? Non, il séjourne ailleurs; il a obtenu un répit, mais sa situation n'est pas réglée.",
+      "ch": "1 Samuel 24:22",
+      "auj": "Quel lieu de repos puis-je accepter sans attendre que toute l'épreuve soit réglée ?"
+    }
+  },
+  "24": {
+    "1": {
+      "c": "Que fait la nouvelle après le retour de Saül ? Elle remet David au centre du récit et Saül reprend sa poursuite. Rien ne dit que David l'ait provoqué.",
+      "ch": "1 Samuel 23:28",
+      "auj": "À quel conflit serais-je tenté de revenir uniquement parce qu'on m'en parle ?"
+    },
+    "2": {
+      "c": "Que mobilise Saül ? Son autorité royale et des moyens collectifs au service de cette poursuite. Le récit met en relief l'inégalité entre les deux camps.",
+      "ch": "1 Samuel 24:14",
+      "auj": "Quelle ressource commune dois-je écarter d'un dossier qui relève de mon intérêt personnel ?"
+    },
+    "3": {
+      "c": "Les deux groupes avaient-ils convenu de se rencontrer ? Le récit juxtapose leurs présences de façon inattendue, sans accord entre eux. La rencontre mettra David face à un choix.",
+      "ch": "1 Samuel 24:4–7",
+      "auj": "Lors d'une rencontre imprévue avec quelqu'un qui m'a blessé, quelle limite sûre puis-je garder ?"
+    },
+    "4": {
+      "c": "Qui prétend interpréter la situation pour David ? Ses hommes présentent l'occasion comme une autorisation de Dieu. Le récit rapporte leur lecture sans la confirmer comme ordre divin.",
+      "ch": "1 Samuel 24:6–7",
+      "auj": "Quel conseil dois-je vérifier au lieu de le suivre parce qu'on l'attribue à Dieu ?"
+    },
+    "5": {
+      "c": "Pourquoi le cœur de David le reprend-il ? Il est troublé d'avoir déjà porté atteinte au manteau de Saül, même sans l'avoir tué. Il nomme ensuite la limite qu'il refuse de franchir.",
+      "ch": "1 Samuel 24:6",
+      "auj": "Quel geste apparemment mineur mérite que je m'arrête avant d'aller plus loin ?"
+    },
+    "6": {
+      "c": "Pourquoi David refuse-t-il de s'en prendre à Saül ? Il reconnaît la consécration du roi sans déclarer juste sa conduite. Ce refus de vengeance n'interdit pas de se protéger.",
+      "ch": "1 Samuel 10:1; 24:22",
+      "auj": "Comment renoncer à la vengeance tout en maintenant ma distance d'une personne dangereuse ?"
+    },
+    "7": {
+      "c": "La retenue de David reste-t-elle personnelle ? Non, il intervient par ses paroles pour empêcher ses hommes d'agir contre Saül. Il assume ainsi sa responsabilité de chef.",
+      "ch": "1 Samuel 25:32–33",
+      "auj": "Si mes proches veulent aggraver mon conflit, que puis-je leur demander de ne pas faire ?"
+    },
+    "8": {
+      "c": "Pourquoi David garde-t-il la formule d'honneur ? Il reconnaît la fonction de Saül tout en s'apprêtant à contester ses actes. Le geste de respect ne vaut pas accord.",
+      "ch": "1 Samuel 24:9–11",
+      "auj": "Comment contester un acte injuste sans humilier inutilement la personne ?"
+    },
+    "9": {
+      "c": "Que met David en question ? Le crédit donné à ceux qui le présentent comme une menace. Il s'adresse à Saül lui-même plutôt que de répondre seulement à la rumeur.",
+      "ch": "1 Samuel 26:18–19",
+      "auj": "Quelle version puis-je vérifier auprès de la personne concernée plutôt que de la croire sur parole ?"
+    },
+    "10": {
+      "c": "Qu'oppose David à l'accusation ? Il rappelle qu'il n'a pas fait subir à Saül ce que certains lui conseillaient. Le refus de nuire est sa réponse concrète.",
+      "ch": "1 Samuel 24:4–7",
+      "auj": "Quel fait précis peut répondre calmement à une accusation portée contre moi ?"
+    },
+    "11": {
+      "c": "Pourquoi David demande-t-il à Saül de regarder ? Le pan du vêtement appuie ce qu'il dit de sa conduite. Il appelle pourtant clairement la poursuite par son nom.",
+      "ch": "1 Samuel 24:17",
+      "auj": "Quel élément vérifiable puis-je montrer sans laisser une preuve devenir une humiliation ?"
+    },
+    "12": {
+      "c": "Que fait David de son désir de justice ? Il le remet à Dieu et refuse d'exercer une vengeance personnelle. Il ne nie ni la faute ni le danger.",
+      "ch": "Romains 12:19",
+      "auj": "Quel recours juste puis-je rechercher sans rendre le tort pour le tort ?"
+    },
+    "13": {
+      "c": "À quoi sert le proverbe dans l'argument ? David met son comportement en accord avec ce qu'il veut montrer : il n'établira pas son droit en faisant le mal.",
+      "ch": "Matthieu 7:16–20",
+      "auj": "Quelle conduite ferait mentir le bien que je prétends défendre ?"
+    },
+    "14": {
+      "c": "Pourquoi David choisit-il des images dérisoires ? Il souligne la disproportion entre les pouvoirs du roi et la menace qu'il lui attribue. Ces images ne définissent pas la valeur de David.",
+      "ch": "1 Samuel 26:20",
+      "auj": "Qu'est-ce qui montrerait que l'ampleur de ma réaction dépasse la gravité du problème ?"
+    },
+    "15": {
+      "c": "Qu'attend David du jugement divin ? Qu'il examine le litige, prenne sa cause au sérieux et le délivre. La foi de David prend ici la forme d'une demande de protection.",
+      "ch": "Psaume 35:1",
+      "auj": "Comment formuler à Dieu ce dont j'ai besoin pour être protégé, sans lui demander d'humilier l'autre ?"
+    },
+    "16": {
+      "c": "Que montrent les larmes de Saül ? L'émotion est réelle dans la scène et sa manière de nommer David change; elle ne suffit pas à prouver une transformation durable.",
+      "ch": "1 Samuel 26:17–21",
+      "auj": "Quels gestes répétés permettraient de distinguer de vrais changements d'une émotion passagère ?"
+    },
+    "17": {
+      "c": "Qu'est-ce que Saül reconnaît concrètement ? Il oppose le bien qu'il a reçu au mal qu'il a fait. Sa comparaison vise leurs actes dans ce conflit, pas la perfection de David.",
+      "ch": "1 Samuel 25:21–33",
+      "auj": "À qui puis-je nommer précisément un mal que je lui ai fait, sans immédiatement me justifier ?"
+    },
+    "18": {
+      "c": "En quoi consiste ici la bonté ? Saül constate que David n'a pas profité de sa vulnérabilité pour lui ôter la vie. La bonté se voit dans une limite tenue.",
+      "ch": "1 Samuel 26:21",
+      "auj": "Quelle vulnérabilité d'un adversaire puis-je refuser d'utiliser contre lui ?"
+    },
+    "19": {
+      "c": "Que fait Saül après avoir posé sa question ? Il reconnaît que David n'a pas répondu comme on s'y attend entre ennemis et lui souhaite en retour du bien.",
+      "ch": "Romains 12:20–21",
+      "auj": "Quand quelqu'un a refusé la surenchère avec moi, comment puis-je reconnaître ce bien ?"
+    },
+    "20": {
+      "c": "Saül transmet-il tout de suite la royauté ? Non, il reconnaît l'avenir de David, mais cette reconnaissance ne constitue pas encore son accession effective au trône.",
+      "ch": "2 Samuel 5:1–3",
+      "auj": "Quelle étape concrète manque entre reconnaître une responsabilité et la transmettre ?"
+    },
+    "21": {
+      "c": "Pourquoi Saül parle-t-il de ses descendants ? Il demande que sa famille ne paie pas pour la perte de son pouvoir. David avait déjà fait un engagement de bienveillance avec Jonathan.",
+      "ch": "1 Samuel 20:14–17",
+      "auj": "Dans un conflit avec un adulte, comment préserver ses enfants d'une punition qui ne les concerne pas ?"
+    },
+    "22": {
+      "c": "Doivent-ils repartir ensemble pour faire la paix ? Non, David s'engage et les deux hommes se séparent. Tenir sa parole ne l'oblige pas à rentrer avec Saül.",
+      "ch": "1 Samuel 26:25",
+      "auj": "Quelle promesse puis-je respecter sans renoncer à une distance protectrice ?"
+    }
+  },
+  "25": {
+    "1": {
+      "c": "Pourquoi le pays se rassemble-t-il ? La mort de Samuel n'est pas une nouvelle privée : celui dont la parole avait atteint tout Israël est pleuré par le peuple.",
+      "ch": "1 Samuel 3:20",
+      "auj": "Quel bien reçu d'une personne décédée pourrais-je nommer à ceux qui la pleurent ?"
+    },
+    "2": {
+      "c": "Pourquoi présenter les biens avant le nom ? Le récit situe l'ampleur de la richesse qui encadre la demande de David. La conduite du propriétaire reste à découvrir.",
+      "ch": "1 Samuel 25:3,11",
+      "auj": "À qui mes ressources permettraient-elles d'offrir une aide proportionnée ?"
+    },
+    "3": {
+      "c": "Qu'apprend-on d'Abigaïl avant son intervention ? Le narrateur note son jugement, tandis qu'il qualifie les actes de Nabal de durs et mauvais. Le contraste sera éprouvé par leurs actes.",
+      "ch": "1 Samuel 25:17,33",
+      "auj": "Quel signe de discernement puis-je reconnaître chez une personne qu'on présente surtout par son apparence ?"
+    },
+    "4": {
+      "c": "Qu'est-ce qui ouvre cet épisode ? David apprend la tonte des troupeaux de Nabal. Le récit présente ce moment comme favorable à une demande, pas comme un contrat préalable.",
+      "ch": "1 Samuel 25:8",
+      "auj": "Avant de demander un service, quel contexte ou engagement dois-je clarifier ?"
+    },
+    "5": {
+      "c": "Comment David introduit-il sa demande ? Il fait saluer Nabal en son nom. Les envoyés ne sont pas eux-mêmes les auteurs de la démarche.",
+      "ch": "1 Samuel 25:9",
+      "auj": "À la personne qui me représente, ai-je donné des mots qu'elle peut porter sans les déformer ?"
+    },
+    "6": {
+      "c": "À qui s'étend la salutation ? Aux proches de Nabal et à tout ce qui le concerne. La suite rendra tragique le contraste entre ce souhait et la colère de David contre sa maison.",
+      "ch": "1 Samuel 25:22",
+      "auj": "Quels proches ne doivent pas devenir des cibles si mon échange avec quelqu'un tourne mal ?"
+    },
+    "7": {
+      "c": "De quoi David dit-il avoir pris soin ? Des bergers et de leurs biens : il affirme ne pas les avoir maltraités. Le récit donnera ensuite la parole à un témoin employé par Nabal.",
+      "ch": "1 Samuel 25:15–16",
+      "auj": "Quand je rends service, comment vérifier que les personnes concernées l'ont vécu comme une aide ?"
+    },
+    "8": {
+      "c": "Pourquoi renvoyer Nabal à ses serviteurs ? David propose qu'il entende ses propres employés et demande ce qu'il pourra donner, sans fixer de montant.",
+      "ch": "1 Samuel 25:14–16",
+      "auj": "Avant de refuser une demande, quelles personnes directement concernées puis-je écouter ?"
+    },
+    "9": {
+      "c": "Que laissent faire les envoyés après avoir parlé ? Ils ne rajoutent pas de pression au message qu'ils transmettent. Le mot hébreu évoque une pause ou un temps d'attente.",
+      "ch": "1 Samuel 25:10",
+      "auj": "Après avoir formulé une demande, puis-je laisser à l'autre un temps réel pour répondre ?"
+    },
+    "10": {
+      "c": "Nabal se contente-t-il de demander son identité ? Il le nomme fils d'Isaï puis évoque les serviteurs fugitifs. Sa réponse met en cause son statut plutôt que d'écouter le service signalé.",
+      "ch": "1 Samuel 25:14",
+      "auj": "Dans mon prochain refus, comment puis-je répondre à la demande sans rabaisser son auteur ?"
+    },
+    "11": {
+      "c": "Que souligne la répétition de « mon » ? Nabal invoque ses provisions et ses tondeurs pour rejeter les envoyés. Il ne consulte pas ceux qui ont bénéficié de l'aide de David.",
+      "ch": "1 Samuel 25:8,15",
+      "auj": "Qu'ai-je prévu de garder pour mes proches, et que puis-je librement partager au-delà ?"
+    },
+    "12": {
+      "c": "Que rapportent les envoyés ? Le récit les fait revenir avec les paroles entendues, sans les montrer en train de riposter. La décision appartient désormais à David.",
+      "ch": "1 Samuel 25:13",
+      "auj": "Comment transmettre un message offensant sans grossir le ton ni préparer la riposte ?"
+    },
+    "13": {
+      "c": "Quelle responsabilité David prend-il ici ? C'est lui qui transforme l'affront entendu en projet de représailles. Le récit n'excuse pas son choix et Abigaïl lui proposera une autre voie.",
+      "ch": "1 Samuel 25:31–33",
+      "auj": "Si je dirige un groupe, comment interrompre la colère plutôt que l'utiliser pour mobiliser les autres ?"
+    },
+    "14": {
+      "c": "Pourquoi entendre un serviteur ? Il résume l'accueil brutal fait aux envoyés et parle à Abigaïl. Ce que voit une personne sans grand statut change le cours de l'histoire.",
+      "ch": "1 Samuel 25:17",
+      "auj": "Quand un employé m'alerte sur le comportement d'un responsable, comment puis-je l'écouter sans le mettre en danger ?"
+    },
+    "15": {
+      "c": "En quoi consiste leur bonté selon le témoin ? Les bergers n'ont subi ni mauvais traitement ni perte de leur part. Il confirme l'essentiel de la version des envoyés.",
+      "ch": "1 Samuel 25:7",
+      "auj": "Quel fait concret puis-je citer quand je remercie quelqu'un pour sa manière de travailler avec nous ?"
+    },
+    "16": {
+      "c": "Que signifie l'image de la muraille ? Le témoin dit avoir bénéficié d'une protection réelle, au-delà d'une simple absence de tort. Cela ne justifie pas les représailles que David envisage.",
+      "ch": "1 Samuel 25:21,31",
+      "auj": "Pour qui puis-je constituer un appui constant sans en faire ensuite une dette ?"
+    },
+    "17": {
+      "c": "Pourquoi le serviteur s'adresse-t-il à Abigaïl ? Il juge qu'on ne peut pas parler à Nabal et craint pour toute la maison. Il lui demande d'exercer son discernement.",
+      "ch": "1 Samuel 25:3,19",
+      "auj": "Quelle voie sûre existe si la personne à l'origine d'un problème refuse toute parole ?"
+    },
+    "18": {
+      "c": "Que choisit Abigaïl de préparer ? Des vivres en quantité, précisément ce que Nabal a refusé de partager. Son initiative tente d'empêcher un tort plus grave, non d'acheter un droit à la sécurité.",
+      "ch": "1 Samuel 25:27",
+      "auj": "Quelle aide matérielle précise pourrait calmer une difficulté sans déguiser l'injustice qui l'a créée ?"
+    },
+    "19": {
+      "c": "Son silence signifie-t-il qu'elle ne lui parlera jamais ? Non, elle intervient sans lui en parler à ce stade et lui rapportera ensuite les faits. Le récit ne rend pas obligatoire une confrontation immédiate avec un proche menaçant.",
+      "ch": "1 Samuel 25:36–37",
+      "auj": "Si une confrontation n'est pas sûre, à qui puis-je demander conseil avant de parler ?"
+    },
+    "20": {
+      "c": "Qu'est-ce qui devient possible dans cette rencontre ? Abigaïl peut parler directement à David avant la catastrophe qu'elle redoute. Le récit va maintenant rapporter les paroles des deux côtés.",
+      "ch": "1 Samuel 25:21–24",
+      "auj": "Un échange direct est-il sûr ici, ou vaut-il mieux passer par une personne neutre ?"
+    },
+    "21": {
+      "c": "Que reproche David à Nabal ? Il voit un affront en retour de la protection qu'il dit avoir donnée. Son sentiment d'injustice n'autorise pourtant pas la réaction qu'il projette.",
+      "ch": "1 Samuel 25:15–16,31",
+      "auj": "Comment nommer ce qui m'a blessé sans transformer le tort reçu en permis de nuire ?"
+    },
+    "22": {
+      "c": "À quoi sert le serment de David ? Il engage fortement sa parole dans un projet de vengeance qui menace aussi la maison de Nabal. La formule hébraïque n'est pas identique à la traduction Segond, mais la menace est nette.",
+      "ch": "1 Samuel 25:34",
+      "auj": "Quelle promesse faite en colère dois-je retirer parce qu'elle mettrait des innocents en danger ?"
+    },
+    "23": {
+      "c": "Que dit le geste d'Abigaïl avant ses mots ? Elle adopte la posture de la suppliante pour obtenir une écoute. La suite montrera qu'humilité de forme ne signifie pas absence de courage ni d'argument.",
+      "ch": "1 Samuel 25:24,31",
+      "auj": "Puis-je entrer avec respect dans une conversation tout en préparant une objection claire ?"
+    },
+    "24": {
+      "c": "Abigaïl est-elle l'auteur du refus ? Non, elle prend la parole au risque de se charger de l'affaire, mais elle dira n'avoir pas vu les envoyés. Prendre l'initiative n'établit pas sa culpabilité.",
+      "ch": "1 Samuel 25:25",
+      "auj": "Comment proposer d'aider à réparer un conflit sans m'attribuer la faute d'une autre personne ?"
+    },
+    "25": {
+      "c": "Pourquoi jouer sur le nom de Nabal ? Abigaïl rapproche le nom de sa conduite insensée et distingue cette conduite de sa propre absence au moment de l'affront.",
+      "ch": "1 Samuel 25:3",
+      "auj": "Que puis-je reprocher à une personne sans reporter sa faute sur ses proches ?"
+    },
+    "26": {
+      "c": "Comment Abigaïl donne-t-elle un sens à la retenue ? Elle la présente comme une intervention de Dieu qui prévient une faute, et non comme une humiliation de David.",
+      "ch": "1 Samuel 25:33–34",
+      "auj": "Quel conseil contraire à mon impulsion pourrais-je recevoir comme une aide plutôt qu'une offense ?"
+    },
+    "27": {
+      "c": "À qui les provisions doivent-elles profiter ? Abigaïl demande qu'elles parviennent aux hommes qui suivent David. Elle répond à un besoin réel sans approuver la vengeance.",
+      "ch": "1 Samuel 25:8,18",
+      "auj": "Dans un conflit, quel besoin pratique puis-je satisfaire sans donner raison à une menace ?"
+    },
+    "28": {
+      "c": "Pourquoi Abigaïl évoque-t-elle l'avenir de David ? Elle invite celui qui pourrait diriger Israël à ne pas ruiner son avenir par un acte mauvais. Sa parole n'est pas un verdict sur la perfection de David.",
+      "ch": "2 Samuel 7:11–16",
+      "auj": "Quel choix d'aujourd'hui rendrait plus difficile la responsabilité que j'espère exercer demain ?"
+    },
+    "29": {
+      "c": "Que dit l'image du faisceau ? La vie de David est figurée comme un bien gardé auprès de Dieu. Abigaïl oppose cette protection à la tentation de prendre la justice en main.",
+      "ch": "Psaume 31:15–16",
+      "auj": "Quel souci de protection puis-je nommer dans la prière au lieu d'imaginer comment rendre le mal ?"
+    },
+    "30": {
+      "c": "Pourquoi parler de la future charge de David ? Abigaïl lui fait mesurer le présent à partir de la responsabilité qu'il pourra recevoir. La perspective n'excuse pas son projet actuel : elle rend la retenue plus urgente.",
+      "ch": "1 Samuel 16:13",
+      "auj": "Si la personne que j'espère devenir me voyait aujourd'hui, que me conseillerait-elle de ne pas faire ?"
+    },
+    "31": {
+      "c": "Qu'espère éviter Abigaïl pour David ? Le remords d'une vengeance qui aurait versé du sang innocent. Elle demande ensuite à être rappelée à son souvenir; le texte ne fixe pas ici la forme de cette reconnaissance.",
+      "ch": "1 Samuel 25:32–35",
+      "auj": "Quel acte entrepris sous le coup de la colère risquerais-je de regretter longtemps ?"
+    },
+    "32": {
+      "c": "Où David reconnaît-il l'intervention de Dieu ? Dans la rencontre avec celle qui lui a contesté son projet. Il ne bénit pas la vengeance qu'il était sur le point d'exercer.",
+      "ch": "1 Samuel 25:26,33",
+      "auj": "Puis-je remercier Dieu pour quelqu'un qui m'a empêché de m'engager dans une mauvaise décision ?"
+    },
+    "33": {
+      "c": "David remercie-t-il Dieu en oubliant Abigaïl ? Non, il bénit aussi la femme et son jugement. Il reconnaît sa part active dans l'empêchement du tort.",
+      "ch": "1 Samuel 25:32",
+      "auj": "Quel jugement courageux puis-je reconnaître publiquement au lieu de prendre seul le crédit du résultat ?"
+    },
+    "34": {
+      "c": "Pourquoi David inclut-il Abigaïl dans ce qu'il a évité ? La vengeance contre Nabal allait atteindre d'autres personnes de sa maison. David reconnaît explicitement le mal qu'il aurait causé.",
+      "ch": "1 Samuel 25:17,22",
+      "auj": "Qui subirait une sanction qui ne lui est pas destinée si je laissais courir ma colère ?"
+    },
+    "35": {
+      "c": "Comment sait-on que David a entendu ? Il accepte le présent et renvoie Abigaïl en paix au lieu d'exécuter son dessein. Son écoute se mesure au changement de conduite.",
+      "ch": "1 Samuel 25:31–34",
+      "auj": "Quel geste vérifiera que j'ai vraiment tenu compte d'une objection reçue ?"
+    },
+    "36": {
+      "c": "Qu'apprend Abigaïl à son retour ? Nabal festoie et n'est pas en état d'entendre. Le contraste avec le refus des provisions est visible; le récit ne dit pas ce qu'il sait du danger.",
+      "ch": "1 Samuel 25:11,37",
+      "auj": "Quand une personne est ivre, quelle aide ou quel lieu sûr choisir plutôt que d'exiger une explication immédiate ?"
+    },
+    "37": {
+      "c": "Selon le récit, que se passe-t-il après qu'Abigaïl parle ? Nabal s'effondre intérieurement, décrit comme devenu pierre. Le texte ne donne pas de diagnostic ni de faute à attribuer à la messagère.",
+      "ch": "1 Samuel 25:36,38",
+      "auj": "Quand une nouvelle est lourde à entendre, comment la rapporter sans spéculer sur la santé de l'autre ?"
+    },
+    "38": {
+      "c": "Comment la mort de Nabal est-elle racontée ? Le narrateur attribue son décès à Dieu dans cet épisode. Il ne fournit pas une règle pour déclarer que la mort d'une personne est le châtiment de ses défauts.",
+      "ch": "Luc 13:1–5",
+      "auj": "Si j'apprends un décès, quelle parole de compassion puis-je choisir plutôt que de proposer une cause spirituelle ?"
+    },
+    "39": {
+      "c": "Que remercie David de ne pas avoir fait ? Il reconnaît que Dieu a empêché son propre mal et défendu sa cause. Sa lecture de l'épisode n'autorise pas quelqu'un à célébrer les décès d'adversaires aujourd'hui.",
+      "ch": "1 Samuel 24:15; 25:33",
+      "auj": "Quel tort puis-je confier à une justice hors de moi sans souhaiter le malheur de la personne ?"
+    },
+    "40": {
+      "c": "Qui ouvre cette nouvelle conversation ? Les envoyés portent la proposition de David à Abigaïl. La disposition de celle-ci apparaît dans sa parole et son action aux versets suivants.",
+      "ch": "1 Samuel 25:41–42",
+      "auj": "Lorsqu'on me transmet une proposition engageante, comment m'assurer que ma réponse me revient vraiment ?"
+    },
+    "41": {
+      "c": "Que signifie la réponse humble d'Abigaïl ? Elle se présente dans les termes du service le plus modeste devant les messagers. Le récit n'en fait ni un ordre adressé aux femmes ni un modèle de soumission à l'abus.",
+      "ch": "Jean 13:12–15",
+      "auj": "Quel service modeste pourrais-je choisir librement sans le réclamer à quelqu'un d'autre ?"
+    },
+    "42": {
+      "c": "Comment le récit montre-t-il la réponse d'Abigaïl ? Elle se lève et part avec les messagers, accompagnée de ses jeunes servantes. Le narrateur rapporte son action sans détailler toutes ses motivations.",
+      "ch": "1 Samuel 25:40–41",
+      "auj": "Dans une décision de vie, quel soutien concret voudrais-je conserver lors de la transition ?"
+    },
+    "43": {
+      "c": "Pourquoi nommer Achinoam après Abigaïl ? Le texte précise que David a deux épouses dans cette période et ne décrit pas leurs rapports. Ce fait n'est pas une prescription conjugale.",
+      "ch": "2 Samuel 3:2–3",
+      "auj": "Dans un récit qui nomme deux femmes sans leur donner la parole, quelles conclusions sur leurs sentiments dois-je éviter ?"
+    },
+    "44": {
+      "c": "De quelle décision apprend-on l'auteur ? Saül donne sa fille Mical, déjà appelée femme de David, à un autre homme. La décision de Saül est dite; le consentement ou le sentiment de Mical ici ne l'est pas.",
+      "ch": "2 Samuel 3:13–16",
+      "auj": "Quand une décision touche directement une personne, comment veiller à entendre sa voix avant de parler pour elle ?"
+    }
+  },
+  "26": {
+    "1": {
+      "c": "Pourquoi cette visite rappelle-t-elle un épisode antérieur ? Les mêmes habitants signalent encore David au roi; le narrateur ne donne pas leur motivation.",
+      "ch": "1 Samuel 23:19",
+      "auj": "Qu'est-ce que je peux refuser de répéter si cela expose injustement quelqu'un ?"
+    },
+    "2": {
+      "c": "Que vaut la reconnaissance précédente de Saül ? Elle n'a pas mis fin à sa poursuite : il la reprend. Ses actes obligent à ne pas confondre aveu et changement durable.",
+      "ch": "1 Samuel 24:17,22",
+      "auj": "Quels actes stables dois-je voir avant de rendre ma confiance à quelqu'un ?"
+    },
+    "3": {
+      "c": "Que réalise David ? Le danger est revenu dans son lieu de séjour. Le récit le montre attentif au changement plutôt que convaincu d'être définitivement tranquille.",
+      "ch": "1 Samuel 26:18",
+      "auj": "Quelle précaution puis-je conserver malgré des paroles apaisantes si les actes n'ont pas changé ?"
+    },
+    "4": {
+      "c": "Pourquoi préciser la certitude ? La présence de Saül est devenue un fait et non plus un soupçon pour David. Cela ne décide pas par avance de sa réponse.",
+      "ch": "1 Samuel 23:23",
+      "auj": "Quel fait me manque avant d'attribuer une intention hostile à une personne ?"
+    },
+    "5": {
+      "c": "Pourquoi nommer Abner avec Saül ? Le narrateur identifie le chef des hommes du roi. Cette responsabilité expliquera pourquoi David l'interpellera personnellement.",
+      "ch": "1 Samuel 26:14–16",
+      "auj": "Quand un devoir est partagé, est-ce que je sais qui répond de son exécution ?"
+    },
+    "6": {
+      "c": "Qui répond à la demande de David ? Abischaï se propose de l'accompagner; ne rien entendre d'Achimélec ne permet pas de lui prêter une raison. Accompagner David ne signifie pas penser comme lui.",
+      "ch": "1 Samuel 26:8–9",
+      "auj": "Puis-je accompagner un proche tout en gardant la liberté de contester une décision ?"
+    },
+    "7": {
+      "c": "Que fait apparaître le récit chez Saül ? Le roi qui poursuit David est lui-même vulnérable. La suite posera la question morale de l'usage de ce renversement.",
+      "ch": "1 Samuel 26:8–9",
+      "auj": "Comment respecter la vulnérabilité temporaire d'une personne avec qui je suis en conflit ?"
+    },
+    "8": {
+      "c": "L'interprétation d'Abischaï vaut-elle ordre divin ? C'est lui qui présente l'occasion comme l'autorisation de Dieu de tuer. David ne reconnaît pas cette conclusion.",
+      "ch": "1 Samuel 24:4–7; 26:9",
+      "auj": "Quelle occasion favorable pourrais-je refuser parce qu'elle me pousserait à nuire ?"
+    },
+    "9": {
+      "c": "Pourquoi David interdit-il le projet d'Abischaï ? Il considère que l'autorité reçue par Saül ne lui donne pas le droit de le tuer. Refuser ce geste ne revient pas à approuver la poursuite.",
+      "ch": "1 Samuel 24:6; 26:18",
+      "auj": "Que dire à un proche qui voudrait se venger pour me défendre ?"
+    },
+    "10": {
+      "c": "À qui David laisse-t-il l'issue ? À Dieu, sans prétendre savoir comment la vie de Saül s'achèvera. Il ne présente pas une méthode de jugement à imiter.",
+      "ch": "Romains 12:19",
+      "auj": "Quelle issue puis-je cesser de vouloir provoquer par moi-même ?"
+    },
+    "11": {
+      "c": "Quelle limite David pose-t-il en son propre nom ? Il refuse de faire du mal à Saül et décide de se retirer. Sa retenue n'est pas une façon de s'exposer davantage.",
+      "ch": "1 Samuel 24:22",
+      "auj": "Pour sortir d'une confrontation sans aggraver le danger, quel appui autorisé puis-je prendre ?"
+    },
+    "12": {
+      "c": "À quoi le narrateur attribue-t-il l'absence de réaction ? À un profond sommeil venu de Dieu. Cela rend la retenue de David plus significative : la vulnérabilité de Saül n'est pas une autorisation de le tuer.",
+      "ch": "1 Samuel 26:8–10",
+      "auj": "Face à une possibilité de nuire sans être vu, quel principe me retiendrait même sans témoin ?"
+    },
+    "13": {
+      "c": "Pourquoi mentionner la distance ? Le récit prépare une prise de parole sans proximité immédiate. Renoncer à la vengeance n'oblige pas David à rester auprès de son poursuivant.",
+      "ch": "1 Samuel 24:22",
+      "auj": "Dans ma situation, quelle forme de communication permettrait de parler sans renoncer à ma sécurité ?"
+    },
+    "14": {
+      "c": "À qui David demande-t-il d'abord de répondre ? À Abner, qu'il nomme devant le groupe; Abner, lui, ne reconnaît pas encore l'homme qui parle.",
+      "ch": "1 Samuel 26:5,17",
+      "auj": "Quand j'interroge une décision, est-ce que je m'adresse au bon responsable ?"
+    },
+    "15": {
+      "c": "Quelle contradiction David met-il devant Abner ? Son rôle est de protéger Saül, mais David a choisi lui-même d'empêcher qu'on lui fasse du mal. Le reproche porte sur la responsabilité d'Abner, pas sur sa valeur humaine.",
+      "ch": "1 Samuel 26:5,9",
+      "auj": "Quelle responsabilité de protection dois-je prendre au sérieux même pour une personne que je n'apprécie pas ?"
+    },
+    "16": {
+      "c": "Comment David renforce-t-il son reproche ? Il oppose la charge d'Abner à ce qui est arrivé et invoque un indice concret. Sa sévérité verbale ne vaut pas règle moderne de sanction.",
+      "ch": "1 Samuel 26:14–15",
+      "auj": "Quelle preuve puis-je apporter quand je signale un manquement plutôt que demander une sanction disproportionnée ?"
+    },
+    "17": {
+      "c": "Pourquoi la voix compte-t-elle à nouveau ? Saül reconnaît l'homme qu'il poursuit et l'appelle encore son fils. Le langage familier contraste avec ses actes.",
+      "ch": "1 Samuel 24:16",
+      "auj": "Pour juger si une relation devient plus sûre, quels actes regarder au-delà des mots affectueux ?"
+    },
+    "18": {
+      "c": "Que demande David plutôt qu'une faveur vague ? Il veut savoir quel fait lui est reproché. En nommant Saül seigneur, il ne renonce pas à demander des comptes.",
+      "ch": "1 Samuel 24:9–11",
+      "auj": "Comment demander à quelqu'un de préciser un reproche plutôt que me défendre contre ce que j'imagine ?"
+    },
+    "19": {
+      "c": "Pourquoi l'exil lui paraît-il plus qu'un déplacement ? David dit qu'être chassé le sépare du pays comme héritage et le met sous pression religieuse. Il présente deux hypothèses sur la poursuite sans trancher ici entre elles.",
+      "ch": "Psaume 42:4–5",
+      "auj": "Comment aider concrètement quelqu'un qu'un départ forcé éloigne de sa communauté de foi ?"
+    },
+    "20": {
+      "c": "Que redoute David en finissant ? De perdre la vie au loin; l'image de la puce dénonce une poursuite disproportionnée. Le verset exprime cette détresse sans enseigner que Dieu est absent hors d'Israël.",
+      "ch": "Psaume 139:7–10; 1 Samuel 24:14",
+      "auj": "Quelle personne éloignée puis-je aider à rester reliée à sa communauté ou à un soutien sûr ?"
+    },
+    "21": {
+      "c": "Que reconnaît Saül ? David a épargné sa vie; Saül reconnaît sa faute et lui demande de revenir. Cette déclaration n'efface pas leurs antécédents.",
+      "ch": "1 Samuel 26:25 : chacun repart de son côté.",
+      "auj": "Quels actes vérifier avant de renouveler ma confiance après des excuses ?"
+    },
+    "22": {
+      "c": "Pourquoi demander qu'un autre vienne ? David rend l'objet du roi sans retourner lui-même auprès de Saül.",
+      "ch": "1 Samuel 26:21 : Saül venait précisément de lui demander de revenir.",
+      "auj": "Quel geste juste puis-je accomplir tout en gardant une distance sûre ?"
+    },
+    "23": {
+      "c": "À qui David remet-il le jugement ? À l'Éternel. Il rend compte de son refus de s'en prendre à Saül sans réclamer le droit de rendre lui-même le mal.",
+      "ch": "Romains 12:19 : renoncer à la vengeance personnelle.",
+      "auj": "Quelle démarche de justice ne m'oblige pas à me venger ?"
+    },
+    "24": {
+      "c": "Que demande David pour lui-même ? Que sa vie soit précieuse devant Dieu, comme il a tenu pour précieuse celle de Saül. Il attend son secours de Dieu plutôt que d'une assurance du roi.",
+      "ch": "Psaume 34:18–19 : Dieu est proche des cœurs brisés et les délivrances y côtoient les détresses.",
+      "auj": "Comment protéger ma vie tout en refusant de mépriser celle d'un adversaire ?"
+    },
+    "25": {
+      "c": "La bénédiction rétablit-elle la proximité ? Non : la parole de Saül est favorable, mais le récit sépare leurs chemins.",
+      "ch": "1 Samuel 27:1 : David continue de craindre Saül.",
+      "auj": "Comment accueillir une parole bienveillante sans en déduire que toutes les difficultés sont réglées ?"
+    }
+  },
+  "27": {
+    "1": {
+      "c": "Qui conclut que le danger persistera ? David se parle à lui-même. Cette prévision explique sa décision de chercher refuge, sans être donnée comme une parole divine.",
+      "ch": "1 Samuel 26:25 : la séparation suit une bénédiction, non un accord de protection.",
+      "auj": "Quel scénario que j'anticipe mérite d'être distingué de ce que je sais ?"
+    },
+    "2": {
+      "c": "David part-il seul ? Non : ses hommes passent avec lui auprès d'Akisch. Une décision de chef engage tout son entourage.",
+      "ch": "1 Samuel 27:3 : le récit précise ensuite que les familles sont là.",
+      "auj": "Qui dépend de ma décision et devrait être pris en compte avant mon départ ?"
+    },
+    "3": {
+      "c": "Pourquoi nommer les familles ? L'installation touche des foyers et ne se réduit pas aux hommes de David. Achinoam et Abigaïl sont nommées séparément.",
+      "ch": "1 Samuel 30:5 : elles seront nommées à nouveau lorsque le danger atteint Tsiklag.",
+      "auj": "Quelles personnes à charge sont faciles à oublier dans une décision de déménagement ?"
+    },
+    "4": {
+      "c": "Qu'est-ce que le départ obtient ? Saül cesse sa recherche après avoir appris que David est à Gath. Le résultat ne signifie pas que les deux hommes ont renoué.",
+      "ch": "1 Samuel 27:1 : faire cesser la recherche était le but explicitement avancé par David.",
+      "auj": "Quelle différence fais-je entre se mettre à l'abri et se réconcilier ?"
+    },
+    "5": {
+      "c": "Que demande David au roi ? Un lieu où habiter hors de la ville royale. Il formule une demande à son hôte; le texte ne livre pas ici une intention cachée.",
+      "ch": "1 Samuel 27:6 : Akisch répond en lui donnant Tsiklag.",
+      "auj": "De quel espace ai-je besoin pour que l'aide reçue respecte aussi mon autonomie ?"
+    },
+    "6": {
+      "c": "Pourquoi le narrateur regarde-t-il au-delà de David ? Il rattache à la concession d'Akisch l'appartenance de Tsiklag connue à l'époque où il raconte.",
+      "ch": "1 Samuel 30:26 : Tsiklag revient comme lieu de retour et d'envoi vers Juda.",
+      "auj": "Quel événement ancien explique une réalité présente que je croyais évidente ?"
+    },
+    "7": {
+      "c": "Qu'ajoute le verset sur le séjour ? Le texte le présente comme une période établie, pas une simple visite. La précision sert à situer ce chapitre de la vie de David.",
+      "ch": "1 Samuel 27:3 : le séjour concerne aussi les familles.",
+      "auj": "Quel arrangement provisoire dure assez pour que je réévalue ses conséquences ?"
+    },
+    "8": {
+      "c": "Pourquoi rappeler les habitants de la contrée ? Le narrateur situe les violences de David dans des territoires habités. Il décrit les faits sans rapporter ici un ordre divin.",
+      "ch": "1 Samuel 27:9 : le récit indique le coût humain et matériel de ces violences.",
+      "auj": "Quand un récit présente surtout le point de vue du chef, quels autres habitants dois-je garder à l'esprit ?"
+    },
+    "9": {
+      "c": "Quel contraste le récit fait-il apparaître ? David avait épargné Saül, mais les populations de cette contrée ne bénéficient pas de la même retenue. Le texte ne donne pas une règle d'action pour aujourd'hui.",
+      "ch": "1 Samuel 26:23 : David avait expliqué son refus de s'en prendre à Saül.",
+      "auj": "Quand un personnage biblique agit différemment selon les personnes, comment garder les deux faits en vue ?"
+    },
+    "10": {
+      "c": "Comment lire la réponse de David ? Les lieux qu'il nomme ne sont pas ceux que le narrateur a désignés. La différence invite à ne pas confondre le récit des faits avec le rapport fait à Akisch.",
+      "ch": "1 Samuel 27:8 : le narrateur donne sa propre liste des populations touchées.",
+      "auj": "Quel récit devrais-je comparer aux faits avant de l'adopter ?"
+    },
+    "11": {
+      "c": "Comment le verset relie-t-il violence et mensonge ? Il rapporte une volonté d'éviter que les actes soient connus, sans transformer cette explication en justification.",
+      "ch": "1 Samuel 27:12 : Akisch tire de ce qu'il croit savoir une conclusion erronée.",
+      "auj": "Quel tort risque de s'aggraver si ma seule préoccupation est qu'il ne soit pas découvert ?"
+    },
+    "12": {
+      "c": "Que croit Akisch ? Il pense que David a rompu durablement avec son peuple et dépendra de lui. Cette assurance est celle du roi, non celle du narrateur.",
+      "ch": "1 Samuel 29:4 : les autres chefs philistins jugeront David autrement.",
+      "auj": "Sur quel fait vérifié, plutôt qu'une supposition de loyauté, ma confiance repose-t-elle ?"
+    }
+  },
+  "28": {
+    "1": {
+      "c": "Quel prix le refuge paraît-il réclamer ? Akisch s'attend à la participation de David dans le conflit contre Israël. L'accueil reçu place David devant deux appartenances qui entrent en tension.",
+      "ch": "1 Samuel 27:12 : Akisch croyait sa loyauté acquise.",
+      "auj": "Quelle attente non dite peut accompagner une aide que j'accepte ?"
+    },
+    "2": {
+      "c": "La réponse lève-t-elle toute ambiguïté ? David annonce qu'Akisch verra ses actes, sans préciser lesquels; Akisch répond en lui confiant sa protection.",
+      "ch": "1 Samuel 29:3–4 : les chefs philistins ne partagent pas cette confiance.",
+      "auj": "Quel engagement dois-je clarifier au lieu de laisser l'autre deviner ?"
+    },
+    "3": {
+      "c": "Pourquoi rappeler sa mort ? Le narrateur rappelle aussi que Saül avait écarté les personnes pratiquant l'évocation des morts. Ces deux éléments rendent sa décision à venir contradictoire.",
+      "ch": "1 Samuel 25:1 : la mort de Samuel avait déjà été racontée.",
+      "auj": "Quel repère ai-je perdu et vers qui puis-je me tourner sans renier mes convictions ?"
+    },
+    "4": {
+      "c": "Que met en place cette scène ? Deux camps se font face, et Saül porte la responsabilité d'Israël. Le verset suivant fait passer le regard de la situation publique à sa peur personnelle.",
+      "ch": "1 Samuel 28:5 : Saül voit la menace et tremble.",
+      "auj": "Quel soutien puis-je demander quand ma responsabilité publique masque ma crainte ?"
+    },
+    "5": {
+      "c": "Le roi est-il présenté comme impassible ? Non : la menace atteint Saül profondément. Le texte ne fait pas de la peur seule la cause de ce qu'il fera ensuite.",
+      "ch": "Psaume 56:4 : la confiance peut être exprimée au milieu de la peur.",
+      "auj": "Quelle peur puis-je nommer avant de décider sous sa pression ?"
+    },
+    "6": {
+      "c": "Quels recours restent sans réponse ? Le verset nomme plusieurs moyens reconnus en Israël et dit qu'aucun ne répond à Saül. Il ne fait pas de tout silence ressenti un signe de rejet.",
+      "ch": "1 Samuel 3:1–10 : la parole de Dieu n'est pas à disposition mais peut surprendre.",
+      "auj": "Quand une réponse tarde, quel choix honnête puis-je déjà faire ?"
+    },
+    "7": {
+      "c": "Quel virage Saül prend-il ? Il demande à ses serviteurs de trouver une personne dont il avait lui-même écarté la pratique. Le désespoir explique l'urgence, mais ne rend pas la démarche exemplaire.",
+      "ch": "Deutéronome 18:10–12 : Israël est averti contre l'évocation des morts.",
+      "auj": "Quand je veux une réponse à tout prix, quelle limite suis-je tenté d'oublier ?"
+    },
+    "8": {
+      "c": "Pourquoi cette précision importe-t-elle ? La femme reçoit une demande sans savoir qu'elle vient précisément du roi dont la décision l'expose. Le lecteur connaît ce déséquilibre avant elle.",
+      "ch": "1 Samuel 28:9 : elle exprime la crainte d'un piège.",
+      "auj": "Est-ce que je cache à quelqu'un un fait dont il a besoin pour donner son accord ?"
+    },
+    "9": {
+      "c": "Que voit la femme dans la demande ? Elle craint d'être piégée et rappelle la politique de Saül, sans savoir encore qu'il est son interlocuteur.",
+      "ch": "1 Samuel 28:3 : le narrateur a confirmé cette mesure royale.",
+      "auj": "Quand je sollicite quelqu'un, comment tenir compte du risque qu'il prend et que je ne prends pas ?"
+    },
+    "10": {
+      "c": "Qu'a de paradoxal ce serment ? Saül invoque l'Éternel pour rassurer la femme alors qu'il lui demande de pratiquer ce qu'il avait écarté. La formule solennelle ne règle pas la contradiction.",
+      "ch": "1 Samuel 28:6–7 : le silence précède le recours qui pose problème.",
+      "auj": "Quel usage de mots pieux pourrait masquer chez moi une action incohérente ?"
+    },
+    "11": {
+      "c": "Pourquoi le nom compte-t-il ? Saül ne cherche pas un interlocuteur quelconque mais le prophète qui lui avait déjà parlé de sa royauté. Le récit ne présente pas son choix comme un exemple.",
+      "ch": "1 Samuel 15:26–28 : Samuel lui avait annoncé la perte de la royauté.",
+      "auj": "Quel conseil ancien suis-je tenté de contourner plutôt que d'écouter ?"
+    },
+    "12": {
+      "c": "Que comprend la femme ? Elle identifie Saül et lui reproche de l'avoir trompée. Le texte ne précise pas comment elle fait le lien.",
+      "ch": "1 Samuel 28:8 : le lecteur savait déjà que Saül ne s'était pas présenté ouvertement.",
+      "auj": "Quelle information devrais-je révéler pour rendre mon échange plus honnête ?"
+    },
+    "13": {
+      "c": "Qui donne la première description ? La femme, en réponse au roi. Le mot traduit « un dieu » peut évoquer un être surnaturel; ce sont ses mots, non l'identification d'une autre divinité par le narrateur.",
+      "ch": "1 Samuel 28:14 : Saül tire sa propre conclusion d'une description plus précise.",
+      "auj": "Puis-je distinguer ce qu'une personne dit voir de ce que j'en déduis ?"
+    },
+    "14": {
+      "c": "Sur quoi repose la reconnaissance de Saül ? Sur la description d'un vieillard et de son manteau. Le récit lui attribue cette conclusion sans exposer de mécanisme de l'apparition.",
+      "ch": "1 Samuel 15:27 : un manteau de Samuel figurait déjà dans sa dernière rencontre décisive avec Saül.",
+      "auj": "Quand un détail familier me convainc, quels autres éléments puis-je vérifier ?"
+    },
+    "15": {
+      "c": "Qu'est-ce que Saül demande derrière son récit ? Il veut savoir quoi faire dans la crise. Sa détresse est dite sans que son recours lui procure une nouvelle voie.",
+      "ch": "1 Samuel 28:16 : la réponse renvoie au retrait de l'Éternel.",
+      "auj": "Comment dire mon désarroi à une personne de confiance sans lui demander une certitude qu'elle ne peut donner ?"
+    },
+    "16": {
+      "c": "Pourquoi la réponse est-elle une question ? L'interlocuteur récuse l'idée qu'on puisse obtenir par lui une parole contraire à celle de Dieu. Il ne propose aucun moyen de reprendre la situation en main.",
+      "ch": "1 Samuel 28:17 : il renvoie à la parole déjà prononcée.",
+      "auj": "Quel est le conseil juste que je voudrais remplacer en cherchant un autre avis ?"
+    },
+    "17": {
+      "c": "Qu'est-ce qui est précisé ? La royauté revient à David. Une parole antérieure annonçait le transfert sans donner ce nom à Saül; le verset l'énonce maintenant.",
+      "ch": "1 Samuel 15:28 : la royauté était annoncée comme donnée à un autre.",
+      "auj": "Comment prendre au sérieux une conséquence annoncée avant d'en connaître tous les détails ?"
+    },
+    "18": {
+      "c": "À quoi la parole rattache-t-elle la situation de Saül ? À une désobéissance déjà racontée pendant son règne. C'est l'explication donnée dans ce récit ancien, non un mandat contemporain de violence.",
+      "ch": "1 Samuel 15:22 : Samuel avait opposé l'obéissance aux sacrifices présentés par Saül.",
+      "auj": "Quelle responsabilité précise dois-je reconnaître au lieu de me réfugier dans les apparences ?"
+    },
+    "19": {
+      "c": "Jusqu'où s'étend la mauvaise nouvelle ? Elle ne concerne pas seulement le roi mais aussi sa famille et le peuple. Le passage annonce leur sort sans expliquer la culpabilité individuelle de chacun.",
+      "ch": "1 Samuel 31:2,6–7 : le récit final rapporte des pertes dans sa famille et au-delà.",
+      "auj": "Qui pourrait subir les conséquences d'une mauvaise décision sans en être responsable ?"
+    },
+    "20": {
+      "c": "Pourquoi mentionner aussi la faim ? Saül est effrayé et épuisé; le récit tient ensemble le choc des paroles et l'état du corps.",
+      "ch": "1 Samuel 28:22 : la femme répond d'abord au manque de force.",
+      "auj": "Devant un proche bouleversé, quel besoin physique élémentaire puis-je vérifier ?"
+    },
+    "21": {
+      "c": "Pourquoi la femme rappelle-t-elle le risque pris ? Elle fait entendre sa propre situation face au roi avant de lui demander à son tour de l'écouter.",
+      "ch": "1 Samuel 28:9 : sa crainte pour sa vie avait été exprimée avant la consultation.",
+      "auj": "Quel risque pris pour moi gagnerais-je à reconnaître ouvertement ?"
+    },
+    "22": {
+      "c": "Que peut offrir la femme qu'un discours ne peut pas donner ? De quoi reprendre des forces pour repartir. Elle ne modifie pas l'annonce et répond à un besoin concret de Saül.",
+      "ch": "1 Rois 19:5–8 : de la nourriture répond aussi à l'épuisement d'Élie.",
+      "auj": "Quel geste matériel serait plus utile qu'une explication à une personne à bout ?"
+    },
+    "23": {
+      "c": "Qui Saül finit-il par écouter ? Ses serviteurs et la femme. Son premier refus ne clôt pas l'échange; il accueille leur aide pour manger.",
+      "ch": "1 Samuel 28:22 : la demande portait précisément sur l'écoute et la nourriture.",
+      "auj": "Sur quel besoin concret puis-je accepter l'aide de personnes qui le voient plus clairement que moi ?"
+    },
+    "24": {
+      "c": "Que montre la préparation du repas ? Ce que la femme avait proposé devient une aide concrète et généreuse. Le récit ne transforme pas pour autant sa pratique précédente en modèle.",
+      "ch": "1 Samuel 28:25 : le repas est partagé avec les serviteurs également.",
+      "auj": "Quelle aide précise puis-je préparer plutôt que simplement promettre ?"
+    },
+    "25": {
+      "c": "Que résout le repas ? Il donne des forces à Saül et à ses serviteurs avant leur départ. Il ne change pas la parole difficile entendue plus tôt.",
+      "ch": "1 Samuel 28:20 : Saül était à terre et sans forces.",
+      "auj": "Quelle petite amélioration puis-je recevoir même si le problème de fond demeure ?"
+    }
+  },
+  "29": {
+    "1": {
+      "c": "Quel récit reprend ici ? Après la scène privée de Saül, le livre revient à l'affrontement entre les deux peuples et au problème de la place de David.",
+      "ch": "1 Samuel 28:1 : Akisch avait associé David à son engagement.",
+      "auj": "Quelle question laissée ouverte précédemment ce changement de scène me fait-il reprendre ?"
+    },
+    "2": {
+      "c": "Avec quel groupe David est-il vu ? Il accompagne Akisch avec ses hommes. Cette présence publique rend visible le lien qui va être contesté par les autres chefs.",
+      "ch": "1 Samuel 29:3 : les chefs demandent pourquoi ces Hébreux sont là.",
+      "auj": "Quelle alliance visible pourrait faire croire à un accord que je n'ai pas formulé ?"
+    },
+    "3": {
+      "c": "Pourquoi la réponse d'Akisch ne suffit-elle pas ? Il défend David sur la base de son expérience personnelle. Les chefs s'inquiètent plutôt de l'ancienne appartenance de David, qu'Akisch rappelle lui-même.",
+      "ch": "1 Samuel 29:4 : les chefs refusent de s'en remettre à son appréciation.",
+      "auj": "Quels éléments différents deux personnes utilisent-elles pour évaluer la même confiance ?"
+    },
+    "4": {
+      "c": "Le soupçon prouve-t-il que David s'apprêtait à trahir ? Non. Les chefs décrivent le risque qu'ils redoutent et exigent son départ; le narrateur ne confirme pas une intention secrète.",
+      "ch": "1 Samuel 29:8 : la protestation de David ne dévoile pas non plus ses intentions.",
+      "auj": "Comment prendre une précaution sans présenter mon soupçon comme une faute avérée ?"
+    },
+    "5": {
+      "c": "Pourquoi citer un chant ancien ? La réputation qui distinguait David en Israël nourrit maintenant la méfiance des Philistins. Une même louange peut produire des effets opposés.",
+      "ch": "1 Samuel 18:6–9 : cette chanson avait déjà modifié le regard de Saül.",
+      "auj": "Quel récit sur ma réputation dit plus que les faits dont disposent ceux qui le répètent ?"
+    },
+    "6": {
+      "c": "Est-ce un verdict du narrateur sur tous les actes de David ? Non : c'est l'évaluation d'Akisch, liée à ce qu'il croit connaître. Elle n'efface ni la méfiance des chefs ni ce que le lecteur a appris en amont.",
+      "ch": "1 Samuel 27:10–12 : Akisch tirait une conclusion de rapports trompeurs.",
+      "auj": "Quand je loue quelqu'un, comment préciser ce que je connais réellement de lui ?"
+    },
+    "7": {
+      "c": "Akisch accuse-t-il David d'une faute ? Il le renvoie sans l'accuser et explique sa décision par l'opposition des princes. Le départ est voulu sans rupture ouverte entre les deux hommes.",
+      "ch": "1 Samuel 29:6 : Akisch avait distingué son avis de celui des chefs.",
+      "auj": "Comment me retirer d'un projet sans alimenter l'hostilité ?"
+    },
+    "8": {
+      "c": "Que demande David à Akisch ? Il sollicite une raison qui lui soit personnellement imputable. Le récit rapporte sa protestation sans dire ce qu'il aurait fait si les chefs avaient accepté sa présence.",
+      "ch": "1 Samuel 29:9 : Akisch répète que les chefs ont décidé autrement.",
+      "auj": "Comment demander le motif d'une exclusion sans supposer la réponse ?"
+    },
+    "9": {
+      "c": "La comparaison change-t-elle la décision ? Non. Le compliment est prononcé par Akisch, mais la position des chefs s'impose malgré sa confiance personnelle.",
+      "ch": "1 Samuel 29:4 : les chefs avaient fixé leur refus.",
+      "auj": "Puis-je reconnaître la valeur de quelqu'un tout en expliquant une décision que je ne contrôle pas ?"
+    },
+    "10": {
+      "c": "Le départ ne concerne-t-il que David ? Non : Akisch y inclut ceux venus avec lui. La mesure règle la place de tout le groupe, pas la seule relation des deux chefs.",
+      "ch": "1 Samuel 29:11 : David et ses hommes repartent ensemble.",
+      "auj": "Quand je transmets une décision, ai-je identifié toutes les personnes concernées ?"
+    },
+    "11": {
+      "c": "Quelle bifurcation clôt le chapitre ? David et ses hommes repartent et ne rejoignent pas le conflit contre Israël. Le récit n'appelle pas explicitement cette bifurcation une intervention divine.",
+      "ch": "1 Samuel 30:1 : leur retour les confronte à une nouvelle crise à Tsiklag.",
+      "auj": "Quand une porte se ferme, quelle responsabilité réelle m'attend ailleurs ?"
+    }
+  },
+  "30": {
+    "1": {
+      "c": "Que trouve David au retour ? Le refuge qu'il avait reçu n'est plus intact. Le verset fait basculer la question de sa place auprès d'Akisch vers celle des familles absentes.",
+      "ch": "1 Samuel 27:6 : Akisch avait donné cette ville à David.",
+      "auj": "Quelle personne appeler en premier si le lieu où je me croyais en sécurité ne l'est plus ?"
+    },
+    "2": {
+      "c": "Que sait déjà le lecteur ? Les habitants ont été emmenés captifs, et le texte distingue cette épreuve de leur mort. David découvre la situation dans le verset suivant.",
+      "ch": "1 Samuel 30:19 : les captifs sont finalement retrouvés, du petit au grand.",
+      "auj": "Quelle différence y a-t-il entre prendre au sérieux une disparition et présumer son issue ?"
+    },
+    "3": {
+      "c": "Qu'est-ce qui rend la perte concrète ? Le récit distingue les proches enlevés des dégâts à la ville : il ne s'agit pas seulement de rebâtir un lieu.",
+      "ch": "1 Samuel 30:4 : l'absence des familles donne lieu à des pleurs collectifs.",
+      "auj": "Qui faut-il d'abord retrouver ou rassurer quand tout le monde regarde les dégâts matériels ?"
+    },
+    "4": {
+      "c": "David exige-t-il de ses hommes qu'ils restent impassibles ? Non : il pleure avec eux jusqu'à l'épuisement. La suite ne traite pas cette douleur comme un manque de courage.",
+      "ch": "Romains 12:15 : pleurer avec ceux qui pleurent.",
+      "auj": "Avec qui puis-je reconnaître une peine sans chercher à l'écourter ?"
+    },
+    "5": {
+      "c": "Pourquoi redonner le nom d'Achinoam et d'Abigaïl ? David n'observe pas seulement le malheur des autres; celles qui partageaient son foyer sont absentes aussi.",
+      "ch": "1 Samuel 27:3 : les deux femmes sont déjà nommées lors de l'installation.",
+      "auj": "Quelle personne mérite d'être nommée dans un récit où je ne parle que d'un groupe ?"
+    },
+    "6": {
+      "c": "Ce courage efface-t-il l'angoisse ? Non : David pleure, fait face à la colère des siens et cherche son appui en Dieu. Reprendre courage décrit un mouvement au milieu de l'épreuve.",
+      "ch": "1 Samuel 30:7–8 : il demande ensuite une direction au lieu de décider dans la précipitation.",
+      "auj": "Quel petit geste de foi est possible au milieu de mon angoisse, sans la nier ?"
+    },
+    "7": {
+      "c": "Pourquoi David lui demande-t-il l'éphod ? Dans ce récit, ce prêtre apporte l'objet associé à la consultation de Dieu. David passe du courage retrouvé à une demande de direction.",
+      "ch": "1 Samuel 23:6,9–12 : Abiathar et l'éphod étaient déjà associés à une consultation.",
+      "auj": "Quel conseil solide puis-je chercher avant de réagir à chaud ?"
+    },
+    "8": {
+      "c": "Que demande David et que reçoit-il ? Il demande si la délivrance recherchée est possible et reçoit une réponse dans cette crise précise. Ce n'est pas une garantie de succès pour toute entreprise.",
+      "ch": "1 Samuel 30:18–19 : le récit relate ensuite la délivrance annoncée.",
+      "auj": "Comment formuler à Dieu ma question précise sans présumer sa réponse ?"
+    },
+    "9": {
+      "c": "Pourquoi signaler l'arrêt de certains ? Le récit distingue les personnes qui continuent de celles qui restent en arrière. Cette différence deviendra le centre d'un débat sur l'équité.",
+      "ch": "1 Samuel 30:24 : l'arrêt ne les privera pas d'une part.",
+      "auj": "Qui risque d'être oublié parce qu'il ne peut pas continuer au rythme du groupe ?"
+    },
+    "10": {
+      "c": "Que dit le texte sur ceux qui s'arrêtent ? Il indique leur épuisement, non un refus d'aider. Leur limite physique ne sera pas un motif d'exclusion chez David.",
+      "ch": "1 Samuel 30:21 : David ira leur demander comment ils vont.",
+      "auj": "Quelle limite de quelqu'un ai-je prise trop vite pour un manque de bonne volonté ?"
+    },
+    "11": {
+      "c": "Que font les hommes avant de connaître toute son histoire ? Ils conduisent cet homme vers David, lui donnent à manger et à boire. Le premier geste répond à sa faiblesse.",
+      "ch": "1 Samuel 30:13 : son identité et son abandon seront précisés après les soins.",
+      "auj": "Comment puis-je aider avant de savoir si la personne pourra me rendre service ?"
+    },
+    "12": {
+      "c": "Pourquoi détailler sa reprise de forces ? Le récit marque l'effet concret du soin reçu avant de lui rendre la parole. Il ne commence pas par lui soutirer des informations.",
+      "ch": "Luc 10:33–34 : le Samaritain répond d'abord au besoin du blessé.",
+      "auj": "Quel soin simple permettrait à une personne épuisée de retrouver assez de force pour parler ?"
+    },
+    "13": {
+      "c": "Pourquoi était-il seul ? Il explique que son maître l'a laissé quand il a été malade. Le verset cite son témoignage et ne lui attribue aucune responsabilité dans cet abandon.",
+      "ch": "1 Samuel 30:15 : il ne veut pas être rendu à ce maître.",
+      "auj": "Qui pourrait être laissé de côté quand sa maladie empêche de rendre le service attendu ?"
+    },
+    "14": {
+      "c": "Qu'apporte le témoignage sur Tsiklag ? Le jeune homme rattache l'événement qu'ils viennent de découvrir au groupe auquel il était lié. Le texte ne détaille pas le degré de liberté qu'il avait dans ce groupe.",
+      "ch": "1 Samuel 30:13 : il vient de se présenter comme serviteur d'un Amalécite.",
+      "auj": "Comment écouter un témoin sans décider à sa place ce qu'il pouvait refuser ?"
+    },
+    "15": {
+      "c": "Pourquoi le jeune homme pose-t-il des conditions ? Il veut être protégé d'une violence immédiate et d'un retour auprès de celui qui l'a abandonné. Sa sécurité compte avant l'aide qu'il peut apporter.",
+      "ch": "Deutéronome 23:15–16 : la loi protège un esclave réfugié contre la remise à son maître.",
+      "auj": "Quelles garanties faut-il à une personne avant de lui demander de coopérer ?"
+    },
+    "16": {
+      "c": "Quel contraste le narrateur établit-il ? Ce que le groupe fête comme un gain correspond à des pertes subies ailleurs. Juda et le pays philistin sont tous deux cités comme lésés.",
+      "ch": "1 Samuel 30:4 : la même histoire avait été racontée depuis les pleurs de ceux qui avaient perdu leurs proches.",
+      "auj": "Quel coût pour autrui puis-je oublier quand une victoire est célébrée de mon côté ?"
+    },
+    "17": {
+      "c": "Est-ce un récit d'anéantissement sans exception ? Non : il annonce l'issue de l'affrontement sans dire qu'il n'y eut aucun survivant. Le point suivant est le retour des captifs, pas une méthode de combat à imiter.",
+      "ch": "1 Samuel 30:18 : la narration passe à la délivrance des victimes.",
+      "auj": "Quel résultat humain mérite que je le mette au premier plan plutôt que la violence qui le précède ?"
+    },
+    "18": {
+      "c": "Pourquoi les nommer comme groupe dans le sauvetage ? Leur retour répond à l'annonce de leur disparition au v. 5. David retrouve celles de sa maison au milieu d'une délivrance plus large.",
+      "ch": "1 Samuel 30:5 : Achinoam et Abigaïl avaient été emmenées.",
+      "auj": "Quand j'annonce une bonne issue, quelles personnes puis-je nommer pour qu'elles ne se perdent pas dans un bilan général ?"
+    },
+    "19": {
+      "c": "Que recouvre « tout » ? Le verset passe des plus petits aux plus grands et des personnes aux biens perdus. Il ne décrit pas une récupération partielle ou limitée aux chefs.",
+      "ch": "1 Samuel 30:2 : la capture touchait petits et grands.",
+      "auj": "Pour vérifier qu'une réparation est complète, quelle personne peu visible dois-je inclure ?"
+    },
+    "20": {
+      "c": "Qui appelle cela « le butin de David » ? Ceux du groupe qui le conduisent, et non David dans cette phrase. La suite déplace l'accent de son seul nom vers une distribution plus large.",
+      "ch": "1 Samuel 30:23–24 : David attribue le don à Dieu et en partage les bénéfices.",
+      "auj": "Quand un succès porte le nom d'une seule personne, quelles autres contributions dois-je rappeler ?"
+    },
+    "21": {
+      "c": "Quel premier geste David fait-il envers ceux restés au torrent ? Il demande de leurs nouvelles. Il ne commence pas la rencontre par un reproche ou un calcul de mérite.",
+      "ch": "1 Samuel 30:10 : le narrateur a expliqué leur arrêt par l'épuisement.",
+      "auj": "À qui puis-je d'abord demander comment il va avant de parler de résultats ?"
+    },
+    "22": {
+      "c": "Quel raisonnement le narrateur met-il en cause ? Certains veulent réserver le partage à ceux qui les ont accompagnés et exclure les autres. Le désaccord porte sur la part commune, pas sur le retour des proches.",
+      "ch": "1 Samuel 30:24 : la réponse impose la même part.",
+      "auj": "Qui serait injustement exclu si je ne récompensais que les contributions les plus visibles ?"
+    },
+    "23": {
+      "c": "Pourquoi David dit-il « nous » ? Il voit le résultat comme un don et une protection reçus collectivement. Cette reconnaissance motive son refus de réserver le bénéfice à son cercle immédiat.",
+      "ch": "1 Corinthiens 4:7 : Paul demande ce que l'on possède sans l'avoir reçu.",
+      "auj": "Quel bénéfice reçu ai-je traité comme une réussite uniquement personnelle ?"
+    },
+    "24": {
+      "c": "Comment sont traitées les fonctions différentes ? David n'efface pas leurs différences, mais affirme l'égalité de la part de ceux qui sont restés et de ceux qui sont partis.",
+      "ch": "1 Corinthiens 12:22–25 : les membres apparemment plus faibles ont leur place dans le corps.",
+      "auj": "Quel rôle discret pourrais-je reconnaître à égalité dans notre prochain bilan ?"
+    },
+    "25": {
+      "c": "Pourquoi fixer l'accord dans la durée ? Le narrateur présente la décision comme un précédent israélite en matière de partage, non comme une faveur ponctuelle ni un ordre de combattre aujourd'hui.",
+      "ch": "1 Samuel 30:22 : la règle répond à un refus précis de partager.",
+      "auj": "Quel principe équitable gagnerait à être fixé avant que le même désaccord revienne ?"
+    },
+    "26": {
+      "c": "À qui le partage s'étend-il ? David envoie aussi des présents aux anciens de Juda. Sa formule interprète la délivrance; elle ne nous autorise pas à traiter nos adversaires d'ennemis de Dieu.",
+      "ch": "1 Samuel 30:27–31 : la liste des villes précise ce cercle de destinataires.",
+      "auj": "Quelle communauté au-delà de mon équipe pourrait bénéficier d'une réussite partagée ?"
+    },
+    "27": {
+      "c": "Pourquoi nommer Jatthir plutôt qu'évoquer seulement Juda ? La liste rend visibles des communautés particulières dans le partage. Elle n'explique pas séparément la raison de chaque choix.",
+      "ch": "Josué 15:48 : Jatthir avait été mentionnée parmi les villes de Juda.",
+      "auj": "Dans mes remerciements, quel petit lieu gagnerait à être cité par son nom ?"
+    },
+    "28": {
+      "c": "Ce verset ne fait-il que répéter le précédent ? Il poursuit la liste et y inclut notamment Eschthemoa. L'étendue du réseau apparaît par accumulation plutôt que par une déclaration abstraite.",
+      "ch": "Josué 21:14 : Eschthemoa apparaît aussi parmi les villes attribuées aux prêtres.",
+      "auj": "Sur quelle liste puis-je vérifier les destinataires au lieu de supposer que tout le monde est inclus ?"
+    },
+    "29": {
+      "c": "Qu'est-ce qui change dans la manière de nommer les destinataires ? Après des noms de villes, le texte désigne ici des villes par le nom de leurs groupes, dont les Kéniens. Il ne les confond pas avec les Amalécites.",
+      "ch": "1 Samuel 15:6 : les Kéniens avaient été distingués des Amalécites.",
+      "auj": "Quels groupes voisins suis-je tenté de mettre ensemble alors qu'ils ont une histoire différente ?"
+    },
+    "30": {
+      "c": "Que permet cette dernière série de noms avant Hébron ? Elle rappelle que le partage ne s'arrête pas aux centres les plus connus. Horma est citée sans recevoir ici de récit particulier.",
+      "ch": "Josué 15:30 : Horma figure dans la liste des villes de Juda.",
+      "auj": "Quelle communauté moins connue mérite d'être incluse au même titre que les grandes ?"
+    },
+    "31": {
+      "c": "Pourquoi Hébron ressort-elle en fin de liste pour le lecteur ? La ville deviendra un lieu important de la vie de David. Ici elle reçoit un présent avec les lieux déjà fréquentés, et le texte ne prétend pas dévoiler un calcul politique.",
+      "ch": "2 Samuel 2:1–4 : David s'établira à Hébron et y sera oint roi de Juda.",
+      "auj": "Quel lien puis-je entretenir avec un lieu qui m'a accueilli, sans attendre une contrepartie ?"
+    }
+  },
+  "31": {
+    "1": {
+      "c": "Pourquoi le récit revient-il au conflit d'Israël ? Après le retour des familles de David, le livre relate l'issue très différente de la crise de Saül. La défaite touche des personnes, pas seulement une couronne.",
+      "ch": "2 Samuel 1:21 : David évoquera le lieu dans sa lamentation.",
+      "auj": "Dans un bilan, quelle perte humaine dois-je nommer avant de parler de changement de pouvoir ?"
+    },
+    "2": {
+      "c": "Pourquoi donner les noms des fils ? Le récit distingue leurs morts de celle de Saül et rappelle que le drame atteint aussi une famille. Jonathan est celui dont l'amitié avec David avait été racontée.",
+      "ch": "2 Samuel 1:26 : David pleure personnellement Jonathan.",
+      "auj": "Comment reconnaître la singularité d'une personne dans un malheur qui touche tout un groupe ?"
+    },
+    "3": {
+      "c": "Que fait ce verset dans le récit ? Du sort des fils, il passe à Saül lui-même, gravement atteint. Le texte resserre le regard sur sa vulnérabilité plutôt que sur son titre royal.",
+      "ch": "1 Samuel 31:4 : Saül exprime ensuite sa crainte de subir des outrages.",
+      "auj": "Comment puis-je voir la vulnérabilité d'une personne quand sa fonction me la cachait ?"
+    },
+    "4": {
+      "c": "Quel refus est raconté ? L'homme auprès de Saül refuse de participer à sa demande de mort. Saül met ensuite fin à ses jours; la scène est une tragédie, non un exemple de loyauté ni un choix à suivre.",
+      "ch": "2 Samuel 1:11–12 : David et ses hommes répondent par le deuil.",
+      "auj": "Quelle personne de confiance ou quel service d'urgence pourrais-je appeler si quelqu'un me dit qu'il risque de se faire du mal ?"
+    },
+    "5": {
+      "c": "Le récit explique-t-il entièrement ce second décès ? Non. Il lie l'acte de cet homme à la découverte de la mort de Saül, sans prétendre décrire tout ce qui se passe en lui ni recommander son exemple.",
+      "ch": "1 Samuel 31:6 : les morts sont ensuite récapitulées ensemble.",
+      "auj": "À qui puis-je offrir une présence concrète après une perte sans croire connaître toutes ses réactions ?"
+    },
+    "6": {
+      "c": "Pourquoi récapituler après avoir raconté chaque perte ? Le verset fait sentir le choc qui atteint ensemble la maison de Saül et ses proches. Il ne faut pas en conclure que Saül n'a plus aucun fils vivant.",
+      "ch": "2 Samuel 2:8–9 : Isch-Boscheth, fils de Saül, apparaît ensuite vivant.",
+      "auj": "Quand j'entends une formule collective dans un récit, quels éléments dois-je vérifier avant de la généraliser ?"
+    },
+    "7": {
+      "c": "Quelle autre conséquence la défaite entraîne-t-elle ? Des habitants quittent leurs villes, où les Philistins s'installent. Le passage élargit la scène au déplacement de personnes qui n'ont pas choisi la bataille.",
+      "ch": "2 Samuel 4:4 : ailleurs, le bouleversement atteint aussi un enfant de la famille de Saül.",
+      "auj": "Comment tenir compte des personnes déplacées quand je raconte un conflit surtout par ses dirigeants ?"
+    },
+    "8": {
+      "c": "Que découvrent les Philistins ? La mort du roi et de ses fils est désormais constatée par leurs adversaires. La suite va montrer ce que les vainqueurs en font publiquement.",
+      "ch": "1 Samuel 31:9 : le message passe ensuite au pays philistin.",
+      "auj": "Qu'est-ce qui distingue constater une mort et se servir de cette nouvelle ?"
+    },
+    "9": {
+      "c": "Pour qui est-ce une « bonne nouvelle » ? La formule adopte ici le point de vue des vainqueurs et la nouvelle est annoncée jusque dans leurs sanctuaires. David, lui, la traite comme un motif de deuil.",
+      "ch": "2 Samuel 1:20 : David refuse précisément que les villes philistines se réjouissent de la nouvelle.",
+      "auj": "Comment raconter l'issue d'un conflit sans reprendre le langage triomphant d'un seul camp ?"
+    },
+    "10": {
+      "c": "Pourquoi citer un sanctuaire et une ville ? Le sort de Saül est utilisé pour porter un message religieux et public. Le texte rapporte cette mise en scène sans l'approuver.",
+      "ch": "1 Samuel 5:2–4 : l'arche avait aussi été placée dans un sanctuaire philistin, sans que cela tranche la question de Dieu.",
+      "auj": "Quelle limite dois-je poser quand on veut humilier quelqu'un pour renforcer la réputation de mon groupe ?"
+    },
+    "11": {
+      "c": "Pourquoi cette ville est-elle nommée au moment de la nouvelle ? Le livre avait raconté son secours sous Saül. Ce passé éclaire pourquoi sa population revient dans le récit, sans transformer la reconnaissance en ordre pour tous.",
+      "ch": "1 Samuel 11:9–11 : Jabès avait reçu le secours annoncé sous Saül.",
+      "auj": "Pour quel bien reçu puis-je exprimer ma reconnaissance sans effacer les défauts de la personne ?"
+    },
+    "12": {
+      "c": "Quelle est la portée du geste des hommes de Jabès ? Ils prennent soin des dépouilles du roi et de ses fils au lieu de laisser l'humiliation publique être le dernier mot. Le texte rapporte leur action sans en faire un modèle d'intervention risquée.",
+      "ch": "2 Samuel 2:5 : David salue la bienveillance de Jabès envers Saül.",
+      "auj": "Quel geste sûr puis-je poser pour préserver la dignité d'une famille en deuil ?"
+    },
+    "13": {
+      "c": "Sur quelle image le livre se ferme-t-il ? Sur des personnes qui ensevelissent les morts et leur consacrent un temps de deuil. La chute de Saül n'empêche pas qu'il soit pleuré.",
+      "ch": "2 Samuel 1:11–12 : David et ses hommes jeûnent aussi à la nouvelle.",
+      "auj": "Quel temps ou quel geste de mémoire puis-je offrir plutôt que demander à quelqu'un de tourner la page ?"
     }
   }
 }

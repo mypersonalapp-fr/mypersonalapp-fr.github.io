@@ -69786,5 +69786,437 @@
       "tr": "ledorotekhem",
       "note": "Hébreu : « pour vos générations », c’est-à-dire pour celles qui succéderont au peuple à qui Moïse parle."
     }
+  ],
+  "2:4:1": [
+    {
+      "fr": "parla à Moïse",
+      "heb": "וַיְדַבֵּר",
+      "tr": "vayedabber",
+      "note": "Hébreu : « et il parla », formule qui ouvre ici une nouvelle parole de Dieu."
+    }
+  ],
+  "2:4:2": [
+    {
+      "fr": "involontairement",
+      "heb": "בִשְׁגָגָה",
+      "tr": "vishgagah",
+      "note": "Hébreu : « par inadvertance », sans désobéissance délibérée dans le cas décrit."
+    }
+  ],
+  "2:4:3": [
+    {
+      "fr": "ayant reçu l'onction",
+      "heb": "הַכֹּהֵן הַמָּשִׁיחַ",
+      "tr": "hakkohen hammashiaḥ",
+      "note": "Hébreu : « le prêtre oint », celui que l’huile a marqué pour sa fonction."
+    }
+  ],
+  "2:4:4": [
+    {
+      "fr": "à l'entrée de la tente d'assignation",
+      "heb": "פֶּתַח אֹהֶל מוֹעֵד",
+      "tr": "petaḥ ohel mo‘ed",
+      "note": "Hébreu : « entrée de la tente de la rencontre »."
+    }
+  ],
+  "2:4:5": [
+    {
+      "fr": "dans la tente d'assignation",
+      "heb": "אֶל אֹהֶל מוֹעֵד",
+      "tr": "el ohel mo‘ed",
+      "note": "Hébreu : « vers la tente de la rencontre », avec une préposition qui marque le mouvement."
+    }
+  ],
+  "2:4:6": [
+    {
+      "fr": "sept fois",
+      "heb": "שֶׁבַע פְּעָמִים",
+      "tr": "sheva‘ pe‘amim",
+      "note": "Hébreu : « sept fois », nombre indiqué pour les aspersions de ce rite."
+    }
+  ],
+  "2:4:7": [
+    {
+      "fr": "l'autel des parfums odoriférants",
+      "heb": "מִזְבַּח קְטֹרֶת הַסַּמִּים",
+      "tr": "mizbaḥ qetoret hassammim",
+      "note": "Hébreu : « autel de l’encens aromatique », celui de l’intérieur de la tente."
+    }
+  ],
+  "2:4:8": [
+    {
+      "fr": "du taureau expiatoire",
+      "heb": "פַּר הַחַטָּאת",
+      "tr": "par haḥattat",
+      "note": "Hébreu : « taureau du sacrifice pour le péché » ; ḥattat peut nommer le péché ou le sacrifice qui y répond."
+    }
+  ],
+  "2:4:9": [
+    {
+      "fr": "les deux rognons",
+      "heb": "שְׁתֵּי הַכְּלָיֹת",
+      "tr": "shete hakkelayot",
+      "note": "Hébreu : « les deux reins » ; la Segond utilise ici le mot « rognons »."
+    }
+  ],
+  "2:4:10": [
+    {
+      "fr": "comme on les enlève du taureau",
+      "heb": "כַּאֲשֶׁר יוּרַם",
+      "tr": "ka’asher yuram",
+      "note": "Hébreu : « comme on le prélève », expression qui compare le geste aux instructions précédentes."
+    }
+  ],
+  "2:4:11": [
+    {
+      "fr": "la peau du taureau",
+      "heb": "עוֹר הַפָּר",
+      "tr": "‘or happar",
+      "note": "Hébreu : « la peau du taureau », le premier élément de la liste de ce qui reste."
+    }
+  ],
+  "2:4:12": [
+    {
+      "fr": "hors du camp",
+      "heb": "מִחוּץ לַמַּחֲנֶה",
+      "tr": "miḥuts lammaḥaneh",
+      "note": "Hébreu : « à l’extérieur du camp », dans un lieu qualifié de pur par le verset."
+    }
+  ],
+  "2:4:13": [
+    {
+      "fr": "toute l'assemblée d'Israël",
+      "heb": "כָּל עֲדַת יִשְׂרָאֵל",
+      "tr": "kol ‘adat Yisra’el",
+      "note": "Hébreu : « toute la communauté d’Israël », le groupe considéré dans ce cas."
+    }
+  ],
+  "2:4:14": [
+    {
+      "fr": "vienne à être découvert",
+      "heb": "וְנוֹדְעָה",
+      "tr": "venode‘ah",
+      "note": "Hébreu : « et elle devient connue », à propos de la faute."
+    }
+  ],
+  "2:4:15": [
+    {
+      "fr": "Les anciens d'Israël",
+      "heb": "זִקְנֵי הָעֵדָה",
+      "tr": "ziqne ha‘edah",
+      "note": "Hébreu : « les anciens de la communauté », les responsables qui agissent ici publiquement."
+    }
+  ],
+  "2:4:16": [
+    {
+      "fr": "apportera du sang",
+      "heb": "וְהֵבִיא",
+      "tr": "vehevi",
+      "note": "Hébreu : « et il apportera », verbe dont le sujet est ici le prêtre oint."
+    }
+  ],
+  "2:4:17": [
+    {
+      "fr": "en face du voile",
+      "heb": "פְּנֵי הַפָּרֹכֶת",
+      "tr": "pene happarokhet",
+      "note": "Hébreu : « la face du voile », la surface devant laquelle se tient le prêtre."
+    }
+  ],
+  "2:4:18": [
+    {
+      "fr": "au pied de l'autel des holocaustes",
+      "heb": "יְסוֹד מִזְבַּח הָעֹלָה",
+      "tr": "yesod mizbaḥ ha‘olah",
+      "note": "Hébreu : « base de l’autel de l’holocauste »."
+    }
+  ],
+  "2:4:19": [
+    {
+      "fr": "toute la graisse du taureau",
+      "heb": "כָּל חֶלְבּוֹ",
+      "tr": "kol ḥelbo",
+      "note": "Hébreu : « toute sa graisse », dans le périmètre des portions réservées au rite."
+    }
+  ],
+  "2:4:20": [
+    {
+      "fr": "il leur sera pardonné",
+      "heb": "וְנִסְלַח לָהֶם",
+      "tr": "venislaḥ lahem",
+      "note": "Hébreu : « et il leur sera pardonné », formule au pluriel pour l’assemblée."
+    }
+  ],
+  "2:4:21": [
+    {
+      "fr": "pour l'assemblée",
+      "heb": "חַטַּאת הַקָּהָל",
+      "tr": "ḥattat haqqahal",
+      "note": "Hébreu : « sacrifice pour le péché de l’assemblée », titre donné à ce cas."
+    }
+  ],
+  "2:4:22": [
+    {
+      "fr": "un chef",
+      "heb": "נָשִׂיא",
+      "tr": "nasi",
+      "note": "Hébreu : « chef » ou « responsable », sans désigner ici nécessairement un roi."
+    }
+  ],
+  "2:4:23": [
+    {
+      "fr": "vienne à découvrir le péché",
+      "heb": "הוֹדַע אֵלָיו",
+      "tr": "hoda‘ elav",
+      "note": "Hébreu : « cela lui a été fait connaître » ; la forme n’indique pas ici qui l’informe."
+    }
+  ],
+  "2:4:24": [
+    {
+      "fr": "C'est un sacrifice d'expiation",
+      "heb": "חַטָּאת הוּא",
+      "tr": "ḥattat hu",
+      "note": "Hébreu : « c’est un sacrifice pour le péché », traduction du nom du rite dans ce contexte."
+    }
+  ],
+  "2:4:25": [
+    {
+      "fr": "sur les cornes de l'autel des holocaustes",
+      "heb": "קַרְנֹת מִזְבַּח הָעֹלָה",
+      "tr": "qarnot mizbaḥ ha‘olah",
+      "note": "Hébreu : « cornes de l’autel de l’holocauste », les saillies de ses angles."
+    }
+  ],
+  "2:4:26": [
+    {
+      "fr": "il lui sera pardonné",
+      "heb": "וְנִסְלַח לוֹ",
+      "tr": "venislaḥ lo",
+      "note": "Hébreu : « et il lui sera pardonné », au singulier pour le chef."
+    }
+  ],
+  "2:4:27": [
+    {
+      "fr": "quelqu'un du peuple",
+      "heb": "מֵעַם הָאָרֶץ",
+      "tr": "me‘am ha’arets",
+      "note": "Hébreu : « parmi le peuple du pays », une personne de la population, sans la fonction particulière des cas précédents."
+    }
+  ],
+  "2:4:28": [
+    {
+      "fr": "une femelle sans défaut",
+      "heb": "תְּמִימָה נְקֵבָה",
+      "tr": "temimah neqevah",
+      "note": "Hébreu : « sans défaut, femelle », dans cet ordre en hébreu."
+    }
+  ],
+  "2:4:29": [
+    {
+      "fr": "sur la tête de la victime expiatoire",
+      "heb": "רֹאשׁ הַחַטָּאת",
+      "tr": "rosh haḥattat",
+      "note": "Hébreu : « tête de l’offrande pour le péché » ; « victime » désigne ici l’animal du rite."
+    }
+  ],
+  "2:4:30": [
+    {
+      "fr": "au pied de l'autel",
+      "heb": "יְסוֹד הַמִּזְבֵּחַ",
+      "tr": "yesod hammizbeaḥ",
+      "note": "Hébreu : « base de l’autel », celui des holocaustes nommé juste avant."
+    }
+  ],
+  "2:4:31": [
+    {
+      "fr": "d'une agréable odeur",
+      "heb": "לְרֵיחַ נִיחֹחַ",
+      "tr": "lereaḥ niḥoaḥ",
+      "note": "Hébreu : « pour un parfum agréable », formule d’accueil de l’offrande dans le langage du culte."
+    }
+  ],
+  "2:4:32": [
+    {
+      "fr": "un agneau",
+      "heb": "כֶּבֶשׂ",
+      "tr": "keves",
+      "note": "Hébreu : « agneau » ou « mouton », ici suivi de la précision qu’il s’agit d’une femelle."
+    }
+  ],
+  "2:4:33": [
+    {
+      "fr": "dans le lieu où l'on égorge les holocaustes",
+      "heb": "בִּמְקוֹם אֲשֶׁר יִשְׁחַט אֶת הָעֹלָה",
+      "tr": "bimqom asher yishḥat et ha‘olah",
+      "note": "Hébreu : « à l’endroit où l’on égorge l’holocauste », un repère de lieu."
+    }
+  ],
+  "2:4:34": [
+    {
+      "fr": "avec son doigt",
+      "heb": "בְּאֶצְבָּעוֹ",
+      "tr": "be’etsba‘o",
+      "note": "Hébreu : « avec son doigt », avec un pronom qui renvoie au prêtre."
+    }
+  ],
+  "2:4:35": [
+    {
+      "fr": "il lui sera pardonné",
+      "heb": "וְנִסְלַח לוֹ",
+      "tr": "venislaḥ lo",
+      "note": "Hébreu : « et il lui sera pardonné », même formule que pour la chèvre et pour le chef."
+    }
+  ],
+  "2:5:1": [
+    {
+      "fr": "comme témoin",
+      "heb": "וְהוּא עֵד",
+      "tr": "vehu ‘ed",
+      "note": "Hébreu : « et lui est témoin » ; la règle vise une personne qui a vu ou sait quelque chose."
+    }
+  ],
+  "2:5:2": [
+    {
+      "fr": "sans s'en apercevoir",
+      "heb": "וְנֶעְלַם מִמֶּנּוּ",
+      "tr": "vene‘lam mimmennu",
+      "note": "Hébreu : « et cela lui a échappé », littéralement « lui a été caché »."
+    }
+  ],
+  "2:5:3": [
+    {
+      "fr": "plus tard",
+      "heb": "וְהוּא יָדַע",
+      "tr": "vehu yada‘",
+      "note": "Hébreu : « et il en prend connaissance » ; le contraste avec ce qui lui était caché indique la découverte."
+    }
+  ],
+  "2:5:4": [
+    {
+      "fr": "parlant à la légère",
+      "heb": "לְבַטֵּא בִשְׂפָתַיִם",
+      "tr": "levatte visfatayim",
+      "note": "Hébreu : « prononcer de ses lèvres », ici dans un serment impulsif."
+    }
+  ],
+  "2:5:5": [
+    {
+      "fr": "fera l'aveu",
+      "heb": "וְהִתְוַדָּה",
+      "tr": "vehitvaddah",
+      "note": "Hébreu : « et il confessera », c’est-à-dire qu’il reconnaîtra la faute commise."
+    }
+  ],
+  "2:5:6": [
+    {
+      "fr": "comme victime expiatoire",
+      "heb": "לְחַטָּאת",
+      "tr": "leḥattat",
+      "note": "Hébreu : « pour le sacrifice lié au péché », fonction de l’offrande précisée à la fin de la liste."
+    }
+  ],
+  "2:5:7": [
+    {
+      "fr": "S'il n'a pas de quoi",
+      "heb": "לֹא תַגִּיע יָדוֹ",
+      "tr": "lo taggia‘ yado",
+      "note": "Hébreu : « sa main n’atteint pas », manière de dire que ses moyens ne suffisent pas."
+    }
+  ],
+  "2:5:8": [
+    {
+      "fr": "d'abord",
+      "heb": "רִאשׁוֹנָה",
+      "tr": "rishonah",
+      "note": "Hébreu : « en premier », indique l’ordre des deux offrandes."
+    }
+  ],
+  "2:5:9": [
+    {
+      "fr": "sur un côté de l'autel",
+      "heb": "עַל קִיר הַמִּזְבֵּחַ",
+      "tr": "‘al qir hammizbeaḥ",
+      "note": "Hébreu : « contre la paroi de l’autel » ; le mot qir désigne la paroi."
+    }
+  ],
+  "2:5:10": [
+    {
+      "fr": "d'après les règles établies",
+      "heb": "כַּמִּשְׁפָּט",
+      "tr": "kammishpat",
+      "note": "Hébreu : « conformément à la règle », renvoi à une façon de procéder déjà connue."
+    }
+  ],
+  "2:5:11": [
+    {
+      "fr": "un dixième d'épha de fleur de farine",
+      "heb": "עֲשִׂירִת הָאֵפָה סֹלֶת",
+      "tr": "‘asirit ha’efah solet",
+      "note": "Hébreu : « un dixième d’épha de farine fine » ; l’épha est une mesure de capacité ancienne."
+    }
+  ],
+  "2:5:12": [
+    {
+      "fr": "une poignée comme souvenir",
+      "heb": "מְלוֹא קֻמְצוֹ",
+      "tr": "melo qumtso",
+      "note": "Hébreu : « le plein de sa poignée », c’est la quantité prélevée par le prêtre."
+    }
+  ],
+  "2:5:13": [
+    {
+      "fr": "il lui sera pardonné",
+      "heb": "וְנִסְלַח לוֹ",
+      "tr": "venislaḥ lo",
+      "note": "Hébreu : « et il lui sera pardonné », la même formule que dans le cas des oiseaux."
+    }
+  ],
+  "2:5:14": [
+    {
+      "fr": "parla à Moïse",
+      "heb": "וַיְדַבֵּר יְהוָה",
+      "tr": "vayedabber YHWH",
+      "note": "Hébreu : « et le Seigneur parla », début d’une nouvelle instruction."
+    }
+  ],
+  "2:5:15": [
+    {
+      "fr": "des choses consacrées à l'Éternel",
+      "heb": "מִקָּדְשֵׁי יְהוָה",
+      "tr": "miqqodshe YHWH",
+      "note": "Hébreu : « à l’égard des choses saintes du Seigneur », les biens mis à part pour lui dans ce contexte."
+    }
+  ],
+  "2:5:16": [
+    {
+      "fr": "en y ajoutant un cinquième",
+      "heb": "חֲמִישִׁתוֹ",
+      "tr": "ḥamishito",
+      "note": "Hébreu : « son cinquième », le supplément ajouté à la restitution."
+    }
+  ],
+  "2:5:17": [
+    {
+      "fr": "sans le savoir",
+      "heb": "וְלֹא יָדַע",
+      "tr": "velo yada‘",
+      "note": "Hébreu : « et il ne savait pas », ce qui distingue ce cas de la désobéissance consciente."
+    }
+  ],
+  "2:5:18": [
+    {
+      "fr": "la faute qu'il a commise sans le savoir",
+      "heb": "עַל שִׁגְגָתוֹ",
+      "tr": "‘al shigegato",
+      "note": "Hébreu : « pour son erreur commise par inadvertance »."
+    }
+  ],
+  "2:5:19": [
+    {
+      "fr": "un sacrifice de culpabilité",
+      "heb": "אָשָׁם הוּא",
+      "tr": "asham hu",
+      "note": "Hébreu : « c’est un sacrifice de culpabilité » ; le mot asham nomme l’offrande dans la première proposition."
+    }
   ]
 }

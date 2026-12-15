@@ -699,5 +699,1521 @@
       "ch": "Nombres 3:48 annonçait cette remise avant son exécution.",
       "auj": "Quand un don m’est confié, quelle trace montre qu’il est bien arrivé au destinataire prévu ?"
     }
+  },
+  "4": {
+    "1": {
+      "c": "Qui reçoit la parole ? Moïse et Aaron, tous deux concernés par l’organisation du service de la tente.",
+      "ch": "Nombres 3:6 place Lévi auprès d’Aaron.",
+      "auj": "À qui puis-je transmettre une consigne qui nous concerne tous les deux ?"
+    },
+    "2": {
+      "c": "Pourquoi commencer par Kehath ? Les versets suivants détaillent sa charge concernant les objets sacrés parmi les trois familles de Lévi.",
+      "ch": "Nombres 3:31 donne leur inventaire.",
+      "auj": "Puis-je reconnaître le rôle particulier d’une équipe sans oublier les autres ?"
+    },
+    "3": {
+      "c": "Qui est compté ? Pour cette charge, ce sont les personnes de trente à cinquante ans, pas tous les Lévites recensés dès un mois.",
+      "ch": "Nombres 3:15 expose cet autre critère.",
+      "auj": "Est-ce que je précise qui mon relevé inclut avant de citer un chiffre ?"
+    },
+    "4": {
+      "c": "La charge est-elle limitée à un emplacement ? Le français évoque un lieu ; ici la suite décrit aussi des objets très saints, dont l’arche et la table.",
+      "ch": "Nombres 4:5-7 précise les premiers objets.",
+      "auj": "Quel détail du passage suivant m’aide à comprendre une expression difficile ?"
+    },
+    "5": {
+      "c": "Qui couvre l’arche ? Aaron et ses fils préparent ce que les Kehathites porteront ensuite. Le voile a ici un usage lors du départ.",
+      "ch": "Exode 40:20-21 place le témoignage dans cette arche derrière le voile.",
+      "auj": "Quel travail de préparation puis-je faire avant de confier une tâche à quelqu’un ?"
+    },
+    "6": {
+      "c": "Le mot hébreu désigne-t-il sûrement un dauphin ? Le nom de la peau reste incertain ; le verset établit en revanche sa fonction de couverture.",
+      "ch": "Exode 26:14 emploie la même matière en couverture de la tente.",
+      "auj": "Puis-je expliquer ce dont je suis sûr sans présenter une traduction incertaine comme un fait ?"
+    },
+    "7": {
+      "c": "Le pain reste-t-il en place au départ ? Le texte dit oui et énumère la vaisselle qui voyage avec la table. Le départ ne fait pas perdre à cette table sa destination.",
+      "ch": "Exode 25:29-30 associe déjà la table, la vaisselle et le pain devant Dieu.",
+      "auj": "Quel repère de prière puis-je garder alors que mes habitudes changent ?"
+    },
+    "8": {
+      "c": "À quoi sert ce drap ? Il couvre la table et ce qui y est disposé avant la couverture de peaux. Le texte ne donne pas une interprétation spirituelle de sa couleur.",
+      "ch": "Nombres 4:6 décrit un autre ordre de couvertures pour l’arche.",
+      "auj": "Puis-je remarquer une différence dans le texte sans inventer ce qu’elle symbolise ?"
+    },
+    "9": {
+      "c": "Que couvre-t-on avec le chandelier ? Ses lampes et ses ustensiles, notamment ce qui sert à l’huile. Le soin porte sur l’ensemble nécessaire à son usage.",
+      "ch": "Exode 25:37-38 nomme les lampes et les outils correspondants.",
+      "auj": "Quel petit accessoire dois-je penser à remettre avec l’objet principal ?"
+    },
+    "10": {
+      "c": "Comment le chandelier voyage-t-il ? Avec ses ustensiles et sa couverture, sur un support. Le texte distingue ce dispositif des barres mentionnées pour l’arche.",
+      "ch": "Comparer Nombres 4:6 et 10 montre deux préparations différentes.",
+      "auj": "Dans une tâche commune, est-ce que je vérifie que le matériel de transport convient à ce qu’on me confie ?"
+    },
+    "11": {
+      "c": "De quel autel s’agit-il ? De celui associé à l’encens, à distinguer de l’autel dont les cendres sont retirées au verset 13.",
+      "ch": "Exode 30:1-5 décrit l’autel d’encens recouvert d’or.",
+      "auj": "Ai-je précisé de quel objet ou quelle tâche je parle quand deux choses portent le même nom ?"
+    },
+    "12": {
+      "c": "Les grands objets sont-ils les seuls préparés ? Non, les ustensiles qui servent dans le sanctuaire sont aussi couverts et réunis sur le support.",
+      "ch": "Nombres 3:8 charge les Lévites de veiller sur ces objets.",
+      "auj": "Que pourrais-je ranger dès maintenant pour ne pas laisser à la personne suivante un outil manquant ?"
+    },
+    "13": {
+      "c": "Comment le départ change-t-il l’usage de l’autel ? On retire ses cendres puis on le couvre. Le texte décrit une transition entre l’usage et le transport.",
+      "ch": "Lévitique 6:10-11 décrit aussi le retrait des cendres dans un autre cadre.",
+      "auj": "Quel geste de rangement marque pour moi la fin d’un service et prépare sa reprise ?"
+    },
+    "14": {
+      "c": "Pourquoi nommer les ustensiles séparément ? Le passage précise quels objets suivent l’autel dans le déplacement, plutôt que de laisser l’inventaire implicite.",
+      "ch": "Exode 27:3 énumère les accessoires de l’autel de bronze.",
+      "auj": "Pour une passation, puis-je donner une liste précise de ce qui accompagne le matériel principal ?"
+    },
+    "15": {
+      "c": "Quand les Kehathites interviennent-ils ? Après qu’Aaron et ses fils ont couvert les objets. Ils transportent sans toucher directement ce qui est saint : c’est la limite de leur charge ici.",
+      "ch": "Nombres 4:19 indique comment Aaron et ses fils répartissent le travail.",
+      "auj": "Quel préalable dois-je attendre avant d’intervenir dans une tâche qui ne dépend pas de moi seul ?"
+    },
+    "16": {
+      "c": "Quelle surveillance revient à Éléazar ? Elle couvre le sanctuaire et des fournitures précises comme l’huile, l’encens et l’offrande régulière.",
+      "ch": "Nombres 3:32 avait annoncé sa surveillance du service sacré.",
+      "auj": "Quel consommable discret mérite d’avoir un responsable pour que le service continue ?"
+    },
+    "17": {
+      "c": "Pourquoi recommencer par une parole de Dieu ? Après les consignes matérielles, le texte s’arrête sur la protection des porteurs. Les deux responsables reçoivent ensemble cet avertissement.",
+      "ch": "Nombres 4:18-19 donne le but et les moyens de cette protection.",
+      "auj": "Quand une consigne devient délicate, à qui dois-je l’expliquer directement ?"
+    },
+    "18": {
+      "c": "Qui doit prendre soin des Kehathites ? L’ordre s’adresse à Moïse et Aaron : leur organisation doit protéger ceux qui porteront les objets sacrés.",
+      "ch": "Nombres 4:19 décrit la part d’Aaron et de ses fils.",
+      "auj": "Quels risques puis-je éviter aux personnes à qui je confie une responsabilité ?"
+    },
+    "19": {
+      "c": "Quel est le but de la répartition des charges ? Que les porteurs vivent : Aaron et ses fils indiquent à chacun sa tâche. Les limites sont une protection dans cette scène.",
+      "ch": "Nombres 4:15 distingue la préparation du transport.",
+      "auj": "Avant de répartir un travail, ai-je dit clairement ce que chacun doit et ne doit pas faire ?"
+    },
+    "20": {
+      "c": "Que défend ce verset ? Les porteurs ne doivent pas entrer pour regarder les objets sacrés dans cette étape de préparation. La tournure hébraïque est difficile ; le passage maintient la séparation des rôles.",
+      "ch": "Nombres 4:5 et 15 explique qui prépare et qui entre ensuite.",
+      "auj": "Comment respecter une limite alors que je serais curieux de voir ce qui se passe ?"
+    },
+    "21": {
+      "c": "Quelle partie s’ouvre ici ? Après Kehath, une nouvelle parole à Moïse introduit les charges propres à Guerschon.",
+      "ch": "Nombres 4:22 nomme ce deuxième groupe.",
+      "auj": "Pour une nouvelle équipe, puis-je vérifier ses consignes au lieu d’appliquer celles de l’équipe précédente ?"
+    },
+    "22": {
+      "c": "Que souligne « aussi » ? Guerschon doit faire l’objet du même type de relevé par maisons et familles, malgré la différence de charge.",
+      "ch": "Nombres 4:2 donne le relevé parallèle pour Kehath.",
+      "auj": "Quand j’établis une liste, quel groupe moins visible doit y figurer aussi ?"
+    },
+    "23": {
+      "c": "Les conditions d’âge changent-elles pour Guerschon ? Non, la même tranche de trente à cinquante ans s’applique à ce service. Le passage ne donne pas une règle universelle d’âge pour toute responsabilité.",
+      "ch": "Nombres 4:3 donne la même tranche pour Kehath.",
+      "auj": "Une règle d’âge que je lis concerne-t-elle cette tâche précise ou toutes les tâches ?"
+    },
+    "24": {
+      "c": "Que recouvre la fonction de Guerschon ? Elle comprend à la fois le service et la charge à porter ; les prochains versets disent quels éléments l’équipe prend en main.",
+      "ch": "Nombres 4:25-26 énumère les textiles et les accessoires concernés.",
+      "auj": "Puis-je décrire ce que mon équipe doit faire et les objets qui lui sont confiés ?"
+    },
+    "25": {
+      "c": "Qu’est-ce qui distingue leur charge ? Guerschon prend les toiles et couvertures de la tente ainsi que son rideau d’entrée, non les objets de Kehath.",
+      "ch": "Exode 26:1-14 décrit les différentes toiles et couvertures.",
+      "auj": "Dans une salle utilisée par plusieurs équipes, à qui appartient la responsabilité des éléments souples et du rangement ?"
+    },
+    "26": {
+      "c": "Quel espace est ajouté ? La cour extérieure, avec ses tentures et les accessoires mentionnés ici. L’inventaire ne s’arrête donc pas à la tente elle-même.",
+      "ch": "Nombres 3:25-26 attribue déjà ces éléments à Guerschon.",
+      "auj": "Quelle partie d’un espace commun est facile à négliger parce qu’elle se trouve à l’extérieur ?"
+    },
+    "27": {
+      "c": "Qui fixe le travail des Guerschonites ? Aaron et ses fils donnent les ordres, et les charges leur sont remises pour qu’elles soient clairement attribuées.",
+      "ch": "Nombres 4:28 nomme le responsable direct de leur charge.",
+      "auj": "Mon équipe sait-elle à la fois ce qu’elle doit faire et qui peut répondre à ses questions ?"
+    },
+    "28": {
+      "c": "Que précise le nom d’Ithamar ? Il supervise le service attribué aux Guerschonites, sans que cela efface le cadre commun d’Aaron et de ses fils.",
+      "ch": "Nombres 4:27 énonce ce cadre général.",
+      "auj": "À qui puis-je demander une décision sans passer par tous les niveaux de responsabilité ?"
+    },
+    "29": {
+      "c": "Quel groupe reste à compter ? Merari, la troisième branche de Lévi. Le classement par familles reste le même ; son inventaire sera différent.",
+      "ch": "Nombres 3:17 nomme les trois branches.",
+      "auj": "Ai-je réservé au dernier groupe la même attention qu’au premier ?"
+    },
+    "30": {
+      "c": "Quel critère rend les relevés comparables ? Merari est compté de trente à cinquante ans pour le service de la tente, comme Kehath et Guerschon.",
+      "ch": "Nombres 4:3 et 23 donnent cette même tranche.",
+      "auj": "Avant de comparer trois équipes, ai-je utilisé les mêmes critères pour chacune ?"
+    },
+    "31": {
+      "c": "Quelle partie de la tente porte Merari ? Les éléments qui la soutiennent : planches, barres, colonnes et bases. Ce rôle est distinct de celui qui prend les toiles.",
+      "ch": "Exode 26:15-30 décrit cette structure.",
+      "auj": "Quel soutien matériel passe inaperçu dans mon travail tant qu’il ne manque pas ?"
+    },
+    "32": {
+      "c": "Pourquoi nommer les objets ? Le transport des supports du parvis repose sur un inventaire explicite. Le texte demande de préciser la charge, au lieu de parler seulement de « matériel ».",
+      "ch": "Nombres 3:37 énumère déjà les supports du parvis confiés à Merari.",
+      "auj": "Quelle chose devrais-je identifier précisément avant de la confier à une autre personne ?"
+    },
+    "33": {
+      "c": "Ithamar ne supervise-t-il que Guerschon ? Il dirige aussi le service de Merari. Les deux familles ont le même responsable mais des inventaires différents.",
+      "ch": "Nombres 4:28 montre le premier de ces deux rôles.",
+      "auj": "Quand deux groupes ont le même responsable, est-ce que leurs tâches restent assez distinctes ?"
+    },
+    "34": {
+      "c": "Qui effectue le relevé de Kehath ? Moïse et Aaron ne le font pas seuls : les chefs de l’assemblée y participent.",
+      "ch": "Nombres 4:46 reprend cette participation pour le total.",
+      "auj": "Puis-je nommer aussi ceux qui ont participé à un relevé, pas seulement la personne qui le présente ?"
+    },
+    "35": {
+      "c": "Qui les recenseurs retiennent-ils ? Les adultes de la tranche indiquée pour ce service. Le récit vérifie que l’exécution suit la règle donnée au départ.",
+      "ch": "Nombres 4:3 établissait ce critère avant le comptage.",
+      "auj": "Puis-je relire le critère annoncé et montrer où il a été appliqué ?"
+    },
+    "36": {
+      "c": "Que représentent les 2 750 ? Les Kehathites recensés pour cette charge seulement ; ce n’est ni le total lévitique ni le total familial du chapitre 3.",
+      "ch": "Nombres 3:28 donne le relevé de Kehath dès l’âge d’un mois.",
+      "auj": "Quel intitulé permettrait de comprendre mon chiffre sans deviner ce que j’ai compté ?"
+    },
+    "37": {
+      "c": "D’où vient la consigne et par qui passe-t-elle ? Le texte attribue l’ordre à Dieu, transmis par Moïse, et le relevé à Moïse et Aaron.",
+      "ch": "Nombres 4:1 adressait la parole à tous deux.",
+      "auj": "Puis-je distinguer l’auteur d’une consigne, son relais et ceux qui l’exécutent ?"
+    },
+    "38": {
+      "c": "Que commence ce nouveau relevé ? Le résultat de Guerschon après celui de Kehath. Le texte ne fusionne pas les maisons paternelles pour aller plus vite.",
+      "ch": "Nombres 4:22 donnait l’ordre de relever Guerschon selon ses familles.",
+      "auj": "Dans un bilan commun, quelle information d’origine dois-je conserver pour retrouver chaque résultat ?"
+    },
+    "39": {
+      "c": "Pourquoi redire la limite pour Guerschon ? Le verset montre que ce résultat est obtenu dans les mêmes conditions d’âge et de service que pour Kehath.",
+      "ch": "Nombres 4:35 donne les mêmes bornes dans le relevé précédent.",
+      "auj": "Quel critère devrais-je répéter à côté de mon chiffre pour éviter un malentendu ?"
+    },
+    "40": {
+      "c": "À qui correspond le sous-total de 2 630 ? Aux Guerschonites retenus pour ce service, avant d’ajouter les autres familles au total général.",
+      "ch": "Nombres 4:48 réunit les trois effectifs.",
+      "auj": "Comment séparer les sous-totaux pour vérifier facilement une addition ?"
+    },
+    "41": {
+      "c": "Quels Guerschonites le bilan retient-il ? Ceux qui servent dans la tente de la rencontre ; la formule de clôture rappelle le but du relevé.",
+      "ch": "Nombres 3:22 compte la même famille avec un autre seuil d’âge.",
+      "auj": "Ai-je indiqué si mon tableau compte les membres d’un groupe ou les personnes qui rendent un service précis ?"
+    },
+    "42": {
+      "c": "Comment traite-t-on Merari ? Comme les familles précédentes, on conserve le classement par maisons et familles avant de donner un chiffre.",
+      "ch": "Nombres 4:29 annonçait exactement ce classement pour Merari.",
+      "auj": "Si je regroupe des résultats, puis-je encore retrouver les groupes concernés ?"
+    },
+    "43": {
+      "c": "Ce verset parle-t-il d’un effectif militaire ? L’expression peut évoquer une troupe, mais la fin du verset situe ce service dans la tente de la rencontre.",
+      "ch": "Nombres 1:3 utilise un vocabulaire proche dans un relevé qui, lui, est militaire.",
+      "auj": "Un même mot change-t-il de sens selon la tâche décrite autour de lui ?"
+    },
+    "44": {
+      "c": "Quel chiffre clôt les relevés familiaux ? Les 3 200 de Merari. C’est le plus grand des trois sous-totaux, sans que le texte en tire une supériorité de leur service.",
+      "ch": "Comparer Nombres 4:36, 40 et 44 permet de vérifier les trois nombres.",
+      "auj": "Est-ce que je reconnais un service minoritaire même lorsqu’un autre apparaît davantage dans les chiffres ?"
+    },
+    "45": {
+      "c": "Que rappelle la clôture du relevé de Merari ? Les mêmes responsables et la même source de la consigne que pour les relevés précédents.",
+      "ch": "Nombres 4:37 utilise une formule voisine pour Kehath.",
+      "auj": "Au moment de publier un résultat, puis-je rappeler qui a eu la charge de le vérifier ?"
+    },
+    "46": {
+      "c": "Que fait ce verset avant de donner le total ? Il réunit le travail des responsables et les relevés par familles sous un même bilan.",
+      "ch": "Nombres 4:34 nommait déjà les chefs au début des résultats.",
+      "auj": "Puis-je présenter un total tout en créditant le travail de celles et ceux qui l’ont rendu possible ?"
+    },
+    "47": {
+      "c": "Pourquoi nommer ensemble les fonctions et le transport ? Le résultat ne compte pas seulement les personnes qui entretiennent la tente au camp, mais celles qui en assurent aussi le déplacement.",
+      "ch": "Nombres 4:24 associait déjà service et portage pour Guerschon.",
+      "auj": "Quelle part logistique dois-je rendre visible lorsque je décris une mission ?"
+    },
+    "48": {
+      "c": "Peut-on retrouver le total ? Oui : 2 750 pour Kehath, 2 630 pour Guerschon et 3 200 pour Merari donnent 8 580 personnes recensées pour ce service.",
+      "ch": "Nombres 4:36, 40 et 44 fournit les trois sous-totaux.",
+      "auj": "Quels chiffres intermédiaires puis-je montrer pour que le total soit vérifiable ?"
+    },
+    "49": {
+      "c": "Que reste-t-il après le calcul ? Une responsabilité attribuée à chaque personne. Le dernier verset passe du chiffre d’ensemble à la tâche de chacun.",
+      "ch": "Nombres 4:19 annonçait déjà cette répartition individuelle pour Kehath.",
+      "auj": "Si je fais partie d’une équipe, puis-je dire quelle charge précise je porterai cette semaine ?"
+    }
+  },
+  "5": {
+    "1": {
+      "c": "Que change cette ouverture ? Après la répartition des Lévites, Dieu transmet à Moïse des règles sur la vie du camp.",
+      "ch": "Nombres 2:2 plaçait déjà la tente au centre du camp.",
+      "auj": "Que change une responsabilité commune dans mes habitudes ?"
+    },
+    "2": {
+      "c": "Les situations sont-elles des fautes ? Non, ce sont des états rituels. Les termes français « lépreux » et « gonorrhée » ne suffisent pas à poser des diagnostics modernes.",
+      "ch": "Lévitique 13–15 et Nombres 19 distinguent ces cas.",
+      "auj": "Dans mes paroles, est-ce que je distingue maladie et faute ?"
+    },
+    "3": {
+      "c": "Pourquoi le camp importe-t-il ? Dieu dit y demeurer, et la règle rituelle concerne hommes et femmes. Elle ne justifie pas l’exclusion de malades aujourd’hui.",
+      "ch": "Exode 25:8 donne le but du sanctuaire.",
+      "auj": "Qui puis-je contacter sans attendre son retour parmi nous ?"
+    },
+    "4": {
+      "c": "Que rapporte le récit ? Israël applique la consigne à ce camp précis. Le verset ne décrit ni la durée de chaque situation ni le retour.",
+      "ch": "Lévitique 14:2-9 décrit un retour lié à un cas particulier.",
+      "auj": "Puis-je lire avec le passage qui précise aussi la réintégration ?"
+    },
+    "5": {
+      "c": "De quoi s’agit-il à présent ? La nouvelle parole passe des états rituels à un tort dont quelqu’un est responsable.",
+      "ch": "Nombres 5:6-7 unit aveu et restitution.",
+      "auj": "Ai-je nommé le tort à réparer avec précision ?"
+    },
+    "6": {
+      "c": "En quoi une faute contre autrui concerne-t-elle Dieu ? Le texte relie les deux : tromper une personne est aussi être infidèle à Dieu.",
+      "ch": "Lévitique 6:1-5 traite du tort commis envers le prochain.",
+      "auj": "Dois-je rendre ce que j’ai retenu plutôt que seulement m’en excuser ?"
+    },
+    "7": {
+      "c": "L’aveu suffit-il ? Le texte exige une restitution complète, avec supplément, à la personne lésée.",
+      "ch": "Luc 19:8 montre Zachée donner une suite concrète à sa décision.",
+      "auj": "Quel geste mettrait réellement fin au tort que j’ai causé ?"
+    },
+    "8": {
+      "c": "L’obligation disparaît-elle sans ayant droit ? Non : la restitution revient au prêtre pour Dieu, indépendamment du sacrifice expiatoire.",
+      "ch": "Nombres 5:7 privilégie d’abord la personne lésée.",
+      "auj": "Que puis-je encore réparer si je ne peux plus joindre la personne ?"
+    },
+    "9": {
+      "c": "De quels dons parle-t-on ? De présents consacrés et remis au prêtre, pas de tous les biens des familles.",
+      "ch": "Nombres 18:8 décrit les parts confiées aux prêtres.",
+      "auj": "Dans une collecte, est-ce que chacun sait à quoi son don est destiné ?"
+    },
+    "10": {
+      "c": "Quel acte est décisif ? Le don remis au prêtre lui est attribué. Le texte précise le destinataire du don.",
+      "ch": "Nombres 5:9 vient de nommer ce destinataire.",
+      "auj": "Quand je donne, puis-je préciser clairement qui doit recevoir ?"
+    },
+    "11": {
+      "c": "Quel nouveau sujet s’ouvre ? Un cas ancien de soupçon conjugal. On ne doit pas le confondre avec la faute reconnue précédemment.",
+      "ch": "Nombres 5:14 distingue soupçon fondé et non fondé.",
+      "auj": "Puis-je suspendre mon jugement dès que je ne connais pas les faits ?"
+    },
+    "12": {
+      "c": "Cette hypothèse est-elle déjà un verdict ? Non : le récit expose un cas qui sera confronté à l’autre possibilité, celle de l’innocence.",
+      "ch": "Nombres 5:14 et 28 maintiennent cette autre possibilité.",
+      "auj": "Ai-je transformé une hypothèse sur quelqu’un en certitude ?"
+    },
+    "13": {
+      "c": "Quelle difficulté le texte pose-t-il ? L’absence de témoin et de constat direct. Ce vide ne prouve ni le récit du mari ni une faute de la femme.",
+      "ch": "Deutéronome 19:15 souligne ailleurs le rôle du témoignage.",
+      "auj": "Que sais-je de première main dans ce que je m’apprête à répéter ?"
+    },
+    "14": {
+      "c": "La jalousie établit-elle la culpabilité ? Non : le mari peut ressentir la même chose que la femme soit innocente ou non.",
+      "ch": "Proverbes 18:17 invite à entendre l’autre version.",
+      "auj": "Quand je suis jaloux, quel fait puis-je distinguer de mon impression ?"
+    },
+    "15": {
+      "c": "Que signale ce nom ? L’offrande est liée à une affaire de soupçon portée au sanctuaire. Elle n’est pas une preuve de l’infidélité alléguée.",
+      "ch": "Nombres 5:14 et 28 encadrent la possibilité d’innocence.",
+      "auj": "Quels mots puis-je choisir pour ne pas présenter une suspicion comme un fait établi ?"
+    },
+    "16": {
+      "c": "Qui intervient à ce stade ? Le prêtre, dans le dispositif du sanctuaire. Cette procédure antique ne donne à personne le droit d’imposer une épreuve à son conjoint.",
+      "ch": "Nombres 5:30 confirme le rôle sacerdotal dans ce cadre.",
+      "auj": "En cas de conflit, puis-je chercher un tiers sûr plutôt que prendre le contrôle ?"
+    },
+    "17": {
+      "c": "À quel cadre appartient cette eau ? Au rite du sanctuaire. Le texte ne fournit pas un test fiable ou à reproduire aujourd’hui.",
+      "ch": "Nombres 5:16 situe l’affaire devant Dieu.",
+      "auj": "Par quelles preuves fiables puis-je remplacer un test improvisé ?"
+    },
+    "18": {
+      "c": "Qui est exposé par le rite ? La femme soupçonnée est placée au centre de la procédure ; le verset ne décrit pas d’épreuve équivalente pour le mari.",
+      "ch": "Nombres 5:31 rend visible l’asymétrie de ce cadre ancien.",
+      "auj": "Puis-je entendre une accusation sans exposer publiquement la personne visée ?"
+    },
+    "19": {
+      "c": "Quelle issue est envisagée d’abord ? Le serment commence par la possibilité que l’accusation soit fausse. Le soupçon n’est pas encore jugé.",
+      "ch": "Nombres 5:28 revient à cette issue d’innocence.",
+      "auj": "Est-ce que je laisse une vraie place à l’éventualité de m’être trompé ?"
+    },
+    "20": {
+      "c": "Que fait ce « si » ? Il introduit l’autre hypothèse du serment. Rien ici ne permet d’attribuer une faute à une victime de violence sexuelle.",
+      "ch": "Deutéronome 22:25-27 distingue explicitement la contrainte de la faute.",
+      "auj": "Quand une personne parle de violence, est-ce que je privilégie sa sécurité plutôt que le blâme ?"
+    },
+    "21": {
+      "c": "Quel type de parole le prêtre prononce-t-il ? Une malédiction conditionnelle, dans le cadre ancien de l’épreuve. Les images du corps ne donnent aucun diagnostic moderne.",
+      "ch": "Nombres 5:19 précise la condition inverse.",
+      "auj": "Puis-je exprimer un désaccord sans menacer ni humilier ?"
+    },
+    "22": {
+      "c": "Que dit exactement la femme ? Elle répond par un double amen. Le texte lui assigne cette réponse, sans dire qu’elle avoue ni qu’elle a choisi la procédure.",
+      "ch": "Deutéronome 27:15 emploie aussi amen comme réponse rituelle.",
+      "auj": "Est-ce que je confonds parfois une réponse imposée par la situation avec un accord libre ?"
+    },
+    "23": {
+      "c": "Pourquoi l’écrit apparaît-il ici ? Il fait partie du rituel sacerdotal ; il ne constitue pas un procès-verbal établissant une faute.",
+      "ch": "Nombres 5:21-22 rapporte les paroles que le prêtre formule.",
+      "auj": "Dans mes notes, puis-je distinguer paroles prononcées et faits prouvés ?"
+    },
+    "24": {
+      "c": "Que désigne cette expression ? L’eau du rite d’épreuve, pas un moyen médical ou légitime de vérifier une accusation aujourd’hui.",
+      "ch": "Nombres 5:27-28 présente les issues attendues par le récit.",
+      "auj": "Quand j’ai besoin de vérité, puis-je renoncer à toute manière de l’obtenir sous contrainte ?"
+    },
+    "25": {
+      "c": "À qui est présentée l’offrande ? Au Dieu d’Israël, par le prêtre. Cette étape appartient au culte et n’établit aucun fait par elle-même.",
+      "ch": "Nombres 5:15 en précisait déjà la fonction de rappel.",
+      "auj": "Puis-je parler à Dieu d’un conflit sans faire passer mes soupçons pour ses conclusions ?"
+    },
+    "26": {
+      "c": "Qu’est-ce qui est appelé « souvenir » ? Une portion de l’offrande du rite. Le texte parle de sa fonction cultuelle, pas d’un témoignage supplémentaire.",
+      "ch": "Lévitique 2:2 emploie aussi le terme pour une portion d’offrande.",
+      "auj": "Dans une lecture, puis-je identifier à quoi renvoie un mot avant d’en tirer une conclusion ?"
+    },
+    "27": {
+      "c": "Le récit fait-il d’un symptôme une preuve universelle ? Non : il annonce l’issue d’une épreuve antique sous condition, dans un langage corporel difficile à préciser. Aucun symptôme ne prouve l’infidélité aujourd’hui.",
+      "ch": "Jean 9:1-3 montre Jésus refuser un verdict moral tiré d’un état physique.",
+      "auj": "Quand quelqu’un souffre, puis-je chercher une aide sans lui prêter une faute ?"
+    },
+    "28": {
+      "c": "Quel droit le récit reconnaît-il à la femme soupçonnée ? La possibilité d’être déclarée innocente. La mention des enfants n’autorise pas à traiter l’infertilité comme une preuve de faute.",
+      "ch": "Nombres 5:14 avait explicitement envisagé que la suspicion soit infondée.",
+      "auj": "Comment corriger mes paroles si j’ai relayé un soupçon démenti ?"
+    },
+    "29": {
+      "c": "Que résume ce titre ? La procédure d’un cas conjugal, dans un cadre social où la femme est soumise à une épreuve que le mari ne subit pas.",
+      "ch": "Nombres 5:30 élargit la formule au cas du simple soupçon.",
+      "auj": "Puis-je identifier qui porte le poids d’une règle, plutôt que présumer qu’elle s’applique également ?"
+    },
+    "30": {
+      "c": "Le mari agit-il seul dans ce cadre ? Non, le prêtre est chargé de la procédure ancienne. Le texte ne l’autorise pas à éprouver, surveiller ou contraindre sa femme chez lui.",
+      "ch": "Nombres 5:14 distingue à nouveau l’accusation des faits.",
+      "auj": "Si ma jalousie monte, puis-je en parler sans surveiller l’autre ?"
+    },
+    "31": {
+      "c": "La phrase donne-t-elle carte blanche au mari ? Non : elle clôt ce dispositif asymétrique. Le verset 28 a explicitement prévu que la femme puisse être innocente, et cette règle ne justifie aucune coercition aujourd’hui.",
+      "ch": "Matthieu 7:1-5 appelle à examiner d’abord sa propre conduite.",
+      "auj": "Si j’ai blessé quelqu’un en l’accusant à tort, que puis-je reconnaître et réparer ?"
+    }
+  },
+  "6": {
+    "1": {
+      "c": "Quelle nouveauté marque cette parole ? Le texte quitte les conflits du chapitre 5 pour parler d’une consécration volontaire.",
+      "ch": "Nombres 6:2 précise qui peut prendre cet engagement.",
+      "auj": "Quel choix libre pourrais-je distinguer d’une obligation reçue ?"
+    },
+    "2": {
+      "c": "Qui peut devenir naziréen ? Un homme ou une femme peut faire ce vœu pour Dieu. Le texte n’en fait ni un sacerdoce ni une règle pour tout Israël.",
+      "ch": "Deutéronome 23:22 distingue faire un vœu et s’en abstenir.",
+      "auj": "Quel engagement pour Dieu puis-je choisir librement et tenir réellement ?"
+    },
+    "3": {
+      "c": "S’agit-il seulement d’éviter l’ivresse ? Non : même les raisins frais ou secs sont écartés. Le vœu donne une limite plus large que l’effet de l’alcool.",
+      "ch": "Nombres 6:4 étend explicitement la règle aux produits de la vigne.",
+      "auj": "Si je décide une pause dans une habitude, quelles limites concrètes me rendraient la décision claire ?"
+    },
+    "4": {
+      "c": "Est-ce une interdiction permanente de la vigne ? Non : elle vaut tous les jours du vœu. Le verset englobe le raisin entier pour préciser sa portée.",
+      "ch": "Nombres 6:20 marque le retour à l’usage du vin après la clôture.",
+      "auj": "Ai-je fixé une durée réaliste pour la décision que je prends ?"
+    },
+    "5": {
+      "c": "À quoi sert la chevelure ? Sa croissance rend visible la durée de la consécration. Le texte ne lui attribue pas ici un pouvoir magique.",
+      "ch": "Nombres 6:18 donne à la coupe un rôle à la fin du vœu.",
+      "auj": "Quel rappel visible pourrait m’aider à tenir une décision sans l’imposer aux autres ?"
+    },
+    "6": {
+      "c": "Quels contacts le vœu limite-t-il ? Le naziréen ne s’approche pas d’un mort pendant sa consécration. Le texte parle de pureté rituelle, pas de la dignité du défunt.",
+      "ch": "Nombres 19:11 décrit plus généralement l’impureté liée à un mort.",
+      "auj": "Puis-je distinguer une limite religieuse antique d’un jugement sur ceux qui sont en deuil ?"
+    },
+    "7": {
+      "c": "Quel est le cas le plus exigeant ? Même le décès d’un parent proche n’annule pas le vœu. Le texte ne mesure pas pour autant l’amour du naziréen pour ses proches.",
+      "ch": "Lévitique 21:11 impose une limite analogue au grand prêtre, dans un autre rôle.",
+      "auj": "Si une responsabilité limite ma présence, comment puis-je tout de même manifester mon affection ?"
+    },
+    "8": {
+      "c": "Qu’est-ce qui unit toutes les restrictions ? Elles expriment une mise à part pour Dieu pendant les jours fixés, pas une liste de mérites indépendants.",
+      "ch": "Nombres 6:2 donne le but du vœu avant ses règles.",
+      "auj": "Puis-je expliquer à quoi sert une discipline que j’observe, au-delà de la règle elle-même ?"
+    },
+    "9": {
+      "c": "Le texte suppose-t-il une faute volontaire ? Non : il envisage une mort imprévue. Cette interruption rituelle peut arriver sans décision du naziréen.",
+      "ch": "Nombres 6:12 prévoit la reprise de son engagement.",
+      "auj": "Comment reprendre un engagement après un imprévu sans m’accuser de l’avoir voulu ?"
+    },
+    "10": {
+      "c": "Qu’est-ce qui suit la purification du septième jour ? La rencontre avec le prêtre à l’entrée de la tente, au jour suivant. Le texte fixe une suite plutôt que la perte définitive du vœu.",
+      "ch": "Nombres 6:9-11 articule les deux jours et la reprise.",
+      "auj": "Quel premier rendez-vous concret faciliterait ma reprise après une interruption ?"
+    },
+    "11": {
+      "c": "Pourquoi parler d’expiation après une mort imprévue ? L’offrande traite une rupture rituelle causée par le contact, pas une responsabilité dans le décès.",
+      "ch": "Nombres 6:9 précise que la mort survient subitement.",
+      "auj": "Est-ce que je distingue ce que je dois régler d’une faute dont je ne suis pas responsable ?"
+    },
+    "12": {
+      "c": "Comment le vœu reprend-il ? Les jours déjà accomplis ne sont plus comptés dans cette reprise. Le verset remet le compteur rituel à zéro sans dire que l’effort antérieur était sans valeur.",
+      "ch": "Nombres 6:5 reliait déjà l’engagement à un temps défini.",
+      "auj": "Si je dois repartir, que puis-je garder de ce que la première tentative m’a appris ?"
+    },
+    "13": {
+      "c": "Quand vient la clôture ? Quand la durée est accomplie, le naziréen se présente à l’entrée de la tente. La fin est un moment identifiable.",
+      "ch": "Nombres 6:20 indique ensuite la levée de la restriction du vin.",
+      "auj": "Comment marquer la fin d’un engagement sans le laisser s’éteindre dans le flou ?"
+    },
+    "14": {
+      "c": "Les trois offrandes ont-elles le même rôle ? Non : le texte distingue holocauste, expiation et communion. Ce dernier terme est plus large que le seul remerciement.",
+      "ch": "Lévitique 7:11-16 distingue plusieurs motifs de communion.",
+      "auj": "Dans ma prière, quelle place est-ce que je laisse à la gratitude et à la demande de pardon ?"
+    },
+    "15": {
+      "c": "Les animaux constituent-ils tout le don ? Non, plusieurs formes de pain et les offrandes associées accompagnent la clôture. Le verset distingue ces éléments au lieu de les fusionner.",
+      "ch": "Lévitique 7:11-14 présente aussi des pains joints à une offrande.",
+      "auj": "Quand je prépare une célébration, ai-je remarqué le travail derrière les éléments les plus simples ?"
+    },
+    "16": {
+      "c": "Qui officie à la clôture ? Le naziréen apporte les dons ; le prêtre les présente. Le vœu personnel ne fait pas du naziréen un prêtre.",
+      "ch": "Nombres 3:10 distingue la charge sacerdotale.",
+      "auj": "Quand je participe à un projet commun, sais-je où ma part s’arrête et où celle d’un autre commence ?"
+    },
+    "17": {
+      "c": "Qu’est-ce qui accompagne le sacrifice de communion ? La corbeille nommée au verset 15, ainsi que l’offrande et la libation mentionnées ici. Ce verset complète les deux autres sacrifices évoqués en 6:16.",
+      "ch": "Nombres 6:14-16 donne le contexte des différents dons.",
+      "auj": "Avant de résumer une liste, puis-je vérifier ce que phrase ajoute à la précédente ?"
+    },
+    "18": {
+      "c": "Pourquoi couper les cheveux maintenant ? La coupe à la fin du vœu contraste avec l’interdit de les couper pendant le vœu. Elle marque un changement de statut rituel.",
+      "ch": "Nombres 6:5 liait la croissance de la chevelure à la durée du vœu.",
+      "auj": "Quel geste sobre permettrait de reconnaître qu’un engagement est arrivé à son terme ?"
+    },
+    "19": {
+      "c": "Le naziréen reste-t-il simple spectateur ? Non : le prêtre place des parts dans ses mains. Le geste lui donne une place dans la clôture, sans lui transférer le rôle du prêtre.",
+      "ch": "Nombres 6:20 distingue ensuite le geste sacerdotal et la destination des parts.",
+      "auj": "Comment faire participer une personne à une démarche qui la concerne au lieu de tout faire à sa place ?"
+    },
+    "20": {
+      "c": "Le renoncement est-il définitif ? Non : après la présentation des parts consacrées, le vin redevient permis. Il s’agit d’une permission, pas d’une obligation de boire.",
+      "ch": "Nombres 6:3-4 précisait la règle pendant le vœu.",
+      "auj": "Quand une restriction cesse, puis-je choisir librement ce que je veux reprendre ou non ?"
+    },
+    "21": {
+      "c": "Le texte distingue-t-il le prévu et le don supplémentaire ? Oui : il résume ce qui est ordonné pour le vœu et mentionne en plus ce que permettent les ressources de la personne.",
+      "ch": "Lévitique 27:8 tient aussi compte des ressources, dans un autre type de vœu.",
+      "auj": "Quel don pourrais-je promettre sans faire comme si mes ressources étaient illimitées ?"
+    },
+    "22": {
+      "c": "Que prépare cette nouvelle parole ? On passe du vœu choisi par une personne à la bénédiction qu’Aaron et ses fils diront sur Israël.",
+      "ch": "Nombres 6:23 donne les destinataires précis de cette instruction.",
+      "auj": "Quand une lecture change de sujet, puis-je repérer à qui la parole est désormais destinée ?"
+    },
+    "23": {
+      "c": "Qui prononce la bénédiction ? Les prêtres la disent au peuple, mais le verset 27 attribue à Dieu lui-même le fait de bénir.",
+      "ch": "Nombres 6:27 distingue les paroles prononcées et l’action de Dieu.",
+      "auj": "Pour qui puis-je demander une bénédiction en laissant à Dieu la manière d’y répondre ?"
+    },
+    "24": {
+      "c": "Qu’ajoute la demande de garde ? La bénédiction demande aussi que Dieu veille sur la personne. Le « te » rend la parole personnelle, même adressée à tout Israël.",
+      "ch": "Psaume 121:7-8 exprime aussi la garde de Dieu.",
+      "auj": "Quel souci précis puis-je confier à Dieu quand je prie pour quelqu’un ?"
+    },
+    "25": {
+      "c": "Que signifie la lumière du visage ? Elle figure un regard favorable plutôt qu’un éclairage littéral. Le second membre de phrase parle de grâce.",
+      "ch": "Psaume 67:2 associe lui aussi grâce, bénédiction et lumière du visage.",
+      "auj": "Est-ce que j’ose demander la grâce de Dieu sans présenter d’abord la liste de mes mérites ?"
+    },
+    "26": {
+      "c": "Quelle paix la bénédiction demande-t-elle ? Un bien-être donné par Dieu, dans l’image d’un visage tourné vers la personne. Le texte ne promet pas que toute difficulté cessera aussitôt.",
+      "ch": "En Jean 14:27, Jésus distingue la paix qu’il donne de celle que donne le monde.",
+      "auj": "De quelle paix concrète ai-je besoin aujourd’hui dans une relation ou une décision ?"
+    },
+    "27": {
+      "c": "Qui est la source de la bénédiction ? Les prêtres posent le nom de Dieu sur Israël en prononçant les paroles ; Dieu dit que c’est lui qui bénit.",
+      "ch": "Nombres 6:23-26 donne les paroles dont Dieu confirme ici la portée.",
+      "auj": "Puis-je prononcer une parole qui fait du bien sans prétendre maîtriser les résultats ?"
+    }
+  },
+  "7": {
+    "1": {
+      "c": "Pourquoi Moïse oint-il la demeure une fois montée ? Par ce geste il la consacre au service de Dieu, avec l’autel et leurs ustensiles. Achever la construction et mettre le lieu à part sont deux étapes distinctes.",
+      "ch": "Exode 40:9-11 prescrit l’onction de la demeure et de l’autel.",
+      "auj": "Pour quel usage précis puis-je réserver un espace ou un moment que je viens d’aménager ?"
+    },
+    "2": {
+      "c": "Qui présente le don collectif ? Les responsables des tribus déjà associés au recensement. Leur fonction les rend identifiables, mais le verset ne décrit pas leurs intentions privées.",
+      "ch": "Nombres 1:4-16 nomme ces responsables, un par tribu.",
+      "auj": "Quand je représente un groupe, comment rendre son apport visible sans m’en attribuer tout le mérite ?"
+    },
+    "3": {
+      "c": "Le don est-il entièrement individuel ? Les chefs apportent ensemble six chars, à raison d’un pour deux, et chacun fournit un bœuf. La liste donne autant de place à la contribution partagée qu’à la contribution individuelle.",
+      "ch": "Nombres 7:7-8 montrera comment les ressources du don commun sont distribuées.",
+      "auj": "Quel matériel serait plus facile à financer ou à partager à deux plutôt que séparément ?"
+    },
+    "4": {
+      "c": "Pourquoi le récit s’arrête-t-il sur une parole à Moïse ? Le don est déjà devant la demeure ; l’instruction de Dieu vient préciser son usage avant que Moïse ne le répartisse.",
+      "ch": "Nombres 7:5 ordonne de recevoir le don et de l’affecter au service des Lévites.",
+      "auj": "Avant de distribuer une ressource offerte, puis-je vérifier quel usage a été convenu ?"
+    },
+    "5": {
+      "c": "Quel critère guide la distribution ? La tâche à accomplir. Les chars sont donnés pour le service de la tente, pas comme récompense liée au rang.",
+      "ch": "Nombres 4:24-33 distingue ce que Guerschon et Merari doivent transporter.",
+      "auj": "Quel besoin concret puis-je vérifier avant de donner exactement la même chose à deux équipes ?"
+    },
+    "6": {
+      "c": "Que fait Moïse une fois l’usage précisé ? Il reçoit les chars et les bœufs, puis les remet aux Lévites. Il ne les garde pas pour un autre projet.",
+      "ch": "Nombres 7:5 donne l’ordre que ce verset met en œuvre.",
+      "auj": "Quelle confirmation simple montrerait qu’un don est bien arrivé à ceux qui s’en servent ?"
+    },
+    "7": {
+      "c": "À quoi correspondent les deux chars ? Ils sont attribués aux fils de Guerschon en fonction de leur charge. Le texte ne donne pas un char pour chaque famille ni une mesure de leur importance.",
+      "ch": "Nombres 4:25-26 décrit la charge de Guerschon, dont les tentures et les couvertures.",
+      "auj": "Avant de répartir du matériel, puis-je faire la liste de ce que chaque groupe devra réellement déplacer ?"
+    },
+    "8": {
+      "c": "Qui coordonne le service des fils de Merari ? Ithamar, fils d’Aaron. Le verset précise à la fois les moyens reçus, quatre chars et huit bœufs, et la supervision du travail.",
+      "ch": "Nombres 4:31-33 décrit la charge de structure de Merari et nomme aussi Ithamar.",
+      "auj": "Quand je remets des outils à une équipe, ai-je dit à qui s’adresser si un problème apparaît ?"
+    },
+    "9": {
+      "c": "Pourquoi Kehath ne reçoit-il pas de char ? Les objets sacrés dont il a la charge doivent être portés sur les épaules. L’absence de char répond à une autre manière de servir, non à une exclusion.",
+      "ch": "Nombres 4:15 distingue la préparation des objets sacerdotaux du portage par les Kehathites.",
+      "auj": "Avant de juger qu’une distribution est injuste, puis-je vérifier si les tâches et les outils sont comparables ?"
+    },
+    "10": {
+      "c": "Est-ce encore le don de matériel des versets 3-9 ? Non : le passage introduit des offrandes pour inaugurer l’autel. Le jour de l’onction ouvre cette démarche que les chefs poursuivent à tour de rôle.",
+      "ch": "Nombres 7:3-5 indique à part que les chars servent à la tente.",
+      "auj": "Comment distinguer, dans un projet commun, les moyens de travail et le geste qui marque son ouverture ?"
+    },
+    "11": {
+      "c": "Quel rythme Dieu donne-t-il à la dédicace ? Un responsable présente son offrande par jour. La répétition hébraïque insiste sur ce tour de rôle, que les versets suivants détaillent.",
+      "ch": "Nombres 7:12 et 18 nomme les chefs des deux premiers jours.",
+      "auj": "Quel temps réserver à chaque groupe pour que les derniers soient entendus comme les premiers ?"
+    },
+    "12": {
+      "c": "Qui présente le premier don ? Nachschon représente Juda, déjà nommé premier dans l’ordre de marche. Ce rang ne rend pas son offrande plus grande que celle du jour suivant.",
+      "ch": "Nombres 2:3-9 nomme Nachschon et place Juda en tête du départ.",
+      "auj": "Quand je passe en premier, puis-je donner un exemple que les suivants auront la liberté de reprendre ?"
+    },
+    "13": {
+      "c": "Pourquoi préciser le poids des deux récipients ? Le sicle est ici une mesure de poids commune. Le texte enregistre aussi ce que contiennent les récipients : de la farine mélangée à de l’huile.",
+      "ch": "Lévitique 27:25 donne le rapport entre le sicle du sanctuaire et la guéra.",
+      "auj": "Quand j’annonce une quantité donnée, ai-je indiqué l’unité et ce qu’elle mesure ?"
+    },
+    "14": {
+      "c": "Que veut dire « parfum » dans ce contexte ? Il s’agit d’encens, contenu dans la coupe d’or, et non de la farine qui remplit les récipients d’argent.",
+      "ch": "Exode 30:34-38 présente l’encens consacré dans le cadre du sanctuaire.",
+      "auj": "Quel mot ancien dois-je expliquer pour éviter qu’un lecteur imagine un tout autre objet ?"
+    },
+    "15": {
+      "c": "Qu’est-ce qu’un « holocauste » ici ? Une offrande animale entièrement consumée dans le culte d’Israël. Le mot désigne une catégorie précise, distincte de celles des versets 16-17.",
+      "ch": "Lévitique 1:3-13 décrit cette catégorie pour le gros et le petit bétail.",
+      "auj": "Quel mot du chapitre puis-je reformuler simplement pour quelqu’un qui débute ?"
+    },
+    "16": {
+      "c": "Le bouc fait-il partie des trois animaux du verset précédent ? Non : il est indiqué séparément pour une offrande d’expiation, liée à la faute ou à la purification rituelle. Le texte ne présume pas une faute individuelle de Nachschon.",
+      "ch": "Lévitique 4:22-26 montre ce que cette catégorie peut désigner dans un autre contexte, celui d’une faute involontaire.",
+      "auj": "Est-ce que je suppose une culpabilité personnelle à partir d’un geste dont le texte ne donne pas le motif ?"
+    },
+    "17": {
+      "c": "Que signifie ici le sacrifice d’actions de grâces ? L’hébreu dit « sacrifice de communion », une catégorie plus large que le seul remerciement. Cette ligne clôt la liste des offrandes de Juda.",
+      "ch": "Lévitique 7:11-16 distingue plusieurs motifs de sacrifices de communion.",
+      "auj": "Quand une traduction précise un motif, puis-je vérifier si le terme biblique recouvre plusieurs situations ?"
+    },
+    "18": {
+      "c": "Qui prend le relais au deuxième jour ? Nethaneel représente Issacar. Le calendrier garde le nom du donateur, même quand son offrande reprend le modèle du premier jour.",
+      "ch": "Nombres 1:8 présente le même chef pour Issacar.",
+      "auj": "Comment donner à la personne qui prend le relais la même attention qu’à celle qui a commencé ?"
+    },
+    "19": {
+      "c": "Nethaneel apporte-t-il un autre bassin que Nachschon ? Le bassin pèse le même poids au deuxième jour. Le registre ne présente pas les dons comme une surenchère.",
+      "ch": "Nombres 7:13 décrit le bassin et le plat du premier jour.",
+      "auj": "Puis-je participer à un don commun sans chercher à dépasser celui qui m’a précédé ?"
+    },
+    "20": {
+      "c": "La coupe d’or remplace-t-elle le plat et le bassin ? Elle s’ajoute à ces deux récipients et son contenu est différent. Le récit détaille chaque part du don de Nethaneel.",
+      "ch": "Nombres 7:19-20 juxtapose les récipients d’argent et la coupe.",
+      "auj": "Quand j’inventorie un don, ai-je séparé ce qui s’ajoute de ce qui remplace ?"
+    },
+    "21": {
+      "c": "Quel détail précise l’offrande du deuxième jour ? Le texte indique l’âge de l’agneau au lieu de parler simplement de trois animaux. L’agneau fait partie de l’holocauste, non du sacrifice d’expiation suivant.",
+      "ch": "Lévitique 22:18-20 distingue les animaux admis pour l’holocauste.",
+      "auj": "Puis-je rendre une liste plus claire en distinguant le type d’objet de ses caractéristiques ?"
+    },
+    "22": {
+      "c": "Pourquoi compter ce bouc à part ? Le verset le réserve à l’expiation, même si d’autres boucs figurent dans les sacrifices de communion. L’animal seul ne suffit pas à reconnaître la fonction du don.",
+      "ch": "Nombres 7:22-23 permet de vérifier cette distinction dans le don d’Issacar.",
+      "auj": "Puis-je distinguer deux contributions semblables par le besoin auquel elles répondent ?"
+    },
+    "23": {
+      "c": "Pourquoi répéter le nom de Nethaneel à la fin ? Il signe la clôture du deuxième don et donne à Issacar une reconnaissance propre malgré des quantités identiques à Juda.",
+      "ch": "Nombres 7:17 clôt de la même façon le don de Nachschon.",
+      "auj": "Quel nom pourrais-je garder dans un compte rendu même quand le résultat ressemble à celui d’un autre ?"
+    },
+    "24": {
+      "c": "Quelle tribu complète les trois premiers jours ? Zabulon. Les trois premiers chefs viennent ainsi du même camp du levant, sans que leurs gestes se confondent.",
+      "ch": "Nombres 2:3-9 place Juda, Issacar et Zabulon dans le même camp.",
+      "auj": "Quel membre d’une équipe ai-je intérêt à nommer individuellement dans un bilan collectif ?"
+    },
+    "25": {
+      "c": "Les deux récipients d’Eliab ont-ils des contenus différents ? Le verset précise qu’ils sont tous deux remplis de farine fine mêlée d’huile. Le détail commun n’efface pas leur différence de poids.",
+      "ch": "Lévitique 2:1 présente la farine fine et l’huile dans une offrande végétale.",
+      "auj": "Avant de remettre mon don, ai-je vérifié qu’il contient bien ce que j’ai annoncé ?"
+    },
+    "26": {
+      "c": "Pourquoi mentionner les dix sicles ? Le récit compare des objets dont le poids et le métal sont spécifiés. Le poids de cette coupe correspond à celui des jours précédents.",
+      "ch": "Nombres 7:86 rassemble les coupes d’or dans le récapitulatif.",
+      "auj": "Quel détail me permettrait de vérifier une série d’objets avant d’annoncer un total ?"
+    },
+    "27": {
+      "c": "Que fait ici le bélier dans la liste d’Eliab ? Il appartient, avec un taureau et un agneau, à l’offrande entièrement consumée. Des béliers apparaissent aussi dans une autre catégorie au verset 29.",
+      "ch": "Nombres 7:27-29 place le même type d’animal dans deux catégories d’offrande distinctes.",
+      "auj": "Quand un même mot revient, est-ce que je vérifie s’il joue le même rôle ?"
+    },
+    "28": {
+      "c": "Une offrande faite pour une inauguration exclut-elle l’expiation ? Non, le troisième jour inclut aussi cette catégorie. La dédicace ne se résume donc pas à un seul type de geste religieux.",
+      "ch": "Nombres 7:87 recense cette catégorie à part dans le bilan final.",
+      "auj": "Quand je célèbre une réussite collective, puis-je aussi faire place à une parole de réparation si elle est nécessaire ?"
+    },
+    "29": {
+      "c": "Qu’est-ce que les derniers animaux ajoutent au don d’Eliab ? Un sacrifice de communion, avec les mêmes quantités qu’au deuxième jour. La liste distingue cet apport des animaux d’expiation ou d’holocauste.",
+      "ch": "Nombres 7:23 et 29 permettent de comparer deux jours sans confondre leurs donateurs.",
+      "auj": "Puis-je garder des critères communs tout en reconnaissant chaque personne qui contribue ?"
+    },
+    "30": {
+      "c": "Que change l’arrivée d’Elitsur ? Elle fait passer la série à Ruben, chef du deuxième camp dans l’ordre de départ. Le modèle d’offrande reste le même.",
+      "ch": "Nombres 2:10-16 donne à Ruben le deuxième rang dans la marche.",
+      "auj": "Quand un groupe prend la suite d’un autre, ai-je rendu visible à la fois le changement et ce qui continue ?"
+    },
+    "31": {
+      "c": "Que pèse cent trente sicles ? Le plat d’argent, et non le bassin ni le contenu des deux. Le récit donne un poids par objet avant de les réunir par leur contenu.",
+      "ch": "Nombres 7:85 récapitule le poids du plat, celui du bassin et le total d’argent.",
+      "auj": "Puis-je séparer les éléments d’un inventaire pour que chacun puisse contrôler le total ?"
+    },
+    "32": {
+      "c": "Quel détail identifie la fonction de la coupe ? Son encens est distingué des offrandes animales dans les versets qui suivent. « Parfum » ne renvoie pas ici à un usage personnel.",
+      "ch": "Exode 30:7-8 situe l’encens dans le service du sanctuaire.",
+      "auj": "Quand un objet est familier, puis-je vérifier si son usage est différent dans ce passage ?"
+    },
+    "33": {
+      "c": "Le taureau d’Elitsur représente-t-il tout son don ? Il n’est que l’un des trois animaux de l’holocauste, lui-même une partie de l’ensemble. La liste se lit par catégories.",
+      "ch": "Nombres 7:87 récapitule séparément les animaux de cette catégorie.",
+      "auj": "Dans un bilan, est-ce que je donne trop de place à l’élément le plus visible ?"
+    },
+    "34": {
+      "c": "Pourquoi le texte mentionne-t-il un seul bouc après l’holocauste ? Il ouvre ici un poste différent. Ce n’est ni un quatrième animal de l’holocauste ni l’ensemble des boucs comptés le même jour.",
+      "ch": "Nombres 7:33-35 distingue les trois postes successifs de l’offrande de Ruben.",
+      "auj": "Avant d’ajouter un élément à un total, ai-je vérifié à quelle ligne il appartient ?"
+    },
+    "35": {
+      "c": "À quelle catégorie appartiennent les deux bœufs ? Au sacrifice de communion. Les bœufs du don collectif du verset 3 avaient quant à eux un autre usage, le transport.",
+      "ch": "Comparer Nombres 7:3-8 et 35 montre deux usages différents du même type d’animal.",
+      "auj": "Si deux dons portent le même nom, sais-je à quoi chacun a réellement servi ?"
+    },
+    "36": {
+      "c": "Pourquoi nommer Schelumiel au cinquième jour ? Il représente Siméon, déjà situé aux côtés de Ruben. Sa tribu partage un camp avec Ruben sans partager son tour de dédicace.",
+      "ch": "Nombres 2:10-13 place Siméon aux côtés du camp de Ruben.",
+      "auj": "Deux groupes proches ont-ils chacun une occasion bien identifiée de participer ?"
+    },
+    "37": {
+      "c": "Qu’y a-t-il dans les récipients de Schelumiel ? La même farine fine mélangée à l’huile qu’aux jours précédents, pour une offrande végétale. La répétition garantit qu’on n’escamote pas ce cinquième don.",
+      "ch": "Nombres 7:25 enregistre les mêmes ingrédients dans le don de Zabulon.",
+      "auj": "Ai-je pris soin de vérifier une ligne répétitive avec autant d’attention que la première ?"
+    },
+    "38": {
+      "c": "Pourquoi lire ensemble le poids et le contenu de la coupe ? Le registre de Siméon indique le poids d’or du récipient et précise aussi que le récipient n’arrive pas vide : il contient l’encens.",
+      "ch": "Nombres 7:86 reprend les mêmes caractéristiques pour toutes les coupes.",
+      "auj": "Un don de matériel serait-il plus utile si je fournissais aussi ce qui permet de s’en servir ?"
+    },
+    "39": {
+      "c": "Siméon instaure-t-il une catégorie différente ? Non : le cinquième don reprend l’holocauste des précédents, distinct du bouc du verset suivant et du sacrifice de communion.",
+      "ch": "Nombres 7:33-35 présente la même succession pour Ruben.",
+      "auj": "Ai-je précisé les catégories d’un tableau avant d’y additionner les éléments ?"
+    },
+    "40": {
+      "c": "De quel geste parle-t-on au cinquième jour ? Du même type d’offrande liée à l’expiation que pour les tribus précédentes. Le texte donne sa place dans la dédicace, pas une explication privée des intentions de Schelumiel.",
+      "ch": "Nombres 7:16 donne la même catégorie au premier jour.",
+      "auj": "Quand j’observe un geste religieux chez quelqu’un, puis-je me garder d’en déduire ce qu’il éprouve ?"
+    },
+    "41": {
+      "c": "Quel geste termine le cinquième jour ? La série des sacrifices de communion, puis le rappel du nom de Schelumiel. Les chiffres communs servent à la comparaison, son nom sert à l’identifier.",
+      "ch": "Nombres 7:36 et 41 encadre le cinquième jour par le nom du représentant.",
+      "auj": "Comment remercier nommément la personne qui a tenu une responsabilité à son tour ?"
+    },
+    "42": {
+      "c": "À qui revient le sixième jour ? À Gad, représenté par Eliasaph. Il ne faut pas le confondre avec l’Eliasaph qui dirige les Guerschonites, dont le père porte un autre nom.",
+      "ch": "Nombres 1:14 identifie le chef de Gad ; Nombres 3:24 nomme le fils de Laël.",
+      "auj": "Quel détail puis-je vérifier pour ne pas attribuer une contribution à la mauvaise personne ?"
+    },
+    "43": {
+      "c": "À quel type de don sert la farine de Gad ? Une offrande végétale, distincte de l’encens déposé dans la coupe au verset suivant. Le texte décrit plusieurs usages, pas seulement la valeur des métaux.",
+      "ch": "Lévitique 2:1-3 décrit l’offrande de farine et d’huile dans le culte d’Israël.",
+      "auj": "Puis-je présenter la destination d’un don plutôt que de n’en annoncer que le montant ?"
+    },
+    "44": {
+      "c": "À quoi reconnaît-on la coupe de l’offrande de Gad ? Elle contient l’encens, alors que le plat et le bassin servent à la farine. Le même ensemble est décrit sans donner aux trois récipients le même rôle.",
+      "ch": "Nombres 7:43-44 distingue directement les deux usages.",
+      "auj": "Dans une liste de fournitures, puis-je ajouter l’usage de chaque objet pour les personnes qui la liront ?"
+    },
+    "45": {
+      "c": "Que fait Eliasaph à ce stade ? Après les récipients et l’encens, il apporte les trois animaux destinés à l’holocauste.",
+      "ch": "Lévitique 1:3-9",
+      "auj": "Qu’est-ce que je pourrais réserver entièrement à un service, sans en attendre de retour ?"
+    },
+    "46": {
+      "c": "Pourquoi le bouc est-il noté à part ? Il a une autre fonction que les trois animaux du verset 45. La dédicace inclut une offrande de purification.",
+      "ch": "Lévitique 4:22-26",
+      "auj": "Quand nous inaugurons un projet, y a-t-il une erreur que je devrais reconnaître avant de célébrer ?"
+    },
+    "47": {
+      "c": "Le don de Gad se termine-t-il comme les précédents ? Oui, par le même ensemble d’animaux de communion, attribué ici à Eliasaph. Le texte ne donne pas une raison propre à Gad.",
+      "ch": "Lévitique 7:11-16",
+      "auj": "Comment remercier nommément une personne dont le geste a pourtant ressemblé à celui des autres ?"
+    },
+    "48": {
+      "c": "Est-ce encore le récit des jours de la création ou du sabbat ? Ici, c’est le septième jour de la dédicace. Éphraïm a son tour par Elischama.",
+      "ch": "Nombres 7:11 prévoit un responsable par jour.",
+      "auj": "Quel rendez-vous puis-je inscrire à l’avance pour qu’une personne ait vraiment son tour de parler ?"
+    },
+    "49": {
+      "c": "Qu’est-ce qui est mesuré : la farine ou l’argent ? Les poids chiffrés concernent les deux récipients d’argent ; la farine et l’huile constituent leur contenu pour l’offrande.",
+      "ch": "Lévitique 27:25",
+      "auj": "Dans un relevé de dons, est-ce que je distingue ce que je pèse de ce que je décris ?"
+    },
+    "50": {
+      "c": "Le parfum est-il une senteur portée par Elischama ? Non, c’est l’encens placé dans sa coupe d’or. La coupe et ce qu’elle contient sont deux éléments du don.",
+      "ch": "Exode 30:34-38",
+      "auj": "Quand j’apporte un objet à une équipe, ai-je aussi fourni ce qui permet de s’en servir ?"
+    },
+    "51": {
+      "c": "À quoi le jeune taureau, le bélier et l’agneau d’Éphraïm sont-ils destinés ? À l’holocauste ; ils ne sont pas inclus dans le sacrifice de communion du verset 53.",
+      "ch": "Lévitique 1:3-9",
+      "auj": "Puis-je distinguer les buts de deux gestes qui se ressemblent ?"
+    },
+    "52": {
+      "c": "Elischama apporte-t-il quatre animaux pour le même rite ? Non. Les trois du verset 51 sont séparés du seul bouc lié ici à l’expiation.",
+      "ch": "Lévitique 4:22-26",
+      "auj": "Y a-t-il un tort précis que je peux nommer et réparer plutôt que le noyer dans le bilan général ?"
+    },
+    "53": {
+      "c": "À qui le texte attribue-t-il l’ensemble du septième jour ? À Elischama. La formulation distingue sa contribution même si la liste des dons ne change pas.",
+      "ch": "Lévitique 7:11-16",
+      "auj": "Dans un remerciement public, quel nom pourrait passer inaperçu si je ne cite que l’équipe ?"
+    },
+    "54": {
+      "c": "Qui succède à Éphraïm ? Manassé, représenté ici par Gamliel. Les deux tribus descendent de Joseph, et chacune reçoit son jour.",
+      "ch": "Nombres 1:10 présente séparément les deux responsables.",
+      "auj": "Comment laisser à deux proches une occasion propre de contribuer, sans parler de l’un au nom de l’autre ?"
+    },
+    "55": {
+      "c": "Qu’apportent les deux pièces d’argent de Manassé ? Deux récipients de poids distincts, tous deux remplis de farine à l’huile. Le chiffre de l’un ne remplace pas celui de l’autre.",
+      "ch": "Lévitique 27:25",
+      "auj": "Quel détail me permettrait de vérifier une liste de matériel sans confondre deux objets ?"
+    },
+    "56": {
+      "c": "Combien de coupes Gamliel apporte-t-il ? Une seule. Le total d’or du chapitre additionnera les coupes, sans traiter l’encens comme de l’or.",
+      "ch": "Exode 30:34-38",
+      "auj": "Dans l’inventaire d’un don, puis-je séparer contenant et contenu ?"
+    },
+    "57": {
+      "c": "Quel âge est précisé pour l’animal de Manassé ? Le texte indique un an pour l’agneau. Il ne donne pas ici l’âge exact du taureau ou du bélier.",
+      "ch": "Lévitique 1:3-9",
+      "auj": "Quand je transmets un détail, puis-je éviter de l’appliquer à toute une liste s’il concerne un seul élément ?"
+    },
+    "58": {
+      "c": "Le deuxième groupe issu de Joseph laisse-t-il ce geste au premier ? Non. Le texte nomme aussi le bouc d’expiation de Manassé, sans rapporter de faute précise de Gamliel.",
+      "ch": "Lévitique 4:22-26",
+      "auj": "Est-ce que je suppose le passé de quelqu’un à partir d’un geste religieux qui est commun à tout son groupe ?"
+    },
+    "59": {
+      "c": "Quels animaux distinguent cette partie de l’offrande de Gamliel ? La communion regroupe deux bovins et trois séries de cinq, à ne pas confondre avec l’holocauste et l’expiation.",
+      "ch": "Lévitique 7:11-16",
+      "auj": "Dans une préparation commune, quelles quantités devrais-je lire par catégorie plutôt qu’en bloc ?"
+    },
+    "60": {
+      "c": "Pourquoi Benjamin passe-t-il après Éphraïm et Manassé ? C’est aussi sa place dans le regroupement du camp d’Éphraïm. Le verset nomme Abidan sans expliquer à lui seul l’origine de tout l’ordre.",
+      "ch": "Nombres 2:18-24 situe les trois tribus dans le même camp.",
+      "auj": "Avant d’inventer une raison à un ordre de passage, puis-je chercher d’abord s’il reprend une organisation connue ?"
+    },
+    "61": {
+      "c": "Le plat et le bassin de Benjamin ont-ils le même poids ? Non : 130 et 70 sicles. Ils servent tous deux à porter la farine et l’huile.",
+      "ch": "Lévitique 27:25",
+      "auj": "Comment puis-je montrer que deux moyens différents servent le même besoin ?"
+    },
+    "62": {
+      "c": "Les dix sicles mesurent-ils le parfum ? Non : le chiffre porte sur la coupe d’or. Le texte dit que l’encens la remplit sans donner son poids.",
+      "ch": "Exode 30:34-38",
+      "auj": "Quand je cite un chiffre, est-ce que je nomme exactement ce qu’il mesure ?"
+    },
+    "63": {
+      "c": "Pourquoi garder la ligne des trois animaux de Benjamin alors qu’elle répète les jours précédents ? Elle rend compte du don de Benjamin dans la même catégorie que les autres, sans en faire un récit différent.",
+      "ch": "Lévitique 1:3-9",
+      "auj": "Dans un compte rendu répétitif, quel geste mérite quand même d’être inscrit ?"
+    },
+    "64": {
+      "c": "Ce bouc est-il prévu pour un repas d’action de grâce ? Le texte le range dans l’expiation ; la communion est comptée au verset suivant.",
+      "ch": "Lévitique 4:22-26",
+      "auj": "Quand je demande pardon à quelqu’un, puis-je le faire sans mêler aussitôt cette demande à une célébration ?"
+    },
+    "65": {
+      "c": "Comment reconnaît-on la fin du neuvième jour ? Après les animaux de communion, le récit nomme Abidan et son père, puis passe à Dan.",
+      "ch": "Lévitique 7:11-16",
+      "auj": "Quand plusieurs personnes se relaient, comment marquer le passage sans effacer le travail de la précédente ?"
+    },
+    "66": {
+      "c": "Quel groupe commence avec Ahiézer ? Dan ouvre ici les trois dernières contributions. Dan, Aser et Nephthali formaient déjà le même camp.",
+      "ch": "Nombres 2:25-31 décrit ce regroupement.",
+      "auj": "Qui pourrait prendre le relais lors de la dernière étape d’un projet qui s’essouffle ?"
+    },
+    "67": {
+      "c": "Le poids de l’argent change-t-il au dixième jour ? Non : le plat et le bassin d’Ahiézer reprennent les mêmes poids, selon la même mesure. La farine mêlée à l’huile est encore distinguée du métal.",
+      "ch": "Lévitique 27:25",
+      "auj": "Quelle unité écrite éviterait une confusion dans les chiffres que je partage ?"
+    },
+    "68": {
+      "c": "Ahiézer apporte-t-il une coupe vide ? Non, elle est déjà pleine d’encens. L’inventaire nomme le métal et la substance utile au culte.",
+      "ch": "Exode 30:34-38",
+      "auj": "Quelle partie discrète d’une préparation puis-je apporter sans attendre qu’on me la réclame ?"
+    },
+    "69": {
+      "c": "L’holocauste de Dan se réduit-il à l’agneau ? Non, le taureau et le bélier appartiennent aussi à cette catégorie. Le verset énumère sans classer le mérite des donateurs.",
+      "ch": "Lévitique 1:3-9",
+      "auj": "Suis-je tenté de retenir seulement le détail le plus familier d’un passage ?"
+    },
+    "70": {
+      "c": "Combien de boucs d’expiation Dan présente-t-il ? Un, à distinguer des cinq boucs du sacrifice de communion. Le même type d’animal apparaît dans des catégories différentes.",
+      "ch": "Lévitique 4:22-26",
+      "auj": "Dans mon inventaire, est-ce que je regroupe à tort des objets qui ont des usages différents ?"
+    },
+    "71": {
+      "c": "La précision « fils d’Ammischaddaï » marque-t-elle un mérite supplémentaire ? Elle identifie le responsable qui représente Dan et ferme son tour, sans évaluer sa générosité.",
+      "ch": "Lévitique 7:11-16",
+      "auj": "Puis-je remercier une personne sans la comparer inutilement à quelqu’un d’autre ?"
+    },
+    "72": {
+      "c": "Aser est-il absorbé dans le don de Dan parce qu’il campe à côté de lui ? Non. Paguiel est nommé pour Aser, avec un jour distinct.",
+      "ch": "Nombres 2:27 identifie Aser et son chef à côté de Dan.",
+      "auj": "Qui pourrait être oublié si je ne cite que le groupe le plus visible ?"
+    },
+    "73": {
+      "c": "Que signifie « fleur de farine » ? De la farine fine, mêlée à l’huile. Les récipients d’Aser portent ce don, comme ceux de Dan au verset 67.",
+      "ch": "Lévitique 27:25",
+      "auj": "Quand un mot ancien m’arrête, quel terme ordinaire me permet de ne pas perdre le fil ?"
+    },
+    "74": {
+      "c": "La coupe unique d’Aser compte-t-elle pour autant dans le total ? Oui : elle s’ajoute à celles des autres jours, et le verset 86 en compte douze.",
+      "ch": "Exode 30:34-38",
+      "auj": "Quel petit apport puis-je consigner pour qu’il ne disparaisse pas dans la somme collective ?"
+    },
+    "75": {
+      "c": "Le onzième jour raccourcit-il l’offrande ? Non : les trois animaux de l’holocauste figurent toujours, en plus de la farine et de l’encens déjà cités.",
+      "ch": "Lévitique 1:3-9",
+      "auj": "À la fin d’un projet long, quelle étape mérite la même attention qu’au début ?"
+    },
+    "76": {
+      "c": "Le bouc de Paguiel annonce-t-il une faute d’Aser dans le récit ? Aucune faute particulière n’est rapportée. Ce geste fait partie de la dédicace comme chez les autres chefs.",
+      "ch": "Lévitique 4:22-26",
+      "auj": "Puis-je expliquer une pratique commune sans en déduire une accusation personnelle ?"
+    },
+    "77": {
+      "c": "Comment le don au nom d’Aser s’achève-t-il ? Par le sacrifice de communion et la mention de Paguiel. Il a sa notice complète avant que le récit ne passe à Nephthali.",
+      "ch": "Lévitique 7:11-16",
+      "auj": "Quelle contribution tardive puis-je reconnaître aussi clairement que la première ?"
+    },
+    "78": {
+      "c": "Le dernier jour est-il une simple mention administrative ? Non : Ahira est nommé pour Nephthali et son don est décrit avec la même attention que les précédents.",
+      "ch": "Nombres 1:15 présente déjà Ahira comme chef de Nephthali.",
+      "auj": "Comment accorder au dernier intervenant autant d’attention qu’au premier ?"
+    },
+    "79": {
+      "c": "Le dernier plat et le dernier bassin ont-ils une fonction différente ? Non. Les mêmes matières, poids et contenus complètent l’ensemble, avant le récapitulatif du verset 85.",
+      "ch": "Lévitique 27:25",
+      "auj": "Avant de totaliser, ai-je vérifié la dernière ligne avec le même soin que les autres ?"
+    },
+    "80": {
+      "c": "Que reste-t-il à additionner après cette coupe ? Avec la coupe de Nephthali, les douze unités d’or sont toutes nommées séparément avant leur total.",
+      "ch": "Exode 30:34-38",
+      "auj": "Quand j’additionne les contributions, puis-je remonter du total à chaque don identifiable ?"
+    },
+    "81": {
+      "c": "Le dernier chef offre-t-il un animal supplémentaire pour clore la dédicace ? Le verset donne les trois mêmes animaux, sans supplément pour la fin de la série.",
+      "ch": "Lévitique 1:3-9",
+      "auj": "Est-ce que j’ajoute une exigence au dernier participant simplement parce que c’est à lui de terminer ?"
+    },
+    "82": {
+      "c": "Le récit quitte-t-il l’expiation avant d’arriver au dernier don de communion ? Il enregistre encore un bouc à part, juste avant le sacrifice de communion d’Ahira.",
+      "ch": "Lévitique 4:22-26",
+      "auj": "Avant de tourner la page sur un projet, y a-t-il un tort que je dois encore réparer ?"
+    },
+    "83": {
+      "c": "Quelle liste prend fin ici ? La série des dons individuels, conclue par Ahira. À partir du verset suivant, le récit rassemblera les contributions des douze chefs.",
+      "ch": "Lévitique 7:11-16",
+      "auj": "Qui devrais-je nommer avant de présenter un résultat comme celui de toute l’équipe ?"
+    },
+    "84": {
+      "c": "Pourquoi revenir au jour de l’onction ? Le verset récapitule la dédicace lancée lorsque l’autel a été oint. Les contributions ont été présentées sur plusieurs jours, comme l’explique le verset 11.",
+      "ch": "Nombres 7:1,10-11 distingue l’onction et la présentation des dons par jour.",
+      "auj": "Quand je résume un événement, puis-je distinguer son lancement et la durée de ce qui a suivi ?"
+    },
+    "85": {
+      "c": "Comment le texte obtient-il ce poids d’argent ? Douze ensembles de 130 et 70 sicles font 2 400 sicles. Le poids de l’or fait l’objet d’un autre total.",
+      "ch": "Nombres 7:84 donne le nombre de plats et de bassins.",
+      "auj": "Mon propre total peut-il être vérifié à partir du nombre d’objets et du poids de chacun ?"
+    },
+    "86": {
+      "c": "Pourquoi ce second total n’est-il pas ajouté au poids d’argent ? Il mesure l’or des douze coupes, à dix sicles chacune. Leur encens est mentionné, sans être compté comme de l’or.",
+      "ch": "Nombres 7:80 donne le poids d’une coupe et 7:85 celui de l’argent.",
+      "auj": "Quelles catégories dois-je garder séparées pour que mes chiffres restent lisibles ?"
+    },
+    "87": {
+      "c": "Pourquoi deux totaux d’animaux apparaissent-ils dans un seul verset ? L’holocauste compte douze animaux dans chacune de ses trois catégories, avec ses offrandes associées. Les douze boucs d’expiation sont comptés séparément.",
+      "ch": "Nombres 7:81-82 illustre les deux catégories pour un jour.",
+      "auj": "Peut-on retrouver dans mon récapitulatif à quoi chaque groupe de dépenses ou de dons a servi ?"
+    },
+    "88": {
+      "c": "Pourquoi le verset dit-il « après » alors que le verset 84 dit « le jour » ? Le verset 84 situe le début de la dédicace à l’onction ; le verset 88 clôt l’inventaire des dons qui lui ont succédé. Le texte indique aussi un chef par jour.",
+      "ch": "Nombres 7:10-11 précise le lancement et l’échelonnement des contributions.",
+      "auj": "Quel calendrier pourrais-je montrer pour distinguer la date de départ des étapes qui l’ont suivie ?"
+    },
+    "89": {
+      "c": "Pourquoi le chapitre ne se termine-t-il pas sur les comptes ? Moïse entend la voix divine venir d’au-dessus du couvercle de l’arche, entre les chérubins : le lieu préparé sert à cette rencontre, comme Dieu l’avait annoncé.",
+      "ch": "Exode 25:21-22 promet à Moïse cette rencontre au-dessus du couvercle de l’arche.",
+      "auj": "Quand j’ai fini d’organiser un service, est-ce que je garde du temps pour écouter et prier ?"
+    }
+  },
+  "8": {
+    "1": {
+      "c": "Qui reçoit la parole ? Moïse, chargé de transmettre à Aaron la consigne sur les lampes.",
+      "ch": "Exode 25:31-40 donne le modèle du chandelier.",
+      "auj": "Avant de transmettre une consigne, puis-je la reformuler sans en changer le sens ?"
+    },
+    "2": {
+      "c": "Quel détail est précisé ? Aaron doit disposer les lampes pour qu’elles éclairent en face du chandelier. Le texte précise leur orientation, pas un sens caché pour chaque lampe.",
+      "ch": "Exode 25:37 décrit déjà cette orientation.",
+      "auj": "Quel détail pratique rendrait mon service plus utile à ceux qui en bénéficient ?"
+    },
+    "3": {
+      "c": "Comment Aaron répond-il à la parole transmise par Moïse ? Il place les lampes comme demandé. La réponse est un geste observable.",
+      "ch": "Nombres 8:2 donne la consigne que ce verset dit accomplie.",
+      "auj": "Quelle action concrète montrerait que j’ai bien compris une consigne reçue ?"
+    },
+    "4": {
+      "c": "Les fleurs étaient-elles des ornements rapportés ? Le verset inclut les fleurs et le pied dans le même ouvrage d’or battu. Il rappelle le modèle montré à Moïse.",
+      "ch": "Exode 37:17-24 raconte la fabrication du chandelier.",
+      "auj": "Sur quel modèle puis-je vérifier mon travail avant d’en annoncer la fin ?"
+    },
+    "5": {
+      "c": "Qu’annonce cette reprise ? Après les lampes, la parole adressée à Moïse porte sur les personnes qui serviront à la tente.",
+      "ch": "Nombres 8:6 introduit les Lévites.",
+      "auj": "Quand un projet est prêt matériellement, qu’ai-je prévu pour préparer les personnes ?"
+    },
+    "6": {
+      "c": "D’où viennent ceux qu’on prépare ? Les Lévites sont pris au sein du peuple, non d’un groupe extérieur. Leur purification prépare une fonction particulière.",
+      "ch": "Nombres 3:6-8 précise que leur tâche sert aussi l’assemblée.",
+      "auj": "Quel service accompli par une partie de mon équipe profite en réalité à tous ?"
+    },
+    "7": {
+      "c": "Pourquoi le verset décrit-il des actes visibles ? La purification qui précède le service a ici une forme rituelle. Le texte ne donne pas une règle d’hygiène ni une obligation chrétienne de refaire le rite.",
+      "ch": "Lévitique 14:8 associe aussi lavage des vêtements et purification dans un autre cas.",
+      "auj": "Quel geste simple pourrait m’aider à marquer le début d’une nouvelle responsabilité ?"
+    },
+    "8": {
+      "c": "Pourquoi distinguer deux animaux ? L’un est présenté avec une offrande de farine et d’huile, l’autre est destiné à l’expiation. Le verset 12 précise leur traitement distinct.",
+      "ch": "Nombres 8:12 distingue offrande d’expiation et holocauste.",
+      "auj": "Puis-je expliquer le rôle de deux gestes semblables sans les confondre ?"
+    },
+    "9": {
+      "c": "Pourquoi convoquer tout Israël ? La préparation des Lévites est publique : elle concerne le peuple qu’ils vont servir, pas uniquement Aaron.",
+      "ch": "Nombres 8:11 présente les Lévites de la part des Israélites.",
+      "auj": "Qui mérite d’être informé d’un changement de responsable même sans y participer directement ?"
+    },
+    "10": {
+      "c": "Qui pose les mains et sur qui ? Les Israélites les posent sur les Lévites, qui vont les représenter dans le service. Le détail du geste collectif n’est pas décrit.",
+      "ch": "Nombres 8:12 distingue le geste suivant, accompli par les Lévites sur les taureaux.",
+      "auj": "Comment puis-je montrer publiquement mon soutien à ceux qui acceptent un service exigeant ?"
+    },
+    "11": {
+      "c": "Qu’est-ce qu’Aaron présente ? Les Lévites eux-mêmes, pour qu’ils servent. Il ne s’agit pas de les sacrifier ; la fin du verset énonce le but de leur présentation.",
+      "ch": "Nombres 8:22 raconte leur entrée effective dans le service.",
+      "auj": "À quoi voit-on qu’une reconnaissance publique conduit à un travail réel ?"
+    },
+    "12": {
+      "c": "À qui profite l’expiation ici ? Aux Lévites qui doivent entrer au service. Le texte distingue l’offrande d’expiation et l’holocauste, sans identifier une faute précise de leur part.",
+      "ch": "Nombres 8:21 rapporte l’expiation accomplie par Aaron.",
+      "auj": "Est-ce que je laisse une personne se préparer à un rôle sans présumer qu’elle a commis une faute ?"
+    },
+    "13": {
+      "c": "Devant qui les Lévites se tiennent-ils ? Devant Aaron et ses fils, alors que la présentation est adressée à Dieu. Assistants et prêtres restent distincts.",
+      "ch": "Nombres 3:9-10 distingue les deux fonctions.",
+      "auj": "Ai-je clairement expliqué qui accueille les nouveaux et qui supervise leur travail ?"
+    },
+    "14": {
+      "c": "La mise à part les coupe-t-elle du peuple ? Ils viennent du peuple et appartiennent à Dieu pour une charge définie. Les versets suivants disent que cette charge est exercée pour Israël.",
+      "ch": "Nombres 8:19 précise les bénéficiaires de leur travail.",
+      "auj": "Comment une responsabilité distincte pourrait-elle me rapprocher des besoins des autres ?"
+    },
+    "15": {
+      "c": "Dans quel ordre les choses se passent-elles ? La purification et la présentation précèdent le travail effectif dans la tente. La préparation n’est pas le service lui-même.",
+      "ch": "Nombres 8:21-22 rapporte cet ordre dans le récit.",
+      "auj": "Quelle étape de préparation dois-je terminer avant de demander à quelqu’un de prendre son poste ?"
+    },
+    "16": {
+      "c": "Pourquoi insister sur le fait qu’ils sont donnés ? Dieu prend les Lévites à la place des premiers-nés d’Israël. Leur affectation est expliquée par cette substitution.",
+      "ch": "Nombres 3:12 annonce déjà cette mise à part.",
+      "auj": "Avant d’attribuer une tâche, puis-je expliquer pour qui et pourquoi elle sera accomplie ?"
+    },
+    "17": {
+      "c": "Quel événement explique la consécration ? Dieu renvoie à la sortie d’Égypte et aux premiers-nés. Le texte associe les deux catégories à ce souvenir sans traiter humains et animaux de façon identique.",
+      "ch": "Exode 13:11-15 distingue les cas et précise le rachat des fils premiers-nés.",
+      "auj": "Quelle pratique comprendrais-je mieux si j’en retrouvais le récit d’origine ?"
+    },
+    "18": {
+      "c": "Le verset ajoute-t-il une nouvelle tâche ? Il résume plutôt la substitution : les Lévites remplissent la charge à la place des premiers-nés d’Israël.",
+      "ch": "Nombres 3:40-48 distingue la substitution du rachat de l’excédent.",
+      "auj": "Puis-je résumer la règle avant de m’attarder sur ses exceptions ?"
+    },
+    "19": {
+      "c": "À qui profite ce service ? Les Lévites assistent Aaron et ses fils, mais leur travail est accompli pour Israël et protège l’accès au sanctuaire dans ce cadre ancien.",
+      "ch": "Nombres 1:53 associe déjà la garde de la tente à la protection du peuple.",
+      "auj": "Quel service de prévention mérite d’être reconnu même quand aucun incident ne se produit ?"
+    },
+    "20": {
+      "c": "Qui participe à l’exécution ? Moïse, Aaron et le peuple entier. La mise à part concerne bien plus que les seuls Lévites qui reçoivent la charge.",
+      "ch": "Nombres 8:9-11 répartit les rôles dans cette cérémonie.",
+      "auj": "Dans une décision collective, la tâche de chaque participant est-elle vraiment claire ?"
+    },
+    "21": {
+      "c": "Que font les Lévites et que fait Aaron ? Ils se purifient et lavent leurs vêtements ; Aaron les présente et fait l’expiation pour eux. Le récit ne confond pas leurs responsabilités.",
+      "ch": "Nombres 8:7,11-12 énonce les gestes que ce verset récapitule.",
+      "auj": "Puis-je vérifier les responsabilités de chacun sans me contenter de dire que le groupe s’en est chargé ?"
+    },
+    "22": {
+      "c": "À quel moment commence le travail ? Après la purification et la présentation, auprès d’Aaron et de ses fils. La préparation débouche bien sur une tâche réelle.",
+      "ch": "Nombres 8:15 annonçait cette entrée dans le service.",
+      "auj": "Quel premier geste de travail me permettra de mettre en pratique ce que j’ai préparé ?"
+    },
+    "23": {
+      "c": "Qu’est-ce qui reste à préciser après l’entrée au service ? L’âge et les conditions du passage à un rôle d’aide. La mission n’est pas décrite comme identique à tout âge.",
+      "ch": "Nombres 8:24-26 donne ces limites.",
+      "auj": "Ai-je prévu une transition pour les personnes qui ne feront pas toujours la même tâche ?"
+    },
+    "24": {
+      "c": "Quand débute le service ici ? À vingt-cinq ans. Nombres 4 utilise trente ans pour le relevé de ses équipes ; les passages ne disent pas explicitement comment articuler les deux seuils.",
+      "ch": "Nombres 4:3 indique le seuil de trente ans dans son propre recensement.",
+      "auj": "Puis-je relever deux chiffres différents sans inventer une solution que le texte ne donne pas ?"
+    },
+    "25": {
+      "c": "À cinquante ans, tout rôle disparaît-il ? Ce verset arrête le service régulier ; le suivant maintient la possibilité d’aider les frères. Le retrait concerne la fonction, pas la valeur de la personne.",
+      "ch": "Nombres 8:26 définit la forme d’aide qui subsiste.",
+      "auj": "Quand une personne quitte un poste exigeant, quelle transition respectueuse pouvons-nous prévoir ?"
+    },
+    "26": {
+      "c": "Que peut encore faire le Lévite après cinquante ans ? Aider les autres à veiller sur la charge confiée, sans reprendre la fonction régulière. L’expérience reste utile sous une autre forme.",
+      "ch": "Nombres 8:25 donne la limite à laquelle répond cette possibilité.",
+      "auj": "Quelle aide précise puis-je demander à une personne expérimentée sans lui rendre tout le poids de son ancien poste ?"
+    }
+  },
+  "9": {
+    "1": {
+      "c": "Ce récit suit-il le recensement dans le temps ? Non : il est situé au premier mois de la deuxième année, et Nombres 1:1 au deuxième mois. Le livre ne suit pas ici un ordre chronologique strict.",
+      "ch": "Nombres 1:1 permet de comparer les dates.",
+      "auj": "Quels repères du texte puis-je comparer plutôt que supposer que l’ordre des pages est celui des événements ?"
+    },
+    "2": {
+      "c": "Pourquoi maintenir la Pâque au désert ? Israël continue à commémorer sa délivrance alors qu’il n’est pas encore arrivé dans le pays. Le rendez-vous fait partie de sa vie en chemin.",
+      "ch": "Exode 12:14 présente la Pâque comme un souvenir à célébrer.",
+      "auj": "Quel souvenir de gratitude puis-je garder même quand mon cadre de vie change ?"
+    },
+    "3": {
+      "c": "Qu’est-ce qui est fixé ? Le quatorzième jour et le moment du soir, avec les prescriptions de la Pâque. Le verset n’énonce pas d’heure moderne précise.",
+      "ch": "Exode 12:6 utilise le même repère pour la première Pâque.",
+      "auj": "Quel rendez-vous important gagnerait à être inscrit au lieu de rester une intention ?"
+    },
+    "4": {
+      "c": "Que fait Moïse après avoir reçu la consigne ? Il la transmet aux Israélites pour qu’ils puissent célébrer la Pâque. Le passage distingue la réception du message de sa communication.",
+      "ch": "Nombres 9:1-3 donne la parole que Moïse transmet.",
+      "auj": "Qui a encore besoin d’être informé avant qu’une décision collective puisse être appliquée ?"
+    },
+    "5": {
+      "c": "La célébration a-t-elle attendu l’installation dans le pays ? Non : le récit la situe au Sinaï et reprend la date donnée. Le souvenir est gardé au milieu d’un parcours encore inachevé.",
+      "ch": "Comparer Nombres 9:3 et 5 permet de vérifier que la date est respectée.",
+      "auj": "Qu’est-ce que je peux célébrer avec gratitude maintenant, sans attendre la fin d’un projet ?"
+    },
+    "6": {
+      "c": "Pourquoi ces hommes sont-ils empêchés ? Leur contact avec un mort les place dans un état rituel qui les empêche de célébrer ce jour-là. Le texte ne les accuse pas d’avoir mal agi.",
+      "ch": "Nombres 19:11 explicite l’impureté rituelle liée au contact avec un mort.",
+      "auj": "Puis-je distinguer l’empêchement d’une personne d’un refus de participer ?"
+    },
+    "7": {
+      "c": "De quoi ces hommes veulent-ils bénéficier ? Ils cherchent à apporter l’offrande avec Israël. Leur question manifeste leur désir de participer plutôt qu’une volonté de se dispenser de la fête.",
+      "ch": "Nombres 9:10-11 répondra à leur demande par une autre date.",
+      "auj": "Quelle question puis-je poser si une règle me prive de participer sans que ce soit mon choix ?"
+    },
+    "8": {
+      "c": "Pourquoi Moïse ne répond-il pas aussitôt ? Il se donne le temps d’entendre la réponse de Dieu avant de trancher un cas non réglé. Il ne fait pas passer une réponse improvisée pour une certitude.",
+      "ch": "Nombres 27:5 montre Moïse soumettant à Dieu une autre question non résolue.",
+      "auj": "Quand une question dépasse ce que je sais, puis-je dire que je vais vérifier avant de répondre ?"
+    },
+    "9": {
+      "c": "Quelle différence avec le verset précédent ? Moïse avait demandé d’attendre ; Dieu lui parle maintenant. La réponse qui suit s’adresse à tous les Israélites concernés, pas seulement aux premiers demandeurs.",
+      "ch": "Nombres 9:10 inclut également les descendants dans la règle donnée.",
+      "auj": "Quelle difficulté individuelle pourrait révéler un besoin auquel une règle commune peut répondre ?"
+    },
+    "10": {
+      "c": "La réponse ne vaut-elle que pour ceux qui ont touché un mort ? Elle prévoit aussi le voyage lointain. Dans les deux cas, la personne reste invitée à célébrer au lieu d’en être définitivement exclue.",
+      "ch": "Nombres 9:11 précise la date de remplacement.",
+      "auj": "Quel aménagement permettrait à une personne empêchée de participer plus tard ?"
+    },
+    "11": {
+      "c": "Qu’est-ce qui change pour les personnes empêchées ? Le mois change, mais le jour du mois, le moment du soir et les accompagnements de la fête sont gardés. Le report permet la participation sans abolir le rite.",
+      "ch": "Exode 12:8 mentionne déjà les pains sans levain et les herbes amères.",
+      "auj": "Dans un report, qu’est-ce qui peut changer et qu’est-ce qui doit rester pour garder le sens de l’activité ?"
+    },
+    "12": {
+      "c": "Le report rend-il toutes les prescriptions facultatives ? Non : le verset maintient le repère du matin et l’interdit de briser les os. C’est la même célébration à une autre date.",
+      "ch": "Exode 12:46 donne la règle sur les os ; Jean 19:36 reprend ce motif lors de la mort de Jésus.",
+      "auj": "Quel détail me rappelle le sens d’une célébration, même quand les circonstances changent ?"
+    },
+    "13": {
+      "c": "Qui est visé par cet avertissement ? Quelqu’un de pur et qui n’est pas en voyage, mais s’abstient de la fête. Le texte distingue un refus d’un empêchement et n’autorise pas à reproduire la sanction aujourd’hui.",
+      "ch": "Nombres 9:10 décrit les situations où l’absence est prise en compte.",
+      "auj": "Avant de juger l’absence de quelqu’un, lui ai-je demandé ce qui l’empêchait réellement de venir ?"
+    },
+    "14": {
+      "c": "L’étranger qui réside parmi Israël reçoit-il une Pâque différente ? S’il la célèbre, il suit les mêmes prescriptions que l’Israélite de naissance. Le verset ne répète pas ici toutes les conditions données ailleurs.",
+      "ch": "Exode 12:48-49 apporte ces précisions et affirme une même loi.",
+      "auj": "Quelle consigne de mon groupe devrais-je expliquer clairement aussi aux personnes arrivées récemment ?"
+    },
+    "15": {
+      "c": "Quand la nuée apparaît-elle dans ce passage ? Dès que la demeure est dressée ; elle prend de nuit l’apparence du feu. La narration associe ce signe au lieu de la rencontre.",
+      "ch": "Exode 40:34-38 raconte la nuée couvrant la tente et sa présence durant les étapes.",
+      "auj": "Quel souvenir me rappelle que Dieu n’est pas présent seulement quand mon chemin avance vite ?"
+    },
+    "16": {
+      "c": "Le phénomène est-il limité au jour de l’installation ? Non : le récit le décrit comme régulier. L’apparence nocturne du feu fait partie de cette continuité.",
+      "ch": "Exode 13:21-22 associait déjà nuée le jour et feu la nuit au voyage.",
+      "auj": "Quel repère stable puis-je préserver quand les circonstances de ma semaine changent ?"
+    },
+    "17": {
+      "c": "Comment Israël sait-il quand et où s’arrêter ? Il part quand la nuée se lève et campe là où elle se pose. C’est le signe donné dans ce récit, pas une invitation à lire chaque nuage comme un ordre.",
+      "ch": "Nombres 10:11-12 rapporte une étape où la nuée se lève et le peuple part.",
+      "auj": "Sur quels repères concrets et fiables puis-je fonder un départ plutôt que sur l’impatience ?"
+    },
+    "18": {
+      "c": "Obéir consiste-t-il uniquement à se mettre en mouvement ? La même expression s’applique au départ et au campement. Rester fait autant partie de la réponse que partir.",
+      "ch": "Nombres 9:23 répète cette symétrie à la fin du passage.",
+      "auj": "Dans quelle situation puis-je choisir d’attendre sans confondre attente et abandon ?"
+    },
+    "19": {
+      "c": "Que fait Israël quand l’arrêt dure ? Il garde le camp et ne part pas. Le texte présente cette immobilité comme une façon d’obéir, sans donner la raison de chaque arrêt.",
+      "ch": "Nombres 9:22 donne d’autres exemples de durées variables.",
+      "auj": "Quelle tâche utile puis-je accomplir sur place pendant une attente que je ne maîtrise pas ?"
+    },
+    "20": {
+      "c": "La règle change-t-elle lors d’une halte courte ? Non : le peuple campe et repart toujours selon l’ordre reçu. La durée ne fixe donc pas à elle seule le bon moment.",
+      "ch": "Nombres 9:19 décrit la même obéissance pour une halte longue.",
+      "auj": "Un changement rapide me fait-il perdre le critère que j’avais décidé de suivre ?"
+    },
+    "21": {
+      "c": "Pourquoi mentionner une simple nuit ? Même une halte aussi brève que du soir au matin pouvait être suivie d’un départ. Le récit ne suppose pas une durée minimale pour chaque étape.",
+      "ch": "Nombres 9:22 contraste ces haltes avec des séjours plus longs.",
+      "auj": "Quelle préparation légère m’aiderait à rester disponible si une étape dure moins longtemps que prévu ?"
+    },
+    "22": {
+      "c": "Quel est le critère commun aux différentes durées ? La présence de la nuée au-dessus de la demeure. Le dernier terme hébreu signifie littéralement « des jours » ; la Segond le traduit ici par « une année ».",
+      "ch": "Nombres 9:17 donne le principe auquel reviennent tous les exemples.",
+      "auj": "Que puis-je décider à l’avance pour qu’une attente prolongée ne me pousse pas à agir sans raison ?"
+    },
+    "23": {
+      "c": "Que résume la dernière répétition ? Israël garde la consigne de Dieu, qu’il s’agisse de camper ou de partir. Moïse est présenté comme intermédiaire, pas comme celui qui invente le rythme.",
+      "ch": "Nombres 9:18 associait déjà les deux décisions à la parole de l’Éternel.",
+      "auj": "Quand je transmets une décision, est-ce que je distingue ce que je rapporte de mon propre avis ?"
+    }
+  },
+  "10": {
+    "1": {
+      "c": "Qui reçoit la nouvelle consigne ? Moïse reçoit la parole avant de transmettre les règles d’usage des trompettes.",
+      "ch": "Nombres 10:2 précise l’objet de cette parole.",
+      "auj": "Avant de transmettre une consigne, puis-je dire de qui elle vient ?"
+    },
+    "2": {
+      "c": "À quoi servent les deux instruments ? À convoquer l’assemblée et à faire partir les camps. Le texte distingue deux besoins de coordination.",
+      "ch": "Nombres 10:3-7 explique comment différencier ces usages.",
+      "auj": "Quel signal commun éviterait que les gens devinent ce qu’on attend d’eux ?"
+    },
+    "3": {
+      "c": "Qui répond quand on sonne des deux trompettes ? Toute l’assemblée rejoint Moïse à l’entrée de la tente, point de rendez-vous nommé.",
+      "ch": "Nombres 10:4 oppose ce rassemblement à celui des seuls chefs.",
+      "auj": "Quand j’invite tout un groupe, est-ce que l’endroit est assez clair pour tous ?"
+    },
+    "4": {
+      "c": "Que change une seule trompette ? Elle convoque les responsables d’Israël, pas l’ensemble du peuple. Le signal indique donc qui est attendu.",
+      "ch": "Nombres 1:16 présente déjà les responsables convoqués.",
+      "auj": "Puis-je préciser à qui s’adresse une invitation au lieu de laisser chacun l’interpréter ?"
+    },
+    "5": {
+      "c": "Qui part au premier signal marqué ? Les groupes installés à l’est. Le signal transforme la place du camp en étape de départ.",
+      "ch": "Nombres 2:3-9 identifie le camp de Juda à l’est et lui donne la première place dans la marche.",
+      "auj": "Pour un projet commun, qui doit commencer afin que les autres puissent suivre ?"
+    },
+    "6": {
+      "c": "Que signale la répétition ? C’est maintenant au groupe du sud de partir. Il ne commence donc pas en même temps que celui de l’est.",
+      "ch": "Nombres 2:10-16 place le groupe de Ruben au sud et en deuxième position.",
+      "auj": "Quel repère clair me permet de dire à un groupe que c’est maintenant son tour ?"
+    },
+    "7": {
+      "c": "Pourquoi le son change-t-il ? Le peuple doit pouvoir distinguer une convocation et un départ. Employer les mêmes instruments n’implique pas de donner le même message.",
+      "ch": "Nombres 10:3 et 5 donne un exemple de chaque usage.",
+      "auj": "Si deux consignes se ressemblent, quel détail éviterait de les confondre ?"
+    },
+    "8": {
+      "c": "Qui garde cette responsabilité ? Les fils d’Aaron, prêtres, doivent sonner. La règle désigne ceux qui donnent le signal et doit être transmise.",
+      "ch": "Nombres 31:6 mentionne encore les trompettes associées au service d’un prêtre.",
+      "auj": "Sait-on qui doit donner le signal quand la personne habituelle est absente ?"
+    },
+    "9": {
+      "c": "À quoi le verset rattache-t-il la délivrance ? Au fait que Dieu se souvient de son peuple confronté à un ennemi. Le texte ne présente pas le son comme une garantie magique ni comme une consigne de combat actuelle.",
+      "ch": "Exode 2:24 associe déjà le souvenir de Dieu à la détresse de son peuple.",
+      "auj": "Quand j’ai peur, comment remettre ma situation à Dieu sans chercher une formule qui garantirait l’issue ?"
+    },
+    "10": {
+      "c": "Les trompettes ne servent-elles qu’en situation difficile ? Elles accompagnent aussi les fêtes, les nouvelles lunes et certaines offrandes. La joie est ainsi portée devant Dieu.",
+      "ch": "Lévitique 23:24 présente un autre rendez-vous de souvenir marqué par le son.",
+      "auj": "Quel événement heureux puis-je prendre le temps de nommer dans la prière ?"
+    },
+    "11": {
+      "c": "Quel événement lance le départ ? La nuée s’élève au-dessus de la demeure le vingtième jour du deuxième mois de la deuxième année. Le texte rattache le mouvement à ce signe.",
+      "ch": "Nombres 9:17 avait donné cette règle de départ.",
+      "auj": "Avant de changer de rythme, quels signes concrets me montrent que le moment est venu ?"
+    },
+    "12": {
+      "c": "Que précise le premier résumé du trajet ? Le peuple quitte le Sinaï et la nuée se pose à Paran. Le verset donne les repères du déplacement sans raconter tous les événements intermédiaires.",
+      "ch": "Nombres 12:16 reprend Paran comme lieu de campement.",
+      "auj": "Puis-je distinguer le résumé d’un trajet du récit détaillé de ses étapes ?"
+    },
+    "13": {
+      "c": "De qui vient l’autorité du départ ? Le récit distingue l’ordre de Dieu et Moïse qui le transmet. C’est le premier départ dans la mise en œuvre décrite ici.",
+      "ch": "Nombres 9:23 avait résumé départs et arrêts sous l’ordre de Dieu transmis par Moïse.",
+      "auj": "Quand je relaie une parole, ai-je distingué le message reçu de mon propre avis ?"
+    },
+    "14": {
+      "c": "Quelle place Juda prend-il effectivement ? Celle qui lui avait été attribuée : le premier groupe à partir, avec Nachschon à la tête de Juda.",
+      "ch": "Nombres 2:9 annonçait cette place dans la marche.",
+      "auj": "Quel engagement préparé d’avance puis-je vérifier au moment de le mettre en pratique ?"
+    },
+    "15": {
+      "c": "Issacar se fond-il dans Juda ? Non, son responsable reste nommé à l’intérieur du même ensemble de marche. Le regroupement ne supprime pas sa responsabilité propre.",
+      "ch": "Nombres 2:5 nomme déjà Nethaneel près de Juda.",
+      "auj": "Comment rendre visible la contribution d’une équipe qui œuvre dans un groupe plus large ?"
+    },
+    "16": {
+      "c": "Qui complète le premier ensemble ? Zabulon, sous la responsabilité d’Eliab. Le départ réunit les trois tribus déjà associées au camp oriental.",
+      "ch": "Nombres 2:7-9 place Zabulon avec Issacar et Juda.",
+      "auj": "Vérifie-t-on que le dernier groupe d’un ensemble est bien prêt avant de lancer la suite ?"
+    },
+    "17": {
+      "c": "Pourquoi Guerschon et Merari partent-ils maintenant ? Ils portent les éléments de la demeure. Leur départ en amont rend possible le remontage avant l’arrivée des objets sacrés.",
+      "ch": "Nombres 4:24-33 distingue toiles et pièces de structure ; Nombres 10:21 décrit leur remontage.",
+      "auj": "Quel travail de préparation doit commencer avant que la tâche la plus visible puisse se faire ?"
+    },
+    "18": {
+      "c": "Qui vient après le premier départ et le transport de la structure ? Le camp de Ruben, dont Elitsur dirige la tribu principale. C’est le deuxième des ensembles tribaux.",
+      "ch": "Nombres 2:16 donne ce rang à Ruben.",
+      "auj": "Quand plusieurs actions s’intercalent, puis-je distinguer l’ordre des équipes et celui de toutes les tâches ?"
+    },
+    "19": {
+      "c": "Quel lien ce verset fait-il entre Siméon et Ruben ? Siméon part dans le groupe de Ruben, mais demeure identifié par son propre chef, Schelumiel.",
+      "ch": "Nombres 2:12 les plaçait déjà côte à côte.",
+      "auj": "Peut-on retrouver le nom de la personne responsable de chaque tâche malgré une annonce collective ?"
+    },
+    "20": {
+      "c": "Qui représente Gad au départ ? Eliasaph. Le texte hébreu porte ici Déuel comme en 1:14, là où l’hébreu de 2:14 porte Reouel.",
+      "ch": "Nombres 1:14 et 2:14 identifient le même responsable de Gad sous ces formes.",
+      "auj": "Avant de conclure que deux noms désignent deux personnes, quels autres indices puis-je comparer ?"
+    },
+    "21": {
+      "c": "Pourquoi le transport n’est-il pas simultané ? Les Kehathites portent les objets sacrés, après ceux chargés des structures. Le tabernacle peut donc être dressé pour les recevoir.",
+      "ch": "Nombres 10:17 a fait partir les porteurs des structures plus tôt ; 4:15 distingue la charge de Kehath.",
+      "auj": "Quelle préparation faite à temps permettrait à une autre équipe de ne pas attendre ?"
+    },
+    "22": {
+      "c": "Quel ensemble tribal part après les Kehathites ? Celui d’Éphraïm, sous la conduite d’Elischama pour cette tribu. La marche reprend après le transport des objets sacrés.",
+      "ch": "Nombres 2:18-24 assigne la troisième place à cet ensemble.",
+      "auj": "Comment confirmer que le travail du groupe précédent est assez avancé pour que le mien commence ?"
+    },
+    "23": {
+      "c": "Pourquoi Manassé est-il nommé à part ? Il avance avec Éphraïm sans être confondu avec lui : Gamliel représente toujours Manassé.",
+      "ch": "Nombres 1:10 sépare les deux fils de Joseph et leurs représentants.",
+      "auj": "Quand deux groupes ont une origine commune, suis-je attentif à ce qui les distingue aujourd’hui ?"
+    },
+    "24": {
+      "c": "Quel groupe complète le camp d’Éphraïm ? Benjamin, avec Abidan comme chef. Il marche avec les deux branches de Joseph sans en être issu.",
+      "ch": "Genèse 35:24 présente Benjamin et Joseph comme deux fils de Rachel.",
+      "auj": "Comment intégrer un groupe associé sans prétendre qu’il a la même histoire que les autres ?"
+    },
+    "25": {
+      "c": "Que signifie la dernière place de Dan ? Son camp forme l’arrière-garde. « Dernier » définit ici une fonction, non une moindre importance.",
+      "ch": "Nombres 2:31 annonçait déjà son départ en dernier.",
+      "auj": "Dans une activité collective, qui veille sur ceux qui avancent moins vite ?"
+    },
+    "26": {
+      "c": "Aser part-il isolément ? Il fait partie du camp de Dan, mais le verset désigne encore son propre responsable, Paguiel.",
+      "ch": "Nombres 2:27 plaçait déjà Aser près de Dan.",
+      "auj": "Ai-je nommé précisément qui représente un petit groupe dans notre organisation ?"
+    },
+    "27": {
+      "c": "Qui clôt la liste du départ ? Nephthali, sous la responsabilité d’Ahira. Il fait pleinement partie du dernier ensemble.",
+      "ch": "Nombres 2:29-31 associe Nephthali à l’arrière-garde.",
+      "auj": "Qui pourrait être oublié si je cesse de vérifier la liste après les premiers noms ?"
+    },
+    "28": {
+      "c": "Pourquoi répéter qu’ils partirent ? Le texte clôt la description : l’ordre n’est plus seulement une consigne, il est devenu un mouvement effectif.",
+      "ch": "Nombres 2:34 annonçait que le peuple suivrait ses repères dans la marche.",
+      "auj": "Quelle trace montre qu’un accord a bien été appliqué et pas seulement annoncé ?"
+    },
+    "29": {
+      "c": "Qu’offre Moïse à Hobab ? De prendre part au voyage et au bien promis à Israël. L’invitation annonce un partage avant que Moïse parle des compétences de Hobab.",
+      "ch": "Nombres 10:32 renouvelle la promesse de partager le bien reçu.",
+      "auj": "Quand j’invite quelqu’un dans un projet, puis-je dire ce qu’il pourra en recevoir et pas seulement ce qu’il apportera ?"
+    },
+    "30": {
+      "c": "Pourquoi Hobab refuse-t-il d’abord ? Il annonce son choix de revenir chez lui. Le texte donne sa réponse sans la présenter comme un manque de foi.",
+      "ch": "Nombres 10:31 rapporte l’appel renouvelé de Moïse, sans citer une acceptation.",
+      "auj": "Puis-je entendre un refus sans décider que la personne a de mauvaises raisons ?"
+    },
+    "31": {
+      "c": "Pourquoi Moïse insiste-t-il ? Hobab connaît les lieux de campement dans le désert. La présence de la nuée n’empêche pas Moïse d’apprécier une connaissance humaine du terrain.",
+      "ch": "Nombres 10:34 mentionne toujours la nuée pendant les déplacements.",
+      "auj": "Quelle compétence concrète puis-je demander sans y voir un manque de confiance en Dieu ?"
+    },
+    "32": {
+      "c": "À quoi Moïse s’engage-t-il si Hobab les accompagne ? À partager le bien que Dieu leur fera. Le texte ne rapporte pas la réponse finale de Hobab.",
+      "ch": "Nombres 10:29 annonçait déjà ce partage ; 10:33 reprend la description du trajet.",
+      "auj": "Quand notre équipe reçoit un bénéfice, est-ce que j’ai prévu de le partager avec ceux qui l’aident ?"
+    },
+    "33": {
+      "c": "Quel est le but de l’arche dans cette description ? Le récit la présente devant le peuple pour lui chercher un lieu où s’arrêter après le trajet. Le repos donne un but à cette étape, pas seulement la distance parcourue.",
+      "ch": "Nombres 10:36 associe l’arrêt de l’arche à une prière de Moïse.",
+      "auj": "Dans une période exigeante, ai-je prévu où et quand je pourrai réellement reprendre souffle ?"
+    },
+    "34": {
+      "c": "La nuée est-elle seulement au-dessus du sanctuaire à l’arrêt ? Le récit la montre encore au-dessus d’Israël au moment du déplacement. La présence de Dieu accompagne le peuple en route.",
+      "ch": "Exode 40:38 associe déjà la nuée à toutes les étapes du voyage.",
+      "auj": "Quel geste simple peut me rappeler la présence de Dieu en dehors des lieux où je prie d’habitude ?"
+    },
+    "35": {
+      "c": "Qui parle au départ de l’arche ? Moïse prie Dieu d’agir en faveur du peuple. Il adresse à Dieu sa demande plutôt que d’ériger cette prière en consigne pour le lecteur contre des ennemis présents.",
+      "ch": "Psaume 68:2 reprend l’image de Dieu qui se lève et disperse ses ennemis.",
+      "auj": "Quand une situation me menace, comment présenter ma demande de secours à Dieu sans nourrir un désir de vengeance ?"
+    },
+    "36": {
+      "c": "Pourquoi une prière différente à l’arrêt ? Moïse demande la présence de Dieu auprès d’Israël, après en avoir demandé l’action au départ. Le voyage et le repos sont tous deux des occasions de prière.",
+      "ch": "Nombres 10:35 donne la prière prononcée au départ de l’arche.",
+      "auj": "Puis-je prendre un moment pour prier après une étape, pas seulement avant d’avoir besoin d’aide ?"
+    }
+  },
+  "11": {
+    "1": {
+      "c": "Que sait-on de la plainte ? Le narrateur ne cite pas les mots prononcés. Il rapporte la réaction de Dieu et le jugement au bord du camp, sans faire de toute prière de plainte une faute.",
+      "ch": "Psaume 13:2-3 montre qu’une personne peut dire sa détresse à Dieu.",
+      "auj": "Puis-je transformer une plainte que je répète en une prière qui nomme ce dont j’ai besoin ?"
+    },
+    "2": {
+      "c": "Qui parle à qui quand le peuple est en danger ? Le peuple appelle Moïse, et Moïse prie Dieu. Le récit met en relation son intercession et l’arrêt du feu.",
+      "ch": "En Exode 32:11-14, Moïse prie aussi pour le peuple dans une autre crise.",
+      "auj": "Pour qui puis-je aujourd’hui prier et proposer en même temps une aide concrète ?"
+    },
+    "3": {
+      "c": "Pourquoi le lieu reçoit-il un nom ? Le récit associe Tabeéra à l’événement qui vient de se produire. Le nom conserve la mémoire du passage par ce lieu, sans en donner la localisation moderne.",
+      "ch": "Deutéronome 9:22 rappelle Tabeéra en revenant sur le parcours d’Israël.",
+      "auj": "Quel nom familier a une histoire que je gagnerais à demander plutôt que d’inventer ?"
+    },
+    "4": {
+      "c": "Qui demande de la viande ? Le récit mentionne d’abord un groupe au milieu du peuple, puis les Israélites eux-mêmes. Il ne précise pas l’origine de ces gens avec assez de détail pour en faire un jugement sur les étrangers.",
+      "ch": "Le Psaume 106:13-15 relit ce désir comme une mise à l’épreuve de Dieu dans le désert.",
+      "auj": "Quelle envie prend plus de place dans mes pensées depuis que tout le monde autour de moi en parle ?"
+    },
+    "5": {
+      "c": "Quel détail leur souvenir laisse-t-il de côté ? Ils décrivent les aliments dont ils se souviennent, mais ne parlent pas ici de la servitude. Le discours du peuple n’est pas le bilan complet de sa vie en Égypte.",
+      "ch": "Exode 1:13-14 décrit la dureté du travail imposé aux Israélites.",
+      "auj": "Quand une ancienne situation me manque, puis-je me rappeler ce qui me convenait et ce qui m’avait fait en sortir ?"
+    },
+    "6": {
+      "c": "Y a-t-il vraiment « plus rien » ? La même phrase nomme la manne. Le peuple exprime son dégoût de ne voir qu’un seul aliment, non la disparition de toute nourriture.",
+      "ch": "Exode 16:14-18 raconte comment la manne a d’abord nourri le peuple.",
+      "auj": "Quand je dis que je n’ai « plus rien », qu’est-ce qui me manque réellement et qu’est-ce qui reste disponible ?"
+    },
+    "7": {
+      "c": "Pourquoi cette description après la plainte ? Le narrateur montre la manne avec une image concrète au lieu de la réduire au « plus rien » du verset 6. Les comparaisons n’identifient pas sa composition.",
+      "ch": "Exode 16:31 emploie aussi l’image de la graine de coriandre.",
+      "auj": "Quel détail d’une situation ai-je cessé de remarquer parce qu’elle se répète ?"
+    },
+    "8": {
+      "c": "La manne arrivait-elle déjà préparée ? Le peuple la ramassait et la préparait pour en faire des galettes. La provision et le travail quotidien des familles figurent ensemble dans le récit.",
+      "ch": "Exode 16:23 mentionne également que la manne peut être préparée de plusieurs façons.",
+      "auj": "Qui transforme au quotidien une ressource disponible en quelque chose dont tout le monde profite ?"
+    },
+    "9": {
+      "c": "Quand le narrateur situe-t-il l’arrivée de la manne ? La nuit, avec la rosée. Après les gestes de préparation, le texte revient à la manière dont la nourriture arrivait au camp.",
+      "ch": "Exode 16:13-15 raconte que le peuple découvre la manne au matin.",
+      "auj": "Quel soutien régulier puis-je reconnaître au lieu d’en parler seulement le jour où il manque ?"
+    },
+    "10": {
+      "c": "Où Moïse entend-il les pleurs ? Dans le camp, famille par famille, à l’entrée des tentes. La scène donne une forme concrète à la charge qu’il décrit au verset suivant.",
+      "ch": "Nombres 11:11-14 rapporte sa prière et ce qu’il dit ne plus pouvoir porter seul.",
+      "auj": "Quand plusieurs personnes expriment la même difficulté, puis-je les écouter sans prétendre résoudre seul chaque problème ?"
+    },
+    "11": {
+      "c": "À qui Moïse dit-il qu’il est accablé ? À Dieu directement. Il ne cache pas son incompréhension devant une charge qui lui paraît trop lourde.",
+      "ch": "Psaume 62:9 invite à répandre son cœur devant Dieu.",
+      "auj": "Quelle responsabilité puis-je nommer précisément dans ma prière au lieu de dire seulement que je suis fatigué ?"
+    },
+    "12": {
+      "c": "Pourquoi Moïse évoque-t-il un enfant porté ? L’image dit à quel point le peuple dépend de lui. Moïse rappelle en même temps que c’est Dieu qui a promis le pays à ses ancêtres.",
+      "ch": "Deutéronome 1:31 présente Dieu lui-même comme celui qui a porté Israël au désert.",
+      "auj": "Dans quel rôle est-ce que je me crois responsable de tout, même de ce que je ne peux pas promettre ?"
+    },
+    "13": {
+      "c": "Qu’est-ce que Moïse reconnaît ? Il ne voit pas comment répondre à une demande qui dépasse ses moyens. Le verset ne lui reproche pas d’avoir nommé cette limite.",
+      "ch": "Nombres 11:21-23 reprend, plus loin, le décalage entre les moyens qu’il voit et la réponse de Dieu.",
+      "auj": "Quelle demande dépasse actuellement mes moyens, et à qui puis-je le dire clairement ?"
+    },
+    "14": {
+      "c": "Quel mot précise la difficulté ? « Seul » : Moïse ne dit pas seulement que la mission est lourde ; il dit qu’il ne peut pas la porter sans relais. Le verset 17 répond à ce point.",
+      "ch": "Exode 18:17-23 montre déjà une autre répartition des responsabilités avec le conseil de Jéthro.",
+      "auj": "Quelle tâche précise puis-je confier à quelqu’un plutôt que demander vaguement de l’aide ?"
+    },
+    "15": {
+      "c": "Jusqu’où va la détresse de Moïse ? Sa prière exprime un désespoir extrême. Le récit ne présente pas la mort comme une solution : Dieu répond en faisant venir des personnes pour partager sa charge.",
+      "ch": "En 1 Rois 19:4-8, le désespoir d’Élie reçoit lui aussi une réponse concrète de soin et de repos.",
+      "auj": "Si le désespoir me coupe des autres, quelle personne de confiance puis-je appeler sans rester seul avec lui ?"
+    },
+    "16": {
+      "c": "Qui Dieu demande-t-il de rassembler ? Des anciens que Moïse connaît déjà comme responsables. Ils viennent à la tente avec lui pour une réponse à la charge devenue trop lourde.",
+      "ch": "Nombres 11:24-25 raconte comment cette instruction est mise en œuvre.",
+      "auj": "Parmi les personnes qui connaissent déjà mon travail, qui pourrait reprendre une partie identifiée de la charge ?"
+    },
+    "17": {
+      "c": "Comment Dieu répond-il à Moïse ? Il donne de l’esprit aux anciens pour qu’ils portent la charge avec lui. La réponse ne lui demande pas simplement de tenir plus longtemps : elle modifie la répartition du travail.",
+      "ch": "Galates 6:2 appelle les croyants à porter les fardeaux les uns des autres.",
+      "auj": "Quelle responsabilité, si elle était réellement partagée, me permettrait de continuer sans m’épuiser ?"
+    },
+    "18": {
+      "c": "La viande annoncée vaut-elle approbation de tout ce que le peuple a dit ? Non : Dieu rappelle les pleurs et l’idéalisation de l’Égypte. Les versets suivants montrent que la réponse ne se réduit pas à satisfaire une envie.",
+      "ch": "Nombres 11:19-20 précise la portée de l’annonce faite au peuple.",
+      "auj": "Quand j’obtiens une chose que j’ai réclamée, puis-je encore examiner ce que j’espérais qu’elle change ?"
+    },
+    "19": {
+      "c": "Pourquoi énumérer autant de durées écartées ? Le discours prépare le contraste du verset suivant : il ne s’agira pas simplement de goûter un aliment qui manquait. L’énumération donne du poids à l’avertissement.",
+      "ch": "Nombres 11:20 donne la durée et renvoie à la manière dont le peuple a parlé de l’Égypte.",
+      "auj": "Quelle envie me paraît bonne pour un moment mais risquerait de m’envahir si elle occupait toute la place ?"
+    }
   }
 }

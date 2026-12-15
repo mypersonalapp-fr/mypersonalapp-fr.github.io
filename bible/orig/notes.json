@@ -71050,5 +71050,197 @@
       "tr": "beyad Mosheh",
       "note": "Hébreu : « par la main de Moïse », expression signifiant ici « par son intermédiaire »."
     }
+  ],
+  "2:9:1": [
+    {
+      "fr": "Le huitième jour",
+      "heb": "בַּיּוֹם הַשְּׁמִינִי",
+      "tr": "bayyom hashemini",
+      "note": "Hébreu : « au huitième jour », celui qui suit les sept jours de consécration."
+    }
+  ],
+  "2:9:2": [
+    {
+      "fr": "pour le sacrifice d'expiation",
+      "heb": "לְחַטָּאת",
+      "tr": "leḥattat",
+      "note": "Hébreu : « pour le sacrifice lié au péché », fonction du veau dans ce passage."
+    }
+  ],
+  "2:9:3": [
+    {
+      "fr": "Tu parleras aux enfants d'Israël",
+      "heb": "וְאֶל בְּנֵי יִשְׂרָאֵל תְּדַבֵּר",
+      "tr": "ve’el bene Yisra’el tedabber",
+      "note": "Hébreu : « et tu parleras aux enfants d’Israël » ; le « tu » désigne Aaron."
+    }
+  ],
+  "2:9:4": [
+    {
+      "fr": "l'Éternel vous apparaîtra",
+      "heb": "יְהוָה נִרְאָה אֲלֵיכֶם",
+      "tr": "YHWH nir’ah alekhem",
+      "note": "Hébreu : « le Seigneur se montre à vous » ; la Segond rend l’annonce par un futur."
+    }
+  ],
+  "2:9:5": [
+    {
+      "fr": "toute l'assemblée s'approcha",
+      "heb": "וַיִּקְרְבוּ כָּל הָעֵדָה",
+      "tr": "vayyiqrevu kol ha‘edah",
+      "note": "Hébreu : « toute l’assemblée s’approcha »."
+    }
+  ],
+  "2:9:6": [
+    {
+      "fr": "la gloire de l'Éternel",
+      "heb": "כְּבוֹד יְהוָה",
+      "tr": "kevod YHWH",
+      "note": "Hébreu : « la gloire du Seigneur », sa présence rendue manifeste dans ce récit."
+    }
+  ],
+  "2:9:7": [
+    {
+      "fr": "pour toi et pour le peuple",
+      "heb": "בַּעַדְךָ וּבְעַד הָעָם",
+      "tr": "ba‘adekha uve‘ad ha‘am",
+      "note": "Hébreu : « en ta faveur et en faveur du peuple »."
+    }
+  ],
+  "2:9:8": [
+    {
+      "fr": "Aaron s'approcha de l'autel",
+      "heb": "וַיִּקְרַב אַהֲרֹן אֶל הַמִּזְבֵּחַ",
+      "tr": "vayyiqrav Aharon el hammizbeaḥ",
+      "note": "Hébreu : « Aaron s’approcha de l’autel »."
+    }
+  ],
+  "2:9:9": [
+    {
+      "fr": "au pied de l'autel",
+      "heb": "יְסוֹד הַמִּזְבֵּחַ",
+      "tr": "yesod hammizbeaḥ",
+      "note": "Hébreu : « la base de l’autel », à distinguer de ses angles saillants."
+    }
+  ],
+  "2:9:10": [
+    {
+      "fr": "comme l'Éternel l'avait ordonné à Moïse",
+      "heb": "כַּאֲשֶׁר צִוָּה יְהוָה אֶת מֹשֶׁה",
+      "tr": "ka’asher tsivvah YHWH et Mosheh",
+      "note": "Hébreu : « comme le Seigneur l’avait ordonné à Moïse »."
+    }
+  ],
+  "2:9:11": [
+    {
+      "fr": "hors du camp",
+      "heb": "מִחוּץ לַמַּחֲנֶה",
+      "tr": "miḥuts lammaḥaneh",
+      "note": "Hébreu : « à l’extérieur du camp », en contraste avec ce qui est mis sur l’autel."
+    }
+  ],
+  "2:9:12": [
+    {
+      "fr": "sur l'autel tout autour",
+      "heb": "עַל הַמִּזְבֵּחַ סָבִיב",
+      "tr": "‘al hammizbeaḥ saviv",
+      "note": "Hébreu : « tout autour de l’autel »."
+    }
+  ],
+  "2:9:13": [
+    {
+      "fr": "coupé par morceaux",
+      "heb": "לִנְתָחֶיהָ",
+      "tr": "lintaḥeha",
+      "note": "Hébreu : « en ses morceaux », les parties de l’holocauste préparées pour l’autel."
+    }
+  ],
+  "2:9:14": [
+    {
+      "fr": "Il lava les entrailles et les jambes",
+      "heb": "וַיִּרְחַץ אֶת הַקֶּרֶב",
+      "tr": "vayyirḥats et haqqerev",
+      "note": "Hébreu : « et il lava les entrailles » ; la suite hébraïque ajoute les jambes."
+    }
+  ],
+  "2:9:15": [
+    {
+      "fr": "le sacrifice du peuple",
+      "heb": "קָרְבַּן הָעָם",
+      "tr": "qorban ha‘am",
+      "note": "Hébreu : « l’offrande du peuple », distincte de celle d’Aaron."
+    }
+  ],
+  "2:9:16": [
+    {
+      "fr": "d'après les règles établies",
+      "heb": "כַּמִּשְׁפָּט",
+      "tr": "kammishpat",
+      "note": "Hébreu : « conformément à la règle », renvoi à une instruction connue."
+    }
+  ],
+  "2:9:17": [
+    {
+      "fr": "outre l'holocauste du matin",
+      "heb": "מִלְּבַד עֹלַת הַבֹּקֶר",
+      "tr": "millevad ‘olat habboqer",
+      "note": "Hébreu : « en plus de l’holocauste du matin »."
+    }
+  ],
+  "2:9:18": [
+    {
+      "fr": "sacrifice d'actions de grâces pour le peuple",
+      "heb": "זֶבַח הַשְּׁלָמִים אֲשֶׁר לָעָם",
+      "tr": "zevaḥ hashshelamim asher la‘am",
+      "note": "Hébreu : « sacrifice de communion qui est pour le peuple »."
+    }
+  ],
+  "2:9:19": [
+    {
+      "fr": "la graisse du boeuf et du bélier",
+      "heb": "מִן הַשּׁוֹר וּמִן הָאַיִל",
+      "tr": "min hashshor umin ha’ayil",
+      "note": "Hébreu : « du bœuf et du bélier », les deux animaux dont sont tirées les parts."
+    }
+  ],
+  "2:9:20": [
+    {
+      "fr": "sur les poitrines",
+      "heb": "עַל הֶחָזוֹת",
+      "tr": "‘al heḥazot",
+      "note": "Hébreu : « sur les poitrines » ; le mot est au pluriel pour les deux animaux."
+    }
+  ],
+  "2:9:21": [
+    {
+      "fr": "l'épaule droite",
+      "heb": "שׁוֹק הַיָּמִין",
+      "tr": "shoq hayyamin",
+      "note": "Hébreu : « membre droit » ou « cuisse droite », « épaule droite » dans la Segond."
+    }
+  ],
+  "2:9:22": [
+    {
+      "fr": "et il le bénit",
+      "heb": "וַיְבָרְכֵם",
+      "tr": "vayevarekhem",
+      "note": "Hébreu : « et il les bénit », le pluriel hébreu vise les gens du peuple."
+    }
+  ],
+  "2:9:23": [
+    {
+      "fr": "apparut à tout le peuple",
+      "heb": "אֶל כָּל הָעָם",
+      "tr": "el kol ha‘am",
+      "note": "Hébreu : « à tout le peuple », et non à Moïse et à Aaron seuls."
+    }
+  ],
+  "2:9:24": [
+    {
+      "fr": "ils poussèrent des cris de joie",
+      "heb": "וַיָּרֹנּוּ",
+      "tr": "vayyaronnu",
+      "note": "Hébreu : « ils poussèrent des cris de joie » ou « ils acclamèrent »."
+    }
   ]
 }

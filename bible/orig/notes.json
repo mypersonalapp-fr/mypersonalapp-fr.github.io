@@ -71242,5 +71242,165 @@
       "tr": "vayyaronnu",
       "note": "Hébreu : « ils poussèrent des cris de joie » ou « ils acclamèrent »."
     }
+  ],
+  "2:10:1": [
+    {
+      "fr": "du feu étranger",
+      "heb": "אֵשׁ זָרָה",
+      "tr": "esh zarah",
+      "note": "Hébreu : « feu étranger », c’est-à-dire non autorisé dans la scène."
+    }
+  ],
+  "2:10:2": [
+    {
+      "fr": "le feu sortit de devant l'Éternel",
+      "heb": "וַתֵּצֵא אֵשׁ מִלִּפְנֵי יְהוָה",
+      "tr": "vattetse esh millifne YHWH",
+      "note": "Hébreu : « et un feu sortit de devant le Seigneur »."
+    }
+  ],
+  "2:10:3": [
+    {
+      "fr": "Aaron garda le silence",
+      "heb": "וַיִּדֹּם אַהֲרֹן",
+      "tr": "vayyiddom Aharon",
+      "note": "Hébreu : « et Aaron resta silencieux » ; le verbe ne dit pas ce qu’il ressent."
+    }
+  ],
+  "2:10:4": [
+    {
+      "fr": "emportez vos frères",
+      "heb": "שְׂאוּ אֶת אֲחֵיכֶם",
+      "tr": "se’u et aḥekhem",
+      "note": "Hébreu : « portez vos frères », ici au sens de proches parents."
+    }
+  ],
+  "2:10:5": [
+    {
+      "fr": "dans leurs tuniques",
+      "heb": "בְּכֻתֳּנֹתָם",
+      "tr": "bekhuttonotam",
+      "note": "Hébreu : « dans leurs tuniques », détail conservé dans le récit."
+    }
+  ],
+  "2:10:6": [
+    {
+      "fr": "pleurer sur l'embrasement",
+      "heb": "יִבְכּוּ",
+      "tr": "yivku",
+      "note": "Hébreu : « ils pleureront », à propos de la maison d’Israël."
+    }
+  ],
+  "2:10:7": [
+    {
+      "fr": "l'huile de l'onction",
+      "heb": "שֶׁמֶן מִשְׁחַת",
+      "tr": "shemen mishḥat",
+      "note": "Hébreu : « huile d’onction », liée à leur mise à part pour le service."
+    }
+  ],
+  "2:10:8": [
+    {
+      "fr": "parla à Aaron",
+      "heb": "אֶל אַהֲרֹן",
+      "tr": "el Aharon",
+      "note": "Hébreu : « à Aaron », destinataire direct de la parole."
+    }
+  ],
+  "2:10:9": [
+    {
+      "fr": "ni vin, ni boisson enivrante",
+      "heb": "יַיִן וְשֵׁכָר",
+      "tr": "yayin veshekhar",
+      "note": "Hébreu : « vin et boisson fermentée enivrante »."
+    }
+  ],
+  "2:10:10": [
+    {
+      "fr": "distinguer ce qui est saint",
+      "heb": "וּלֲהַבְדִּיל",
+      "tr": "ulehavdil",
+      "note": "Hébreu : « et pour distinguer », verbe qui indique le but de la consigne."
+    }
+  ],
+  "2:10:11": [
+    {
+      "fr": "et enseigner",
+      "heb": "וּלְהוֹרֹת",
+      "tr": "ulehorot",
+      "note": "Hébreu : « et pour instruire », transmettre des repères aux autres."
+    }
+  ],
+  "2:10:12": [
+    {
+      "fr": "ce qui reste de l'offrande",
+      "heb": "הַמִּנְחָה הַנּוֹתֶרֶת",
+      "tr": "hamminḥah hannoteret",
+      "note": "Hébreu : « le reste du don de farine »."
+    }
+  ],
+  "2:10:13": [
+    {
+      "fr": "dans un lieu saint",
+      "heb": "בְּמָקוֹם קָדֹשׁ",
+      "tr": "bemaqom qadosh",
+      "note": "Hébreu : « en un lieu saint », un lieu mis à part pour ce repas."
+    }
+  ],
+  "2:10:14": [
+    {
+      "fr": "tes filles avec toi",
+      "heb": "וּבְנֹתֶיךָ אִתָּךְ",
+      "tr": "uvenotekha ittakha",
+      "note": "Hébreu : « et tes filles avec toi »."
+    }
+  ],
+  "2:10:15": [
+    {
+      "fr": "devant l'Éternel",
+      "heb": "לִפְנֵי יְהוָה",
+      "tr": "lifne YHWH",
+      "note": "Hébreu : « devant le Seigneur », cadre du geste de présentation."
+    }
+  ],
+  "2:10:16": [
+    {
+      "fr": "Moïse chercha",
+      "heb": "דָּרֹשׁ דָּרַשׁ מֹשֶׁה",
+      "tr": "darosh darash Mosheh",
+      "note": "Hébreu : « Moïse rechercha avec soin » ; la répétition renforce le verbe."
+    }
+  ],
+  "2:10:17": [
+    {
+      "fr": "afin que vous portiez l'iniquité de l'assemblée",
+      "heb": "לָשֵׂאת אֶת עֲוֺן הָעֵדָה",
+      "tr": "laset et ‘avon ha‘edah",
+      "note": "Hébreu : « pour porter la faute de l’assemblée », expression du rôle rituel des prêtres."
+    }
+  ],
+  "2:10:18": [
+    {
+      "fr": "dans l'intérieur du sanctuaire",
+      "heb": "אֶל הַקֹּדֶשׁ פְּנִימָה",
+      "tr": "el haqqodesh penimah",
+      "note": "Hébreu : « à l’intérieur du lieu saint »."
+    }
+  ],
+  "2:10:19": [
+    {
+      "fr": "après ce qui m'est arrivé",
+      "heb": "וַתִּקְרֶאנָה אֹתִי כָּאֵלֶּה",
+      "tr": "vattiqrenah oti ka’elleh",
+      "note": "Hébreu : « et de telles choses me sont arrivées », allusion au drame de la journée."
+    }
+  ],
+  "2:10:20": [
+    {
+      "fr": "et approuva ces paroles",
+      "heb": "וַיִּיטַב בְּעֵינָיו",
+      "tr": "vayyitav be‘enav",
+      "note": "Hébreu : « et cela fut bien à ses yeux », réaction de Moïse après avoir écouté."
+    }
   ]
 }

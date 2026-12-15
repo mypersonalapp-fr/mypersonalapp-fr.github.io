@@ -71402,5 +71402,381 @@
       "tr": "vayyitav be‘enav",
       "note": "Hébreu : « et cela fut bien à ses yeux », réaction de Moïse après avoir écouté."
     }
+  ],
+  "2:11:1": [
+    {
+      "fr": "à Moïse et à Aaron",
+      "heb": "אֶל מֹשֶׁה וְאֶל אַהֲרֹן",
+      "tr": "el Mosheh ve’el Aharon",
+      "note": "Hébreu : « à Moïse et à Aaron »."
+    }
+  ],
+  "2:11:2": [
+    {
+      "fr": "les animaux dont vous mangerez",
+      "heb": "אֲשֶׁר תֹּאכְלוּ",
+      "tr": "asher tokhelu",
+      "note": "Hébreu : « que vous mangerez », indique ici une permission alimentaire."
+    }
+  ],
+  "2:11:3": [
+    {
+      "fr": "et qui rumine",
+      "heb": "מַעֲלַת גֵּרָה",
+      "tr": "ma‘alat gerah",
+      "note": "Hébreu : Littéralement « qui fait remonter ce qui est ruminé »."
+    }
+  ],
+  "2:11:4": [
+    {
+      "fr": "le chameau",
+      "heb": "הַגָּמָל",
+      "tr": "haggamal",
+      "note": "Hébreu : « le chameau », premier exemple où un signe manque."
+    }
+  ],
+  "2:11:5": [
+    {
+      "fr": "le daman",
+      "heb": "הַשָּׁפָן",
+      "tr": "hashshafan",
+      "note": "Hébreu : Nom d’un animal généralement identifié au daman."
+    }
+  ],
+  "2:11:6": [
+    {
+      "fr": "le lièvre",
+      "heb": "הָאַרְנֶבֶת",
+      "tr": "ha’arnevet",
+      "note": "Hébreu : « le lièvre », nommé au féminin en hébreu."
+    }
+  ],
+  "2:11:7": [
+    {
+      "fr": "le porc",
+      "heb": "הַחֲזִיר",
+      "tr": "haḥazir",
+      "note": "Hébreu : « le porc », contre-exemple pour le signe du sabot."
+    }
+  ],
+  "2:11:8": [
+    {
+      "fr": "leurs corps morts",
+      "heb": "וּבְנִבְלָתָם",
+      "tr": "uvenivlatam",
+      "note": "Hébreu : « et quant à leurs carcasses », à propos d’animaux morts."
+    }
+  ],
+  "2:11:9": [
+    {
+      "fr": "des nageoires et des écailles",
+      "heb": "סְנַפִּיר וְקַשְׂקֶשֶׂת",
+      "tr": "senappir veqasqeset",
+      "note": "Hébreu : « nageoire et écaille », les deux signes pour les animaux aquatiques."
+    }
+  ],
+  "2:11:10": [
+    {
+      "fr": "vous aurez en abomination",
+      "heb": "שֶׁקֶץ הֵם לָכֶם",
+      "tr": "sheqets hem lakhem",
+      "note": "Hébreu : « ils sont pour vous chose à éviter », formule de rejet rituel dans le contexte."
+    }
+  ],
+  "2:11:11": [
+    {
+      "fr": "leurs corps morts",
+      "heb": "וְאֶת נִבְלָתָם",
+      "tr": "ve’et nivlatam",
+      "note": "Hébreu : « et leurs carcasses », distinctes de la chair évoquée juste avant."
+    }
+  ],
+  "2:11:12": [
+    {
+      "fr": "dans les eaux",
+      "heb": "בַּמָּיִם",
+      "tr": "bammayim",
+      "note": "Hébreu : « dans l’eau », ici pour l’ensemble du groupe aquatique."
+    }
+  ],
+  "2:11:13": [
+    {
+      "fr": "parmi les oiseaux",
+      "heb": "מִן הָעוֹף",
+      "tr": "min ha‘of",
+      "note": "Hébreu : « parmi ce qui vole », groupe ancien des créatures ailées dans cette liste."
+    }
+  ],
+  "2:11:14": [
+    {
+      "fr": "ce qui est de son espèce",
+      "heb": "לְמִינָהּ",
+      "tr": "leminah",
+      "note": "Hébreu : « selon sa sorte », désigne ici les créatures rangées avec le nom qui précède."
+    }
+  ],
+  "2:11:15": [
+    {
+      "fr": "le corbeau",
+      "heb": "עֹרֵב",
+      "tr": "‘orev",
+      "note": "Hébreu : « corbeau », nom associé ici à ses sortes."
+    }
+  ],
+  "2:11:16": [
+    {
+      "fr": "l'épervier",
+      "heb": "הַנֵּץ",
+      "tr": "hannets",
+      "note": "Hébreu : Nom d’oiseau rendu ici par « épervier », souvent compris comme un rapace."
+    }
+  ],
+  "2:11:17": [
+    {
+      "fr": "la chouette",
+      "heb": "הַיַּנְשׁוּף",
+      "tr": "hayyanshuf",
+      "note": "Hébreu : Nom ancien rendu par « chouette » dans la Segond ; l’espèce exacte reste incertaine."
+    }
+  ],
+  "2:11:18": [
+    {
+      "fr": "le pélican",
+      "heb": "הַקָּאָת",
+      "tr": "haqqa’at",
+      "note": "Hébreu : Nom d’oiseau traduit par « pélican » ici, sans identification zoologique imposée."
+    }
+  ],
+  "2:11:19": [
+    {
+      "fr": "la chauve-souris",
+      "heb": "הָעֲטַלֵּף",
+      "tr": "ha‘atallef",
+      "note": "Hébreu : « chauve-souris », ici rangée parmi les créatures ailées."
+    }
+  ],
+  "2:11:20": [
+    {
+      "fr": "tout reptile qui vole",
+      "heb": "שֶׁרֶץ הָעוֹף",
+      "tr": "sherets ha‘of",
+      "note": "Hébreu : « petite créature ailée qui grouille » ; « reptile » est plus large ici que son sens actuel."
+    }
+  ],
+  "2:11:21": [
+    {
+      "fr": "pour sauter sur la terre",
+      "heb": "לְנַתֵּר בָּהֵן עַל הָאָרֶץ",
+      "tr": "lenatter bahen ‘al ha’arets",
+      "note": "Hébreu : « pour sauter avec elles sur le sol », à propos des pattes nommées."
+    }
+  ],
+  "2:11:22": [
+    {
+      "fr": "la sauterelle",
+      "heb": "הָאַרְבֶּה",
+      "tr": "ha’arbeh",
+      "note": "Hébreu : Nom de sauterelle ou de criquet ; plusieurs autres noms du verset sont d’identification incertaine."
+    }
+  ],
+  "2:11:23": [
+    {
+      "fr": "tous les autres reptiles qui volent",
+      "heb": "שֶׁרֶץ הָעוֹף",
+      "tr": "sherets ha‘of",
+      "note": "Hébreu : « créature ailée qui grouille », la catégorie ancienne ouverte au verset 20."
+    }
+  ],
+  "2:11:24": [
+    {
+      "fr": "impur jusqu'au soir",
+      "heb": "יִטְמָא עַד הָעָרֶב",
+      "tr": "yitma ad ha‘arev",
+      "note": "Hébreu : « sera impur jusqu’au soir », durée du statut rituel."
+    }
+  ],
+  "2:11:25": [
+    {
+      "fr": "lavera ses vêtements",
+      "heb": "יְכַבֵּס בְּגָדָיו",
+      "tr": "yekhabbes begadav",
+      "note": "Hébreu : « il lavera ses vêtements »."
+    }
+  ],
+  "2:11:26": [
+    {
+      "fr": "qui ne rumine pas",
+      "heb": "וְגֵרָה אֵינֶנָּה מַעֲלָה",
+      "tr": "vegerah einennah ma‘alah",
+      "note": "Hébreu : « et qui ne fait pas remonter ce qui est ruminé »."
+    }
+  ],
+  "2:11:27": [
+    {
+      "fr": "qui marchent sur leurs pattes",
+      "heb": "הוֹלֵךְ עַל כַּפָּיו",
+      "tr": "holekh ‘al kappav",
+      "note": "Hébreu : « qui marche sur ses pattes », littéralement sur leurs surfaces ou paumes."
+    }
+  ],
+  "2:11:28": [
+    {
+      "fr": "portera leurs corps morts",
+      "heb": "וְהַנֹּשֵׂא אֶת נִבְלָתָם",
+      "tr": "vehannose et nivlatam",
+      "note": "Hébreu : « et celui qui porte leurs carcasses »."
+    }
+  ],
+  "2:11:29": [
+    {
+      "fr": "parmi les animaux qui rampent",
+      "heb": "בַּשֶּׁרֶץ הַשֹּׁרֵץ",
+      "tr": "basherets hasshorets",
+      "note": "Hébreu : « parmi les petites créatures qui grouillent », catégorie ancienne plus large que « reptiles »."
+    }
+  ],
+  "2:11:30": [
+    {
+      "fr": "le limaçon",
+      "heb": "וְהַחֹמֶט",
+      "tr": "vehaḥomet",
+      "note": "Hébreu : Nom ancien rendu par « limaçon » dans la Segond ; son identification est discutée."
+    }
+  ],
+  "2:11:31": [
+    {
+      "fr": "les touchera morts",
+      "heb": "בְּמֹתָם",
+      "tr": "bemotam",
+      "note": "Hébreu : « quand ils sont morts », situation à laquelle le contact se rapporte."
+    }
+  ],
+  "2:11:32": [
+    {
+      "fr": "après quoi, il sera pur",
+      "heb": "וְטָהֵר",
+      "tr": "vetaher",
+      "note": "Hébreu : « et il sera pur », formule qui indique la fin du statut de l’objet."
+    }
+  ],
+  "2:11:33": [
+    {
+      "fr": "vous briserez le vase",
+      "heb": "וְאֹתוֹ תִשְׁבֹּרוּ",
+      "tr": "ve’oto tishboru",
+      "note": "Hébreu : « et vous le briserez », le pronom vise le vase de terre."
+    }
+  ],
+  "2:11:34": [
+    {
+      "fr": "et toute boisson",
+      "heb": "וְכָל מַשְׁקֶה",
+      "tr": "vekhol mashqeh",
+      "note": "Hébreu : « et toute boisson », deuxième type de contenu concerné."
+    }
+  ],
+  "2:11:35": [
+    {
+      "fr": "le four et le foyer",
+      "heb": "תַּנּוּר וְכִירַיִם",
+      "tr": "tannur vekhirayim",
+      "note": "Hébreu : « four et foyer », équipements de cuisson en usage dans ce cadre."
+    }
+  ],
+  "2:11:36": [
+    {
+      "fr": "les sources et les citernes",
+      "heb": "מַעְיָן וּבוֹר",
+      "tr": "ma‘yan uvor",
+      "note": "Hébreu : « une source et une citerne » ou « un puits », cas particulier de réserve d’eau."
+    }
+  ],
+  "2:11:37": [
+    {
+      "fr": "une semence qui doit être semée",
+      "heb": "זֶרַע זֵרוּעַ אֲשֶׁר יִזָּרֵעַ",
+      "tr": "zera‘ zerua‘ asher yizzarea‘",
+      "note": "Hébreu : « semence destinée à être semée »."
+    }
+  ],
+  "2:11:38": [
+    {
+      "fr": "de l'eau sur la semence",
+      "heb": "מַיִם עַל זֶרַע",
+      "tr": "mayim ‘al zera‘",
+      "note": "Hébreu : « de l’eau sur la semence »."
+    }
+  ],
+  "2:11:39": [
+    {
+      "fr": "des animaux qui vous servent de nourriture",
+      "heb": "לָכֶם לְאָכְלָה",
+      "tr": "lakhem le’okhlah",
+      "note": "Hébreu : « pour vous comme nourriture », à propos d’animaux normalement permis."
+    }
+  ],
+  "2:11:40": [
+    {
+      "fr": "celui qui portera son corps mort",
+      "heb": "וְהַנֹּשֵׂא אֶת נִבְלָתָהּ",
+      "tr": "vehannose et nivlatah",
+      "note": "Hébreu : « et celui qui porte sa carcasse »."
+    }
+  ],
+  "2:11:41": [
+    {
+      "fr": "on n'en mangera point",
+      "heb": "לֹא יֵאָכֵל",
+      "tr": "lo ye’akhel",
+      "note": "Hébreu : « il ne sera pas mangé », tournure passive de l’interdit."
+    }
+  ],
+  "2:11:42": [
+    {
+      "fr": "sur un grand nombre de pieds",
+      "heb": "מַרְבֵּה רַגְלַיִם",
+      "tr": "marbeh raglayim",
+      "note": "Hébreu : « qui multiplie les pattes », c’est-à-dire qui en a beaucoup."
+    }
+  ],
+  "2:11:43": [
+    {
+      "fr": "ne vous rendez point impurs",
+      "heb": "וְלֹא תִטַּמְּאוּ",
+      "tr": "velo tittamm’u",
+      "note": "Hébreu : « et ne vous rendez pas impurs », dans le cadre des actes décrits."
+    }
+  ],
+  "2:11:44": [
+    {
+      "fr": "car je suis saint",
+      "heb": "כִּי קָדוֹשׁ אָנִי",
+      "tr": "ki qadosh ani",
+      "note": "Hébreu : « car moi, je suis saint », raison donnée par Dieu lui-même."
+    }
+  ],
+  "2:11:45": [
+    {
+      "fr": "qui vous ai fait monter du pays d'Égypte",
+      "heb": "הַמַּעֲלֶה אֶתְכֶם מֵאֶרֶץ מִצְרַיִם",
+      "tr": "hamma‘aleh etkhem me’erets Mitsrayim",
+      "note": "Hébreu : « celui qui vous fait monter du pays d’Égypte », rappel de la sortie."
+    }
+  ],
+  "2:11:46": [
+    {
+      "fr": "la loi touchant les animaux",
+      "heb": "תּוֹרַת הַבְּהֵמָה",
+      "tr": "torat habbehemah",
+      "note": "Hébreu : « instruction concernant les bêtes », premier groupe du résumé."
+    }
+  ],
+  "2:11:47": [
+    {
+      "fr": "afin que vous distinguiez",
+      "heb": "לְהַבְדִּיל",
+      "tr": "lehavdil",
+      "note": "Hébreu : « pour distinguer », le but pédagogique donné à la fin."
+    }
   ]
 }

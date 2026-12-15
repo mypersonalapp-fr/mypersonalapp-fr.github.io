@@ -1278,5 +1278,242 @@
       "ch": "Lévitique 10:16 et 10:20 encadrent la discussion. Proverbes 18:13 met en garde contre une réponse donnée avant d’avoir écouté.",
       "auj": "Puis-je revenir sur un reproche si, après avoir écouté l’autre, je comprends un élément qui m’avait échappé ?"
     }
+  },
+  "11": {
+    "1": {
+      "c": "Qui reçoit cette instruction ? Dieu s’adresse aux deux hommes ensemble. Après le récit du service sacerdotal, ils doivent transmettre des distinctions qui concernent la vie quotidienne de tout Israël.",
+      "ch": "Lévitique 10:10–11 associait déjà le discernement et l’enseignement à la charge des prêtres.",
+      "auj": "Puis-je distinguer ceux qui reçoivent la parole de ceux à qui ils doivent la transmettre ?"
+    },
+    "2": {
+      "c": "À qui s’adresse la règle ? Moïse et Aaron doivent parler aux Israélites. Le verset ouvre les règles sur les animaux terrestres, pas un classement universel des animaux selon leur valeur.",
+      "ch": "Deutéronome 14:3–8 reprend les distinctions alimentaires pour Israël.",
+      "auj": "Puis-je noter le destinataire de la règle avant de chercher comment la lire comme chrétienne ?"
+    },
+    "3": {
+      "c": "Un seul signe suffit-il pour qu’un animal terrestre soit permis ? Non : le texte associe le sabot fendu et une façon de mâcher qu’il appelle rumination. Les exemples suivants montrent ce qui arrive quand un signe manque.",
+      "ch": "Lévitique 11:4–7 présente des cas où les deux signes ne sont pas réunis.",
+      "auj": "Puis-je reformuler la règle avec « et », et non « ou » ?"
+    },
+    "4": {
+      "c": "Pourquoi le chameau n’est-il pas permis ? Il répond à la description de la rumination, mais pas à celle du sabot fendu dans cette classification. Le verset le qualifie d’impur pour Israël, sans dire que l’animal est mauvais.",
+      "ch": "Lévitique 11:7 présente le cas inverse : le porc a le sabot fendu, mais ne rumine pas.",
+      "auj": "Puis-je expliquer quel signe manque dans chaque cas ?"
+    },
+    "5": {
+      "c": "Faut-il lire « rumine » comme une définition zoologique moderne ? Le daman est rangé ici d’après une description ancienne de sa façon de mâcher. Il n’est pas un ruminant au sens biologique moderne ; dans la règle, c’est l’absence de sabot fendu qui le fait écarter.",
+      "ch": "Psaume 104:18 situe les animaux nommés par le même terme dans les rochers ; il ne donne pas une classification digestive.",
+      "auj": "Puis-je distinguer ce que l’animal a l’air de faire de la façon dont la biologie décrit sa digestion ?"
+    },
+    "6": {
+      "c": "Pourquoi le lièvre figure-t-il dans le même groupe ? Le texte le décrit avec le vocabulaire ancien de la mastication et lui refuse le signe du sabot fendu. Il ne faut pas faire de « rumine » une affirmation que le lièvre est un ruminant au sens moderne.",
+      "ch": "Deutéronome 14:7 reprend ensemble le chameau, le lièvre et le daman.",
+      "auj": "Puis-je dire ce que la règle fait de cet exemple sans lui demander d’être un cours de biologie ?"
+    },
+    "7": {
+      "c": "Que montre le cas du porc ? Il a le sabot fendu mais ne correspond pas au signe de la rumination. Le verset confirme que les deux critères du verset 3 sont nécessaires.",
+      "ch": "Deutéronome 14:8 reprend la même distinction à propos du porc.",
+      "auj": "Quand une règle a deux conditions, puis-je vérifier les deux plutôt que conclure à partir d’un seul signe visible ?"
+    },
+    "8": {
+      "c": "Le verset dit-il seulement de ne pas manger ces animaux ? Non. Il distingue le fait de manger leur chair et celui de toucher leurs corps morts. Il ne parle pas ici de tout contact avec un animal vivant.",
+      "ch": "Lévitique 11:24–28 reviendra sur le contact avec une carcasse et ses conséquences temporaires.",
+      "auj": "Puis-je entourer les deux verbes et dire à quoi chacun s’applique ?"
+    },
+    "9": {
+      "c": "Le lieu suffit-il à décider de ce qu’on peut manger ? Non. Mers et rivières sont toutes deux concernées ; la permission dépend des caractéristiques nommées, pas du type d’eau.",
+      "ch": "Deutéronome 14:9 reprend les mêmes signes pour les animaux de l’eau.",
+      "auj": "Puis-je résumer la règle sans opposer à tort eau douce et eau salée ?"
+    },
+    "10": {
+      "c": "Pourquoi employer un mot aussi fort ? Le passage marque une limite alimentaire pour Israël. Il ne dit pas que l’existence de ces créatures est une faute ni que des personnes qui en mangent seraient sans valeur.",
+      "ch": "Lévitique 11:11 précise les actes concernés : la consommation et le traitement des corps morts.",
+      "auj": "Puis-je expliquer « abomination » ici sans en faire une insulte envers d’autres personnes ?"
+    },
+    "11": {
+      "c": "Qu’est-ce qui ne se limite pas au menu ? Le texte écarte aussi les carcasses des animaux concernés. Il parle du rapport d’Israël à ce qui est rejeté dans ce cadre, pas d’un dégoût à cultiver envers toute créature aquatique.",
+      "ch": "Lévitique 11:8 faisait une distinction semblable pour les animaux terrestres nommés.",
+      "auj": "Puis-je identifier les deux aspects du passage plutôt que le résumer par « on n’en mange pas » ?"
+    },
+    "12": {
+      "c": "Pourquoi répéter la règle ? Le verset clôt la section en réunissant le milieu de vie et les deux signes. Il fait le bilan avant que le texte passe aux créatures ailées.",
+      "ch": "Comparer Lévitique 11:9 et 11:12 permet de voir le versant positif puis le versant négatif de la règle.",
+      "auj": "Puis-je résumer en une phrase ce que la section dit des animaux aquatiques ?"
+    },
+    "13": {
+      "c": "Les oiseaux sont-ils triés avec deux signes comme les poissons ? Non : la règle passe ici par une liste de noms. Certains noms anciens sont difficiles à associer à une espèce récente ; l’interdiction alimentaire est claire sans que toutes les identifications le soient.",
+      "ch": "Deutéronome 14:12–18 reprend une liste comparable sans proposer de critère unique.",
+      "auj": "Puis-je laisser incertain le nom d’une espèce sans perdre le fil de la consigne ?"
+    },
+    "14": {
+      "c": "La consigne vise-t-elle un seul animal par nom ? La formule élargit la liste à ce qui est rangé avec l’oiseau nommé. Elle n’emploie pas « espèce » au sens précis de la taxonomie actuelle.",
+      "ch": "Lévitique 11:15 reprend ce type de formule pour le corbeau.",
+      "auj": "Puis-je lire « de son espèce » comme un repère de la liste sans lui inventer des frontières scientifiques ?"
+    },
+    "15": {
+      "c": "Le corbeau est-il jugé mauvais dans tous les récits bibliques ? Non. Ce verset l’écarte comme aliment pour Israël, sans effacer le rôle qu’il peut avoir dans d’autres textes.",
+      "ch": "En 1 Rois 17:4–6, Dieu se sert de corbeaux pour apporter de la nourriture à Élie.",
+      "auj": "Puis-je distinguer la règle sur ce que l’on mange du rôle que le même animal joue dans un récit ?"
+    },
+    "16": {
+      "c": "Pourquoi poursuivre la liste plutôt que tout appeler « rapaces » ? Le verset donne plusieurs noms et une précision de groupe pour le dernier. Il ne dit pas qu’un seul régime ou comportement explique tous les cas cités.",
+      "ch": "Lévitique 11:13–19 juxtapose les noms sans expliquer chaque inclusion.",
+      "auj": "Avant d’inventer une règle commune, puis-je vérifier si le chapitre la formule vraiment ?"
+    },
+    "17": {
+      "c": "Pourquoi ma traduction peut-elle donner un autre nom ? Les correspondances entre noms hébreux anciens et espèces modernes ne sont pas toutes certaines. Le verset participe à la liste des animaux non consommés sans décrire leur biologie.",
+      "ch": "Deutéronome 14:16 reprend le même nom hébreu dans sa liste.",
+      "auj": "Puis-je garder le sens de la liste tout en notant que le nom français varie ?"
+    },
+    "18": {
+      "c": "Qu’est-ce que les trois noms ajoutent au passage ? Ils prolongent la liste de ce qu’Israël ne mange pas. Le texte ne donne pas ici de motif propre à chacun, et les traductions ne désignent pas toujours les mêmes oiseaux.",
+      "ch": "La comparaison avec Deutéronome 14:17 permet de retrouver des noms du même ensemble dans une autre liste.",
+      "auj": "Quand un détail reste incertain, puis-je dire séparément ce que je sais et ce que je ne sais pas ?"
+    },
+    "19": {
+      "c": "Le classement veut-il dire que la chauve-souris est un oiseau au sens moderne ? Non. Le groupe de la liste rassemble des animaux qui volent ; il ne prétend pas distinguer oiseaux et mammifères comme le fait la zoologie actuelle.",
+      "ch": "Deutéronome 14:18 inclut aussi la chauve-souris dans une liste de créatures ailées.",
+      "auj": "Puis-je vérifier le principe de classement d’un texte ancien avant de le juger avec les catégories d’aujourd’hui ?"
+    },
+    "20": {
+      "c": "S’agit-il nécessairement de reptiles au sens moderne ? Non. La catégorie ancienne comprend des créatures comme les insectes sauteurs cités au verset 22. Le verset formule la règle générale avant d’indiquer une exception.",
+      "ch": "Lévitique 11:21–23 précise quels animaux de ce groupe peuvent ou non être mangés.",
+      "auj": "Puis-je lire l’exception avant de résumer la règle par « tous, sans exception » ?"
+    },
+    "21": {
+      "c": "Qu’est-ce qui rend certaines créatures de ce groupe permises ? Le texte distingue des pattes servant au saut, puis donne des exemples. Il décrit une façon de se déplacer plutôt qu’un tableau d’anatomie des insectes.",
+      "ch": "Lévitique 11:22 nomme quatre groupes qui illustrent l’exception.",
+      "auj": "Puis-je repérer le verbe « sauter » pour comprendre l’exception avant de lire les noms anciens ?"
+    },
+    "22": {
+      "c": "Pourquoi la sauterelle apparaît-elle après une interdiction ? Elle fait partie des exceptions permises. La Segond conserve même certains noms hébreux, faute de correspondance évidente avec une espèce moderne.",
+      "ch": "Matthieu 3:4 mentionne des sauterelles dans la nourriture de Jean-Baptiste, sans en faire une prescription.",
+      "auj": "Puis-je distinguer ce que la loi autorise de ce que Jean a effectivement choisi de manger ?"
+    },
+    "23": {
+      "c": "Le dernier verset annule-t-il l’exception ? Non, il clôt la section par l’interdit général, après que les versets 21–22 ont nommé les cas permis. La Segond signale cette lecture par « les autres ».",
+      "ch": "Lévitique 11:20–23 se lit comme une règle, une exception et un rappel.",
+      "auj": "Puis-je relire le paragraphe entier avant de traiter son dernier verset comme une règle isolée ?"
+    },
+    "24": {
+      "c": "Qu’est-ce qui change quand on touche une carcasse ? La personne devient rituellement impure jusqu’au soir. Cette durée montre que le statut n’est pas un jugement permanent sur son caractère.",
+      "ch": "Lévitique 5:2 connaissait déjà le contact avec une carcasse qui passe inaperçu ; ici le soir est donné comme limite.",
+      "auj": "Puis-je distinguer une situation passagère d’une étiquette que je collerais à une personne ?"
+    },
+    "25": {
+      "c": "Porter une carcasse entraîne-t-il la même consigne que seulement la toucher ? Le soir reste le repère, mais le verset ajoute le lavage des vêtements pour celui qui la porte.",
+      "ch": "Lévitique 11:24 parle du contact ; les versets 27–28 reprennent le contraste dans un autre groupe.",
+      "auj": "Puis-je expliquer la différence entre les deux actions sans les confondre ?"
+    },
+    "26": {
+      "c": "Pourquoi retrouve-t-on les sabots et la mastication au milieu des règles de contact ? Ils servent à identifier des animaux tenus pour impurs. L’hébreu parle d’un sabot qui n’est pas complètement fendu ; le contexte porte sur les carcasses, pas sur tout animal vivant.",
+      "ch": "Lévitique 11:3 donnait les critères alimentaires ; 11:24–28 traite du contact avec les corps morts.",
+      "auj": "Puis-je noter si la question est de manger l’animal ou de toucher sa carcasse ?"
+    },
+    "27": {
+      "c": "Qu’ajoute ce verset au cas des sabots ? Il distingue ceux qui avancent sur des pattes, puis nomme le contact avec leur corps mort. Il ne déclare pas toute personne ayant touché un animal vivant impure.",
+      "ch": "Le verset 28 complète la règle pour celui qui porte la carcasse.",
+      "auj": "Puis-je relever le mot « morts » avant d’étendre la règle à d’autres situations ?"
+    },
+    "28": {
+      "c": "Que doit faire celui qui porte la carcasse dans ce cas ? Il lave ses vêtements et reste impur jusqu’au soir. Le texte répète la différence entre toucher et porter, pas entre personne bonne et mauvaise.",
+      "ch": "Lévitique 11:25 donne la même consigne dans la première série.",
+      "auj": "Puis-je dire quelle action supplémentaire est requise et combien de temps dure le statut ?"
+    },
+    "29": {
+      "c": "Qu’est-ce que la souris vient faire avec un lézard ? La liste rassemble de petites créatures terrestres selon les catégories du chapitre, non selon les classes de la zoologie moderne.",
+      "ch": "Lévitique 11:31 explique l’effet du contact avec les animaux de cette liste lorsqu’ils sont morts.",
+      "auj": "Puis-je comprendre la catégorie du passage sans faire de la souris un reptile ?"
+    },
+    "30": {
+      "c": "Peut-on reconnaître avec certitude chaque animal de la liste ? Non. Les traductions proposent des correspondances différentes pour certains noms. Ce qui est clair, c’est que le verset complète les exemples de contact visés dans la section.",
+      "ch": "Lévitique 11:29 ouvre la liste et 11:31 en donne la règle commune.",
+      "auj": "Puis-je signaler honnêtement un nom incertain sans rendre toute la consigne floue ?"
+    },
+    "31": {
+      "c": "Est-ce la présence de l’animal qui rend impur ? Non. Le verset précise qu’on le touche alors qu’il est mort et donne à nouveau le soir comme limite.",
+      "ch": "Lévitique 11:24–25 décrit la même durée pour d’autres carcasses.",
+      "auj": "Puis-je relever les deux précisions, l’état de l’animal et la durée du statut ?"
+    },
+    "32": {
+      "c": "Que devient un objet ordinaire sur lequel tombe un morceau de carcasse ? Dans les cas énumérés, il est mis dans l’eau et demeure impur jusqu’au soir ; il peut ensuite redevenir pur. Tous les objets ne sont donc pas détruits.",
+      "ch": "Lévitique 11:33 donnera une autre règle pour le vase de terre.",
+      "auj": "Puis-je comparer ce qui peut être remis en usage et ce qui doit être brisé ?"
+    },
+    "33": {
+      "c": "Que change le fait que la carcasse tombe dans un récipient en terre ? Le contenu est déclaré impur et le récipient doit être brisé. Le verset ne donne pas une théorie sur la matière ou les microbes.",
+      "ch": "Lévitique 6:28 (Segond) distingue lui aussi le vase en terre dans un autre contexte, celui de l’offrande.",
+      "auj": "Puis-je décrire le cas précis avant d’en tirer une règle sur tous les récipients ?"
+    },
+    "34": {
+      "c": "La consigne touche-t-elle seulement le vase ? Elle s’étend aussi à ce qu’on allait consommer : l’aliment atteint par l’eau et la boisson dans le cas décrit. Elle reste liée aux circonstances des versets voisins.",
+      "ch": "Lévitique 11:33 parle déjà du contenu du vase ; 11:36 donne un cas distinct pour l’eau d’une source ou d’une citerne.",
+      "auj": "Puis-je lire le cas de l’eau avec celui du récipient avant de dire que toute eau est impure ?"
+    },
+    "35": {
+      "c": "Qu’ajoute ce verset aux exemples d’ustensiles ? Il mentionne le matériel de cuisson atteint par une carcasse et indique qu’il doit être détruit. C’est une conséquence propre au cas décrit, non un conseil général d’entretien.",
+      "ch": "Lévitique 11:32 montre que d’autres objets sont traités autrement.",
+      "auj": "Puis-je nommer une différence de traitement que le chapitre indique expressément ?"
+    },
+    "36": {
+      "c": "La personne bénéficie-t-elle automatiquement du même statut que l’eau ? Non. La source ou la citerne reste pure dans ce cas, alors que celui qui touche la carcasse devient impur. Le verset sépare les deux situations.",
+      "ch": "Comparer Lévitique 11:34 et 11:36 montre que le texte distingue un récipient et une réserve d’eau.",
+      "auj": "Puis-je dire ce qui reste pur et qui devient impur sans inverser les deux ?"
+    },
+    "37": {
+      "c": "La règle est-elle toujours la même pour les graines ? Ici la semence reste pure après le contact décrit. Le verset suivant examinera un cas différent : de l’eau avait été mise sur la graine.",
+      "ch": "Lévitique 11:37–38 forme une paire : seul un détail ajouté change le résultat du cas.",
+      "auj": "Puis-je lire le deuxième cas avant de résumer la règle des semences ?"
+    },
+    "38": {
+      "c": "Quel détail change la décision ? La semence a reçu de l’eau avant que quelque chose de la carcasse y tombe. Le texte modifie alors son statut rituel sans donner une raison médicale.",
+      "ch": "Lévitique 11:37 avait décrit le cas sans cette précision. Les deux versets doivent être comparés.",
+      "auj": "Puis-je dire exactement ce qui change, sans inventer pourquoi le texte le distingue ?"
+    },
+    "39": {
+      "c": "Un animal permis à table ne peut-il jamais entraîner d’impureté ? Il le peut si, dans le cas décrit, il meurt et que quelqu’un touche sa carcasse. L’espèce permise ne change pas la règle de ce contact.",
+      "ch": "Deutéronome 14:21 distingue lui aussi le cas d’un animal trouvé mort.",
+      "auj": "Puis-je distinguer l’espèce que l’on peut manger de l’état dans lequel on trouve l’animal ?"
+    },
+    "40": {
+      "c": "Manger et porter ont-ils la même conséquence dans ce cas ? Le verset demande le lavage des vêtements et indique une impureté jusqu’au soir pour les deux. Décrire ce qui arrive à celui qui en mange n’équivaut pas à lui donner la permission.",
+      "ch": "Lévitique 11:39 parlait seulement de toucher ; Deutéronome 14:21 traite explicitement de la consommation d’un animal mort.",
+      "auj": "Puis-je distinguer une permission d’une règle qui explique quoi faire après un acte ?"
+    },
+    "41": {
+      "c": "Le passage parle-t-il encore de ce qu’on touche ? Il revient à ce qu’Israël ne mange pas : les créatures qui grouillent sur le sol. La formulation vise cette catégorie et non tous les animaux terrestres.",
+      "ch": "Lévitique 11:42 détaille le groupe par des modes de déplacement.",
+      "auj": "Puis-je identifier le verbe principal avant de confondre cette règle avec celles du contact ?"
+    },
+    "42": {
+      "c": "Pourquoi détailler les modes de déplacement ? Le verset précise l’étendue de l’interdit pour les créatures qui grouillent sur le sol. Les nombres ne servent pas à construire un symbole, mais à rendre la catégorie reconnaissable.",
+      "ch": "Lévitique 11:20–23 visait un autre groupe, les petites créatures ailées, avec une exception.",
+      "auj": "Puis-je distinguer les groupes concernés avant de croire qu’une exception s’applique partout ?"
+    },
+    "43": {
+      "c": "Pourquoi Dieu s’adresse-t-il maintenant aux personnes elles-mêmes ? Il demande à Israël de ne pas se placer dans l’état rituel lié à ces pratiques. Il ne donne pas à chacun le droit de traiter d’impur quelqu’un qu’il méprise.",
+      "ch": "Dans Actes 10:28, Pierre tire de sa vision une leçon sur les personnes : ne les déclarer ni souillées ni impures.",
+      "auj": "Puis-je vérifier que je n’utilise pas un mot du culte comme une étiquette contre quelqu’un ?"
+    },
+    "44": {
+      "c": "Quelle raison Dieu donne-t-il à Israël ? Il rattache les distinctions au fait qu’il est leur Dieu et qu’il les appelle à lui appartenir dans leur façon de vivre. Le verset ne présente pas la sainteté comme une simple liste d’aliments.",
+      "ch": "1 Pierre 1:15–16 reprend l’appel à la sainteté pour l’ensemble de la conduite, sans reproduire ici la liste des animaux.",
+      "auj": "Quel choix concret dans ma manière de parler ou de traiter quelqu’un peut répondre à cet appel aujourd’hui ?"
+    },
+    "45": {
+      "c": "Qu’est-ce qui vient d’abord, les règles ou la libération ? Dieu rappelle qu’il a déjà fait sortir Israël d’Égypte. La vie mise à part répond à cette délivrance ; elle n’est pas le prix à payer pour en bénéficier.",
+      "ch": "Exode 20:2 place aussi la libération avant les commandements.",
+      "auj": "Puis-je nommer un secours déjà reçu de Dieu avant de me demander ce que je dois faire ensuite ?"
+    },
+    "46": {
+      "c": "Pourquoi revenir sur tous les groupes à la fin ? Le verset réunit les bêtes, les créatures ailées, les animaux aquatiques et ceux du sol. Il ferme l’ensemble au lieu de créer une nouvelle catégorie.",
+      "ch": "Lévitique 11:2,9,13,41 jalonnait ces changements de groupe.",
+      "auj": "Puis-je retrouver où le chapitre passe d’un groupe à l’autre plutôt que de retenir une longue liste d’un seul bloc ?"
+    },
+    "47": {
+      "c": "Que devait apprendre Israël ? À distinguer le pur de l’impur et les animaux permis des autres. Comme en 10:10, le texte demande de porter un jugement précis sur des situations, pas de mépriser des êtres humains.",
+      "ch": "Lévitique 10:10–11 donne ce rôle de discernement aux prêtres. Romains 14:3 demande de ne pas mépriser ni juger l’autre à cause de ce qu’il mange.",
+      "auj": "Puis-je expliquer ces règles à quelqu’un sans juger sa foi à partir du contenu de son assiette ?"
+    }
   }
 }

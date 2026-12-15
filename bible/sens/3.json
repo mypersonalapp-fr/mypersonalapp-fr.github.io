@@ -270,5 +270,177 @@
       "ch": "Nombres 2:34 terminera le chapitre suivant par une formule voisine sur la mise en ordre du camp.",
       "auj": "Après avoir entendu une parole claire, quelle action simple montrera aujourd’hui que je l’ai entendue ?"
     }
+  },
+  "2": {
+    "1": {
+      "c": "Qui reçoit la nouvelle consigne ? Moïse et Aaron, déjà associés au recensement. Dieu ne leur demande plus de compter le peuple, mais de lui donner une place autour du sanctuaire.",
+      "ch": "Nombres 1:3 les associait pour le dénombrement.",
+      "auj": "Qui doit entendre la consigne avec moi pour qu’on puisse agir ensemble ?"
+    },
+    "2": {
+      "c": "Qu’est-ce qui donne sa forme au camp ? Les familles se repèrent grâce à leurs enseignes, mais toutes s’installent autour de la même tente, lieu de la rencontre avec Dieu. Le récit ne décrit pas l’apparence de ces enseignes.",
+      "ch": "Exode 25:8 donne le but du sanctuaire : que Dieu demeure au milieu du peuple.",
+      "auj": "Dans mon agenda, qu’est-ce qui montre que je fais une place à Dieu plutôt que de lui laisser seulement le temps qui reste ?"
+    },
+    "3": {
+      "c": "Quel groupe est placé au levant ? Le camp de Juda, conduit par Nachschon. La direction le situe par rapport à la tente ; le verset ne lui donne pas de sens caché.",
+      "ch": "Nombres 1:7 nommait déjà Nachschon pour Juda.",
+      "auj": "Quand on s’organise en groupe, ai-je donné un point de repère évident à ceux qui arrivent ?"
+    },
+    "4": {
+      "c": "Ce chiffre est-il celui de tout le camp de l’est ? Non : 74 600 est l’effectif de Juda seul. Deux autres tribus s’y ajoutent ensuite.",
+      "ch": "Nombres 1:27 donne le même total pour Juda.",
+      "auj": "Ai-je clairement distingué la première contribution du total de l’équipe ?"
+    },
+    "5": {
+      "c": "Issacar perd-il son identité en campant près de Juda ? Le texte nomme encore sa tribu et son propre responsable, Nethaneel.",
+      "ch": "Nombres 1:8 présente le même représentant.",
+      "auj": "Dans une équipe commune, quelle responsabilité doit rester clairement attribuée ?"
+    },
+    "6": {
+      "c": "Pourquoi donner 54 400 séparément ? Issacar rejoint Juda sans que leurs relevés soient confondus. Cette ligne permet de retrouver sa part dans le total du camp.",
+      "ch": "Nombres 1:29 permet de vérifier cet effectif.",
+      "auj": "Dans quel bilan puis-je rendre visible la contribution d’un groupe qui apparaît peu ?"
+    },
+    "7": {
+      "c": "Qui complète le camp de l’est ? Zabulon sous la responsabilité d’Eliab. Le groupe de trois tribus garde donc trois responsables identifiables.",
+      "ch": "Nombres 1:9 nommait déjà Eliab, fils de Hélon.",
+      "auj": "Ai-je parlé au dernier groupe concerné avant de dire que tout le monde est d’accord ?"
+    },
+    "8": {
+      "c": "Que représente cet effectif ? Les 57 400 recensés de Zabulon, pas ceux des trois tribus réunies. Le verset suivant donne leur somme.",
+      "ch": "Nombres 1:31 donne le même chiffre pour Zabulon.",
+      "auj": "Quel intitulé éviterait qu’un sous-total soit pris pour l’ensemble ?"
+    },
+    "9": {
+      "c": "Qui part en premier ? Tout le groupe appelé camp de Juda, soit 186 400 recensés avec Issacar et Zabulon. C’est une place dans l’ordre du départ, pas une mesure de la valeur des tribus.",
+      "ch": "Nombres 10:14-16 raconte le départ de ces trois tribus.",
+      "auj": "Qui doit commencer la tâche pour que les autres puissent ensuite prendre le relais ?"
+    },
+    "10": {
+      "c": "Que signifie « au midi » dans ce verset ? Le sud, pas une heure du jour. Le camp de Ruben y est placé, sous la responsabilité d’Elitsur.",
+      "ch": "Nombres 1:5 identifie Elitsur comme représentant de Ruben.",
+      "auj": "Quel mot ancien dois-je expliquer pour que personne ne comprenne une consigne de travers ?"
+    },
+    "11": {
+      "c": "Que mesure le chiffre de Ruben ? Les 46 500 hommes recensés, pas toutes les personnes du camp du sud. Les deux tribus voisines ont leur propre relevé.",
+      "ch": "Nombres 1:20-21 précise les critères et donne ce même chiffre.",
+      "auj": "Quelles personnes ne sont pas comprises dans le chiffre que j’utilise ?"
+    },
+    "12": {
+      "c": "Qui campe auprès de Ruben ? Siméon, représenté par Schelumiel. L’expression « à ses côtés » indique une proximité de campement, non un lien de dépendance entre les deux responsables.",
+      "ch": "Nombres 1:6 identifie séparément le responsable de Siméon.",
+      "auj": "Quand je rapproche deux groupes, ai-je distingué coopération et subordination ?"
+    },
+    "13": {
+      "c": "Siméon devient-il chef du camp parce qu’il compte plus d’hommes que Ruben ? Non : le texte garde la bannière de Ruben, tout en indiquant séparément les 59 300 de Siméon.",
+      "ch": "Comparer Nombres 2:10 et 2:13 montre que l’effectif ne fixe pas le nom du camp.",
+      "auj": "Est-ce que je confonds parfois le groupe le plus nombreux avec celui qui doit décider ?"
+    },
+    "14": {
+      "c": "Pourquoi le nom du père semble-t-il différent en hébreu ? La Segond donne Déuel ; ici le texte hébreu lu donne Reouel. Le prénom d’Eliasaph et sa tribu restent les mêmes ; le récit ne raconte pas un changement de chef.",
+      "ch": "Nombres 1:14 donne la forme Déuel dans le texte hébreu de ce verset.",
+      "auj": "Puis-je signaler une différence d’orthographe sans en faire une contradiction plus grande qu’elle ne l’est ?"
+    },
+    "15": {
+      "c": "Quel détail faut-il garder dans le total de Gad ? Les cinquante de la fin de 45 650. Ils se retrouvent dans le sous-total du camp et dans le total général.",
+      "ch": "Nombres 1:25 donne le même effectif pour Gad.",
+      "auj": "Quel arrondi pourrait fausser ou masquer un contrôle que je dois faire ?"
+    },
+    "16": {
+      "c": "Qui part après le camp de Juda ? Le camp de Ruben avec Siméon et Gad, soit 151 450 recensés. Le texte indique ensuite le départ de la tente.",
+      "ch": "Nombres 2:17 place les Lévites et la tente après ce deuxième ensemble.",
+      "auj": "Dans un projet commun, est-il clair qui prend la suite après le premier départ ?"
+    },
+    "17": {
+      "c": "Que se passe-t-il quand Israël quitte son campement ? La tente ne reste pas sur place : elle part avec les Lévites au milieu du dispositif. Nombres 10 donne plus de détail sur le départ de ceux qui portent ses éléments.",
+      "ch": "Nombres 10:17 et 21 distingue le transport des pièces de la demeure et celui des objets sacrés.",
+      "auj": "Quand une période change, quelle habitude de prière puis-je garder au lieu de l’abandonner avec mon ancien rythme ?"
+    },
+    "18": {
+      "c": "Où Éphraïm campe-t-il ? À l’ouest de la tente. La direction est un repère de position et le texte identifie Elischama comme responsable.",
+      "ch": "Nombres 1:10 nomme Elischama pour Éphraïm et un autre responsable pour Manassé.",
+      "auj": "Quel repère simple rendrait ma répartition compréhensible sans explication supplémentaire ?"
+    },
+    "19": {
+      "c": "De qui parle le chiffre de 40 500 ? D’Éphraïm seul, avant que Manassé et Benjamin soient comptés dans le même ensemble.",
+      "ch": "Nombres 1:33 confirme le même effectif pour Éphraïm.",
+      "auj": "Puis-je dire à quel groupe appartient chaque chiffre avant de mettre les résultats ensemble ?"
+    },
+    "20": {
+      "c": "Comment Éphraïm et Manassé sont-ils à la fois unis et distincts ? Les deux branches de Joseph campent ensemble, mais Gamliel représente Manassé et non Éphraïm.",
+      "ch": "Genèse 48:5 nomme séparément les deux fils de Joseph.",
+      "auj": "Comment travailler avec un groupe proche du mien sans effacer sa propre manière de contribuer ?"
+    },
+    "21": {
+      "c": "Que montrent les 32 200 de Manassé ? Son effectif à ce moment du récit. Le comparer à Éphraïm aide à vérifier le total, mais ne permet pas de déduire le futur de la tribu.",
+      "ch": "Nombres 26:34, 37 rapporte un autre recensement, où le rapport numérique entre les deux tribus s’inverse.",
+      "auj": "Est-ce que je transforme un résultat ponctuel en étiquette durable ?"
+    },
+    "22": {
+      "c": "Benjamin fait-il partie de la descendance de Joseph ? Non. Il partage le camp de ses deux branches, tout en gardant son nom et son responsable, Abidan.",
+      "ch": "Genèse 35:24 nomme Joseph et Benjamin comme deux fils de Rachel.",
+      "auj": "Puis-je garder distinctes l’origine d’une personne et l’équipe dans laquelle elle travaille aujourd’hui ?"
+    },
+    "23": {
+      "c": "Que complète cet effectif de 35 400 ? La troisième ligne du camp occidental. Benjamin y contribue sans être inclus dans le chiffre propre à Éphraïm.",
+      "ch": "Nombres 1:37 permet de comparer le chiffre de Benjamin avec celui du premier relevé.",
+      "auj": "Puis-je reconstituer un total sans compter deux fois une personne ou un groupe ?"
+    },
+    "24": {
+      "c": "Qui forme le troisième groupe de marche ? Éphraïm, Manassé et Benjamin, totalisant 108 100 recensés. Le chapitre distingue leur emplacement à l’ouest et leur rang au départ.",
+      "ch": "Nombres 10:22-24 retrouve ces trois tribus lors du départ.",
+      "auj": "Ai-je confondu la place d’une équipe avec le moment où elle doit intervenir ?"
+    },
+    "25": {
+      "c": "Qui occupe le côté nord ? Le camp de Dan, avec Ahiézer comme responsable de sa tribu. Ce quatrième côté complète la disposition autour de la tente.",
+      "ch": "Nombres 1:12 nomme déjà Ahiézer pour Dan.",
+      "auj": "Avant de considérer ma répartition terminée, quel groupe dois-je encore situer ?"
+    },
+    "26": {
+      "c": "Les 62 700 constituent-ils le nombre de tout le camp du nord ? Non. C’est le nombre des recensés de Dan, avant d’ajouter Aser et Nephthali.",
+      "ch": "Nombres 1:39 donne ce même résultat pour Dan.",
+      "auj": "Quand un groupe prête son nom à l’ensemble, est-ce que je distingue ses résultats de ceux des autres ?"
+    },
+    "27": {
+      "c": "Qui est placé près de Dan ? Aser, avec Paguiel. Il fait partie du même camp sans perdre son propre nom dans la liste.",
+      "ch": "Nombres 1:13 présente Paguiel comme représentant d’Aser.",
+      "auj": "Quel groupe peu cité pourrais-je nommer explicitement dans le compte rendu d’une décision ?"
+    },
+    "28": {
+      "c": "Cet effectif vient-il d’un nouveau comptage ? Le verset reprend les 41 500 d’Aser déjà indiqués au chapitre 1 pour calculer autrement le même ensemble.",
+      "ch": "Nombres 1:41 fournit le chiffre repris ici.",
+      "auj": "Avant de refaire un relevé, puis-je vérifier s’il existe déjà une donnée utilisable pour la même période ?"
+    },
+    "29": {
+      "c": "Qui complète le camp du nord ? Nephthali, sous la responsabilité d’Ahira. C’est la dernière tribu nommée dans le chapitre, pas un groupe laissé à l’écart.",
+      "ch": "Nombres 1:15 place aussi Ahira à la fin de la liste des représentants.",
+      "auj": "Comment garder du temps et de l’attention pour ceux qui arrivent en fin de liste ?"
+    },
+    "30": {
+      "c": "Quelle dernière donnée manque avant le total de Dan ? Les 53 400 recensés de Nephthali. Le résultat du groupe dépend de chacune de ses trois lignes.",
+      "ch": "Nombres 1:43 permet de contrôler le chiffre de Nephthali.",
+      "auj": "Quel élément discret puis-je vérifier avant de donner mon résultat final ?"
+    },
+    "31": {
+      "c": "Le dernier camp est-il le moins nombreux ? Non : Dan, Aser et Nephthali totalisent 157 600, plus que deux autres camps. L’ordre ne suit pas le classement par effectif.",
+      "ch": "Nombres 10:25 appelle ensuite le camp de Dan l’arrière-garde des camps.",
+      "auj": "Quand je répartis les places, est-ce que j’explique l’utilité de la dernière au lieu de la traiter comme un lot de consolation ?"
+    },
+    "32": {
+      "c": "Pourquoi retrouver exactement 603 550 ? Les quatre sous-totaux redistribuent le même relevé que le chapitre 1. Le chiffre ne représente toujours pas toute la population.",
+      "ch": "Nombres 1:45-47 précise le périmètre et donne le même total.",
+      "auj": "Est-ce que mon nouveau regroupement conserve le total de départ sans doublon ni oubli ?"
+    },
+    "33": {
+      "c": "Les Lévites sont-ils absents du camp ? Non : absents du total des quatre camps, ils sont présents avec la tente au milieu. Leur service explique pourquoi leur compte est distinct.",
+      "ch": "Nombres 3:15 donne la consigne de leur propre recensement.",
+      "auj": "Quel service essentiel mériterait d’être reconnu autrement que par le chiffre principal ?"
+    },
+    "34": {
+      "c": "Comment le peuple répond-il à la consigne ? Il l’applique aussi bien pour camper que pour partir. Les familles gardent leurs repères et restent organisées autour d’un même centre.",
+      "ch": "Nombres 2:2 et 17 donnent les deux consignes que ce verset réunit.",
+      "auj": "Quelle priorité commune puis-je rendre visible à la fois dans la façon dont je prépare un projet et dans la façon dont je le mène ?"
+    }
   }
 }

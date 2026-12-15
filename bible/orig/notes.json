@@ -76690,5 +76690,277 @@
       "tr": "ken asou",
       "note": "Hébreu : Ainsi ils firent."
     }
+  ],
+  "3:2:1": [
+    {
+      "fr": "à Moïse et à Aaron",
+      "heb": "אֶל מֹשֶׁה וְאֶל אַהֲרֹן",
+      "tr": "el Moshé ve-el Aharon",
+      "note": "Hébreu : À Moïse et à Aaron."
+    }
+  ],
+  "3:2:2": [
+    {
+      "fr": "tout autour de la tente d'assignation",
+      "heb": "סָבִיב לְאֹהֶל מוֹעֵד",
+      "tr": "saviv leohel moed",
+      "note": "Hébreu : Autour de la tente de la rencontre."
+    }
+  ],
+  "3:2:3": [
+    {
+      "fr": "A l'orient",
+      "heb": "קֵדְמָה מִזְרָחָה",
+      "tr": "qedmah mizraḥah",
+      "note": "Hébreu : À l’est, vers le levant."
+    }
+  ],
+  "3:2:4": [
+    {
+      "fr": "soixante-quatorze mille six cents",
+      "heb": "וּפְקֻדֵיהֶם",
+      "tr": "oufeqoudeihem",
+      "note": "Hébreu : Et ceux d’entre eux qui ont été recensés."
+    }
+  ],
+  "3:2:5": [
+    {
+      "fr": "la tribu d'Issacar",
+      "heb": "מַטֵּה יִשָּׂשכָר",
+      "tr": "matteh Yissakhar",
+      "note": "Hébreu : La tribu d’Issacar."
+    }
+  ],
+  "3:2:6": [
+    {
+      "fr": "cinquante-quatre mille quatre cents",
+      "heb": "וּפְקֻדָיו",
+      "tr": "oufeqoudav",
+      "note": "Hébreu : Et ceux de son groupe qui ont été recensés."
+    }
+  ],
+  "3:2:7": [
+    {
+      "fr": "la tribu de Zabulon",
+      "heb": "מַטֵּה זְבוּלֻן",
+      "tr": "matteh Zevouloun",
+      "note": "Hébreu : La tribu de Zabulon."
+    }
+  ],
+  "3:2:8": [
+    {
+      "fr": "cinquante-sept mille quatre cents",
+      "heb": "וְאַרְבַּע מֵאוֹת",
+      "tr": "ve-arba meot",
+      "note": "Hébreu : Et quatre cents."
+    }
+  ],
+  "3:2:9": [
+    {
+      "fr": "les premiers dans la marche",
+      "heb": "רִאשֹׁנָה יִסָּעוּ",
+      "tr": "rishonah yissaou",
+      "note": "Hébreu : Ils partiront en premier."
+    }
+  ],
+  "3:2:10": [
+    {
+      "fr": "Au midi",
+      "heb": "תֵּימָנָה",
+      "tr": "teimanah",
+      "note": "Hébreu : Vers le sud."
+    }
+  ],
+  "3:2:11": [
+    {
+      "fr": "quarante-six mille cinq cents",
+      "heb": "וַחֲמֵשׁ מֵאוֹת",
+      "tr": "vaḥamesh meot",
+      "note": "Hébreu : Et cinq cents."
+    }
+  ],
+  "3:2:12": [
+    {
+      "fr": "la tribu de Siméon",
+      "heb": "מַטֵּה שִׁמְעוֹן",
+      "tr": "matteh Shim’on",
+      "note": "Hébreu : La tribu de Siméon."
+    }
+  ],
+  "3:2:13": [
+    {
+      "fr": "cinquante-neuf mille trois cents",
+      "heb": "וּשְׁלֹשׁ מֵאוֹת",
+      "tr": "oushelosh meot",
+      "note": "Hébreu : Et trois cents."
+    }
+  ],
+  "3:2:14": [
+    {
+      "fr": "Eliasaph, fils de Déuel",
+      "heb": "אֶלְיָסָף בֶּן רְעוּאֵל",
+      "tr": "Elyasaf ben Reouel",
+      "note": "Hébreu : Eliasaph, fils de Reouel dans le texte hébreu utilisé ici."
+    }
+  ],
+  "3:2:15": [
+    {
+      "fr": "quarante-cinq mille six cent cinquante",
+      "heb": "וַחֲמִשִּׁים",
+      "tr": "vaḥamishim",
+      "note": "Hébreu : Et cinquante."
+    }
+  ],
+  "3:2:16": [
+    {
+      "fr": "les seconds dans la marche",
+      "heb": "וּשְׁנִיִּם יִסָּעוּ",
+      "tr": "ousheniyyim yissaou",
+      "note": "Hébreu : Et ils partiront en deuxième."
+    }
+  ],
+  "3:2:17": [
+    {
+      "fr": "au milieu des autres camps",
+      "heb": "בְּתוֹךְ הַמַּחֲנֹת",
+      "tr": "betokh hammaḥanot",
+      "note": "Hébreu : Au milieu des camps."
+    }
+  ],
+  "3:2:18": [
+    {
+      "fr": "A l'occident",
+      "heb": "יָמָּה",
+      "tr": "yammah",
+      "note": "Hébreu : Vers l’ouest, littéralement vers la mer."
+    }
+  ],
+  "3:2:19": [
+    {
+      "fr": "quarante mille cinq cents",
+      "heb": "וַחֲמֵשׁ מֵאוֹת",
+      "tr": "vaḥamesh meot",
+      "note": "Hébreu : Et cinq cents."
+    }
+  ],
+  "3:2:20": [
+    {
+      "fr": "la tribu de Manassé",
+      "heb": "מַטֵּה מְנַשֶּׁה",
+      "tr": "matteh Menashsheh",
+      "note": "Hébreu : La tribu de Manassé."
+    }
+  ],
+  "3:2:21": [
+    {
+      "fr": "trente-deux mille deux cents",
+      "heb": "וּמָאתָיִם",
+      "tr": "oumatayim",
+      "note": "Hébreu : Et deux cents."
+    }
+  ],
+  "3:2:22": [
+    {
+      "fr": "la tribu de Benjamin",
+      "heb": "וּמַטֵּה בִּנְיָמִן",
+      "tr": "oumatteh Binyamin",
+      "note": "Hébreu : Et la tribu de Benjamin."
+    }
+  ],
+  "3:2:23": [
+    {
+      "fr": "trente-cinq mille quatre cents",
+      "heb": "וְאַרְבַּע מֵאוֹת",
+      "tr": "ve-arba meot",
+      "note": "Hébreu : Et quatre cents."
+    }
+  ],
+  "3:2:24": [
+    {
+      "fr": "les troisièmes dans la marche",
+      "heb": "וּשְׁלִשִׁים יִסָּעוּ",
+      "tr": "oushelishim yissaou",
+      "note": "Hébreu : Et ils partiront en troisième."
+    }
+  ],
+  "3:2:25": [
+    {
+      "fr": "Au nord",
+      "heb": "צָפֹנָה",
+      "tr": "tsafonah",
+      "note": "Hébreu : Vers le nord."
+    }
+  ],
+  "3:2:26": [
+    {
+      "fr": "soixante-deux mille sept cents",
+      "heb": "וּשְׁבַע מֵאוֹת",
+      "tr": "ousheva meot",
+      "note": "Hébreu : Et sept cents."
+    }
+  ],
+  "3:2:27": [
+    {
+      "fr": "la tribu d'Aser",
+      "heb": "מַטֵּה אָשֵׁר",
+      "tr": "matteh Asher",
+      "note": "Hébreu : La tribu d’Aser."
+    }
+  ],
+  "3:2:28": [
+    {
+      "fr": "quarante et un mille cinq cents",
+      "heb": "וַחֲמֵשׁ מֵאוֹת",
+      "tr": "vaḥamesh meot",
+      "note": "Hébreu : Et cinq cents."
+    }
+  ],
+  "3:2:29": [
+    {
+      "fr": "la tribu de Nephthali",
+      "heb": "וּמַטֵּה נַפְתָּלִי",
+      "tr": "oumatteh Naftali",
+      "note": "Hébreu : Et la tribu de Nephthali."
+    }
+  ],
+  "3:2:30": [
+    {
+      "fr": "cinquante-trois mille quatre cents",
+      "heb": "וְאַרְבַּע מֵאוֹת",
+      "tr": "ve-arba meot",
+      "note": "Hébreu : Et quatre cents."
+    }
+  ],
+  "3:2:31": [
+    {
+      "fr": "les derniers dans la marche",
+      "heb": "לָאַחֲרֹנָה יִסְעוּ",
+      "tr": "laaḥaronah yiseou",
+      "note": "Hébreu : Ils partiront en dernier."
+    }
+  ],
+  "3:2:32": [
+    {
+      "fr": "six cent trois mille cinq cent cinquante",
+      "heb": "כָּל פְּקוּדֵי הַמַּחֲנֹת",
+      "tr": "kol peqoudei hammaḥanot",
+      "note": "Hébreu : Tous les recensés des camps."
+    }
+  ],
+  "3:2:33": [
+    {
+      "fr": "ne firent point partie du dénombrement",
+      "heb": "לֹא הָתְפָּקְדוּ",
+      "tr": "lo hotpaqedou",
+      "note": "Hébreu : Ils ne furent pas recensés dans ce compte."
+    }
+  ],
+  "3:2:34": [
+    {
+      "fr": "selon leurs bannières",
+      "heb": "לְדִגְלֵיהֶם",
+      "tr": "ledigleihem",
+      "note": "Hébreu : Selon leurs bannières."
+    }
   ]
 }

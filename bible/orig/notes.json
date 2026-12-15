@@ -73434,5 +73434,245 @@
       "tr": "venasa ‘avono",
       "note": "Hébreu : « et il portera sa faute », formule de responsabilité."
     }
+  ],
+  "2:18:1": [
+    {
+      "fr": "parla à Moïse",
+      "heb": "וַיְדַבֵּר יְהוָה",
+      "tr": "vayedabber YHWH",
+      "note": "Hébreu : « et le Seigneur parla »."
+    }
+  ],
+  "2:18:2": [
+    {
+      "fr": "Je suis l'Éternel, votre Dieu",
+      "heb": "אֲנִי יְהוָה אֱלֹהֵיכֶם",
+      "tr": "ani YHWH elohekhem",
+      "note": "Hébreu : « je suis le Seigneur, votre Dieu »."
+    }
+  ],
+  "2:18:3": [
+    {
+      "fr": "vous ne suivrez point leurs usages",
+      "heb": "וּבְחֻקֹּתֵיהֶם לֹא תֵלֵכוּ",
+      "tr": "uveḥuqqotehem lo telekhu",
+      "note": "Hébreu : « vous ne marcherez pas selon leurs usages »."
+    }
+  ],
+  "2:18:4": [
+    {
+      "fr": "vous les suivrez",
+      "heb": "לָלֶכֶת בָּהֶם",
+      "tr": "lalekhet bahem",
+      "note": "Hébreu : « pour marcher en elles », image d’une conduite régulière."
+    }
+  ],
+  "2:18:5": [
+    {
+      "fr": "vivra par elles",
+      "heb": "וָחַי בָּהֶם",
+      "tr": "vaḥai bahem",
+      "note": "Hébreu : « et il vivra par elles » ou « en les pratiquant »."
+    }
+  ],
+  "2:18:6": [
+    {
+      "fr": "pour découvrir sa nudité",
+      "heb": "לְגַלּוֹת עֶרְוָה",
+      "tr": "legalot ‘ervah",
+      "note": "Hébreu : « découvrir la nudité », tournure désignant ici un acte sexuel."
+    }
+  ],
+  "2:18:7": [
+    {
+      "fr": "C'est ta mère",
+      "heb": "אִמְּךָ הִוא",
+      "tr": "immekha hi",
+      "note": "Hébreu : « c’est ta mère »."
+    }
+  ],
+  "2:18:8": [
+    {
+      "fr": "la femme de ton père",
+      "heb": "אֵשֶׁת אָבִיךָ",
+      "tr": "eshet avikha",
+      "note": "Hébreu : « la femme de ton père »."
+    }
+  ],
+  "2:18:9": [
+    {
+      "fr": "fille de ton père ou fille de ta mère",
+      "heb": "בַת אָבִיךָ אוֹ בַת אִמֶּךָ",
+      "tr": "vat avikha o vat immekha",
+      "note": "Hébreu : « fille de ton père ou fille de ta mère »."
+    }
+  ],
+  "2:18:10": [
+    {
+      "fr": "la fille de ton fils ou de la fille de ta fille",
+      "heb": "בַּת בִּנְךָ אוֹ בַת בִּתְּךָ",
+      "tr": "bat binkha o vat bittekha",
+      "note": "Hébreu : « fille de ton fils ou fille de ta fille »."
+    }
+  ],
+  "2:18:11": [
+    {
+      "fr": "C'est ta soeur",
+      "heb": "אֲחוֹתְךָ הִוא",
+      "tr": "aḥotekha hi",
+      "note": "Hébreu : « c’est ta sœur »."
+    }
+  ],
+  "2:18:12": [
+    {
+      "fr": "la soeur de ton père",
+      "heb": "אֲחוֹת אָבִיךָ",
+      "tr": "aḥot avikha",
+      "note": "Hébreu : « la sœur de ton père », la tante du côté paternel."
+    }
+  ],
+  "2:18:13": [
+    {
+      "fr": "la soeur de ta mère",
+      "heb": "אֲחוֹת אִמְּךָ",
+      "tr": "aḥot immekha",
+      "note": "Hébreu : « la sœur de ta mère », la tante du côté maternel."
+    }
+  ],
+  "2:18:14": [
+    {
+      "fr": "C'est ta tante",
+      "heb": "דֹּדָתְךָ הִוא",
+      "tr": "dodatekha hi",
+      "note": "Hébreu : « c’est ta tante », ici l’épouse de l’oncle paternel."
+    }
+  ],
+  "2:18:15": [
+    {
+      "fr": "la femme de ton fils",
+      "heb": "אֵשֶׁת בִּנְךָ",
+      "tr": "eshet binkha",
+      "note": "Hébreu : « la femme de ton fils »."
+    }
+  ],
+  "2:18:16": [
+    {
+      "fr": "la femme de ton frère",
+      "heb": "אֵשֶׁת אָחִיךָ",
+      "tr": "eshet aḥikha",
+      "note": "Hébreu : « la femme de ton frère »."
+    }
+  ],
+  "2:18:17": [
+    {
+      "fr": "d'une femme et de sa fille",
+      "heb": "אִשָּׁה וּבִתָּהּ",
+      "tr": "ishah uvittah",
+      "note": "Hébreu : « une femme et sa fille »."
+    }
+  ],
+  "2:18:18": [
+    {
+      "fr": "pour exciter une rivalité",
+      "heb": "לִצְרֹר",
+      "tr": "litsror",
+      "note": "Hébreu : « pour en faire une rivale » ou « pour susciter une rivalité »."
+    }
+  ],
+  "2:18:19": [
+    {
+      "fr": "pendant son impureté menstruelle",
+      "heb": "בְּנִדַּת טֻמְאָתָהּ",
+      "tr": "beniddat tum’atah",
+      "note": "Hébreu : « pendant son état rituel menstruel »."
+    }
+  ],
+  "2:18:20": [
+    {
+      "fr": "la femme de ton prochain",
+      "heb": "אֵשֶׁת עֲמִיתְךָ",
+      "tr": "eshet ‘amitekha",
+      "note": "Hébreu : « la femme de ton prochain »."
+    }
+  ],
+  "2:18:21": [
+    {
+      "fr": "pour le faire passer à Moloc",
+      "heb": "לְהַעֲבִיר לַמֹּלֶךְ",
+      "tr": "leha‘avir lammolekh",
+      "note": "Hébreu : « pour faire passer à Moloc » ; le geste n’est pas détaillé ici."
+    }
+  ],
+  "2:18:22": [
+    {
+      "fr": "Tu ne coucheras point avec un homme",
+      "heb": "וְאֶת זָכָר לֹא תִשְׁכַּב",
+      "tr": "ve’et zakhar lo tishkav",
+      "note": "Hébreu : « et avec un mâle tu ne coucheras pas » ; la suite précise la comparaison avec le rapport avec une femme."
+    }
+  ],
+  "2:18:23": [
+    {
+      "fr": "avec une bête",
+      "heb": "וּבְכָל בְּהֵמָה",
+      "tr": "uvekhol behemah",
+      "note": "Hébreu : « et avec aucun animal » dans le contexte de l’interdit."
+    }
+  ],
+  "2:18:24": [
+    {
+      "fr": "Ne vous souillez par aucune de ces choses",
+      "heb": "אַל תִּטַּמְּאוּ בְּכָל אֵלֶּה",
+      "tr": "al tittamme’u bekhol elleh",
+      "note": "Hébreu : « ne vous rendez pas impurs par tout cela », rappel des actes énumérés."
+    }
+  ],
+  "2:18:25": [
+    {
+      "fr": "le pays vomira ses habitants",
+      "heb": "וַתָּקִא הָאָרֶץ אֶת יֹשְׁבֶיהָ",
+      "tr": "vattaqi ha’arets et yosheveha",
+      "note": "Hébreu : « et la terre a vomi ses habitants » dans la formulation hébraïque ; la Segond le présente ici au futur."
+    }
+  ],
+  "2:18:26": [
+    {
+      "fr": "ni l'indigène, ni l'étranger",
+      "heb": "הָאֶזְרָח וְהַגֵּר",
+      "tr": "ha’ezraḥ vehagger",
+      "note": "Hébreu : « le natif et le résident étranger »."
+    }
+  ],
+  "2:18:27": [
+    {
+      "fr": "les hommes du pays",
+      "heb": "אַנְשֵׁי הָאָרֶץ",
+      "tr": "anshe ha’arets",
+      "note": "Hébreu : « les gens du pays », les habitants qui précèdent Israël dans le récit."
+    }
+  ],
+  "2:18:28": [
+    {
+      "fr": "si vous le souillez",
+      "heb": "בְּטַמַּאֲכֶם אֹתָהּ",
+      "tr": "betamma’akhem otah",
+      "note": "Hébreu : « quand vous la souillez » ; la terre est l’objet de la phrase."
+    }
+  ],
+  "2:18:29": [
+    {
+      "fr": "seront retranchés",
+      "heb": "וְנִכְרְתוּ הַנְּפָשׁוֹת",
+      "tr": "venikhretu hannefashot",
+      "note": "Hébreu : « et les personnes seront retranchées », formule grave qui ne précise pas ici son mécanisme."
+    }
+  ],
+  "2:18:30": [
+    {
+      "fr": "Vous observerez mes commandements",
+      "heb": "וּשְׁמַרְתֶּם אֶת מִשְׁמַרְתִּי",
+      "tr": "ushmartem et mishmarti",
+      "note": "Hébreu : Littéralement « et vous garderez ce que je vous charge de garder »."
+    }
   ]
 }

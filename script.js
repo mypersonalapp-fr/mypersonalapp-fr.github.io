@@ -1682,11 +1682,38 @@ function lecturePosition(idx){
     return { l:p.l, c, v:k, ref: BIBLE_LIVRES[p.l] + ' ' + (c+1) + ':' + (k+1), texte: chapitres[c][k] };
   });
 }
-function sensHtml(e){
-  const x = t => lierRefs(t.replace(/&/g,'&amp;').replace(/</g,'&lt;'));
-  return '<p>'+x(e.c)+'</p>'
-    + (e.ch ? '<p><b>Pour les chrétiens :</b> '+x(e.ch)+'</p>' : '')
-    + (e.auj ? '<p><b>Pour nous aujourd\'hui :</b> '+x(e.auj)+'</p>' : '');
+const etudeLivresDisponibles = new Set([0]);
+const etudeCache = new Map();
+function etudeCharger(livre){
+  if(!etudeLivresDisponibles.has(livre)) return Promise.resolve(null);
+  if(!etudeCache.has(livre)){
+    etudeCache.set(livre, fetch('bible/etudes/'+livre+'.json?v=1').then(r=>{
+      if(!r.ok) throw new Error('Étude indisponible');
+      return r.json();
+    }).catch(err=>{ etudeCache.delete(livre); throw err; }));
+  }
+  return etudeCache.get(livre);
+}
+function etudeAfficher(id, livre, chapitre, verset){
+  const cible = document.getElementById(id);
+  if(!cible) return;
+  const cle = livre+':'+chapitre+':'+verset;
+  cible.dataset.etude = cle;
+  cible.textContent = 'Chargement de l’étude…';
+  etudeCharger(livre).then(data=>{
+    if(cible.dataset.etude !== cle) return;
+    const fiche = data?.[chapitre]?.[verset];
+    if(!fiche){
+      cible.textContent = 'Cette étude n’est pas encore publiée.';
+      return;
+    }
+    const enc = x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    cible.innerHTML = '<div class="etude-question"><span>Question de lecture</span><strong>'+enc(fiche[0])+'</strong></div>'
+      + fiche[1].map(([titre,texte])=>'<div class="etude-partie"><h3>'+enc(titre)+'</h3><p>'+lierRefs(enc(texte))+'</p></div>').join('')
+      + (fiche[2] ? '<div class="etude-partie"><h3>Pour ta lecture</h3><p>'+enc(fiche[2])+'</p></div>' : '');
+  }).catch(()=>{
+    if(cible.dataset.etude === cle) cible.textContent = 'Impossible de charger l’étude. Rouvre le verset pour réessayer.';
+  });
 }
 let versetDuJour = null;
 function afficherVerset(){
@@ -1698,23 +1725,11 @@ function afficherVerset(){
     versetDuJour = { ref: pos.ref, text: pos.texte };
     if(vt) vt.textContent = '« ' + pos.texte + ' »';
     if(vr) vr.textContent = pos.ref + ' · Jour ' + (idx+1);
-    const vh = document.getElementById('verseHebMots');
-    const hebOk = HEB_DISPO.indexOf(pos.l) >= 0;
-    document.getElementById('dcMots').hidden = true;
-    if(vh && hebOk) hebCharger(pos.l).then(c=>{
-      const mots = c[pos.c] && c[pos.c][pos.v];
-      document.getElementById('dcMots').hidden = !mots;
-      vh.dir = origLangue(pos.l) === 'heb' ? 'rtl' : 'ltr';
-      document.getElementById('accMotsTitre').textContent = 'MOT À MOT · ' + (origLangue(pos.l) === 'heb' ? 'HÉBREU' : 'GREC');
-      vh.innerHTML = mots ? hebMotsHtml(pos.l, pos.c, pos.v, mots, pos.texte) : '';
-      if(vt && mots) vt.innerHTML = '« ' + versetEtoile(pos.l, pos.c, pos.v, mots, pos.texte) + ' »';
-      origRemplir('acc', pos.l, mots, pos.texte, pos.c, pos.v);
+    etudeAfficher('accEtude', pos.l, pos.c+1, pos.v+1);
+    if(vt && HEB_DISPO.includes(pos.l)) hebCharger(pos.l).then(ch=>{
+      const mots = ch[pos.c]?.[pos.v];
+      if(mots && versetDuJour?.ref === pos.ref) vt.innerHTML = '« ' + versetEtoile(pos.l, pos.c, pos.v, mots, pos.texte) + ' »';
     }).catch(()=>{});
-    sensCharger(pos.l).then(d=>{
-      const e = d[String(pos.c+1)] && d[String(pos.c+1)][String(pos.v+1)], sb = document.getElementById('verseSens');
-      document.getElementById('dcSens').hidden = !e;
-      if(sb){ sb.hidden = !e; sb.innerHTML = e ? sensHtml(e) : ''; }
-    });
   }).catch(()=>{ if(vt) vt.textContent = 'Impossible de charger le verset du jour. Vérifie ta connexion.'; }), 0);
 }
 
@@ -3529,7 +3544,7 @@ function afficherRapportGroupe(){
 
 if('serviceWorker' in navigator){
   window.addEventListener('load', ()=>{
-    navigator.serviceWorker.register('service-worker.js?v=29').catch(()=>{});
+    navigator.serviceWorker.register('service-worker.js?v=30').catch(()=>{});
   });
 }
 
@@ -3597,7 +3612,7 @@ document.addEventListener('visibilitychange', ()=>{
 const HEB_DISPO = Array.from({length:66}, (_,i)=>i);   // tous les livres
 const HEB_PREFIXES = { b:"dans / en", c:"et", d:"le / la / les", k:"comme", l:"à / pour", m:"de / depuis", s:"que / qui", i:"(question)" };
 function origLangue(livre){ return livre < 39 ? 'heb' : 'grc'; }
-const hebCache = {}, origLex = {}; let hebLexFr = null, origNotes = null;
+const hebCache = {}, origLex = {}; let hebLexFr = null;
 const hebFrCache = {};
 function hebCharger(livre){
   const lg = origLangue(livre);
@@ -3605,9 +3620,8 @@ function hebCharger(livre){
   const pLivre = hebCache[livre] ? Promise.resolve(hebCache[livre]) : fetch('bible/'+lg+'/'+livre+'.json').then(r=>r.json()).then(x=>(hebCache[livre]=x.c));
   const pFr = (lg !== 'heb' || hebFrCache[livre]) ? Promise.resolve(1) : fetch('bible/heb/fr-'+livre+'.json').then(r=>r.ok?r.json():{}).catch(()=>({})).then(x=>{ hebFrCache[livre]=x; });
   const pLexFr = (lg !== 'heb' || hebLexFr) ? Promise.resolve(1) : fetch('bible/heb/lex-fr.json').then(r=>r.ok?r.json():{}).catch(()=>({})).then(x=>(hebLexFr=x));
-  const pNotes = origNotes ? Promise.resolve(1) : fetch('bible/orig/notes.json').then(r=>r.ok?r.json():{}).catch(()=>({})).then(x=>{ origNotes = x; });
   const pIdx = (typeof lexIndex !== 'undefined' && lexIndex) ? Promise.resolve(1) : fetch('bible/lexique/fr.json').then(r=>r.json()).then(x=>{ lexIndex = x; }).catch(()=>{});
-  return Promise.all([pLivre, pLex, pFr, pLexFr, pIdx, pNotes]).then(r=>r[0]);
+  return Promise.all([pLivre, pLex, pFr, pLexFr, pIdx]).then(r=>r[0]);
 }
 /* Relie chaque mot hébreu/grec du verset au mot français de Segond qui le
    traduit : d'abord les traductions mot à mot écrites (Genèse 1-11), sinon un
@@ -3861,20 +3875,21 @@ function bibleRendre(){
   document.getElementById('bibleLivre').value = livre;
   bibleRemplirChap();
   const txt = document.getElementById('bibleTexte');
+  etudeAfficher('bibleEtude', livre, chap, vers);
   const version = bibleVersion;
   document.querySelectorAll('#page-bible [data-v]').forEach(b=>b.classList.toggle('sel', b.dataset.v === version));
   document.querySelectorAll('#page-bible [data-en]').forEach(b=>b.classList.toggle('sel', b.dataset.en === bibleVersionEn));
   bibleAppliquerMode();
   document.getElementById('bibleLgEn').textContent = 'ENGLISH · ' + ({kjv:'KJV', asv:'ASV', web:'WEB'})[bibleVersionEn];
-  Promise.all([bibleLoadLivre(livre), sensCharger(livre), HEB_DISPO.indexOf(livre) >= 0 ? hebCharger(livre) : Promise.resolve(null),
+  Promise.all([bibleLoadLivre(livre), HEB_DISPO.indexOf(livre) >= 0 ? hebCharger(livre).catch(()=>null) : Promise.resolve(null),
                version === 'lsg' ? Promise.resolve(null) : bibleLoadLivre(livre, version).catch(()=>null),
                bibleLoadLivre(livre, bibleVersionEn).catch(()=>null)]).then(r=>{
     if(livre !== bibleL || chap !== bibleC || vers !== bibleV || version !== bibleVersion) return;
     const versets = r[0][chap-1] || [];
-    const autreChap = r[3] && r[3][chap-1];
+    const autreChap = r[2] && r[2][chap-1];
     const autre = autreChap && autreChap[vers-1];
     txt.textContent = autre || versets[vers-1] || '';
-    document.getElementById('bibleTexteEn').textContent = (r[4] && r[4][chap-1] && r[4][chap-1][vers-1]) || '';
+    document.getElementById('bibleTexteEn').textContent = (r[3] && r[3][chap-1] && r[3][chap-1][vers-1]) || '';
     document.getElementById('bibleLgFr').textContent = 'FRANÇAIS · ' + (version === 'darby' ? 'DARBY' : 'SEGOND');
     document.getElementById('bibleVNote').hidden = !(autreChap && autreChap.length !== versets.length);
     document.getElementById('bibleVLabel').textContent = 'VERSET ' + vers;
@@ -3886,24 +3901,8 @@ function bibleRendre(){
     const vs = document.getElementById('bibleVerset');
     vs.innerHTML = versets.map((_,i)=>'<option value="'+(i+1)+'">Verset '+(i+1)+'</option>').join('');
     vs.value = vers;
-    const hp = document.getElementById('bibleHebPanel');
-    const mots = r[2] && r[2][chap-1] && r[2][chap-1][vers-1];
-    document.getElementById('dcbMots').hidden = !mots;
+    const mots = r[1]?.[chap-1]?.[vers-1];
     if(version === 'lsg' && mots) txt.innerHTML = versetEtoile(livre, chap-1, vers-1, mots, versets[vers-1] || '');
-    hp.querySelector('.heb-detail').innerHTML = '';
-    document.getElementById('bibleHebMots').dir = origLangue(livre) === 'heb' ? 'rtl' : 'ltr';
-    document.getElementById('bibleMotsTitre').textContent = 'MOT À MOT · ' + (origLangue(livre) === 'heb' ? 'HÉBREU' : 'GREC');
-    document.getElementById('bibleHebMots').innerHTML = mots ? hebMotsHtml(livre, chap-1, vers-1, mots, versets[vers-1]) : '';
-    origRemplir('bible', livre, mots, versets[vers-1] || '', chap-1, vers-1);
-    const sens = r[1] && r[1][String(chap)] && r[1][String(chap)][String(vers)];
-    const sb = document.getElementById('bibleSens');
-    sb.hidden = !sens; document.getElementById('dcbSens').hidden = !sens;
-    if(sens){
-      const e = x => lierRefs(x.replace(/&/g,'&amp;').replace(/</g,'&lt;'));
-      sb.innerHTML = '<p>'+e(sens.c)+'</p>'
-        + (sens.ch ? '<p><b>Pour les chrétiens :</b> '+e(sens.ch)+'</p>' : '')
-        + (sens.auj ? '<p><b>Pour nous aujourd\'hui :</b> '+e(sens.auj)+'</p>' : '');
-    }
     bibleSauver();
   }).catch(()=>{ txt.textContent = "Impossible de charger ce livre. Vérifie ta connexion et réessaie."; });
 }
@@ -4134,23 +4133,6 @@ const TEMPS_PHRASE = {
   'parfait':"est au parfait : une action passée dont le résultat demeure encore.",
   'plus-que-parfait':"est au plus-que-parfait : une action passée dont le résultat durait alors."
 };
-/* SENS DANS L'HÉBREU / LE GREC — notes rédigées à la main (bible/orig/notes.json,
-   clé « livre:chapitre:verset ») sur les mots qui portent le sens du verset.
-   Pas de note = la carte n'apparaît pas (le verset est simple). */
-function origRemplir(ou, livre, mots, texteFr, c, v){
-  const carte = document.getElementById(ou === 'bible' ? 'dcbOrig' : 'dcOrig');
-  const box = document.getElementById(ou === 'bible' ? 'bibleOrig' : 'accOrig');
-  const lg = origLangue(livre);
-  document.getElementById(ou === 'bible' ? 'bibleOrigTitre' : 'accOrigTitre').textContent = lg === 'heb' ? "SENS DANS L'HÉBREU" : 'SENS DANS LE GREC';
-  const notes = origNotes && origNotes[livre + ':' + (c+1) + ':' + (v+1)];
-  if(!notes || !notes.length){ carte.hidden = true; box.innerHTML = ''; return; }
-  const esc = x => String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;');
-  box.innerHTML = notes.map(n=>'<div class="orig-l">'
-    + (n.heb ? '<div class="orig-t">« '+esc(n.fr)+' » = <span class="orig-w"'+(lg==='heb'?' dir="rtl"':'')+'>'+esc(n.heb)+'</span>'+(n.tr ? ' <span class="orig-b">('+esc(n.tr)+')</span>' : '')+'</div>' : '')
-    + '<div class="orig-n">'+lierRefs(esc(n.note))+'</div></div>').join('');
-  carte.hidden = false;
-}
-
 /* =========================================================================
    LEXIQUE — un mot français -> mots hébreux/grecs qu'il traduit le plus
    souvent dans la Bible (index calculé sur les 31 102 versets de Segond

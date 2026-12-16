@@ -167,7 +167,7 @@
     },
     "34": {
       "c": "Pourquoi le fils d'Isaac est-il appelé Israël ? C'est le nom que Genèse donne à Jacob. Les deux frères sont nommés avant que leurs descendances soient suivies séparément.",
-      "ch": "Genèse 35:10; 1 Chroniques 36:1",
+      "ch": "Genèse 35:10 donne à Jacob le nom d’Israël ; 36:1 de ce même livre ouvre la généalogie d’Ésaü.",
       "auj": "Quel nom alternatif pourrai-je noter pour retrouver une personne dans plusieurs récits ?"
     },
     "35": {
@@ -279,7 +279,7 @@
     },
     "2": {
       "c": "Que complète cette ligne ? Avec le verset précédent, elle achève la liste des fils. Elle ne suit pas forcément l'ordre des naissances racontées séparément.",
-      "ch": "Genèse 29:31–30:24; 1 Chroniques 35:16–18",
+      "ch": "Genèse 35:23-26 regroupe les fils de Jacob selon leurs mères ; les récits de naissance se trouvent en Genèse 29:31–30:24 et 35:16-18.",
       "auj": "Quand je numérote des personnes pour les retrouver, est-ce que je laisse croire à tort que c'est leur ordre de naissance ?"
     },
     "3": {
@@ -1076,7 +1076,7 @@
       "auj": "Comment rendre visibles les générations quand des prénoms reviennent ?"
     },
     "12": {
-      "c": "Quel fils distingue cette notice ? Ce Tsadok est suivi de Schallum, contrairement à celui dont le fils est Achimaats.",
+      "c": "Comment lire la répétition de Tsadok dans la généalogie ? Ici, le nom est suivi de Schallum ; en 6:8, il est suivi d’Achimaats. La répétition du nom ne suffit pas à identifier ou à distinguer les personnes sans tenir compte de la place des notices.",
       "ch": "1 Chroniques 6:8",
       "auj": "Quel descendant peux-tu noter afin de distinguer deux chaînes qui commencent pareil ?"
     },

@@ -1687,7 +1687,7 @@ const etudeCache = new Map();
 function etudeCharger(livre){
   if(!etudeLivresDisponibles.has(livre)) return Promise.resolve(null);
   if(!etudeCache.has(livre)){
-    etudeCache.set(livre, fetch('bible/etudes/'+livre+'.json?v=9').then(r=>{
+    etudeCache.set(livre, fetch('bible/etudes/'+livre+'.json?v=10').then(r=>{
       if(!r.ok) throw new Error('Étude indisponible');
       return r.json();
     }).catch(err=>{ etudeCache.delete(livre); throw err; }));
@@ -3558,7 +3558,7 @@ function afficherRapportGroupe(){
 
 if('serviceWorker' in navigator){
   window.addEventListener('load', ()=>{
-    navigator.serviceWorker.register('service-worker.js?v=40').catch(()=>{});
+    navigator.serviceWorker.register('service-worker.js?v=41').catch(()=>{});
   });
 }
 

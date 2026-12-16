@@ -4,4 +4,4 @@ La majorité des extraits grecs de ces notes viennent du [SBL Greek New Testamen
 
 Lorsqu’un verset de la Louis Segond 1910 ne figure pas dans le texte principal du SBLGNT, les notes indiquées « Robinson–Pierpont » reproduisent un extrait de l’édition du [texte byzantin de Robinson et Pierpont (2018/2023)](https://github.com/byztxt/byzantine-majority-text/tree/master/editions/rp2018-2023), dont les données sont dans le domaine public.
 
-Pour certaines variantes des Actes qui ne figurent ni dans le texte principal du SBLGNT ni dans l’édition Robinson–Pierpont utilisée ici, les notes indiquées « Scrivener 1894 » citent le [Textus Receptus de F. H. A. Scrivener](https://github.com/honza/textus-receptus), texte grec du domaine public vérifié dans cette transcription numérique.
+Pour certaines variantes des Actes et de Luc qui ne figurent ni dans le texte principal du SBLGNT ni dans l’édition Robinson–Pierpont utilisée ici, les notes indiquées « Scrivener 1894 » citent le [Textus Receptus de F. H. A. Scrivener](https://github.com/honza/textus-receptus), texte grec du domaine public vérifié dans cette transcription numérique.

@@ -1,0 +1,2947 @@
+{
+  "1": {
+    "1": {
+      "c": "Pourquoi donner le nom de Salomon ? Le titre place le recueil dans sa tradition de sagesse sans affirmer qu’il a écrit chaque section.",
+      "ch": "Proverbes 30:1",
+      "auj": "Quel autre titre du livre peux-tu repérer pour distinguer deux voix ?"
+    },
+    "2": {
+      "c": "Quel savoir le livre veut-il former ? Une capacité de juger et d’apprendre, que l’instruction vient exercer.",
+      "ch": "Proverbes 2:6",
+      "auj": "Quelle décision gagnerait à être travaillée plutôt qu’improvisée ?"
+    },
+    "3": {
+      "c": "À quoi sert le bon sens ? À rendre des décisions droites, pas seulement à obtenir un avantage pour soi.",
+      "ch": "Proverbes 2:9",
+      "auj": "Quels critères rendraient ton prochain choix plus équitable pour les personnes concernées ?"
+    },
+    "4": {
+      "c": "À qui le livre ouvre-t-il la porte ? Aux novices qui peuvent apprendre à ne pas croire la première offre venue.",
+      "ch": "Proverbes 14:15",
+      "auj": "Quelle affirmation séduisante veux-tu vérifier auprès d’une deuxième source ?"
+    },
+    "5": {
+      "c": "Le sage est-il arrivé au bout de son apprentissage ? Non : sa capacité d’écouter fait grandir son savoir.",
+      "ch": "Proverbes 9:9",
+      "auj": "À qui peux-tu demander un retour sur une tâche que tu maîtrises déjà ?"
+    },
+    "6": {
+      "c": "Pourquoi faut-il apprendre à comprendre un proverbe ? Sa forme ramassée ou imagée invite à réfléchir plutôt qu’à l’appliquer mot pour mot.",
+      "ch": "Proverbes 26:4–5",
+      "auj": "Quel proverbe gagnerait à être comparé à celui qui le suit ?"
+    },
+    "7": {
+      "c": "Que signifie le premier pas de la connaissance ? Prendre Dieu au sérieux et accepter d’être instruit, à l’opposé de celui qui méprise toute correction.",
+      "ch": "Proverbes 9:10",
+      "auj": "Quelle certitude personnelle veux-tu soumettre à une parole de Dieu ?"
+    },
+    "8": {
+      "c": "Qui transmet la sagesse ? Le père et la mère sont nommés côte à côte comme personnes dont l’enseignement compte.",
+      "ch": "Proverbes 6:20",
+      "auj": "Quel apprentissage reçu d’une femme de ta famille veux-tu reconnaître ?"
+    },
+    "9": {
+      "c": "Pourquoi comparer les conseils à une parure ? Le parent les présente comme quelque chose qui embellit la vie, non comme un poids honteux.",
+      "ch": "Proverbes 4:9",
+      "auj": "Quel conseil ancien reconnais-tu aujourd’hui comme un vrai avantage ?"
+    },
+    "10": {
+      "c": "À quel moment dire non ? Dès l’invitation, avant que la pression du groupe ne devienne plus difficile à contester.",
+      "ch": "Proverbes 4:14",
+      "auj": "Quelle phrase prête à l’emploi te permettrait de décliner une invitation douteuse ?"
+    },
+    "11": {
+      "c": "Qui prononce cette invitation ? Le père fait entendre les paroles du groupe pour que son fils repère comment un appel à appartenir peut cacher du tort.",
+      "ch": "Proverbes 1:15",
+      "auj": "Quel signal te ferait refuser une invitation séduisante mais qui vise une personne innocente ?"
+    },
+    "12": {
+      "c": "Que révèle la comparaison ? Le groupe présente ses victimes comme des vies qu’il peut faire disparaître ; le père ne partage pas ce regard.",
+      "ch": "Psaume 88:4",
+      "auj": "Comment rappeler la dignité d’une personne dont on parle comme si elle ne comptait pas ?"
+    },
+    "13": {
+      "c": "Comment le groupe rend-il son projet attrayant ? Il fait miroiter le profit en détournant les yeux du tort commis pour l’obtenir.",
+      "ch": "Jérémie 22:13",
+      "auj": "Quelle réussite récente mérite que tu regardes aussi la façon dont elle a été obtenue ?"
+    },
+    "14": {
+      "c": "Que promet cette bourse commune ? Une part et une appartenance. Un bénéfice partagé ne rend pourtant pas sa provenance juste.",
+      "ch": "Proverbes 1:19",
+      "auj": "Quelles questions poser avant de rejoindre un projet d’argent commun ?"
+    },
+    "15": {
+      "c": "Pourquoi parler du premier pas plutôt que du résultat ? Le père conseille de refuser la route elle-même, pas d’espérer la maîtriser après y être entré.",
+      "ch": "Psaume 1:1",
+      "auj": "Quelle première étape peux-tu refuser avant que le groupe ne compte sur ton silence ?"
+    },
+    "16": {
+      "c": "Pourquoi les pieds occupent-ils l’image ? Ils révèlent une direction choisie ; le père invite à regarder les actes plutôt que les belles promesses.",
+      "ch": "Ésaïe 59:7",
+      "auj": "Quel écart entre discours et actes devrais-tu prendre au sérieux ?"
+    },
+    "17": {
+      "c": "Que vient faire l’oiseau ? Une lecture courante oppose l’oiseau qui peut voir le piège à des gens qui ne voient pas le danger de leurs propres choix ; le lien exact de l’image est discuté.",
+      "ch": "Proverbes 1:18",
+      "auj": "Quel risque évident pour un observateur te paraît moins visible quand tu es impliqué ?"
+    },
+    "18": {
+      "c": "Qui se retrouve en danger d’après le père ? En voulant nuire à d’autres, ces gens compromettent aussi leur propre vie.",
+      "ch": "Psaume 7:16–17",
+      "auj": "Quelle décision prise contre quelqu’un pourrait te coûter ta propre intégrité ?"
+    },
+    "19": {
+      "c": "Le père condamne-t-il tout revenu ? Non : il dénonce le gain recherché au détriment d’autrui, qui finit par coûter plus que ce qu’il rapporte.",
+      "ch": "Proverbes 15:27",
+      "auj": "Quel bénéfice refuserais-tu s’il fallait en faire payer le prix à quelqu’un d’autre ?"
+    },
+    "20": {
+      "c": "Qui crie ici ? Le poète donne à la sagesse une voix humaine et publique. Cette personnification ne nomme pas directement Jésus.",
+      "ch": "Proverbes 8:1–3",
+      "auj": "Où peux-tu entendre un conseil utile en dehors des lieux où tu l’attends ?"
+    },
+    "21": {
+      "c": "Pourquoi la sagesse parle-t-elle aux portes ? Ces lieux de passage rendent sa voix accessible dans la vie de la ville, non à une élite isolée.",
+      "ch": "Ruth 4:1–2",
+      "auj": "Dans quel endroit public une information utile devrait-elle être plus accessible ?"
+    },
+    "22": {
+      "c": "Pourquoi la sagesse parle-t-elle de goûts et pas seulement d’erreurs ? Elle vise une habitude installée : aimer la facilité ou la moquerie fait refuser d’apprendre.",
+      "ch": "Proverbes 1:4",
+      "auj": "Quel sujet tournes-tu en dérision alors que tu pourrais d’abord le comprendre ?"
+    },
+    "23": {
+      "c": "Que propose la sagesse si l’auditeur se retourne ? Elle lui fait connaître ses paroles ; son esprit désigne ici ce qu’elle met en mots dans le poème.",
+      "ch": "Proverbes 9:8–9",
+      "auj": "Quel avertissement pourrais-tu réécouter en demandant une précision plutôt qu’en te défendant ?"
+    },
+    "24": {
+      "c": "Qui prend l’initiative ? La sagesse appelle et tend la main avant de parler de refus : le silence vient de ceux qui n’écoutent pas.",
+      "ch": "Ésaïe 65:2",
+      "auj": "Quel geste d’aide t’a déjà été proposé et mérite une réponse ?"
+    },
+    "25": {
+      "c": "S’agit-il d’un oubli isolé ? Le parallélisme décrit une manière habituelle d’écarter conseil et correction.",
+      "ch": "Proverbes 12:15",
+      "auj": "Quel retour récurrent de plusieurs personnes t’invite à vérifier une habitude ?"
+    },
+    "26": {
+      "c": "La Bible invite-t-elle à rire du malheur ? Non : la sagesse personnifiée emploie une ironie sévère sur le renversement du refus, pas un modèle de conduite envers une victime.",
+      "ch": "Proverbes 24:17",
+      "auj": "Comment réagir avec compassion quand quelqu’un subit une conséquence que tu avais anticipée ?"
+    },
+    "27": {
+      "c": "Qu’évoquent les images de tempête ? La soudaineté de conséquences devenues difficiles à contenir ; toute angoisse n’est pas le résultat d’une faute.",
+      "ch": "Psaume 107:28",
+      "auj": "Quel problème qui s’accumule mérite une petite intervention aujourd’hui ?"
+    },
+    "28": {
+      "c": "Qui ne répond pas ? La sagesse mise en scène, qui avertit qu’un conseil autrefois refusé ne peut pas toujours défaire les dégâts ; ce n’est pas une règle d’abandon divin.",
+      "ch": "Proverbes 1:24",
+      "auj": "Quel conseil serait plus utile avant ta décision qu’après ?"
+    },
+    "29": {
+      "c": "Pourquoi parler d’un choix ? Dans ce discours, respecter Dieu était une voie à adopter, pas un savoir qui manquait par hasard.",
+      "ch": "Proverbes 1:7",
+      "auj": "Quel choix concret montre où tu places ta confiance quand deux options s’opposent ?"
+    },
+    "30": {
+      "c": "Que souligne le mot « toutes » ? Le portrait vise un refus systématique du retour, et non une personne hésitante qui pose des questions.",
+      "ch": "Proverbes 15:31",
+      "auj": "Dans quel domaine refuses-tu d’entendre deux avis différents ?"
+    },
+    "31": {
+      "c": "Quel fruit ramassent-ils ? La sagesse présente les suites de leurs propres choix comme une récolte qu’ils doivent manger.",
+      "ch": "Galates 6:7",
+      "auj": "Quel résultat futur est déjà préparé par une petite habitude actuelle ?"
+    },
+    "32": {
+      "c": "Quelle sécurité est dénoncée ? Celle qui fait croire qu’aucune correction n’est nécessaire, non la paix que célèbre le verset suivant.",
+      "ch": "Proverbes 1:33",
+      "auj": "Quel contrôle simple te manque dans une situation que tu crois trop tranquille pour la vérifier ?"
+    },
+    "33": {
+      "c": "Le sage est-il à l’abri de toute épreuve ? Le poème oppose la sécurité de l’écoute à l’insouciance : ce n’est pas une promesse que rien de pénible n’arrivera.",
+      "ch": "Job 1:1,20–22",
+      "auj": "Quelle parole fiable pourrait stabiliser ta réaction à une difficulté plutôt que l’effacer ?"
+    }
+  },
+  "2": {
+    "1": {
+      "c": "Comment le maître envisage-t-il l’écoute ? Son fils doit conserver ce qu’il reçoit pour pouvoir s’en servir, pas simplement approuver sur le moment.",
+      "ch": "Proverbes 7:1",
+      "auj": "Quelle parole utile veux-tu noter avant qu’une décision semblable revienne ?"
+    },
+    "2": {
+      "c": "Pourquoi associer oreille et cœur ? Écouter demande à la fois de prêter attention et de laisser ce qui est entendu atteindre le jugement.",
+      "ch": "Proverbes 4:20–21",
+      "auj": "Qu’as-tu entendu récemment sans prendre le temps d’y réfléchir ?"
+    },
+    "3": {
+      "c": "Pourquoi demander à voix haute ? Celui qui apprend reconnaît activement son besoin de discernement, au lieu de faire semblant de le posséder.",
+      "ch": "Jacques 1:5",
+      "auj": "À qui peux-tu demander de t’aider à trier deux explications concurrentes ?"
+    },
+    "4": {
+      "c": "Que compare le père : valeur ou effort ? Il met l’accent sur l’attention d’une recherche de trésor, pas sur l’argent comme but ultime.",
+      "ch": "Proverbes 3:14",
+      "auj": "À quel moment réserveras-tu autant de soin à comprendre qu’à faire une bonne affaire ?"
+    },
+    "5": {
+      "c": "Quel résultat suit les quatre « si » ? La recherche conduit à mieux connaître et respecter Dieu, non à seulement amasser des informations.",
+      "ch": "Osée 6:6",
+      "auj": "Quelle décision quotidienne te ferait mieux connaître le caractère de Dieu ?"
+    },
+    "6": {
+      "c": "L’effort humain suffit-il ? Le maître encourage la recherche, mais attribue à Dieu le don de comprendre.",
+      "ch": "Jacques 1:5",
+      "auj": "Pour quel choix veux-tu demander de la sagesse tout en examinant les faits ?"
+    },
+    "7": {
+      "c": "Que représente cette protection ? Dieu donne de quoi tenir sur un chemin intègre, sans garantir que les honnêtes éviteront toute atteinte.",
+      "ch": "Psaume 84:12",
+      "auj": "Quelle mesure honnête protège aussi les personnes qui dépendent de ta décision ?"
+    },
+    "8": {
+      "c": "Quel chemin Dieu garde-t-il ? Le poème associe sa garde à la justice, non à la réussite de n’importe quel projet bien intentionné.",
+      "ch": "Psaume 37:28",
+      "auj": "Quelle étape de ton projet doit être revue pour traiter tout le monde avec justice ?"
+    },
+    "9": {
+      "c": "Pourquoi la sagesse mène-t-elle à la justice ? Elle apprend à reconnaître les décisions bonnes dans la pratique, pas seulement à mémoriser des valeurs.",
+      "ch": "Proverbes 1:3",
+      "auj": "Quel choix entre deux options apparemment bonnes mérite d’être jugé par ses effets ?"
+    },
+    "10": {
+      "c": "Où doit arriver le savoir ? Au cœur, le lieu où se forment les choix ; la connaissance peut alors devenir désirable.",
+      "ch": "Psaume 119:11",
+      "auj": "Quel principe voudrais-tu adopter intérieurement plutôt que suivre sous contrainte ?"
+    },
+    "11": {
+      "c": "Comment la réflexion protège-t-elle ? Elle donne le temps de discerner une mauvaise direction avant d’y engager ses actes.",
+      "ch": "Proverbes 22:3",
+      "auj": "Quelle question devrais-tu te poser avant de répondre sous le coup de l’émotion ?"
+    },
+    "12": {
+      "c": "Pourquoi les paroles font-elles partie du danger ? Elles peuvent tordre le sens du bien et rendre acceptable une voie qui ne l’est pas.",
+      "ch": "Ésaïe 5:20",
+      "auj": "Quelle formule flatteuse cache un choix dont tu dois vérifier les conséquences ?"
+    },
+    "13": {
+      "c": "Les personnes décrites ignorent-elles la voie droite ? Le texte dit qu’elles l’abandonnent : une direction connue est délaissée pour une autre.",
+      "ch": "Proverbes 4:19",
+      "auj": "Quel repère as-tu délaissé sans vraiment décider de l’abandonner ?"
+    },
+    "14": {
+      "c": "Que dit le verset sur le plaisir ? La répétition du mal peut finir par en faire un motif de joie plutôt qu’une exception regrettée.",
+      "ch": "Romains 1:32",
+      "auj": "Dans quel groupe as-tu cessé de trouver inquiétante une plaisanterie qui blesse ?"
+    },
+    "15": {
+      "c": "Pourquoi parler de routes tortueuses après des discours pervers ? Les paroles trompeuses ne sont pas un détail isolé : elles accompagnent des habitudes qui dévient.",
+      "ch": "Proverbes 10:9",
+      "auj": "Quels détours répétés te permettent de reconnaître un manque de transparence ?"
+    },
+    "16": {
+      "c": "L’avertissement vise-t-il une nationalité ? Non : ce portrait littéraire cible la séduction et le lien trahi, que précise le verset suivant.",
+      "ch": "Proverbes 2:17",
+      "auj": "Comment vérifier qu’une parole flatteuse respecte un engagement déjà pris ?"
+    },
+    "17": {
+      "c": "Quel contraste le père veut-il faire voir ? La proximité du discours de séduction ne doit pas faire oublier l’engagement conjugal et sa portée devant Dieu.",
+      "ch": "Malachie 2:14",
+      "auj": "Quel accord gagnerait à être rappelé honnêtement avant une décision intime ?"
+    },
+    "18": {
+      "c": "Que dit la pente de la maison ? Le poème donne à voir un engagement destructeur dont l’issue ne ressemble pas aux débuts flatteurs.",
+      "ch": "Proverbes 7:27",
+      "auj": "Quel effet à long terme aimerais-tu regarder avant un choix qui t’attire ?"
+    },
+    "19": {
+      "c": "Le père déclare-t-il impossible toute restauration ? Il souligne la gravité de la voie et la difficulté d’en revenir ; le proverbe ne supprime pas la possibilité de se repentir.",
+      "ch": "Proverbes 28:13",
+      "auj": "Quel pas de vérité te permettrait de rebrousser chemin tant qu’il est encore possible ?"
+    },
+    "20": {
+      "c": "La sagesse consiste-t-elle seulement à s’éloigner du mal ? Non : elle oriente aussi vers des personnes dont on peut apprendre les pratiques justes.",
+      "ch": "Proverbes 13:20",
+      "auj": "Qui pourrais-tu regarder travailler ou décider pour apprendre à faire le bien ?"
+    },
+    "21": {
+      "c": "Quelle image de stabilité le père donne-t-il ? Rester dans la terre reçue, un horizon d’Israël qui n’est pas une garantie immobilière individuelle.",
+      "ch": "Psaume 37:29",
+      "auj": "Quel comportement rend ton lieu de vie plus stable aussi pour tes voisins ?"
+    },
+    "22": {
+      "c": "Que souligne la fin du chapitre ? La trahison mine la capacité de rester dans la communauté ; le proverbe ne charge pas les lecteurs d’expulser qui que ce soit.",
+      "ch": "Proverbes 10:30",
+      "auj": "Quelle déloyauté précise pourrais-tu nommer sans réduire la personne à son acte ?"
+    }
+  },
+  "3": {
+    "1": {
+      "c": "Pourquoi le père parle-t-il au cœur ? Il souhaite que l’enseignement nourrisse les choix de son fils, pas sa seule mémoire.",
+      "ch": "Deutéronome 6:6",
+      "auj": "Quel rappel te permettrait d’utiliser un principe au bon moment ?"
+    },
+    "2": {
+      "c": "Que promet ce proverbe ? Il associe sagesse, durée et bien-être comme orientation de vie, non comme calcul d’années gagnées.",
+      "ch": "Proverbes 9:11",
+      "auj": "Quel choix paisible pourrait améliorer ton quotidien sur la durée ?"
+    },
+    "3": {
+      "c": "Que signifient le collier et la gravure ? La bonté et la fidélité doivent être visibles au-dehors et profondément inscrites dans les décisions.",
+      "ch": "Proverbes 7:3",
+      "auj": "Quel engagement montrera ensemble ta bonté et ta fiabilité ?"
+    },
+    "4": {
+      "c": "L’auteur recommande-t-il de séduire l’opinion ? L’estime est reliée aux qualités du verset précédent, non à une image fabriquée.",
+      "ch": "Luc 2:52",
+      "auj": "Quel geste respectueux vaut la peine même si personne ne le remarque ?"
+    },
+    "5": {
+      "c": "Faut-il cesser de réfléchir pour se confier en Dieu ? Non : le père refuse de faire de sa propre compréhension l’unique appui.",
+      "ch": "Proverbes 3:7",
+      "auj": "Par quelle prière et quel avis indépendant peux-tu vérifier ton raisonnement ?"
+    },
+    "6": {
+      "c": "Quelles voies sont concernées ? Toutes, pas seulement la prière : reconnaître Dieu doit orienter aussi les démarches ordinaires.",
+      "ch": "Psaume 37:5",
+      "auj": "Dans quelle démarche cette semaine veux-tu tenir compte de la justice de Dieu ?"
+    },
+    "7": {
+      "c": "Quel excès menace la sagesse ? Être son seul juge. Le respect de Dieu se vérifie dans la décision de renoncer au mal.",
+      "ch": "Romains 12:16",
+      "auj": "Quelle personne peut te signaler un angle mort sans craindre ta réaction ?"
+    },
+    "8": {
+      "c": "Que vaut cette image du corps restauré ? Elle relie la sagesse au bien-être, sans attribuer toute maladie à la désobéissance ni remplacer les soins.",
+      "ch": "Jean 9:2–3",
+      "auj": "Quelle habitude bonne pour ton corps peux-tu adopter sans te culpabiliser ?"
+    },
+    "9": {
+      "c": "Pourquoi donner la première part ? Dans le cadre agricole d’Israël, elle reconnaît Dieu avant de répartir le reste ; ce n’est pas un taux imposé par ce verset.",
+      "ch": "Deutéronome 26:1–11",
+      "auj": "Comment prévoir un partage libre et soutenable avant de dépenser ?"
+    },
+    "10": {
+      "c": "Les greniers pleins garantissent-ils un retour financier ? Le poème donne une image agricole de bénédiction, non un contrat qui promet de l’argent au donateur.",
+      "ch": "2 Corinthiens 9:7",
+      "auj": "Quelle générosité peux-tu choisir sans attendre de remboursement de Dieu ?"
+    },
+    "11": {
+      "c": "Quels deux refus le père déconseille-t-il ? Mépriser la correction et en être rebuté ; le verset n’étiquette pas chaque épreuve comme un châtiment.",
+      "ch": "Hébreux 12:5",
+      "auj": "Quel retour précis pourrais-tu considérer calmement avant de le rejeter ?"
+    },
+    "12": {
+      "c": "Pourquoi l’image familiale revient-elle ? Le père distingue la correction née de l’amour du rejet ; l’image ne justifie ni humiliation ni violence éducative.",
+      "ch": "Hébreux 12:6",
+      "auj": "Comment corriger une erreur en nommant l’acte sans blesser la dignité de la personne ?"
+    },
+    "13": {
+      "c": "Qu’est-ce qui rend heureux dans cette strophe ? Découvrir le discernement, dont la valeur sera comparée à celle de la richesse.",
+      "ch": "Proverbes 3:14",
+      "auj": "Quelle compréhension a déjà rendu ta vie meilleure sans augmenter tes revenus ?"
+    },
+    "14": {
+      "c": "Pourquoi emprunter un vocabulaire de commerce ? Le père mesure le discernement avec l’image d’un bénéfice, pour dire qu’il est plus précieux que le gain.",
+      "ch": "Proverbes 16:16",
+      "auj": "Quand as-tu choisi une bonne décision plutôt qu’une décision rentable ?"
+    },
+    "15": {
+      "c": "Qui est « elle » ? La sagesse des versets précédents, dont la valeur dépasse les objets désirables ; ce n’est pas un nouveau personnage historique.",
+      "ch": "Proverbes 8:11",
+      "auj": "Quel objet convoité pourrais-tu laisser de côté pour investir dans un apprentissage ?"
+    },
+    "16": {
+      "c": "Pourquoi prêter des mains à la sagesse ? En la personnifiant, le poète rassemble ses bienfaits en deux images, pas en garanties de richesse ou de longévité.",
+      "ch": "Proverbes 3:2",
+      "auj": "Quel bénéfice non financier rend une décision sage à tes yeux ?"
+    },
+    "17": {
+      "c": "Comment le père décrit-il la route elle-même ? Il ne célèbre pas seulement la destination : la façon d’avancer compte et vise la paix.",
+      "ch": "Jacques 3:17",
+      "auj": "Quel moyen paisible pourrais-tu préférer sans éviter la question difficile ?"
+    },
+    "18": {
+      "c": "Que dit l’arbre de la sagesse ? Elle nourrit et soutient ceux qui s’y attachent ; l’image ne promet pas l’immortalité individuelle.",
+      "ch": "Genèse 2:9",
+      "auj": "Quelle habitude retrouvée peux-tu entretenir comme on prend soin d’un arbre ?"
+    },
+    "19": {
+      "c": "Pourquoi passer de la vie quotidienne à la terre et au ciel ? Le maître rattache le discernement à la manière ordonnée dont Dieu fonde le monde.",
+      "ch": "Psaume 104:24",
+      "auj": "Quel détail de la nature pourrait t’aider à reconnaître la sagesse de la création ?"
+    },
+    "20": {
+      "c": "Pourquoi juxtaposer les profondeurs et la rosée ? L’ordre créé inclut autant les grandes masses d’eau que l’humidité légère qui profite à la terre.",
+      "ch": "Psaume 104:10–13",
+      "auj": "Pour quelle petite ressource naturelle peux-tu remercier aujourd’hui ?"
+    },
+    "21": {
+      "c": "Qu’est-ce que garder ces enseignements en vue ? Rendre le discernement assez présent pour s’en souvenir avant d’agir.",
+      "ch": "Proverbes 4:21",
+      "auj": "Où peux-tu placer un rappel utile pour une décision qui revient souvent ?"
+    },
+    "22": {
+      "c": "Pourquoi joindre vie et parure ? La sagesse soutient la personne et se voit dans sa manière d’être, sans exiger une mise en scène.",
+      "ch": "Proverbes 1:9",
+      "auj": "Quel trait de caractère voudrais-tu rendre visible par une action plutôt que par une déclaration ?"
+    },
+    "23": {
+      "c": "Que montre le pied qui ne heurte pas ? Le discernement rend la marche plus sûre ; il ne rend pas les accidents impossibles.",
+      "ch": "Proverbes 4:12",
+      "auj": "Quel risque ordinaire pourrais-tu réduire sans attendre une certitude parfaite ?"
+    },
+    "24": {
+      "c": "Pourquoi parler de sommeil ? Le père illustre une confiance qui se prolonge au repos ; une insomnie n’est pas une preuve de manque de foi.",
+      "ch": "Psaume 4:9",
+      "auj": "Quelle inquiétude pourrais-tu noter et confier à Dieu avant de dormir ?"
+    },
+    "25": {
+      "c": "Que reconnaît le conseil ? Les surprises effrayantes peuvent arriver ; le père encourage à ne pas leur laisser toute la conduite de la vie.",
+      "ch": "Psaume 112:7",
+      "auj": "Quel premier geste t’aiderait à rester posé après une nouvelle brusque ?"
+    },
+    "26": {
+      "c": "D’où vient l’assurance décrite ? Le verset nomme l’Éternel, plutôt qu’une vie entièrement contrôlée par le lecteur.",
+      "ch": "Psaume 121:3",
+      "auj": "Quelle inquiétude excède tes moyens et mérite d’être confiée à Dieu tout en demandant de l’aide ?"
+    },
+    "27": {
+      "c": "S’agit-il seulement d’un geste facultatif ? Le bien est dû à quelqu’un : si on a de quoi l’accorder, il ne faut pas le retenir.",
+      "ch": "Romains 13:7",
+      "auj": "Quel paiement, service ou document dû peux-tu rendre aujourd’hui ?"
+    },
+    "28": {
+      "c": "Pourquoi le retard blesse-t-il ici ? La personne peut aider maintenant mais fait revenir le prochain, qui supporte ce délai inutile.",
+      "ch": "Jacques 2:15–16",
+      "auj": "Quelle aide prête à partir peux-tu donner sans imposer une deuxième demande ?"
+    },
+    "29": {
+      "c": "Pourquoi préciser qu’il vit près de toi en confiance ? Méditer un tort profite d’une sécurité que le voisin croit partagée.",
+      "ch": "Psaume 15:3",
+      "auj": "Comment protéger une information privée qu’un voisin t’a confiée ?"
+    },
+    "30": {
+      "c": "Le père interdit-il toute contestation ? Il vise la querelle sans tort réel, non le fait de nommer une injustice.",
+      "ch": "Proverbes 25:8",
+      "auj": "Quel fait veux-tu vérifier avant de transformer un malaise en accusation ?"
+    },
+    "31": {
+      "c": "Pourquoi parler d’envie ? Un résultat obtenu par intimidation peut séduire ; le père invite à refuser cette voie même quand elle paraît efficace.",
+      "ch": "Psaume 37:1",
+      "auj": "Quelle forme de succès ne voudrais-tu pas reproduire à cause des moyens employés ?"
+    },
+    "32": {
+      "c": "Que traduit « un ami » ? Une proximité de confiance, opposée ici au chemin de celui qui tord la justice.",
+      "ch": "Psaume 25:14",
+      "auj": "Comment une conversation honnête avec Dieu pourrait-elle éclairer une décision que tu caches ?"
+    },
+    "33": {
+      "c": "Le foyer prospère est-il toujours juste ? Le contraste sapientiel valorise une maison droite sans autoriser à juger ceux dont le foyer est éprouvé.",
+      "ch": "Job 1:1,18–22",
+      "auj": "Quelle habitude honnête rendrait ton foyer plus sûr pour les autres ?"
+    },
+    "34": {
+      "c": "Quelle attitude peut accueillir la grâce ? À l’opposé des moqueurs qui se ferment, les humbles restent disposés à recevoir.",
+      "ch": "Jacques 4:6",
+      "auj": "Dans quel désaccord peux-tu reconnaître un point valable chez l’autre ?"
+    },
+    "35": {
+      "c": "Pourquoi opposer l’honneur et la honte ? Le père oppose la trace de la sagesse aux effets de l’insensé, sans garantir l’approbation du public.",
+      "ch": "Proverbes 22:1",
+      "auj": "Quel choix mériterait ton respect même s’il n’est pas applaudi ?"
+    }
+  },
+  "4": {
+    "1": {
+      "c": "À qui le père parle-t-il cette fois ? À plusieurs fils ; sa parole de famille devient une invitation collective à écouter.",
+      "ch": "Proverbes 1:8",
+      "auj": "À quel groupe pourrais-tu transmettre un conseil reçu sans l’imposer ?"
+    },
+    "2": {
+      "c": "Pourquoi présente-t-il l’instruction comme un don ? Il la confie à ses auditeurs pour qu’ils puissent y revenir, plutôt que leur demander de le suivre par crainte.",
+      "ch": "Proverbes 4:13",
+      "auj": "Comment donner un conseil que la personne pourra utiliser sans toi ?"
+    },
+    "3": {
+      "c": "Pourquoi le père raconte-t-il son enfance ? Il rappelle qu’avant d’enseigner il était lui-même jeune et dépendait des soins et de l’instruction des autres.",
+      "ch": "Psaume 78:5–6",
+      "auj": "Quel souvenir de débutant t’aiderait à être patient en enseignant ?"
+    },
+    "4": {
+      "c": "De qui rapporte-t-il la voix ? Il cite son propre père : ce qu’il transmet aux fils a d’abord dû être retenu dans son propre cœur.",
+      "ch": "Deutéronome 6:6–7",
+      "auj": "Quel conseil ancien veux-tu redire en expliquant comment tu l’as vérifié par l’expérience ?"
+    },
+    "5": {
+      "c": "Pourquoi répéter « acquiers » ? La sagesse et l’intelligence demandent un engagement actif, pas une écoute en passant.",
+      "ch": "Proverbes 23:23",
+      "auj": "Quel temps précis peux-tu réserver à apprendre ce que tu ne maîtrises pas ?"
+    },
+    "6": {
+      "c": "Qui doit être aimée ? La sagesse personnifiée : il faut désirer son orientation pour continuer à la suivre quand elle corrige.",
+      "ch": "Proverbes 2:10–11",
+      "auj": "Qu’est-ce qui pourrait rendre l’apprentissage d’un bon jugement plus attrayant pour toi ?"
+    },
+    "7": {
+      "c": "Pourquoi dire que la sagesse commence par l’acquérir ? Que l’on comprenne « commencement » ou « priorité », le verset invite à poser un premier acte plutôt qu’attendre d’être déjà sage.",
+      "ch": "Proverbes 16:16",
+      "auj": "Pour apprendre à mieux décider, à quoi pourrais-tu donner moins de temps cette semaine ?"
+    },
+    "8": {
+      "c": "Comment obtient-on l’honneur dans l’image du père ? En valorisant la sagesse elle-même, et non en courant d’abord après le prestige.",
+      "ch": "Proverbes 3:35",
+      "auj": "Quelle qualité voudrais-tu préférer à un titre ou à des compliments ?"
+    },
+    "9": {
+      "c": "Pourquoi reprendre l’image de la couronne ? Comme l’instruction parentale en 1:9, la sagesse rend visible un honneur reçu plutôt qu’exigé.",
+      "ch": "Proverbes 1:9",
+      "auj": "Par quel geste discret reconnaîtrais-tu la sagesse d’une personne sans titre ?"
+    },
+    "10": {
+      "c": "Le père annonce-t-il une date ou une durée garantie ? Il relie une vie instruite à ce qui la préserve, sans mesurer la foi au nombre d’années vécues.",
+      "ch": "Proverbes 3:2",
+      "auj": "Quel apprentissage pourrait t’éviter de t’user à répéter une difficulté évitable ?"
+    },
+    "11": {
+      "c": "Que fait le père au-delà de parler ? Il montre la direction et conduit ; ses conseils ont une dimension pratique.",
+      "ch": "Psaume 32:8",
+      "auj": "Quel exemple pourrais-tu montrer plutôt qu’expliquer uniquement en théorie ?"
+    },
+    "12": {
+      "c": "Pourquoi évoquer la marche et la course ? Le père décrit un chemin qui aide dans un rythme ordinaire comme dans l’urgence, sans promettre une vie sans chute.",
+      "ch": "Proverbes 3:23",
+      "auj": "Quelle décision préparée à l’avance te rendrait moins vulnérable sous pression ?"
+    },
+    "13": {
+      "c": "Pourquoi parler de tenir fermement ? Le père voit dans l’instruction un appui à garder quand l’attention se relâche, non un objet à admirer de loin.",
+      "ch": "Proverbes 3:21–22",
+      "auj": "Quelle méthode t’aiderait à garder présente une leçon que tu oublies facilement ?"
+    },
+    "14": {
+      "c": "Pourquoi le conseil commence-t-il à l’entrée du chemin ? Le père attire l’attention sur le choix initial qui peut lancer une série de gestes nuisibles.",
+      "ch": "Proverbes 1:15",
+      "auj": "Quelle petite concession te mettrait sur une voie que tu ne veux pas suivre ?"
+    },
+    "15": {
+      "c": "Pourquoi accumuler les impératifs ? Il ne suffit pas d’identifier la mauvaise voie : le père conseille de prendre effectivement une autre direction.",
+      "ch": "Proverbes 22:3",
+      "auj": "Quel itinéraire de rechange peux-tu choisir si une situation risque de te faire céder ?"
+    },
+    "16": {
+      "c": "Pourquoi parler de sommeil ? Le portrait exagère volontairement pour montrer un mal devenu si habituel qu’il prend la place du repos.",
+      "ch": "Michée 2:1",
+      "auj": "Quelle préoccupation nuisible occupe trop souvent tes dernières pensées de la journée ?"
+    },
+    "17": {
+      "c": "Qu’expriment le pain et le vin ? Le tort est devenu nourriture ordinaire dans ce portrait, ce qui le distingue d’un accident isolé.",
+      "ch": "Proverbes 20:17",
+      "auj": "Quel avantage quotidien te ferait dépendre de quelque chose que tu sais injuste ?"
+    },
+    "18": {
+      "c": "Que fait cette lumière au fil du jour ? Elle grandit : le père imagine une route de plus en plus lisible, non une perfection instantanée.",
+      "ch": "Psaume 119:105",
+      "auj": "Quel petit progrès dans ta compréhension peux-tu reconnaître sans attendre de tout maîtriser ?"
+    },
+    "19": {
+      "c": "Quel danger contraste avec la lumière du verset précédent ? Les gens ne comprennent même plus ce qui les fait tomber, parce que leurs repères se sont obscurcis.",
+      "ch": "Jean 11:10",
+      "auj": "Qui peut regarder avec toi un échec récurrent dont tu ne discernes pas la cause ?"
+    },
+    "20": {
+      "c": "Pourquoi demander une écoute après avoir parlé des deux chemins ? Le père revient au geste immédiat par lequel l’élève acquiert des repères.",
+      "ch": "Proverbes 2:2",
+      "auj": "Quelle distraction peux-tu écarter dix minutes pour écouter vraiment quelqu’un ?"
+    },
+    "21": {
+      "c": "Pourquoi parler des yeux puis du cœur ? L’enseignement doit rester présent à la vue et être intériorisé pour guider ce qu’on choisit.",
+      "ch": "Proverbes 7:3",
+      "auj": "Quelle phrase peux-tu reformuler avec tes propres mots pour l’avoir présente au bon moment ?"
+    },
+    "22": {
+      "c": "Que veut dire que les paroles sont un remède ? Leur sagesse profite à toute la vie, corps compris ; le verset ne demande pas de renoncer aux soins.",
+      "ch": "Proverbes 17:22",
+      "auj": "Quel soin ou rythme de vie rejoint aujourd’hui ce que tu apprends sur la sagesse ?"
+    },
+    "23": {
+      "c": "Pourquoi protéger le cœur en priorité ? Dans ce langage, il est le lieu des désirs et des décisions qui finissent par se voir dans la conduite.",
+      "ch": "Luc 6:45",
+      "auj": "Quelle pensée récurrente gagnerais-tu à examiner avant qu’elle ne devienne une parole blessante ?"
+    },
+    "24": {
+      "c": "Pourquoi les lèvres viennent-elles juste après le cœur ? La parole rend visible la direction intérieure : le père vise le langage qui déforme la réalité.",
+      "ch": "Éphésiens 4:25",
+      "auj": "Quelle formulation ambiguë peux-tu remplacer par une phrase simple et vraie ?"
+    },
+    "25": {
+      "c": "Regarder en face signifie-t-il ignorer tout le reste ? L’image invite à garder la direction choisie au lieu de détourner l’attention vers chaque sollicitation.",
+      "ch": "Hébreux 12:2",
+      "auj": "Quelle priorité mérite que tu renonces à une distraction aujourd’hui ?"
+    },
+    "26": {
+      "c": "Que faut-il faire avant le pas suivant ? Évaluer ou préparer le chemin, de sorte que les actes aient une direction plutôt que de s’enchaîner au hasard.",
+      "ch": "Proverbes 14:15",
+      "auj": "Quelles conséquences d’un rendez-vous ou d’une décision veux-tu examiner avant de t’engager ?"
+    },
+    "27": {
+      "c": "Pourquoi le dernier verset précise-t-il de quoi s’écarter ? La constance n’est pas l’entêtement : elle vaut quand la direction choisie s’éloigne du mal.",
+      "ch": "Proverbes 3:7",
+      "auj": "Quel virage concret te permettrait de rester fidèle au bien plutôt qu’à une décision passée ?"
+    }
+  },
+  "5": {
+    "1": {
+      "c": "Pourquoi l’adresse familiale ? Le maître ouvre un apprentissage personnel de la sagesse.",
+      "ch": "Proverbes 1:8",
+      "auj": "À qui demander un conseil précis avant de décider ?"
+    },
+    "2": {
+      "c": "Pourquoi garder la réflexion ? Elle protège aussi ce qui sort des lèvres.",
+      "ch": "Proverbes 2:11",
+      "auj": "Quel mot peux-tu retenir le temps de réfléchir ?"
+    },
+    "3": {
+      "c": "Pourquoi le miel ? Le maître reconnaît l’attrait des paroles de séduction ; « étrangère » ne condamne pas une origine.",
+      "ch": "Proverbes 7:21",
+      "auj": "Quelle flatterie risques-tu de prendre pour une preuve de sincérité ?"
+    },
+    "4": {
+      "c": "Pourquoi passer du doux à l’amer ? Le maître compare l’attrait du début et le résultat.",
+      "ch": "Proverbes 14:12",
+      "auj": "Quel choix séduisant veux-tu juger aussi par ses conséquences ?"
+    },
+    "5": {
+      "c": "Le maître annonce-t-il le sort de chaque personne ? Non, la descente dramatise l’issue destructrice du chemin.",
+      "ch": "Proverbes 2:18",
+      "auj": "Quel signe te ferait reconnaître qu’une relation t’abîme ?"
+    },
+    "6": {
+      "c": "Que dit le contraste ? La voie de vie s’oppose aux sentiers instables ; la syntaxe laisse débattue l’identité de qui ne considère pas le chemin.",
+      "ch": "Proverbes 4:18–19",
+      "auj": "Quels faits te permettent de distinguer stabilité et promesses changeantes ?"
+    },
+    "7": {
+      "c": "Pourquoi passer au pluriel ? Le maître élargit l’avertissement à ses élèves.",
+      "ch": "Proverbes 4:1",
+      "auj": "Quel conseil entendu en groupe mérite d’être pris personnellement ?"
+    },
+    "8": {
+      "c": "Pourquoi parler de la porte avant d’entrer ? Le maître conseille une limite précoce plutôt qu’un refus improvisé trop tard.",
+      "ch": "Proverbes 7:25",
+      "auj": "Quelle limite claire poser dans un échange ambigu ?"
+    },
+    "9": {
+      "c": "Qu’est-ce qui risque de se perdre ? Ce qui faisait la force ou la dignité du jeune, et des années qu’il ne récupère pas.",
+      "ch": "Proverbes 6:32–33",
+      "auj": "Où consacres-tu une énergie que tu préférerais garder pour tes engagements ?"
+    },
+    "10": {
+      "c": "Pourquoi parler du travail ? Le texte montre que le coût d’une relation destructrice peut toucher les ressources gagnées à grand-peine.",
+      "ch": "Proverbes 21:17",
+      "auj": "Quel risque matériel négliges-tu en regardant seulement une relation ?"
+    },
+    "11": {
+      "c": "Qui gémit ? Le maître fait entendre l’élève imaginaire quand le coût se fait sentir, sans diagnostiquer une maladie.",
+      "ch": "Proverbes 14:13",
+      "auj": "Quel avertissement veux-tu entendre avant qu’il ne devienne un regret ?"
+    },
+    "12": {
+      "c": "Quel regret remonte le premier ? Avoir méprisé un enseignement avant même de le mettre à l’épreuve.",
+      "ch": "Proverbes 12:1",
+      "auj": "Quel retour utile as-tu rejeté trop vite ?"
+    },
+    "13": {
+      "c": "Que regrette l’élève ? Ne pas avoir prêté attention à des gens chargés de l’instruire.",
+      "ch": "Proverbes 13:1",
+      "auj": "À quel mentor poserais-tu aujourd’hui une question que tu as évitée ?"
+    },
+    "14": {
+      "c": "Que change l’assemblée ? Le regret jusque-là intime se retrouve exposé à la communauté.",
+      "ch": "Proverbes 6:33",
+      "auj": "Quel problème voudrais-tu traiter avant qu’il n’atteigne tout un groupe ?"
+    },
+    "15": {
+      "c": "Parle-t-on de plomberie ? Le v. 18 explicite l’image comme un encouragement à la fidélité conjugale.",
+      "ch": "Cantique 4:12–15",
+      "auj": "Quelle attention nourrirait une relation engagée plutôt que la laisser s’épuiser ?"
+    },
+    "16": {
+      "c": "Pourquoi opposer dehors et dedans ? Les eaux figurent une intimité que les versets voisins appellent à ne pas disperser.",
+      "ch": "Proverbes 5:17–18",
+      "auj": "Quel détail intime d’un couple n’as-tu pas à partager publiquement ?"
+    },
+    "17": {
+      "c": "L’exclusivité implique-t-elle la possession d’une personne ? Non, l’image borne le partage de l’intimité ; elle ne supprime pas la liberté de l’autre.",
+      "ch": "Genèse 2:24",
+      "auj": "Quel accord explicite aiderait à respecter l’intimité de chacun ?"
+    },
+    "18": {
+      "c": "Le maître ne fait-il qu’interdire ? Non, il invite à se réjouir de la relation avec laquelle on a grandi.",
+      "ch": "Ecclésiaste 9:9",
+      "auj": "Quelle joie partagée aimerais-tu réveiller plutôt que tenir pour acquise ?"
+    },
+    "19": {
+      "c": "Pourquoi ce langage amoureux ? Le poème donne une place à l’affection et au désir dans la fidélité, sans obligation imposée à l’autre.",
+      "ch": "Cantique 8:6–7",
+      "auj": "Quel geste d’affection peux-tu proposer sans l’exiger ?"
+    },
+    "20": {
+      "c": "Pourquoi une question ? Après avoir vanté la fidélité, le maître invite l’élève à rendre compte de son choix.",
+      "ch": "Proverbes 7:25",
+      "auj": "Quelle décision gagnerait à être expliquée honnêtement avant d’être prise ?"
+    },
+    "21": {
+      "c": "Ce qui est secret échappe-t-il à Dieu ? Le maître replace les choix cachés dans une relation de vérité avec Dieu.",
+      "ch": "Hébreux 4:13",
+      "auj": "Quel choix ferais-tu autrement s’il fallait en expliquer les raisons ?"
+    },
+    "22": {
+      "c": "D’où vient ici le piège ? Des actes répétés de l’intéressé, et non d’un défaut supposé de ses victimes.",
+      "ch": "Jacques 1:14–15",
+      "auj": "Quelle petite habitude risque de réduire ta liberté si elle s’installe ?"
+    },
+    "23": {
+      "c": "Qu’est-ce qui manque au personnage ? Pas des occasions de s’égarer mais l’apprentissage de se laisser corriger.",
+      "ch": "Proverbes 10:17",
+      "auj": "Quelle correction accessible peux-tu mettre à l’essai cette semaine ?"
+    }
+  },
+  "6": {
+    "1": {
+      "c": "Quel engagement est visé ? Le maître parle de répondre d’une dette d’autrui, pas de refuser toute générosité.",
+      "ch": "Proverbes 22:26–27",
+      "auj": "Quel document lirais-tu avant de te porter garant ?"
+    },
+    "2": {
+      "c": "Pourquoi les paroles font-elles piège ? Une promesse prononcée peut obliger bien au-delà de l’intention du moment.",
+      "ch": "Proverbes 20:25",
+      "auj": "Quelle promesse as-tu besoin de clarifier par écrit ?"
+    },
+    "3": {
+      "c": "Que recommande le maître ? Chercher un dégagement en s’adressant à la personne concernée, pas nier la parole donnée.",
+      "ch": "Proverbes 17:18",
+      "auj": "Quelle démarche honnête peux-tu faire pour renégocier un engagement ?"
+    },
+    "4": {
+      "c": "Le texte prescrit-il l’insomnie ? Non, l’image souligne l’urgence de régler la caution.",
+      "ch": "Proverbes 6:1–3",
+      "auj": "À quelle heure raisonnable peux-tu prendre le premier contact utile ?"
+    },
+    "5": {
+      "c": "Pourquoi l’animal ? Sa fuite rend concrète l’urgence de retrouver une marge de liberté.",
+      "ch": "Proverbes 6:3",
+      "auj": "Quel petit geste permettrait de ne pas rester bloqué dans l’attente ?"
+    },
+    "6": {
+      "c": "Pourquoi apprendre d’un insecte ? Le maître invite à observer une régularité au lieu de parler seulement d’effort.",
+      "ch": "Proverbes 30:25",
+      "auj": "Quelle routine modeste pourrais-tu observer puis reproduire ?"
+    },
+    "7": {
+      "c": "Que souligne l’absence de chef ? Dans la leçon, la fourmi n’attend pas qu’on lui rappelle de préparer ses besoins.",
+      "ch": "Proverbes 10:5",
+      "auj": "Quelle responsabilité peux-tu prendre sans attendre une relance ?"
+    },
+    "8": {
+      "c": "Pourquoi nommer la saison ? L’effort de préparation prend sens parce que l’occasion ne dure pas toute l’année.",
+      "ch": "Proverbes 30:25",
+      "auj": "Quelle échéance prévisible peux-tu préparer avant la dernière semaine ?"
+    },
+    "9": {
+      "c": "Pourquoi poser une question plutôt que fixer une heure ? Le maître vise un report habituel, pas le repos nécessaire à quelqu’un d’épuisé.",
+      "ch": "Proverbes 24:33–34",
+      "auj": "Quelle tâche repousses-tu alors que tu as réellement l’énergie pour commencer ?"
+    },
+    "10": {
+      "c": "Pourquoi trois fois « un peu » ? La petite remise à plus tard se répète, jusqu’à devenir un obstacle important.",
+      "ch": "Proverbes 24:33",
+      "auj": "Quel report de quelques minutes revient assez souvent pour coûter une heure ?"
+    },
+    "11": {
+      "c": "La pauvreté prouve-t-elle toujours la paresse ? Non, c’est le risque particulier du report répété ; ailleurs le livre nomme l’injustice.",
+      "ch": "Proverbes 13:23",
+      "auj": "Quel besoin prévisible peux-tu anticiper sans te juger pour ceux que tu ne contrôles pas ?"
+    },
+    "12": {
+      "c": "Que révèle la marche de cet homme ? La parole fausse fait partie d’un comportement installé.",
+      "ch": "Proverbes 4:24",
+      "auj": "Quelle formule familière te permet de cacher trop facilement la vérité ?"
+    },
+    "13": {
+      "c": "Un clignement prouve-t-il la malveillance ? Non, le portrait met en scène des signes de connivence dans un contexte déjà trompeur.",
+      "ch": "Proverbes 10:10",
+      "auj": "Quels faits vérifierais-tu au lieu de juger quelqu’un sur un geste isolé ?"
+    },
+    "14": {
+      "c": "Pourquoi revenir au cœur ? Le maître distingue les gestes visibles d’une intention qui entretient la division.",
+      "ch": "Proverbes 16:28",
+      "auj": "Quel propos peux-tu refuser de relayer pour ne pas prolonger une querelle ?"
+    },
+    "15": {
+      "c": "La rupture était-elle sans cause ? Elle est soudaine pour le personnage, mais préparée par son comportement.",
+      "ch": "Proverbes 29:1",
+      "auj": "Quel ralentissement dans une dispute éviterait une rupture précipitée ?"
+    },
+    "16": {
+      "c": "Pourquoi compter six puis sept ? C’est une forme poétique qui introduit une liste frappante, non un nombre maximal de fautes.",
+      "ch": "Proverbes 30:18–19",
+      "auj": "Lequel des comportements qui suivent reconnais-tu le plus facilement dans une discussion ?"
+    },
+    "17": {
+      "c": "Qu’ont en commun ces gestes ? Le regard méprisant, le mensonge et la violence contre l’innocent portent atteinte à autrui.",
+      "ch": "Exode 23:7",
+      "auj": "Quel fait vérifié peux-tu opposer à une accusation injuste ?"
+    },
+    "18": {
+      "c": "Pourquoi joindre projet et empressement ? Le proverbe relie le tort préparé intérieurement à la hâte de le commettre.",
+      "ch": "Proverbes 24:8",
+      "auj": "Quelle intention peux-tu revoir avant qu’elle ne devienne acte ?"
+    },
+    "19": {
+      "c": "Pourquoi finir par la querelle ? Le faux témoignage et la discorde montrent les dégâts sociaux de la parole.",
+      "ch": "Exode 20:16",
+      "auj": "Que peux-tu dire de première main et que dois-tu laisser de côté ?"
+    },
+    "20": {
+      "c": "Qui transmet ici ? Père et mère parlent tous deux avec autorité pédagogique ; cela ne justifie pas une consigne abusive.",
+      "ch": "Proverbes 1:8",
+      "auj": "Quelle parole saine d’une personne qui t’a élevé souhaites-tu garder ?"
+    },
+    "21": {
+      "c": "Pourquoi « lier » ? Les images du cœur et du cou encouragent à garder le conseil proche de soi.",
+      "ch": "Deutéronome 6:6–8",
+      "auj": "Quel rappel visible rendrait un bon conseil disponible dans la journée ?"
+    },
+    "22": {
+      "c": "Pourquoi mentionner trois moments ? L’instruction accompagne les rythmes ordinaires, comme une voix devenue familière.",
+      "ch": "Deutéronome 6:7",
+      "auj": "Quel principe voudrais-tu te rappeler en commençant le travail ?"
+    },
+    "23": {
+      "c": "Que fait la lampe ? Elle indique le prochain pas ; la correction fait partie de cette aide.",
+      "ch": "Psaume 119:105",
+      "auj": "Quelle décision proche une instruction précise peut-elle éclairer ?"
+    },
+    "24": {
+      "c": "Que doit déjouer la lampe ? La parole séduisante quand elle cherche à rendre acceptable la trahison.",
+      "ch": "Proverbes 7:5",
+      "auj": "Quelle question poserais-tu si une flatterie précédait une demande secrète ?"
+    },
+    "25": {
+      "c": "Qui reçoit le commandement ? L’élève est responsable de ce qu’il nourrit en lui, pas la personne dont il remarque la beauté.",
+      "ch": "Matthieu 5:28",
+      "auj": "Quelle limite personnelle peux-tu poser quand une attirance devient envahissante ?"
+    },
+    "26": {
+      "c": "Pourquoi les traductions divergent-elles ? Le pain peut figurer l’appauvrissement ou le prix ; la seconde image souligne le coût de l’adultère, non la valeur des femmes.",
+      "ch": "Proverbes 5:9–10",
+      "auj": "Quel coût relationnel néglige-t-on quand on ne regarde que son propre plaisir ?"
+    },
+    "27": {
+      "c": "Pourquoi la question du feu ? La réponse attendue rend visible qu’un choix peut toucher ce qu’on croyait protéger.",
+      "ch": "Proverbes 6:29",
+      "auj": "Quelle conséquence refuses-tu de regarder parce qu’elle complique ton choix ?"
+    },
+    "28": {
+      "c": "Que change la deuxième comparaison ? L’image passe du vêtement au corps ; elle insiste sur le tort qui atteint celui qui avance.",
+      "ch": "Proverbes 5:22",
+      "auj": "Quel signal d’alerte peux-tu prendre au sérieux avant d’aller plus loin ?"
+    },
+    "29": {
+      "c": "Qu’explicite le maître ? Le feu figurait la conséquence de l’adultère, sans mandat de représailles.",
+      "ch": "Exode 20:14",
+      "auj": "Quelle frontière respecter quand la situation concerne un couple déjà engagé ?"
+    },
+    "30": {
+      "c": "Pourquoi raconter sa faim ? L’hébreu dit qu’on ne le méprise pas ; comprendre le besoin ne supprime pas la restitution du verset suivant.",
+      "ch": "Proverbes 6:31",
+      "auj": "Quelle aide répondrait au besoin qui a précédé la faute ?"
+    },
+    "31": {
+      "c": "Est-ce un barème général ? Le septuple souligne la lourdeur de la restitution ; Exode présente des cas et taux différents.",
+      "ch": "Exode 22:1–4",
+      "auj": "Quelle réparation proportionnée peux-tu proposer pour une perte réelle ?"
+    },
+    "32": {
+      "c": "Quelle absence est dénoncée ? Dans ce proverbe le cœur désigne le discernement, que l’homme n’exerce pas avant de trahir.",
+      "ch": "Proverbes 7:7",
+      "auj": "Quel conseil extérieur solliciter avant une décision prise sur un coup de tête ?"
+    },
+    "33": {
+      "c": "Pourquoi parler de réputation ? Le maître souligne les dommages durables de la trahison ; ce vers n’interdit pas toute reconstruction.",
+      "ch": "Proverbes 5:14",
+      "auj": "Quel pas concret aide à rebâtir la confiance sans réclamer un pardon immédiat ?"
+    },
+    "34": {
+      "c": "Le texte approuve-t-il la vengeance ? Il décrit la colère de la personne trahie pour mesurer le risque, pas pour lui donner un droit de nuire.",
+      "ch": "Romains 12:19",
+      "auj": "Comment faire entendre ta colère sans chercher à rendre le mal ?"
+    },
+    "35": {
+      "c": "Pourquoi les dons ne suffisent-ils pas ? Une blessure de confiance ne s’annule pas par une somme.",
+      "ch": "Proverbes 18:19",
+      "auj": "Quelle réparation relationnelle ne peut être remplacée par un achat ?"
+    }
+  },
+  "7": {
+    "1": {
+      "c": "Pourquoi garder les mots près de soi ? Le maître prépare l’élève à s’en servir hors de la leçon.",
+      "ch": "Proverbes 2:1",
+      "auj": "Quelle phrase utile peux-tu noter pour y revenir demain ?"
+    },
+    "2": {
+      "c": "Pourquoi cette comparaison ? La partie sensible de l’œil donne une mesure du soin à porter à l’instruction.",
+      "ch": "Deutéronome 32:10",
+      "auj": "Quel rendez-vous de lecture as-tu envie de protéger des interruptions ?"
+    },
+    "3": {
+      "c": "Pourquoi écrire sur le cœur ? Le maître veut une mémoire intérieure, pas seulement une règle affichée.",
+      "ch": "Proverbes 3:3",
+      "auj": "Quel conseil veux-tu reformuler avec tes propres mots ?"
+    },
+    "4": {
+      "c": "Pourquoi appeler la sagesse sœur ? Le poème la personnifie pour rendre familière une voix de confiance.",
+      "ch": "Proverbes 8:12",
+      "auj": "À quel conseil pourrais-tu revenir comme à une amie fiable ?"
+    },
+    "5": {
+      "c": "De quoi garde la sagesse ? Des paroles qui cherchent à gagner l’élève à une liaison trompeuse ; il ne s’agit pas de juger l’origine de la femme.",
+      "ch": "Proverbes 5:3",
+      "auj": "Quelle parole paraît douce mais te demande de cacher quelque chose ?"
+    },
+    "6": {
+      "c": "Pourquoi changer de cadre ? Le maître transforme l’avertissement en scène observée plutôt qu’en liste de règles.",
+      "ch": "Proverbes 24:30–32",
+      "auj": "Quelle situation réelle éclaire un principe mieux qu’une formule ?"
+    },
+    "7": {
+      "c": "Le jeune manque-t-il de valeur ? Non, le récit désigne son discernement insuffisant dans la scène.",
+      "ch": "Proverbes 6:32",
+      "auj": "Dans quel domaine ton manque d’expérience justifie-t-il de chercher un avis ?"
+    },
+    "8": {
+      "c": "Pourquoi montrer ses pas ? Le récit fait voir une direction avant l’invitation, sans dire ce qu’il pense.",
+      "ch": "Proverbes 5:8",
+      "auj": "Quel signe te prévient que tu te rapproches d’une situation que tu voulais éviter ?"
+    },
+    "9": {
+      "c": "Pourquoi accumuler les mots de l’ombre ? Le récit installe une atmosphère de secret avant le dialogue.",
+      "ch": "Proverbes 4:19",
+      "auj": "Quel échange serait plus clair s’il n’était pas caché ?"
+    },
+    "10": {
+      "c": "Les vêtements prouvent-ils l’intention ? Non, le narrateur construit un portrait littéraire ; l’expression hébraïque évoque un cœur qui ne se dévoile pas.",
+      "ch": "Proverbes 26:24–26",
+      "auj": "Quel comportement concret examiner plutôt que juger une tenue ?"
+    },
+    "11": {
+      "c": "Toute parole forte est-elle suspecte ? Non, ce portrait prépare une scène particulière ; la Sagesse aussi crie publiquement.",
+      "ch": "Proverbes 8:1",
+      "auj": "Quel contenu examiner avant de décider que le volume d’une voix dit tout ?"
+    },
+    "12": {
+      "c": "Que fait la répétition des lieux ? Elle peint l’insistance de la figure, et non une condamnation des personnes dans la rue.",
+      "ch": "Proverbes 23:28",
+      "auj": "Que faire si une sollicitation revient malgré ton refus ?"
+    },
+    "13": {
+      "c": "Pourquoi le geste précède-t-il les mots ? Le récit montre l’initiative pressante du personnage, sans établir le consentement du jeune.",
+      "ch": "Proverbes 7:21",
+      "auj": "Quelle phrase simple peux-tu utiliser pour faire respecter une limite ?"
+    },
+    "14": {
+      "c": "Pourquoi parler de culte dans cette scène ? La femme invoque un acte religieux ; il ne rend pas honnête l’invitation qui suit.",
+      "ch": "Psaume 50:16–20",
+      "auj": "Quel acte regarder au-delà d’un vocabulaire pieux ?"
+    },
+    "15": {
+      "c": "Pourquoi dit-elle l’avoir cherché ? Le discours donne au jeune l’impression d’être choisi ; le narrateur montre la force de cette parole.",
+      "ch": "Proverbes 29:5",
+      "auj": "Quelle différence fais-tu entre être apprécié et être flatté pour céder ?"
+    },
+    "16": {
+      "c": "Pourquoi décrire les étoffes ? Le discours mise sur ce qui plaira aux sens, pas sur les conséquences pour les personnes.",
+      "ch": "Proverbes 5:4",
+      "auj": "Quelle offre as-tu besoin d’évaluer au-delà de sa belle présentation ?"
+    },
+    "17": {
+      "c": "Pourquoi nommer les parfums ? Après le décor, la parole complète un tableau séduisant ; ce n’est pas une condamnation du parfum.",
+      "ch": "Cantique 4:14",
+      "auj": "Quelle mise en scène risque de détourner ton attention d’une question éthique ?"
+    },
+    "18": {
+      "c": "L’expression « amour » garantit-elle une relation juste ? Non, le discours promet un plaisir immédiat et reportera la question de l’engagement.",
+      "ch": "Proverbes 7:19",
+      "auj": "Quel engagement la recherche d’un plaisir immédiat pourrait-elle faire oublier ?"
+    },
+    "19": {
+      "c": "Pourquoi mentionner le mari ? Son absence sert d’argument de discrétion, non de réponse à la question de fidélité.",
+      "ch": "Proverbes 5:21",
+      "auj": "Quel choix resterait le même si les personnes concernées le savaient ?"
+    },
+    "20": {
+      "c": "Pourquoi ce détail ? Dans son discours il accrédite l’absence prolongée ; « nouvelle lune » en Segond rend un terme de date discuté, souvent traduit « pleine lune ».",
+      "ch": "Proverbes 7:19",
+      "auj": "Quelle assurance donnée avec beaucoup de détails as-tu besoin de vérifier ?"
+    },
+    "21": {
+      "c": "Comment le narrateur résume-t-il la scène ? L’abondance de paroles détourne le jeune ; elle ne vaut pas preuve.",
+      "ch": "Proverbes 26:25",
+      "auj": "Peux-tu prendre une pause avant de répondre à un discours très insistant ?"
+    },
+    "22": {
+      "c": "Qu’est-ce qui est soudain ? Le passage de l’écoute à l’acte ; l’image suivante dramatise le danger et sa dernière comparaison hébraïque reste difficile.",
+      "ch": "Proverbes 19:2",
+      "auj": "Quel délai peux-tu te donner avant de suivre une invitation inattendue ?"
+    },
+    "23": {
+      "c": "Que ne sait pas le jeune ? Le coût représenté par les images successives, à l’opposé de la promesse de plaisir sans risque.",
+      "ch": "Proverbes 14:12",
+      "auj": "Quel risque demanderais-tu à une personne extérieure de t’aider à nommer ?"
+    },
+    "24": {
+      "c": "Qui reprend la parole ? Le maître sort du récit et se tourne vers tous ses élèves.",
+      "ch": "Proverbes 5:7",
+      "auj": "Quel conseil tirer de la scène pour toi sans juger uniquement le personnage ?"
+    },
+    "25": {
+      "c": "Pourquoi parler du cœur avant du sentier ? Le maître veut agir sur la direction intérieure avant les actes.",
+      "ch": "Proverbes 4:23",
+      "auj": "Quel désir peux-tu examiner avant qu’il ne décide pour toi ?"
+    },
+    "26": {
+      "c": "Pourquoi évoquer d’autres victimes ? Le poème détruit l’illusion d’être l’exception sans risque ; il ne présente pas les femmes comme un danger collectif.",
+      "ch": "Proverbes 2:18–19",
+      "auj": "Dans quel domaine te dis-tu trop vite que la conséquence ne peut pas t’arriver ?"
+    },
+    "27": {
+      "c": "Comment le chapitre finit-il ? La maison attirante est relue comme chemin mortel, conclusion imagée et non géographie de l’au-delà.",
+      "ch": "Proverbes 9:18",
+      "auj": "Quelle invitation veux-tu maintenant juger par sa destination plutôt que son entrée ?"
+    }
+  },
+  "8": {
+    "1": {
+      "c": "Qui prend voix ici ? Le maître personnifie la Sagesse pour opposer son appel public à la séduction du récit précédent.",
+      "ch": "Proverbes 7:21",
+      "auj": "Quelle voix claire peux-tu écouter plutôt que celle qui exige le secret ?"
+    },
+    "2": {
+      "c": "Pourquoi une intersection ? C’est là que la direction se décide ; la Sagesse rejoint ceux qui ont un choix à faire.",
+      "ch": "Proverbes 4:26",
+      "auj": "À quel carrefour concret veux-tu prendre le temps de réfléchir ?"
+    },
+    "3": {
+      "c": "Pourquoi parler aux portes ? La Sagesse ne se réserve pas à un cercle caché ; son appel est public.",
+      "ch": "Proverbes 1:20–21",
+      "auj": "Où rendre un conseil utile accessible sans le réserver aux initiés ?"
+    },
+    "4": {
+      "c": "À qui la Sagesse parle-t-elle ? À l’humanité, et non seulement à l’élite citée plus tard.",
+      "ch": "Proverbes 9:4",
+      "auj": "Qui devrait pouvoir comprendre ton explication sans connaître ton vocabulaire ?"
+    },
+    "5": {
+      "c": "L’auditeur inexpérimenté est-il exclu ? Non, il est invité à apprendre, plutôt que figé dans son état initial.",
+      "ch": "Proverbes 1:4",
+      "auj": "Quelle question simple un débutant pourrait-il poser sans s’excuser ?"
+    },
+    "6": {
+      "c": "Pourquoi écouter cette voix ? Elle se présente comme droite, et non comme seulement persuasive.",
+      "ch": "Proverbes 12:17",
+      "auj": "Quel conseil veux-tu tester en demandant à qui il rend justice ?"
+    },
+    "7": {
+      "c": "Quelle parole la Sagesse refuse-t-elle ? Ce que le texte hébreu appelle la méchanceté ; le mensonge en est ici une forme.",
+      "ch": "Proverbes 12:22",
+      "auj": "Quelle déclaration vraie peux-tu faire sans l’utiliser pour humilier ?"
+    },
+    "8": {
+      "c": "Pourquoi « toutes » ? Le portrait met en valeur l’absence de duplicité, pas une permission de traiter nos avis comme infaillibles.",
+      "ch": "Proverbes 4:24",
+      "auj": "Quel passage de ton message pourrait être compris autrement que tu ne le dis ?"
+    },
+    "9": {
+      "c": "Le débutant devrait-il tout comprendre d’emblée ? Non, le chant parle d’une clarté qui s’apprécie en apprenant à discerner.",
+      "ch": "Proverbes 2:1–5",
+      "auj": "Quel mot incompris veux-tu chercher avant d’abandonner ta lecture ?"
+    },
+    "10": {
+      "c": "Pourquoi préférer cette correction à l’argent ? La Sagesse propose un critère de choix, pas l’interdiction de gagner sa vie.",
+      "ch": "Proverbes 16:16",
+      "auj": "Quel gain renoncerais-tu à faire s’il contredisait un conseil juste ?"
+    },
+    "11": {
+      "c": "Que mesure la comparaison ? Aucun objet recherché n’équivaut à la sagesse ; le joyau précis est incertain.",
+      "ch": "Proverbes 3:15",
+      "auj": "Quelle capacité apprise vaut pour toi plus qu’un nouvel achat ?"
+    },
+    "12": {
+      "c": "La voix est-elle automatiquement celle de Jésus ? Le poème fait d’abord parler la sagesse personnifiée ; la lecture chrétienne peut ensuite comparer ses thèmes au Christ.",
+      "ch": "1 Corinthiens 1:24",
+      "auj": "Quel détail du passage veux-tu lire avant de chercher un rapprochement ?"
+    },
+    "13": {
+      "c": "La crainte se limite-t-elle à une émotion ? Elle se traduit par le refus de l’orgueil et des paroles trompeuses, sans haine des personnes.",
+      "ch": "Proverbes 3:7",
+      "auj": "Quel tort peux-tu refuser sans mépriser la personne qui le commet ?"
+    },
+    "14": {
+      "c": "Pourquoi joindre conseil et force ? La Sagesse parle d’une force guidée par l’intelligence, pas d’une puissance brute.",
+      "ch": "Proverbes 24:5–6",
+      "auj": "Quel conseil rendrait ton autorité plus utile à quelqu’un ?"
+    },
+    "15": {
+      "c": "Toute décision royale est-elle validée ? Non, la Sagesse relie le bon gouvernement aux décisions justes.",
+      "ch": "Proverbes 16:12",
+      "auj": "Quel critère de justice appliquer lorsque ton choix affecte plusieurs personnes ?"
+    },
+    "16": {
+      "c": "Pourquoi nommer les juges ? Le texte hébreu met l’accent sur la justice à rendre ; Segond dit « de la terre », suivant une autre lecture.",
+      "ch": "Psaume 72:1–2",
+      "auj": "Quelle règle appliquerais-tu pareillement à un proche et à un inconnu ?"
+    },
+    "17": {
+      "c": "Que demande la voix ? Une recherche active, plutôt qu’un intérêt superficiel pour des conseils qui arrangent.",
+      "ch": "Proverbes 2:4–5",
+      "auj": "Quelle démarche de recherche concrète ajouter à ta prochaine question ?"
+    },
+    "18": {
+      "c": "Est-ce une promesse de richesse individuelle ? Non, le chant associe biens durables et justice, puis préfère le fruit de la Sagesse à l’or.",
+      "ch": "Proverbes 8:19",
+      "auj": "Quel résultat durable juges-tu meilleur qu’un bénéfice immédiat ?"
+    },
+    "19": {
+      "c": "Pourquoi parler de fruit ? La Sagesse se mesure aux effets qu’elle produit, que le poème juge supérieurs à l’argent.",
+      "ch": "Jacques 3:17–18",
+      "auj": "À quel fruit concret reconnais-tu qu’un conseil améliore une relation ?"
+    },
+    "20": {
+      "c": "Où marche la Sagesse ? Au milieu de ce qui est juste ; elle n’enseigne pas seulement à être habile.",
+      "ch": "Proverbes 2:9",
+      "auj": "Quelle solution efficace devrais-tu pourtant écarter parce qu’elle est injuste ?"
+    },
+    "21": {
+      "c": "Les trésors promettent-ils de l’argent à chacun ? Le poème illustre l’abondance du fruit de la sagesse, sans garantie de prospérité.",
+      "ch": "Proverbes 3:14–16",
+      "auj": "Quel bien reçu de la sagesse peux-tu transmettre sans achat ?"
+    },
+    "22": {
+      "c": "Quel sens pour le verbe ? Qanah reçoit plusieurs traductions ; la voix est d’abord la Sagesse personnifiée, non une déclaration que Jésus serait créé.",
+      "ch": "Jean 1:1–3",
+      "auj": "Quelle conclusion éviter quand une traduction paraît résoudre seule un verset poétique ?"
+    },
+    "23": {
+      "c": "Pourquoi remonter avant la terre ? Le poème situe la Sagesse en amont du monde, sans calculer une chronologie scientifique.",
+      "ch": "Proverbes 3:19",
+      "auj": "Quelle distinction fais-tu entre une affirmation poétique sur l’origine et une date ?"
+    },
+    "24": {
+      "c": "Pourquoi évoquer les eaux inexistantes ? Le poème mesure l’antériorité de la Sagesse par ce qui n’était pas encore là.",
+      "ch": "Genèse 1:2",
+      "auj": "Quel élément familier du monde te paraît moins banal en relisant ce verset ?"
+    },
+    "25": {
+      "c": "Pourquoi choisir la montagne ? Même la stabilité qui paraît immémoriale vient après la Sagesse dans son récit.",
+      "ch": "Psaume 90:2",
+      "auj": "Quelle chose stable prends-tu pour acquise au lieu d’en être reconnaissant ?"
+    },
+    "26": {
+      "c": "« Atome » est-il scientifique ? Non, Segond traduit une image des premiers éléments de la terre, pas un terme de physique.",
+      "ch": "Genèse 2:7",
+      "auj": "Quel mot ancien as-tu besoin de définir avant d’en tirer une conclusion moderne ?"
+    },
+    "27": {
+      "c": "Qui dispose les cieux ? Dieu est l’agent ; la Sagesse dit sa présence et n’est pas donnée ici comme une autre créatrice.",
+      "ch": "Job 26:10",
+      "auj": "Que change le fait de distinguer celui qui parle de celui qui agit ?"
+    },
+    "28": {
+      "c": "Pourquoi joindre nuages et sources ? Le poème embrasse les hauteurs et les profondeurs pour représenter l’ordre du monde.",
+      "ch": "Job 38:25–28",
+      "auj": "Quelle chose ordinaire dans le cycle de l’eau veux-tu observer aujourd’hui ?"
+    },
+    "29": {
+      "c": "Pourquoi imager Dieu fixant une limite ? La mer a sa place dans l’ordre posé par Dieu ; l’image n’est pas une promesse contre les inondations.",
+      "ch": "Job 38:8–11",
+      "auj": "Quelle limite personnelle permet à quelqu’un d’autre d’avoir sa place ?"
+    },
+    "30": {
+      "c": "Que signifie amon ? « Artisan » est une lecture ; « enfant choyée » en est une autre. Le jeu et la joie explicites ne dépendent pas du choix.",
+      "ch": "Proverbes 8:31",
+      "auj": "Quelle observation reste solide même si tu hésites entre deux traductions ?"
+    },
+    "31": {
+      "c": "Où la Sagesse trouve-t-elle sa joie ? Sur la terre et parmi les humains ; la création n’est pas un simple décor étranger à leur vie.",
+      "ch": "Proverbes 8:4",
+      "auj": "Où peux-tu associer une décision sage à un moment réellement joyeux ?"
+    },
+    "32": {
+      "c": "Qui parle à ces fils ? La Sagesse personnifiée invite ses auditeurs à pratiquer ce qu’ils entendent.",
+      "ch": "Proverbes 8:1–4",
+      "auj": "Quel conseil déjà entendu veux-tu appliquer aujourd’hui ?"
+    },
+    "33": {
+      "c": "Comment devient-on sage ? En accueillant une correction au lieu de supposer qu’on sait déjà.",
+      "ch": "Proverbes 12:1",
+      "auj": "Quelle remarque juste pourrais-tu recevoir sans te défendre d’emblée ?"
+    },
+    "34": {
+      "c": "Pourquoi attendre chaque jour devant la porte ? La Sagesse présente l’apprentissage comme un rendez-vous régulier.",
+      "ch": "Proverbes 2:1–5",
+      "auj": "Quel moment bref peux-tu réserver à la lecture ?"
+    },
+    "35": {
+      "c": "Quel bien reçoit celui qui trouve la sagesse ? Elle mène à une vie orientée par la faveur de Dieu, pas à l’absence d’épreuves.",
+      "ch": "Proverbes 3:13–18",
+      "auj": "Quel conseil t’a aidé à vivre autrement dans une difficulté ?"
+    },
+    "36": {
+      "c": "Qui subit le tort ? Refuser la Sagesse atteint d’abord la personne qui la rejette, selon le contraste du poème.",
+      "ch": "Proverbes 1:31",
+      "auj": "Quelle décision t’a déjà coûté alors qu’elle semblait sans conséquence ?"
+    }
+  },
+  "9": {
+    "1": {
+      "c": "Qui bâtit ? La Sagesse prend les traits d’une hôtesse dont la maison est prête; le chiffre sept ne l’identifie pas automatiquement au Christ.",
+      "ch": "Proverbes 9:13–14",
+      "auj": "Que peux-tu préparer pour rendre un apprentissage accueillant ?"
+    },
+    "2": {
+      "c": "Quel est le sens du banquet ? La table préparée rend visible la générosité de celle qui veut transmettre.",
+      "ch": "Proverbes 9:5",
+      "auj": "Quel espace ou moment peux-tu préparer pour recevoir quelqu’un ?"
+    },
+    "3": {
+      "c": "Pourquoi appeler des hauteurs ? L’invitation à apprendre est publique et peut atteindre plus que les habitués de la maison.",
+      "ch": "Proverbes 1:20–21",
+      "auj": "Comment ferais-tu connaître une ressource à quelqu’un qui n’ose jamais demander ?"
+    },
+    "4": {
+      "c": "Qui est bienvenu ? La Sagesse vise aussi ceux qui manquent de discernement, qu’elle ne suppose pas déjà formés.",
+      "ch": "Proverbes 1:4",
+      "auj": "Quelle question de débutant voudrais-tu oser poser ?"
+    },
+    "5": {
+      "c": "Que symbolise le repas offert ? Une instruction offerte à recevoir, pas un savoir réservé à quelques experts.",
+      "ch": "Proverbes 9:6",
+      "auj": "Quelle idée de ce texte as-tu besoin de digérer lentement ?"
+    },
+    "6": {
+      "c": "Pourquoi passe-t-on du repas au chemin ? L’invitation vise un changement de conduite, pas une visite sans lendemain.",
+      "ch": "Proverbes 4:11",
+      "auj": "Quel changement montrerait que tu as retenu la leçon ?"
+    },
+    "7": {
+      "c": "Quel risque court celui qui reprend ? Le proverbe remarque que l’ironie hostile peut retourner la correction contre celui qui parle.",
+      "ch": "Proverbes 9:8",
+      "auj": "Quel signe te dirait qu’il vaut mieux reporter un échange ?"
+    },
+    "8": {
+      "c": "La même remarque reçoit-elle le même accueil ? Le sage reconnaît l’aide là où le moqueur y voit une attaque.",
+      "ch": "Proverbes 27:6",
+      "auj": "Qui peut recevoir de toi un retour respectueux et concret ?"
+    },
+    "9": {
+      "c": "Le sage a-t-il terminé d’apprendre ? Sa sagesse se voit justement à ce qu’une nouvelle instruction peut l’enrichir.",
+      "ch": "Proverbes 1:5",
+      "auj": "Dans quel domaine déjà maîtrisé peux-tu apprendre un détail nouveau ?"
+    },
+    "10": {
+      "c": "Sur quoi repose la sagesse ? Elle commence par un respect de Dieu qui remet en question notre suffisance.",
+      "ch": "Proverbes 1:7",
+      "auj": "Quel choix peux-tu examiner en demandant à Dieu de corriger ton jugement ?"
+    },
+    "11": {
+      "c": "Est-ce une garantie d’années supplémentaires ? La Sagesse décrit la vie qu’elle favorise, non un calcul individuel de longévité.",
+      "ch": "Proverbes 3:2",
+      "auj": "Quel choix prudent protégerait ton avenir sans te donner l’illusion de le contrôler ?"
+    },
+    "12": {
+      "c": "Qu’est-ce qui ne se délègue pas ? Dans cette adresse individuelle, chacun doit recevoir ou rejeter lui-même la sagesse.",
+      "ch": "Proverbes 1:29–31",
+      "auj": "De quelle décision ne peux-tu pas rendre ton entourage responsable ?"
+    },
+    "13": {
+      "c": "Qui est cette femme ? La Folie personnifiée rivalise avec l’hôtesse du début, sans définir les femmes en général.",
+      "ch": "Proverbes 9:1",
+      "auj": "Quelle assurance bruyante as-tu prise trop vite pour de la compétence ?"
+    },
+    "14": {
+      "c": "Pourquoi placer la Folie au même endroit visible ? Elle concurrence la Sagesse et imite son accès public.",
+      "ch": "Proverbes 9:3",
+      "auj": "Quels détails compareras-tu entre deux offres aussi visibles l’une que l’autre ?"
+    },
+    "15": {
+      "c": "Qui est visé ? La Folie interpelle même des gens qui allaient droit, et pas seulement ceux déjà indécis.",
+      "ch": "Proverbes 4:25–27",
+      "auj": "Quelle distraction récurrente te fait dévier d’une priorité claire ?"
+    },
+    "16": {
+      "c": "Pourquoi reprendre la même invitation ? La Folie emprunte les mots de la Sagesse; le contenu des offres doit les départager.",
+      "ch": "Proverbes 9:4",
+      "auj": "Quel engagement vérifierais-tu au-delà des belles promesses ?"
+    },
+    "17": {
+      "c": "Qu’est-ce qui rend l’offre séduisante ? La Folie présente le secret et le vol comme un attrait; elle tait leurs conséquences.",
+      "ch": "Proverbes 20:17",
+      "auj": "Quel avantage perdrait son attrait s’il devait être expliqué ouvertement ?"
+    },
+    "18": {
+      "c": "Que découvre le lecteur que l’invité ignore ? Le récit dévoile l’issue funeste cachée derrière le plaisir; le shéol est ici le monde des morts.",
+      "ch": "Proverbes 7:27",
+      "auj": "Quelle conséquence cachée faudrait-il examiner avant de suivre une invitation ?"
+    }
+  },
+  "10": {
+    "1": {
+      "c": "Que change le titre ? Il ouvre un recueil attribué à Salomon dont la première maxime montre l’effet familial des choix.",
+      "ch": "Proverbes 15:20",
+      "auj": "Quel acte responsable pourrait réjouir ta famille cette semaine ?"
+    },
+    "2": {
+      "c": "En quoi un trésor peut-il être inutile ? Un gain injuste ne protège pas de ses conséquences; la maxime oppose gain et conduite juste.",
+      "ch": "Proverbes 11:4",
+      "auj": "Quel revenu ou avantage refuserais-tu si sa provenance était injuste ?"
+    },
+    "3": {
+      "c": "Le pauvre qui a faim est-il injuste ? Non : ce proverbe oppose Dieu à l’avidité sans diagnostiquer la foi des personnes qui manquent.",
+      "ch": "Psaume 37:25–26",
+      "auj": "Quel besoin alimentaire peux-tu aider à satisfaire sans jugement ?"
+    },
+    "4": {
+      "c": "Que représentent les deux mains ? Elles opposent une tâche négligée à l’effort appliqué, sans expliquer toute pauvreté.",
+      "ch": "Proverbes 12:24",
+      "auj": "Quel suivi régulier éviterait une dépense ou un retard ?"
+    },
+    "5": {
+      "c": "Pourquoi nommer une saison ? Le bon geste se fait quand l’occasion est là; le calendrier agricole porte la leçon.",
+      "ch": "Proverbes 6:8",
+      "auj": "Quelle tâche a une fenêtre courte et mérite d’être datée maintenant ?"
+    },
+    "6": {
+      "c": "Quels effets sont opposés ? L’accueil du juste contraste avec une parole associée à la violence; l’hébreu permet aussi l’idée d’une bouche qui la dissimule.",
+      "ch": "Proverbes 10:11",
+      "auj": "Quel compliment précis veux-tu dire au lieu de flatter pour obtenir quelque chose ?"
+    },
+    "7": {
+      "c": "Quelle réputation dure ? Le souvenir du juste demeure une bénédiction; le second membre décrit une réputation qui se défait.",
+      "ch": "Proverbes 22:1",
+      "auj": "Quel souvenir d’intégrité voudrais-tu laisser dans ton équipe ?"
+    },
+    "8": {
+      "c": "Comment la sagesse se manifeste-t-elle ? Un cœur sage reçoit une instruction plutôt que de parler sans écouter.",
+      "ch": "Proverbes 10:10",
+      "auj": "Que peux-tu reformuler avant de donner ton avis ?"
+    },
+    "9": {
+      "c": "Pourquoi la marche honnête inspire-t-elle l’assurance ? Elle n’exige pas de maintenir plusieurs versions, même si elle n’élimine pas tout risque.",
+      "ch": "Proverbes 11:3",
+      "auj": "Quel détail peux-tu éclaircir pour n’avoir rien à dissimuler ?"
+    },
+    "10": {
+      "c": "Le texte condamne-t-il un simple clin d’œil ? Il vise un signe trompeur comparable aux gestes sournois de 6:13.",
+      "ch": "Proverbes 6:12–14",
+      "auj": "Dans quelle discussion gagnerais-tu à parler directement plutôt qu’à faire des sous-entendus ?"
+    },
+    "11": {
+      "c": "Comment une bouche nourrit-elle la vie ? La parole juste fait du bien au lieu de menacer ou de masquer le tort.",
+      "ch": "Proverbes 12:18",
+      "auj": "Quelle phrase pourrait encourager précisément quelqu’un qui hésite ?"
+    },
+    "12": {
+      "c": "Couvrir une faute, est-ce la cacher ? L’amour ne rallume pas chaque querelle; cela ne demande pas de taire un abus ni d’empêcher un recours.",
+      "ch": "Proverbes 17:9",
+      "auj": "Quelle ancienne erreur pardonnée peux-tu cesser de répéter dans vos disputes ?"
+    },
+    "13": {
+      "c": "Quel contraste le texte dessine-t-il ? La parole raisonnable vaut mieux que des conséquences douloureuses; l’image disciplinaire ancienne n’autorise pas des coups.",
+      "ch": "Proverbes 15:2",
+      "auj": "Quelle limite peux-tu poser clairement sans humilier ?"
+    },
+    "14": {
+      "c": "Pourquoi garder du savoir en réserve ? Le sage sait attendre le bon moment au lieu de parler au risque de nuire.",
+      "ch": "Proverbes 12:23",
+      "auj": "Quelle information n’est pas utile à partager maintenant ?"
+    },
+    "15": {
+      "c": "La richesse prouve-t-elle la vertu ? La ville fortifiée représente des protections matérielles réelles; les pauvres en sont plus exposés, sans être fautifs.",
+      "ch": "Proverbes 14:31",
+      "auj": "Quel obstacle matériel pourrais-tu lever pour aider quelqu’un ?"
+    },
+    "16": {
+      "c": "Pourquoi comparer les résultats ? Le proverbe demande de voir où conduisent les gains, et non de compter seulement leur montant.",
+      "ch": "Proverbes 11:18",
+      "auj": "Quel résultat veux-tu évaluer aussi pour son effet sur les autres ?"
+    },
+    "17": {
+      "c": "Que change une correction retenue ? Elle oriente la conduite et évite de répéter ce qui égare aussi parfois les autres.",
+      "ch": "Proverbes 12:1",
+      "auj": "Quelle correction as-tu envie d’écrire pour t’en souvenir ?"
+    },
+    "18": {
+      "c": "Quelles paroles posent problème ? Le proverbe critique l’hostilité masquée et le récit qui abîme la réputation, deux formes de tort.",
+      "ch": "Proverbes 11:13",
+      "auj": "Quelle allégation peux-tu cesser de relayer faute de preuve ?"
+    },
+    "19": {
+      "c": "Quelle prudence la retenue apporte-t-elle ? Elle limite les propos de trop qui blessent ou compliquent une affaire.",
+      "ch": "Jacques 1:19",
+      "auj": "Dans quel échange peux-tu faire une pause avant le dernier mot ?"
+    },
+    "20": {
+      "c": "Pourquoi comparer une langue à de l’argent choisi ? Le contraste porte sur la qualité des paroles, pas sur leur nombre.",
+      "ch": "Proverbes 25:11",
+      "auj": "Quelle phrase utile vaut mieux qu’une longue explication maintenant ?"
+    },
+    "21": {
+      "c": "Que font les lèvres du juste pour beaucoup ? Le verbe évoque le soin d’un berger : des paroles peuvent nourrir et diriger.",
+      "ch": "Proverbes 10:11",
+      "auj": "Quelle indication accessible aiderait une personne qui débute ?"
+    },
+    "22": {
+      "c": "Pourquoi distinguer gain et peine ? Le proverbe attribue la bénédiction à Dieu; l’hébreu permet aussi de lire que le labeur pénible n’y ajoute rien.",
+      "ch": "Proverbes 15:16",
+      "auj": "Quel gain coûte trop de paix pour rester un bon choix ?"
+    },
+    "23": {
+      "c": "Quelle attitude révèle le jeu ? Le tort est banalisé, alors que le discernement reconnaît ce qui se joue pour les victimes.",
+      "ch": "Proverbes 26:18–19",
+      "auj": "Quelle plaisanterie peux-tu arrêter parce qu’elle blesse quelqu’un ?"
+    },
+    "24": {
+      "c": "Est-ce que toutes les peurs se réalisent ? Non : le proverbe ouvre un contraste moral, pas une règle psychologique ni une promesse pour tous les désirs.",
+      "ch": "Proverbes 10:28",
+      "auj": "Quel désir est juste même si sa réalisation n’est pas certaine ?"
+    },
+    "25": {
+      "c": "Que teste le tourbillon ? Il met en image la fragilité d’une conduite injuste et la stabilité que vise la justice.",
+      "ch": "Matthieu 7:24–27",
+      "auj": "Quelle habitude fiable renforcerait ton équipe avant une crise ?"
+    },
+    "26": {
+      "c": "Pourquoi décrire des sensations irritantes ? Pour faire sentir l’effet d’une responsabilité mal assurée sur ceux qui attendent.",
+      "ch": "Proverbes 25:13",
+      "auj": "Quel délai peux-tu annoncer avant que quelqu’un doive te relancer ?"
+    },
+    "27": {
+      "c": "La durée de vie prouve-t-elle la piété ? Le dicton parle d’une direction favorable à la vie, sans classer ceux dont la vie est courte.",
+      "ch": "Proverbes 9:11",
+      "auj": "Quel choix protecteur peux-tu prendre sans juger l’histoire des autres ?"
+    },
+    "28": {
+      "c": "Qu’est-ce qui distingue les deux attentes ? La maxime oppose l’espérance qui réjouit au projet injuste qui finit par échouer.",
+      "ch": "Proverbes 11:7",
+      "auj": "Quelle attente repose sur quelque chose que tu peux défendre honnêtement ?"
+    },
+    "29": {
+      "c": "Comment la même voie peut-elle avoir deux effets ? Elle protège l’intégrité et met en cause le mal au lieu de le cautionner.",
+      "ch": "Proverbes 11:3",
+      "auj": "Quelle règle juste te protège autant qu’elle limite tes options ?"
+    },
+    "30": {
+      "c": "Quelle stabilité est évoquée ? Le proverbe pense à la durée dans le pays; ce n’est ni une garantie contre l’exil ou la perte ni un droit territorial moderne.",
+      "ch": "Psaume 37:29",
+      "auj": "Quelle décision contribue à la stabilité des personnes autour de toi ?"
+    },
+    "31": {
+      "c": "Pourquoi parler de production ? La sagesse est le fruit d’une bouche juste; la parole perverse n’est pas présentée comme durable.",
+      "ch": "Proverbes 12:14",
+      "auj": "Quelle parole pourrait produire un rapprochement plutôt qu’une rupture ?"
+    },
+    "32": {
+      "c": "Que savent les lèvres justes ? Elles discernent une parole appropriée, par opposition aux propos déformants.",
+      "ch": "Proverbes 15:23",
+      "auj": "Quel moment et quel ton choisirais-tu pour une vérité délicate ?"
+    }
+  },
+  "11": {
+    "1": {
+      "c": "Pourquoi Dieu s’intéresse-t-il à une balance ? L’injustice peut se cacher dans le calcul le plus ordinaire d’une transaction.",
+      "ch": "Lévitique 19:35–36",
+      "auj": "Quel calcul peux-tu laisser l’autre vérifier avec toi ?"
+    },
+    "2": {
+      "c": "Quel avantage a l’humilité ? Elle rend disponible à la sagesse, alors que l’orgueil expose au déshonneur.",
+      "ch": "Proverbes 16:18",
+      "auj": "Quelle erreur pourrais-tu reconnaître avant qu’elle ne s’aggrave ?"
+    },
+    "3": {
+      "c": "Pourquoi faire de l’intégrité un guide ? Elle permet de choisir sans bricoler après coup une justification trompeuse.",
+      "ch": "Proverbes 10:9",
+      "auj": "Quel critère annoncé d’avance rendrait ta décision plus équitable ?"
+    },
+    "4": {
+      "c": "Quand l’argent montre-t-il ses limites ? Au temps du jugement, il ne remplace pas la justice; le proverbe ne décrit pas une date ni un événement précis.",
+      "ch": "Proverbes 10:2",
+      "auj": "Quel problème demande une réparation plutôt qu’un paiement pour le faire oublier ?"
+    },
+    "5": {
+      "c": "Que fait la justice sur le chemin ? Elle le rend droit; le méchant trébuche sur la conduite qu’il a lui-même choisie.",
+      "ch": "Proverbes 4:26",
+      "auj": "Quelle démarche simple t’éviterait une complication née d’un détour ?"
+    },
+    "6": {
+      "c": "Qui tend le piège au trompeur ? Le verset en montre le ressort dans son propre désir, pas chez ses victimes.",
+      "ch": "Proverbes 5:22",
+      "auj": "Quel désir te conduirait à promettre plus que ce que tu peux tenir ?"
+    },
+    "7": {
+      "c": "Pourquoi mentionner la mort ? Elle met fin à des attentes attachées au pouvoir du méchant; ce n’est pas un exposé sur l’au-delà.",
+      "ch": "Psaume 146:3–4",
+      "auj": "Quel projet dépend trop d’une position provisoire ?"
+    },
+    "8": {
+      "c": "Que décrit le renversement ? Le sort attendu change de côté, comme une délivrance que l’oppression n’avait pas envisagée; il n’est pas automatique.",
+      "ch": "Esther 7:9–10",
+      "auj": "Dans une situation injuste, quelle issue légitime reste à envisager ?"
+    },
+    "9": {
+      "c": "Comment résister à une parole destructrice ? Le savoir des faits aide à défaire un mensonge qui menace quelqu’un.",
+      "ch": "Proverbes 18:17",
+      "auj": "Quel élément indépendant permettrait de départager deux versions ?"
+    },
+    "10": {
+      "c": "Pourquoi la ville entière réagit-elle ? Des actes justes profitent au voisinage, et la fin d’une oppression lui rend de l’air, sans devoir se réjouir d’une souffrance.",
+      "ch": "Proverbes 11:11",
+      "auj": "Quel bien dans ton quartier gagnerait à être reconnu publiquement ?"
+    },
+    "11": {
+      "c": "Comment une parole touche-t-elle toute une ville ? Le proverbe oppose une bénédiction qui construit au pouvoir collectif de paroles nuisibles.",
+      "ch": "Proverbes 29:8",
+      "auj": "Quelle rumeur communautaire pourrais-tu refuser de diffuser ?"
+    },
+    "12": {
+      "c": "Face à quoi se taire ? Le contraste vise le mépris formulé contre son voisin; il ne demande pas de taire un danger.",
+      "ch": "Proverbes 10:19",
+      "auj": "Quel mot méprisant pourrais-tu remplacer par un fait neutre ?"
+    },
+    "13": {
+      "c": "Quand la discrétion est-elle loyale ? En protégeant la confidence plutôt qu’en l’exposant pour se donner de l’importance; protéger quelqu’un d’un danger est différent.",
+      "ch": "Proverbes 20:19",
+      "auj": "Quelle confidence n’as-tu pas besoin de raconter, même anonymement ?"
+    },
+    "14": {
+      "c": "Que gagne un peuple à plusieurs avis ? Plusieurs conseillers peuvent détecter une erreur que le chef ne voit pas seul.",
+      "ch": "Proverbes 15:22",
+      "auj": "Qui manque encore à la discussion avant une décision qui touche plusieurs personnes ?"
+    },
+    "15": {
+      "c": "Quel risque prend la caution ? Elle engage ses propres ressources pour une dette qui n’est pas à elle; l’entraide n’exige pas un accord précipité.",
+      "ch": "Proverbes 6:1–5",
+      "auj": "Quel engagement vérifierais-tu noir sur blanc avant de signer ?"
+    },
+    "16": {
+      "c": "Pourquoi comparer honneur et fortune ? La maxime oppose l’honneur lié à la grâce et la richesse que des gens puissants, voire brutaux, peuvent conserver.",
+      "ch": "Proverbes 22:1",
+      "auj": "Quelle qualité admirerais-tu chez quelqu’un même sans réussite financière ?"
+    },
+    "17": {
+      "c": "Qui bénéficie de la bonté ? Elle fait aussi du bien à celui qui la pratique, alors que la cruauté détériore sa propre vie.",
+      "ch": "Proverbes 14:21",
+      "auj": "Quel acte de bonté est à ta portée sans t’épuiser ?"
+    },
+    "18": {
+      "c": "Pourquoi semer la justice ? Son fruit fiable s’oppose au gain trompeur; il ne s’agit pas d’un salaire immédiat garanti.",
+      "ch": "Galates 6:7–9",
+      "auj": "Quelle réparation juste peux-tu commencer même si ses effets prendront du temps ?"
+    },
+    "19": {
+      "c": "Qu’évoque le verbe poursuivre ? Une direction entretenue, non un faux pas isolé; elle peut entraîner des conséquences mortelles.",
+      "ch": "Proverbes 12:28",
+      "auj": "Quelle habitude nuisible peux-tu interrompre avant qu’elle ne s’installe ?"
+    },
+    "20": {
+      "c": "Que préfère Dieu au cœur tortueux ? Le verset parle d’une conduite entière qui ne se contredit pas entre l’intention et l’acte.",
+      "ch": "Proverbes 21:2–3",
+      "auj": "Quelle décision rendrait visibles tes vraies intentions ?"
+    },
+    "21": {
+      "c": "Pourquoi parler de postérité ? Le proverbe pense au-delà du présent : le mal n’est pas impuni et la justice compte aussi pour les suivants.",
+      "ch": "Psaume 37:28",
+      "auj": "Quel exemple cohérent veux-tu transmettre aux plus jeunes ?"
+    },
+    "22": {
+      "c": "Pourquoi l’ornement détonne-t-il dans cette image ancienne ? L’éclat extérieur ne remplace pas le jugement; ce n’est pas un outil pour dénigrer le physique.",
+      "ch": "Proverbes 31:30",
+      "auj": "Quelle qualité veux-tu valoriser quand tout le monde parle d’apparence ?"
+    },
+    "23": {
+      "c": "Pourquoi parler du désir des justes ? Le contraste examine ce que chacun veut obtenir, pas seulement la présentation qu’il en fait.",
+      "ch": "Proverbes 10:28",
+      "auj": "Quel souhait pourrais-tu reformuler pour inclure le bien d’autrui ?"
+    },
+    "24": {
+      "c": "Ce proverbe promet-il un retour financier ? Non, il renverse l’idée que garder plus profite toujours davantage et met en valeur le partage raisonnable.",
+      "ch": "2 Corinthiens 9:6–8",
+      "auj": "Quelle chose utile peux-tu partager sans déséquilibrer ton budget ?"
+    },
+    "25": {
+      "c": "Que suggère la réciprocité ? Le bienfaiteur peut aussi être soutenu; ce n’est pas un échange que la personne aidée lui doit.",
+      "ch": "Proverbes 22:9",
+      "auj": "Quel service pourrais-tu rendre sans mettre l’autre en dette ?"
+    },
+    "26": {
+      "c": "Pourquoi le peuple proteste-t-il ? Dans une économie de grains, retenir une denrée de base peut aggraver le manque; le texte oppose cette conduite à la mise en vente.",
+      "ch": "Amos 8:4–6",
+      "auj": "Quel besoin essentiel serait mieux servi par un accès plus équitable ?"
+    },
+    "27": {
+      "c": "En quoi chercher diffère-t-il d’attendre ? Le proverbe décrit la direction activement poursuivie, puis ce qu’elle fait revenir sur la personne.",
+      "ch": "Proverbes 11:23",
+      "auj": "Quel bien peux-tu aller chercher pour quelqu’un au lieu d’en parler seulement ?"
+    },
+    "28": {
+      "c": "Pourquoi opposer chute et verdure ? L’image végétale met en contraste confiance dans la fortune et vitalité d’une conduite juste.",
+      "ch": "Psaume 1:3",
+      "auj": "Quel soutien non financier veux-tu cultiver avant d’en avoir besoin ?"
+    },
+    "29": {
+      "c": "Quel héritage laisse le trouble ? Le vent dit le vide qui peut rester d’une maison abîmée; le contexte ancien ne valide pas l’esclavage.",
+      "ch": "Proverbes 15:27",
+      "auj": "Quelle décision d’argent gagnerait à être expliquée à ton foyer ?"
+    },
+    "30": {
+      "c": "Que signifie le fruit du juste ? Sa conduite nourrit la vie. La formule « prendre des vies » est difficile; la lire comme influence du sage n’autorise pas à dominer.",
+      "ch": "Proverbes 3:18",
+      "auj": "Quel conseil pourrais-tu proposer en laissant l’autre libre de le refuser ?"
+    },
+    "31": {
+      "c": "Le proverbe explique-t-il tout malheur ? Il affirme que nos actes comptent ici-bas; il ne permet pas de déduire une faute d’une souffrance.",
+      "ch": "Job 21:7–13",
+      "auj": "Comment soutenir quelqu’un qui souffre sans chercher une faute à lui attribuer ?"
+    }
+  },
+  "12": {
+    "1": {
+      "c": "Pourquoi aimer la correction ? Parce qu’elle peut apporter une information que l’on n’aurait pas découverte seul.",
+      "ch": "Proverbes 9:9",
+      "auj": "Quel retour précis peux-tu demander sur ton dernier travail ?"
+    },
+    "2": {
+      "c": "Qu’oppose le proverbe à la faveur ? Le jugement de Dieu sur les projets malveillants, et non le simple échec social.",
+      "ch": "Proverbes 11:20",
+      "auj": "Que changerais-tu à un projet si tu examinais d’abord son effet sur les autres ?"
+    },
+    "3": {
+      "c": "À quoi sert la racine dans l’image ? Elle figure une solidité cachée que la méchanceté ne peut pas procurer durablement.",
+      "ch": "Proverbes 12:12",
+      "auj": "Quel principe discret stabilise tes décisions sous pression ?"
+    },
+    "4": {
+      "c": "Que valorise la couronne ? La stature d’une femme de valeur apporte de l’honneur; le proverbe ancien ne réduit pas sa valeur à sa fonction d’épouse.",
+      "ch": "Proverbes 31:10",
+      "auj": "Quelle qualité réelle d’un proche peux-tu reconnaître autrement que par son rôle ?"
+    },
+    "5": {
+      "c": "Où commence l’équité ? Dans la préparation du projet, avant que la décision soit annoncée.",
+      "ch": "Proverbes 16:2",
+      "auj": "Quel biais peux-tu repérer dans le plan avant de le mettre en œuvre ?"
+    },
+    "6": {
+      "c": "Une parole peut-elle protéger ? Le proverbe oppose des propos nuisibles à une parole droite qui intervient en faveur d’autrui.",
+      "ch": "Proverbes 31:8–9",
+      "auj": "Qui aurait besoin que tu corriges une accusation fausse ?"
+    },
+    "7": {
+      "c": "Quelle maison peut tenir ? La maxime relie la solidité de la maison à des conduites fiables, sans promettre qu’aucune famille juste ne souffrira.",
+      "ch": "Proverbes 14:11",
+      "auj": "Quelle habitude de confiance veux-tu consolider à la maison ?"
+    },
+    "8": {
+      "c": "Qu’est-ce qui mérite l’estime ? Le discernement, plutôt que l’intention déformée que le second membre dénonce.",
+      "ch": "Proverbes 19:11",
+      "auj": "Qui a fait preuve de jugement dans un conflit récent et mérite ton retour ?"
+    },
+    "9": {
+      "c": "Que vaut un prestige qui laisse sans pain ? Le proverbe préfère des ressources réelles à un statut affiché; le serviteur relève du cadre ancien.",
+      "ch": "Proverbes 13:7",
+      "auj": "Quel budget montrerait tes moyens réels sans chercher à impressionner ?"
+    },
+    "10": {
+      "c": "Quelle justice s’étend aux animaux ? Le juste connaît les besoins des êtres confiés à ses soins plutôt que de les exploiter sans attention.",
+      "ch": "Deutéronome 25:4",
+      "auj": "Quel besoin concret d’un animal confié à tes soins peux-tu vérifier ?"
+    },
+    "11": {
+      "c": "Pourquoi opposer champ et choses vaines ? Travailler une ressource réelle nourrit mieux que poursuivre des promesses sans substance.",
+      "ch": "Proverbes 28:19",
+      "auj": "Quel projet utile avancerait si tu laissais tomber une distraction cette semaine ?"
+    },
+    "12": {
+      "c": "Que produit la racine du juste ? Elle donne quelque chose qui pousse de l’intérieur; la convoitise cherche un gain déjà pris par d’autres.",
+      "ch": "Proverbes 12:3",
+      "auj": "Que peux-tu développer par ton propre travail plutôt que copier chez quelqu’un ?"
+    },
+    "13": {
+      "c": "Comment une parole se retourne-t-elle contre son auteur ? Le tort verbal peut l’enfermer dans ses propres contradictions.",
+      "ch": "Proverbes 18:7",
+      "auj": "Quelle affirmation excessive peux-tu rectifier avant qu’elle ne circule ?"
+    },
+    "14": {
+      "c": "Pourquoi rapprocher bouche et mains ? Dire et faire produisent chacun des effets dont on peut recevoir le bien ou porter les conséquences.",
+      "ch": "Proverbes 13:2",
+      "auj": "Quelle parole utile veux-tu accompagner d’un geste concret ?"
+    },
+    "15": {
+      "c": "Pourquoi l’insensé se trompe-t-il malgré sa certitude ? Il ne vérifie pas son jugement par l’écoute d’un autre avis.",
+      "ch": "Proverbes 11:14",
+      "auj": "À qui demanderais-tu de repérer le point faible de ta décision ?"
+    },
+    "16": {
+      "c": "La prudence demande-t-elle de tolérer l’abus ? Non : ce verset fait place à une réponse différée face à une offense, pas au silence imposé.",
+      "ch": "Proverbes 19:11",
+      "auj": "Quel échange mérite de reprendre après t’être calmé et dans un cadre sûr ?"
+    },
+    "17": {
+      "c": "Quel enjeu dépasse la politesse ? Un témoignage vrai sert la justice, particulièrement lorsque d’autres vont décider sur cette base.",
+      "ch": "Exode 20:16",
+      "auj": "Quel détail dois-tu distinguer entre ce que tu as vu et ce qu’on t’a raconté ?"
+    },
+    "18": {
+      "c": "Pourquoi rapprocher blessure et remède ? Des mots irréfléchis peuvent faire du mal; une parole sage peut aider à réparer.",
+      "ch": "Éphésiens 4:29",
+      "auj": "Quelle phrase de réparation peux-tu adresser à quelqu’un que tes paroles ont blessé ?"
+    },
+    "19": {
+      "c": "Pourquoi comparer les durées ? La vérité peut être vérifiée et garder sa force, tandis que le mensonge finit par manquer d’appui.",
+      "ch": "Proverbes 19:5",
+      "auj": "Quel fait vérifiable rendrait ta promesse plus solide ?"
+    },
+    "20": {
+      "c": "Ceux qui conseillent la paix évitent-ils toute discussion ? Ils cherchent une issue qui apaise réellement, à l’opposé des projets trompeurs.",
+      "ch": "Jacques 3:17–18",
+      "auj": "Quelle proposition pacifique prendrait au sérieux le tort subi ?"
+    },
+    "21": {
+      "c": "Est-ce une promesse qu’aucune épreuve n’atteint le juste ? Non : la maxime présente les conséquences typiques du mal, mais Job conteste l’inverse simpliste.",
+      "ch": "Job 1:1,13–22",
+      "auj": "Quelle parole éviterais-tu à une personne intègre qui traverse une épreuve ?"
+    },
+    "22": {
+      "c": "Pourquoi passer de lèvres à action ? Le proverbe oppose aux paroles fausses une manière fiable d’agir, pas une simple affirmation honnête.",
+      "ch": "Proverbes 11:1",
+      "auj": "Quel geste permettra à quelqu’un de compter sur ce que tu as dit ?"
+    },
+    "23": {
+      "c": "Pourquoi taire une connaissance ? La prudence sélectionne le bon moment; l’insensé s’empresse de proclamer même ce qu’il ne maîtrise pas.",
+      "ch": "Proverbes 10:14",
+      "auj": "Quelle réponse gagnerait à commencer par « je vais vérifier » ?"
+    },
+    "24": {
+      "c": "Quelle situation sociale l’image ancienne oppose-t-elle ? L’initiative peut élargir les responsabilités; la soumission au tribut ne prouve pourtant pas la paresse.",
+      "ch": "Proverbes 10:4",
+      "auj": "Quelle tâche fiable peut te rendre plus autonome sans dénigrer ceux qui ont moins de marge ?"
+    },
+    "25": {
+      "c": "Que peut une bonne parole ? Elle peut relever quelqu’un que l’anxiété abat, sans remplacer le soutien pratique ou les soins nécessaires.",
+      "ch": "Proverbes 15:23",
+      "auj": "À qui peux-tu offrir une parole précise et demander ce qui l’aiderait ?"
+    },
+    "26": {
+      "c": "Que fait le juste pour son ami ? Segond lit un conseil de bonne conduite; l’hébreu est difficile et permet aussi l’idée de choisir avec soin ses relations.",
+      "ch": "Proverbes 13:20",
+      "auj": "Quel ami te donne un avis honnête sans décider à ta place ?"
+    },
+    "27": {
+      "c": "Qu’est-ce qui critique le proverbe avec cette image ? La première ligne présente un effort qui ne débouche pas sur un usage; son verbe est rare, rendu « rôtir » par Segond.",
+      "ch": "Proverbes 19:24",
+      "auj": "Quel projet déjà bien engagé mérite simplement d’être terminé ?"
+    },
+    "28": {
+      "c": "Pourquoi appeler la justice un sentier de vie ? Le proverbe indique une direction qui sert la vie; sa seconde ligne est difficile, non une promesse d’immortalité immédiate.",
+      "ch": "Proverbes 11:19",
+      "auj": "Quel choix aujourd’hui préserverait la dignité ou le bien-être de quelqu’un ?"
+    }
+  },
+  "13": {
+    "1": {
+      "c": "Quel fils est sage ? Celui qui est encore disposé à écouter l’instruction de son père, par contraste avec le moqueur fermé.",
+      "ch": "Proverbes 1:8",
+      "auj": "Quel conseil parental utile peux-tu réexaminer sans accepter tout sans distinction ?"
+    },
+    "2": {
+      "c": "Pourquoi le fruit de la bouche s’oppose-t-il au désir de violence ? Les paroles peuvent nourrir le bien, tandis qu’un cœur perfide désire le tort.",
+      "ch": "Proverbes 12:14",
+      "auj": "Quelle formulation pourrait désamorcer un conflit au lieu de l’alimenter ?"
+    },
+    "3": {
+      "c": "Pourquoi surveiller sa parole ? Tout dire sans discernement expose à des conséquences que la retenue peut éviter.",
+      "ch": "Jacques 1:19 : être lent à parler.",
+      "auj": "Quelle information gagnerais-tu à ne pas répéter avant d’en avoir vérifié l’utilité ?"
+    },
+    "4": {
+      "c": "Le désir suffit-il à nourrir ? Le proverbe oppose le souhait sans démarche à l’effort suivi, sans traiter la pauvreté de paresse.",
+      "ch": "Proverbes 21:5 : les plans de l’appliqué s’opposent à la précipitation.",
+      "auj": "Quel petit geste ferait avancer un projet qui reste au stade de l’envie ?"
+    },
+    "5": {
+      "c": "Qu’est-ce que le juste refuse ? Le mensonge lui-même; l’autre conduite engendre honte et mépris.",
+      "ch": "Éphésiens 4:25 : dire la vérité à son prochain.",
+      "auj": "Quel renseignement inexact peux-tu corriger même s’il t’avantageait ?"
+    },
+    "6": {
+      "c": "Comment l’intégrité protège-t-elle ? Elle évite certaines conséquences du tort commis, sans immuniser contre ce que font les autres.",
+      "ch": "Proverbes 10:9 : l’intégrité soutient une marche sûre.",
+      "auj": "Quelle trace vérifiable de ta décision aidera à montrer que tu as agi honnêtement ?"
+    },
+    "7": {
+      "c": "L’apparence indique-t-elle le patrimoine ? Le contraste invite à ne pas tirer un bilan complet de ce que chacun affiche.",
+      "ch": "Proverbes 12:9 : mieux vaut une vie modeste qu’un honneur de façade.",
+      "auj": "Quel signe de prestige ne prendras-tu plus à lui seul pour une preuve de réussite ?"
+    },
+    "8": {
+      "c": "L’argent protège-t-il toujours ? Il peut payer une rançon mais aussi susciter des menaces; la seconde ligne est parfois comprise comme l’absence de menace visant le pauvre.",
+      "ch": "Proverbes 18:11 : la richesse peut paraître une forteresse.",
+      "auj": "Quelle protection non financière peux-tu prévoir face à une difficulté ?"
+    },
+    "9": {
+      "c": "Que représentent lumière et lampe ? Une manière de vivre qui se maintient face à une autre dont l’éclat finit, sans annoncer la date d’un renversement.",
+      "ch": "Proverbes 4:18–19 : lumière et obscurité figurent deux voies.",
+      "auj": "Quel choix rendrait aujourd’hui ta conduite plus claire pour quelqu’un qui compte sur toi ?"
+    },
+    "10": {
+      "c": "Quel ingrédient envenime une dispute ? Refuser d’être conseillé au nom de son propre avis; la maxime ne désigne pas toute victime comme orgueilleuse.",
+      "ch": "Proverbes 15:22 : des conseillers aident les projets.",
+      "auj": "Qui pourrait te donner une lecture différente d’un désaccord en cours ?"
+    },
+    "11": {
+      "c": "Que distingue cette maxime ? Le gain fragile, compris par Segond comme mal acquis, et l’accumulation graduelle.",
+      "ch": "Proverbes 28:20 : se hâter de s’enrichir comporte un risque.",
+      "auj": "Quel apport régulier et réaliste peux-tu préférer à un gain rapide incertain ?"
+    },
+    "12": {
+      "c": "Que reconnaît le proverbe ? Attendre longtemps peut décourager; le désir comblé redonne de la vigueur, sans promesse de résultat.",
+      "ch": "Psaume 13:2 : le priant ose demander jusqu’à quand.",
+      "auj": "Quel soutien concret améliorerait l’attente sans faire croire qu’elle est terminée ?"
+    },
+    "13": {
+      "c": "Que coûte le mépris ? Traiter une instruction valable comme sans importance expose à ses conséquences.",
+      "ch": "Luc 6:49 : Jésus compare l’écoute sans action à une maison sans fondation.",
+      "auj": "Quelle consigne claire peux-tu appliquer au lieu d’en discuter encore ?"
+    },
+    "14": {
+      "c": "Pourquoi une source ? L’enseignement utile se renouvelle et aide à reconnaître les situations qui mettent la vie en danger.",
+      "ch": "Proverbes 14:27 : même image pour la crainte de Dieu.",
+      "auj": "Quel conseil reçu d’une personne sage peux-tu noter pour ne pas l’oublier ?"
+    },
+    "15": {
+      "c": "Qu’obtient le discernement ? Il tend à gagner la faveur; l’adjectif de la seconde ligne est discuté et Segond le rend par « rude ».",
+      "ch": "Proverbes 3:3–4 : bienveillance et fidélité gagnent la faveur.",
+      "auj": "Quel choix de méthode inspirerait confiance même à quelqu’un qui n’est pas d’accord avec toi ?"
+    },
+    "16": {
+      "c": "Que fait le prudent avant d’agir ? Il se renseigne; la précipitation expose au contraire son manque de jugement.",
+      "ch": "Proverbes 14:15 : le prudent examine ses pas.",
+      "auj": "Quel fait te manque avant de décider s’il faut agir ?"
+    },
+    "17": {
+      "c": "Que peut une transmission fiable ? Réduire le tort et réparer la relation, au lieu de créer un incident de plus.",
+      "ch": "Proverbes 25:13 : le messager fidèle rafraîchit ses mandants.",
+      "auj": "Quelle précision peux-tu vérifier avant de transmettre une consigne sensible ?"
+    },
+    "18": {
+      "c": "La pauvreté prouve-t-elle qu’on a refusé la correction ? Non, le proverbe enseigne la valeur d’un retour accueilli; le verset 23 reconnaît aussi l’injustice.",
+      "ch": "Proverbes 13:23 : l’absence de justice peut détruire le produit du travail.",
+      "auj": "Quelle remarque fondée peux-tu essayer sans prendre tout reproche pour vrai ?"
+    },
+    "19": {
+      "c": "Toutes les satisfactions se valent-elles ? Le texte reconnaît le plaisir d’aboutir, mais souligne que renoncer au mal peut déplaire à certains.",
+      "ch": "Proverbes 13:12 : la réalisation d’un désir ranime.",
+      "auj": "Quel résultat te rendrait fier sans exiger d’abandonner une limite juste ?"
+    },
+    "20": {
+      "c": "Pourquoi les fréquentations comptent-elles ? La conduite régulière d’autrui nous forme plus que ne le feraient des conseils isolés.",
+      "ch": "1 Corinthiens 15:33 : les fréquentations façonnent la conduite.",
+      "auj": "Avec qui pourrais-tu passer du temps pour observer une bonne habitude à l’œuvre ?"
+    },
+    "21": {
+      "c": "Ce malheur permet-il de deviner une faute ? Non, la maxime parle des suites habituelles du mal et non de la culpabilité des gens qui souffrent.",
+      "ch": "Jean 9:2–3 : Jésus refuse d’attribuer ce handicap à une faute personnelle ou parentale.",
+      "auj": "Quel tort peux-tu arrêter maintenant avant qu’il ait d’autres conséquences ?"
+    },
+    "22": {
+      "c": "Quel horizon donne le proverbe ? Celui des générations suivantes; il ne promet pas que tout bien mal acquis changera de mains sous nos yeux.",
+      "ch": "Proverbes 19:14 : un patrimoine peut être transmis par la famille.",
+      "auj": "Quel savoir utile pourrais-tu transmettre en plus des biens matériels ?"
+    },
+    "23": {
+      "c": "Pourquoi le champ ne garantit-il pas le repas ? Le travail du pauvre peut produire en abondance, mais l’injustice peut empêcher d’en profiter.",
+      "ch": "Ésaïe 10:1–2 : des décisions injustes dépouillent des personnes fragiles.",
+      "auj": "Où peux-tu vérifier que ceux qui font le travail en reçoivent bien la part prévue ?"
+    },
+    "24": {
+      "c": "Que dit le contraste aimer et haïr ? Le proverbe relie amour et formation; l’image antique ne doit pas servir à légitimer les coups ni l’humiliation.",
+      "ch": "Éphésiens 6:4 : l’éducation exclut de provoquer ses enfants.",
+      "auj": "Quelle conséquence non violente aiderait un enfant à réparer un tort sans l’humilier ?"
+    },
+    "25": {
+      "c": "La faim révèle-t-elle la méchanceté ? Non, la maxime contraste satiété et manque pour figurer les effets d’une conduite; elle ne juge pas les personnes qui ont faim.",
+      "ch": "Proverbes 13:23 : des injustices font perdre le produit du champ.",
+      "auj": "Comment répondre au besoin d’une personne affamée sans enquêter sur son mérite ?"
+    }
+  },
+  "14": {
+    "1": {
+      "c": "Que construit la femme sage ? Le foyer dans sa durée, par des actes dont l’inverse peut le défaire.",
+      "ch": "Proverbes 31:27 : une femme veille à la marche de sa maison.",
+      "auj": "Quelle habitude familiale voudrais-tu bâtir plutôt que laisser aux seuls bons sentiments ?"
+    },
+    "2": {
+      "c": "Comment se voit la révérence pour Dieu ? Elle se traduit dans la manière de marcher et pas seulement dans les paroles religieuses.",
+      "ch": "Proverbes 3:7 : révérer Dieu et s’écarter du mal.",
+      "auj": "Quel acte privé corroborerait ce que tu dis croire ?"
+    },
+    "3": {
+      "c": "Qui est protégé par une parole sage ? D’abord ceux qui la disent; le contraste vise une bouche arrogante qui se retourne contre elle-même.",
+      "ch": "Proverbes 13:3 : la parole gardée protège la vie.",
+      "auj": "Comment répondre à une critique sans transformer ta défense en attaque ?"
+    },
+    "4": {
+      "c": "Pourquoi opposer la mangeoire et la récolte ? Sans animaux, moins d’entretien mais aussi moins de force pour le travail; le rendement a un coût.",
+      "ch": "Proverbes 27:23 : connaître l’état de son troupeau.",
+      "auj": "Quel coût d’entretien veux-tu prévoir avant d’adopter un outil plus productif ?"
+    },
+    "5": {
+      "c": "Que distingue-t-on d’un témoin habile ? Celui dont la déposition reste vraie même s’il n’y gagne rien.",
+      "ch": "Exode 20:16 : l’interdit du faux témoignage.",
+      "auj": "Que peux-tu affirmer comme vu, et qu’as-tu seulement entendu dire ?"
+    },
+    "6": {
+      "c": "Pourquoi la sagesse lui échappe-t-elle ? L’attitude de dérision ferme la porte à ce qu’il prétend chercher.",
+      "ch": "Proverbes 9:8 : le sage et le moqueur réagissent différemment à la reprise.",
+      "auj": "Quel avis gagnerais-tu à écouter jusqu’au bout avant d’en rire ?"
+    },
+    "7": {
+      "c": "Que conseille le retrait ? Ne pas prendre comme source d’instruction une parole qui ne transmet pas de connaissance fiable.",
+      "ch": "Proverbes 13:20 : nos fréquentations nous forment.",
+      "auj": "Quelle source de conseils devrais-tu cesser de consulter faute d’informations fiables ?"
+    },
+    "8": {
+      "c": "Que regarde d’abord le prudent ? Son propre chemin et sa direction, à l’opposé de la tromperie.",
+      "ch": "Proverbes 4:26 : examiner le chemin de ses pieds.",
+      "auj": "Quel signe te dirait qu’une décision te conduit dans la mauvaise direction ?"
+    },
+    "9": {
+      "c": "De quoi se moque-t-on ? L’hébreu permet de comprendre la faute ou sa réparation; le contraste oppose ce mépris à la bonne disposition des personnes droites.",
+      "ch": "Proverbes 28:13 : reconnaître et délaisser sa faute.",
+      "auj": "Quelle réparation proposerais-tu pour une faute que ton entourage minimise ?"
+    },
+    "10": {
+      "c": "Peut-on connaître exactement l’émotion d’autrui ? Non, même en partageant le moment, chacun garde une expérience que l’autre ne saisit pas entièrement.",
+      "ch": "Romains 12:15 : on peut accompagner la joie et les pleurs.",
+      "auj": "Au lieu de dire « je sais ce que tu ressens », quelle question poserais-tu ?"
+    },
+    "11": {
+      "c": "Que renverse le contraste maison-tente ? Le bâtiment apparemment solide n’est pas garant de l’avenir; la conduite compte davantage.",
+      "ch": "Matthieu 7:24–27 : Jésus distingue deux fondations sous des maisons.",
+      "auj": "Quel signe de solidité intérieure peux-tu cultiver sans dépenser davantage ?"
+    },
+    "12": {
+      "c": "Pourquoi l’apparence trompe-t-elle ? Un choix peut sembler bon au départ alors que son issue est destructrice.",
+      "ch": "Proverbes 16:25 : reprise exacte de l’avertissement.",
+      "auj": "Quelle conséquence à six mois pourrais-tu examiner avant d’accepter une solution séduisante ?"
+    },
+    "13": {
+      "c": "Le sourire enlève-t-il la peine ? Le proverbe voit les deux coexister, sans forcer une personne à raconter sa tristesse.",
+      "ch": "Ecclésiaste 3:4 : pleurs et rire ont chacun leur temps.",
+      "auj": "Comment prendre des nouvelles de quelqu’un qui plaisante beaucoup sans présumer qu’il va bien ?"
+    },
+    "14": {
+      "c": "Que mange-t-on au sens figuré ? Le produit accumulé de sa propre conduite; la seconde ligne est plus elliptique et Segond l’applique à l’homme de bien.",
+      "ch": "Galates 6:7 : l’image de la récolte relie actes et effets.",
+      "auj": "Quelle suite répétée te renseigne sur une de tes habitudes ?"
+    },
+    "15": {
+      "c": "Qu’est-ce qui manque à la crédulité ? L’examen du prochain pas avant de suivre une affirmation.",
+      "ch": "Proverbes 18:17 : une version gagne à être entendue avec la réponse de l’autre.",
+      "auj": "Quelle source indépendante peux-tu consulter avant de relayer une nouvelle ?"
+    },
+    "16": {
+      "c": "Qu’est-ce que la retenue fait au danger ? Elle conduit à s’en éloigner, tandis que l’assurance de l’insensé le laisse s’y exposer.",
+      "ch": "Proverbes 22:3 : le prudent remarque un danger et se protège.",
+      "auj": "Quel signal d’alerte justifierait de quitter une situation au lieu d’y prouver ton assurance ?"
+    },
+    "17": {
+      "c": "Les deux torts sont-ils identiques ? Le texte distingue l’impulsion qui fait commettre une sottise de l’intention qui calcule le mal.",
+      "ch": "Jacques 1:20 : la colère humaine ne produit pas la justice de Dieu.",
+      "auj": "Quelle pause peux-tu placer entre une contrariété et une réponse écrite ?"
+    },
+    "18": {
+      "c": "Qu’est-ce qui distingue les prudents ? La connaissance devient leur véritable honneur; elle ne suppose pas de ridiculiser les débutants.",
+      "ch": "Proverbes 1:4 : le livre veut donner du discernement à l’inexpérimenté.",
+      "auj": "Quelle question de débutant oserais-tu poser pour progresser ?"
+    },
+    "19": {
+      "c": "Tous les rapports de force vont-ils s’inverser aussitôt ? La maxime imagine la fin du prestige des malfaiteurs, pas un calendrier universel.",
+      "ch": "Proverbes 24:19–20 : le succès du mal n’est pas son avenir.",
+      "auj": "Quel exemple de succès immédiat refuses-tu de prendre pour un verdict final ?"
+    },
+    "20": {
+      "c": "Le texte approuve-t-il ces préférences ? Il observe une partialité sociale que le verset suivant condamne.",
+      "ch": "Jacques 2:2–4 : ne pas favoriser la personne riche dans l’assemblée.",
+      "auj": "Quelle invitation peux-tu envoyer sans tenir compte du prestige de ton invité ?"
+    },
+    "21": {
+      "c": "Qui est mis en cause ? Celui qui méprise, pas la personne en difficulté; la bienveillance fait contraste avec ce mépris.",
+      "ch": "Jacques 2:8–9 : la partialité viole l’amour du prochain.",
+      "auj": "Quel geste concret prendrait la place d’une parole condescendante ?"
+    },
+    "22": {
+      "c": "Pourquoi regarder ce que l’on prépare ? Le bien et le mal commencent parfois avant l’acte, dans les plans que l’on élabore.",
+      "ch": "Proverbes 12:20 : ceux qui projettent la paix trouvent la joie.",
+      "auj": "Quel détail d’un projet le rendrait réellement plus fiable pour les personnes concernées ?"
+    },
+    "23": {
+      "c": "Toutes les paroles sont-elles stériles ? Non, la formule oppose le travail effectif au discours qui ne débouche sur aucun acte.",
+      "ch": "Jacques 2:15–16 : des souhaits ne remplacent pas une aide concrète.",
+      "auj": "Quelle promesse peux-tu traduire par un premier geste mesurable ?"
+    },
+    "24": {
+      "c": "La fortune rend-elle sage ? Le contraste dit plutôt qu’une ressource peut honorer un usage sage, alors que la folie ne gagne rien à s’afficher.",
+      "ch": "Proverbes 16:16 : la sagesse est préférable à l’or.",
+      "auj": "Quelle dépense possible ferait un usage plus sage d’une ressource disponible ?"
+    },
+    "25": {
+      "c": "Comment un témoignage sauve-t-il ? Une déposition fiable peut éviter une condamnation injuste; les mensonges mettent des vies en danger.",
+      "ch": "Exode 23:1 : ne pas prêter la main à un faux témoignage.",
+      "auj": "Quelle preuve peux-tu conserver si une personne risque d’être accusée à tort ?"
+    },
+    "26": {
+      "c": "Qui bénéficie de cette confiance ? Le proverbe associe révérence et refuge dont bénéficient aussi les enfants, sans promettre une sécurité matérielle absolue.",
+      "ch": "Proverbes 18:10 : le nom de Dieu est comparé à une tour solide.",
+      "auj": "Quel comportement rendrait ton soutien plus prévisible pour un enfant ?"
+    },
+    "27": {
+      "c": "Quel effet a la crainte de Dieu ? Elle oriente loin du danger; elle n’est pas ici la panique devant Dieu.",
+      "ch": "Proverbes 13:14 : l’enseignement sage est aussi une source de vie.",
+      "auj": "Quel choix pratique te ferait prendre au sérieux le bien de quelqu’un de fragile ?"
+    },
+    "28": {
+      "c": "À quoi le roi doit-il sa stature ? Le nombre du peuple rappelle que son pouvoir dépend de gens réels, pas de son titre seul.",
+      "ch": "Proverbes 29:2 : la qualité du pouvoir touche tout le peuple.",
+      "auj": "Quel indicateur dit mieux la santé d’une équipe que la réputation de sa direction ?"
+    },
+    "29": {
+      "c": "Qu’est-ce qui est intelligent dans la patience ? Elle laisse le temps de comprendre avant d’exposer sa colère.",
+      "ch": "Proverbes 16:32 : se maîtriser vaut mieux que s’imposer.",
+      "auj": "Quelle phrase de transition te donnerait le temps de réfléchir dans une dispute ?"
+    },
+    "30": {
+      "c": "L’envie est-elle une maladie diagnostiquée ici ? Non, les os rongés sont une image du mal que la comparaison entretient intérieurement.",
+      "ch": "Jacques 3:16 : la jalousie entretient le désordre.",
+      "auj": "Quel comparatif pourrais-tu couper pour retrouver un regard plus calme sur ta journée ?"
+    },
+    "31": {
+      "c": "Pourquoi le Créateur est-il concerné ? Faire du tort au pauvre offense celui qui l’a fait; le secourir honore Dieu.",
+      "ch": "Proverbes 22:2 : riche et pauvre ont le même Créateur.",
+      "auj": "Quel abus concret contre une personne pauvre peux-tu faire cesser ou signaler ?"
+    },
+    "32": {
+      "c": "Jusqu’où va le refuge ? Le texte massorétique dit « dans sa mort »; une lecture ancienne comprend « dans son intégrité ». Ni l’une ni l’autre ne rend l’épreuve fictive.",
+      "ch": "Psaume 23:4 : Dieu est présent au milieu du danger.",
+      "auj": "Quelle parole dirais-tu à une personne qui a peur de mourir sans promettre une issue que tu ignores ?"
+    },
+    "33": {
+      "c": "Pourquoi une sagesse qui repose ? Elle habite l’esprit discernant sans devoir s’exhiber; la seconde ligne est comprise diversement.",
+      "ch": "Proverbes 12:23 : le prudent ne montre pas tout son savoir.",
+      "auj": "Quel moment demande de garder une remarque jusqu’à ce qu’elle puisse vraiment servir ?"
+    },
+    "34": {
+      "c": "De quoi dépend la dignité d’un peuple ? La maxime la relie au droit plutôt qu’au prestige; le contraste reçu en Segond parle de la honte produite par le péché.",
+      "ch": "Ésaïe 1:17 : chercher le droit fait partie du bien.",
+      "auj": "Quel résultat public mesurerais-tu en tenant compte des personnes les moins protégées ?"
+    },
+    "35": {
+      "c": "Tous les chefs récompensent-ils le discernement ? Le proverbe de cour décrit ce qu’un roi apprécie normalement au service, pas le comportement de chaque supérieur.",
+      "ch": "Proverbes 16:13 : les rois sont censés apprécier la parole droite.",
+      "auj": "Quel fait solide peux-tu préparer pour conseiller un supérieur avec franchise ?"
+    }
+  },
+  "15": {
+    "1": {
+      "c": "Que peut une réponse douce ? Elle peut faire retomber la tension; elle ne rend pas la personne visée responsable de la violence d’autrui.",
+      "ch": "Proverbes 15:18 : la patience apaise un conflit.",
+      "auj": "Comment répondre calmement tout en disant clairement quelle limite a été franchie ?"
+    },
+    "2": {
+      "c": "Que fait une sagesse bien dite ? Elle aide à comprendre plutôt que de répandre des paroles creuses.",
+      "ch": "Colossiens 4:6 : une parole pleine de grâce s’adapte à chacun.",
+      "auj": "Quelle explication pourrais-tu reformuler sans jargon pour un débutant ?"
+    },
+    "3": {
+      "c": "Pourquoi opposer bons et méchants ? Le regard de Dieu ne se limite ni à un lieu sacré ni aux personnes déjà approuvées.",
+      "ch": "Psaume 139:7–10 : aucun lieu n’échappe à la présence de Dieu.",
+      "auj": "Quelle décision prendrais-tu autrement si tu ne comptais pas sur le fait qu’elle restera cachée ?"
+    },
+    "4": {
+      "c": "Qu’est-ce qu’une parole peut nourrir ? L’élan intérieur d’une personne, à l’opposé des propos tordus qui brisent.",
+      "ch": "Proverbes 12:18 : la langue des sages apporte des soins.",
+      "auj": "Quelle phrase de soutien précise peux-tu adresser à quelqu’un qu’une critique a découragé ?"
+    },
+    "5": {
+      "c": "Le lien familial rend-il tout conseil juste ? Le contraste valorise l’écoute d’une correction utile, non l’acceptation d’une parole abusive.",
+      "ch": "Proverbes 1:8 : écouter l’instruction de ses parents.",
+      "auj": "Quel conseil utile peux-tu distinguer du ton avec lequel il t’a été donné ?"
+    },
+    "6": {
+      "c": "Pourquoi opposer réserve et trouble ? Les profits obtenus par le tort peuvent s’accompagner de désordre, même s’ils paraissent élevés.",
+      "ch": "Proverbes 15:27 : le gain injuste trouble le foyer.",
+      "auj": "Quel coût pour ton entourage n’apparaît pas dans le calcul d’un gain ?"
+    },
+    "7": {
+      "c": "Que transmet la bouche sage ? Une connaissance partagée; le contraste revient au cœur qui en détermine le contenu.",
+      "ch": "Luc 6:45 : la bouche parle de l’abondance du cœur.",
+      "auj": "À qui peux-tu expliquer une chose utile que tu avais gardée pour toi ?"
+    },
+    "8": {
+      "c": "Pourquoi un sacrifice peut-il déplaire ? Le rite ne couvre pas une conduite injuste; Dieu accueille la prière sans qu’elle doive acheter son écoute.",
+      "ch": "Ésaïe 1:11–17 : le culte ne remplace pas la justice.",
+      "auj": "Quel tort dois-tu réparer plutôt que chercher à le compenser par un geste religieux ?"
+    },
+    "9": {
+      "c": "Dieu aime-t-il seulement une réussite achevée ? Le proverbe parle d’une poursuite, donc d’une direction active.",
+      "ch": "Proverbes 21:21 : rechercher justice et bonté.",
+      "auj": "Quelle action non terminée veux-tu continuer parce qu’elle rend une situation plus juste ?"
+    },
+    "10": {
+      "c": "Que signifie le risque extrême ? La maxime avertit que refuser toute correction peut rendre une trajectoire destructrice; ce n’est pas un verdict sur la mort d’une personne.",
+      "ch": "Proverbes 10:17 : refuser la reprise égare.",
+      "auj": "Quel avertissement précis gagnerais-tu à vérifier avant de poursuivre ?"
+    },
+    "11": {
+      "c": "Pourquoi commencer par des lieux cachés ? Si même eux sont devant Dieu, le cœur humain n’échappe pas à son regard.",
+      "ch": "Job 26:6 : le séjour des morts est à découvert devant Dieu.",
+      "auj": "Quelle motivation cachée aimerais-tu examiner en prière avant de te justifier ?"
+    },
+    "12": {
+      "c": "Comment le moqueur évite-t-il la correction ? Il se tient loin de ceux qui pourraient le reprendre, au lieu de leur laisser place.",
+      "ch": "Proverbes 9:8 : la reprise est reçue différemment par le railleur et le sage.",
+      "auj": "Qui as-tu évité parce que son avis risquait de contredire le tien ?"
+    },
+    "13": {
+      "c": "Que dit le visage ? Il peut traduire la joie, comme l’abattement peut accompagner la peine; ce n’est pas un diagnostic posé à partir d’une expression.",
+      "ch": "Proverbes 14:13 : le rire peut aussi cacher une peine.",
+      "auj": "Quelle question réelle poserais-tu à quelqu’un qui a l’air triste, au lieu de lui prescrire de sourire ?"
+    },
+    "14": {
+      "c": "Pourquoi opposer chercher et se repaître ? L’esprit discernant poursuit un savoir qu’il n’a pas encore, tandis que l’autre se nourrit de ce qui l’égare.",
+      "ch": "Proverbes 18:15 : l’esprit avisé acquiert de la connaissance.",
+      "auj": "Quel sujet mériterait une source sérieuse plutôt qu’une série de réactions rapides ?"
+    },
+    "15": {
+      "c": "La joie dépend-elle seulement de la volonté ? Le proverbe contraste des journées pesantes et un cœur heureux par une image de fête, sans demander aux affligés de nier leur situation.",
+      "ch": "Romains 12:15 : accompagner ceux qui pleurent.",
+      "auj": "Quel repas partagé pourrait soulager un peu une journée difficile sans en effacer la réalité ?"
+    },
+    "16": {
+      "c": "Quel prix le trésor peut-il cacher ? Le trouble qui l’accompagne; « mieux vaut » compare ici deux manières de vivre.",
+      "ch": "Proverbes 16:8 : mieux vaut peu gagné justement.",
+      "auj": "Quel gain serait insuffisant pour compenser le trouble qu’il créerait chez toi ?"
+    },
+    "17": {
+      "c": "Pourquoi comparer deux repas ? Leur valeur réelle dépend de la relation à table plus que de leur prix.",
+      "ch": "Proverbes 17:1 : une bouchée paisible vaut mieux qu’un festin querelleur.",
+      "auj": "Que peux-tu simplifier dans un repas pour donner plus de temps à l’accueil ?"
+    },
+    "18": {
+      "c": "Que change une personne patiente ? Elle évite d’ajouter une provocation à la dispute; la sécurité peut toutefois exiger d’en sortir.",
+      "ch": "Proverbes 15:1 : une réponse douce peut détourner la fureur.",
+      "auj": "Quel désaccord peux-tu reporter jusqu’à ce que les personnes soient capables de s’écouter ?"
+    },
+    "19": {
+      "c": "Pourquoi ce chemin est-il difficile ? Le report constant laisse s’accumuler des obstacles; le texte ne traite pas la fatigue ou l’incapacité de paresse.",
+      "ch": "Proverbes 6:6–8 : la fourmi illustre la préparation.",
+      "auj": "Quelle petite tâche peux-tu faire maintenant pour éviter trois démarches plus tard ?"
+    },
+    "20": {
+      "c": "Pourquoi finir par la mère ? L’autre moitié en fait ressortir le mépris; la sagesse affecte les deux relations, sans exiger de tolérer la maltraitance.",
+      "ch": "Exode 20:12 : le père et la mère sont nommés ensemble.",
+      "auj": "Quelle parole respectueuse peux-tu dire sans céder une limite nécessaire ?"
+    },
+    "21": {
+      "c": "Le plaisir suffit-il à orienter ? Non, un choix peut amuser et détourner; le discernement cherche où conduit le pas suivant.",
+      "ch": "Proverbes 14:12 : un chemin séduisant peut mal finir.",
+      "auj": "Quel comportement plaisant mérite d’être jugé aussi par son effet sur les autres ?"
+    },
+    "22": {
+      "c": "Pourquoi délibérer à plusieurs ? Des avis différents mettent au jour ce qu’une personne seule oublie, sans garantir tout résultat.",
+      "ch": "Proverbes 11:14 : la délibération soutient la sécurité.",
+      "auj": "Quelles deux compétences distinctes consulterais-tu avant une décision complexe ?"
+    },
+    "23": {
+      "c": "Qu’ajoute le bon moment ? La même idée peut aider ou blesser selon la disponibilité de celui qui l’entend.",
+      "ch": "Proverbes 25:11 : la parole bien placée est précieuse.",
+      "auj": "Quel message gagnerait à attendre que son destinataire ait le temps de l’entendre ?"
+    },
+    "24": {
+      "c": "Que dit le contraste haut-bas ? Le chemin sage éloigne de ce qui mène au séjour des morts; ce n’est pas une carte de l’au-delà.",
+      "ch": "Proverbes 14:27 : la révérence détourne des pièges de mort.",
+      "auj": "Quel trajet de décision te rapprocherait concrètement de la sécurité ?"
+    },
+    "25": {
+      "c": "Pourquoi Dieu affermit-il une borne ? Le repère matériel protège le bien d’une personne exposée aux abus de pouvoir.",
+      "ch": "Proverbes 23:10–11 : ne pas déplacer la borne des orphelins.",
+      "auj": "Quelle limite de propriété ou quel document peux-tu aider quelqu’un à faire respecter ?"
+    },
+    "26": {
+      "c": "Le joli discours suffit-il ? La douceur est associée à la pureté; elle contraste avec le projet malveillant, pas avec toute parole franche.",
+      "ch": "Éphésiens 4:15 : dire la vérité dans l’amour.",
+      "auj": "Comment dire une chose nécessaire sans mêler à tes mots une intention de blesser ?"
+    },
+    "27": {
+      "c": "Tout cadeau est-il interdit ? Dans ce contraste avec le gain avide, il s’agit de présents qui achètent la faveur ou faussent une décision.",
+      "ch": "Exode 23:8 : un pot-de-vin fausse le jugement.",
+      "auj": "Quel avantage personnel devrais-tu déclarer ou refuser avant de décider pour autrui ?"
+    },
+    "28": {
+      "c": "Qu’est-ce qui précède une réponse juste ? Un temps de réflexion, à l’opposé de la parole qui se déverse.",
+      "ch": "Jacques 1:19 : être prompt à écouter et lent à parler.",
+      "auj": "Quelle première réponse peux-tu retenir le temps de reformuler ce que l’autre a dit ?"
+    },
+    "29": {
+      "c": "L’écoute signifie-t-elle obtenir tout ce qu’on demande ? Non, la maxime oppose une prière entendue à la distance du mal, sans fixer le contenu de la réponse.",
+      "ch": "Psaume 34:16–19 : Dieu entend les justes qui sont pourtant en détresse.",
+      "auj": "Quelle demande peux-tu confier à Dieu sans décider toi-même de sa réponse ?"
+    },
+    "30": {
+      "c": "Que signifie fortifier les membres ? L’image rend sensible l’effet d’une nouvelle encourageante; elle ne remplace pas un soin médical.",
+      "ch": "Ésaïe 52:7 : le porteur de bonnes nouvelles est accueilli avec joie.",
+      "auj": "Quelle bonne nouvelle vérifiée peux-tu transmettre à celui qui attendait des nouvelles ?"
+    },
+    "31": {
+      "c": "Toute critique vaut-elle écoute ? Le proverbe qualifie la correction par son effet : elle conduit à la vie, non à la honte stérile.",
+      "ch": "Proverbes 12:1 : accepter l’instruction favorise la connaissance.",
+      "auj": "Quel indice te permet de distinguer une remarque utile d’une parole qui rabaisse ?"
+    },
+    "32": {
+      "c": "Pourquoi refuser un conseil peut-il nuire à soi-même ? Une correction fondée transmet un discernement dont on se prive en l’ignorant.",
+      "ch": "Proverbes 19:20 : écouter sert à devenir sage par la suite.",
+      "auj": "Quel retour précis pourrais-tu tester avant de conclure qu’il ne t’apprend rien ?"
+    },
+    "33": {
+      "c": "Quel ordre met le proverbe en avant ? Apprendre dans la révérence et reconnaître ses limites avant de chercher les honneurs.",
+      "ch": "Jacques 4:10 : s’humilier devant le Seigneur plutôt que se hausser soi-même.",
+      "auj": "Quelle erreur peux-tu reconnaître avant de demander qu’on reconnaisse tes réussites ?"
+    }
+  },
+  "16": {
+    "1": {
+      "c": "Que contrôle une personne ? Elle peut préparer son propos; le proverbe rapporte à Dieu la réponse qui finit par sortir, sans mettre chaque mot humain dans sa bouche.",
+      "ch": "Proverbes 16:9 : le projet humain et la conduite divine sont distingués.",
+      "auj": "Quelle conversation peux-tu préparer sans chercher à en commander l’issue ?"
+    },
+    "2": {
+      "c": "Pourquoi peser les esprits ? Notre propre jugement nous avantage; Dieu évalue les motivations qu’on ne mesure pas soi-même.",
+      "ch": "1 Samuel 16:7 : Dieu regarde au cœur.",
+      "auj": "Quelle raison moins flatteuse pourrait aussi expliquer ta décision ?"
+    },
+    "3": {
+      "c": "Confier une œuvre garantit-il de la réussir comme prévu ? L’image invite à la placer devant Dieu pour qu’il établisse le projet, pas à lui imposer le résultat.",
+      "ch": "Psaume 37:5 : confier sa voie à Dieu.",
+      "auj": "Quel élément de ton projet serais-tu prêt à revoir après l’avoir confié à Dieu ?"
+    },
+    "4": {
+      "c": "Dieu pousse-t-il quelqu’un à faire le mal ? La maxime affirme que même le malfaiteur rencontre un jour de reddition; elle ne dit pas que Dieu commande son acte.",
+      "ch": "Jacques 1:13 : Dieu ne tente personne au mal.",
+      "auj": "Quelle responsabilité peux-tu nommer sans faire passer le mauvais choix de quelqu’un pour une obligation divine ?"
+    },
+    "5": {
+      "c": "Quel orgueil vise le proverbe ? Celui qui se place au-dessus des autres et pense échapper aux suites de sa conduite.",
+      "ch": "Proverbes 16:18 : l’orgueil précède la chute.",
+      "auj": "Quel contrôle accepterais-tu sur une décision qui dépend normalement de toi seul ?"
+    },
+    "6": {
+      "c": "La formule explique-t-elle tout le pardon ? Elle associe l’effacement de la faute à la bonté fidèle et le respect de Dieu au détournement du mal, sans vendre le pardon.",
+      "ch": "Proverbes 28:13 : confesser et délaisser la faute.",
+      "auj": "Quelle mesure te ferait passer d’une demande de pardon à un changement durable ?"
+    },
+    "7": {
+      "c": "Toute opposition prouve-t-elle qu’on déplaît à Dieu ? Non, la maxime célèbre la paix rendue possible; d’autres textes gardent place pour la persécution injuste.",
+      "ch": "Matthieu 5:10 : Jésus appelle heureux des personnes persécutées pour la justice.",
+      "auj": "Quel geste de paix reste possible sans que tu te charges de la réaction de l’autre ?"
+    },
+    "8": {
+      "c": "À quoi comparer le revenu ? À la manière dont on le reçoit : un gain élevé ne compense pas une injustice.",
+      "ch": "Proverbes 15:16 : un trésor ne compense pas le trouble.",
+      "auj": "Quel revenu refuserais-tu s’il fallait en cacher le coût à une autre personne ?"
+    },
+    "9": {
+      "c": "Le proverbe décourage-t-il de prévoir ? Il reconnaît la réflexion humaine et distingue la voie imaginée des pas effectivement établis.",
+      "ch": "Jacques 4:13–15 : prévoir sans prétendre maîtriser demain.",
+      "auj": "Quelle marge prévoirais-tu si ton projet devait avancer autrement que prévu ?"
+    },
+    "10": {
+      "c": "Pourquoi comparer la parole royale à un oracle ? Elle porte une autorité décisive; la seconde ligne exige qu’elle ne trahisse pas la justice, non qu’elle soit infaillible.",
+      "ch": "Deutéronome 17:18–20 : le roi lui-même est soumis à l’instruction.",
+      "auj": "Quelle vérification devrait précéder une décision ayant un effet important sur autrui ?"
+    },
+    "11": {
+      "c": "Pourquoi Dieu est-il nommé dans une transaction ? Une mesure honnête relève de la justice, même sur un petit marché.",
+      "ch": "Lévitique 19:35–36 : employer de justes mesures.",
+      "auj": "Quel contrôle permettrait de vérifier que tu appliques le même calcul à chacun ?"
+    },
+    "12": {
+      "c": "Est-ce un portrait de tous les rois ? Non, le proverbe de cour donne la justice comme fondement légitime du pouvoir.",
+      "ch": "Proverbes 29:14 : bien juger le pauvre affermit le trône.",
+      "auj": "Quelle règle rendrait plus durable la confiance dans une autorité dont tu dépends ?"
+    },
+    "13": {
+      "c": "Quel conseil un bon roi apprécie-t-il ? Une parole honnête au lieu d’une flatterie calculée; la maxime décrit un idéal de cour.",
+      "ch": "Proverbes 28:23 : la reprise vaut mieux que la flatterie.",
+      "auj": "Quel fait difficile à entendre faudrait-il pourtant dire avant qu’une décision soit prise ?"
+    },
+    "14": {
+      "c": "Pourquoi est-elle grave ? Le pouvoir du roi rend sa colère lourde de conséquences; le sage cherche à l’apaiser, sans rendre les victimes responsables.",
+      "ch": "Proverbes 19:12 : la colère royale est figurée comme redoutable.",
+      "auj": "Quel recours sûr utiliserais-tu si la colère d’une autorité devenait menaçante ?"
+    },
+    "15": {
+      "c": "Pourquoi cette pluie est-elle bienvenue ? Elle soutient la récolte; l’image montre combien une faveur royale pouvait changer les conditions de vie.",
+      "ch": "Joël 2:23 : la pluie en saison est présentée comme un bien.",
+      "auj": "Quelle décision favorable peux-tu prendre assez tôt pour qu’elle aide vraiment quelqu’un ?"
+    },
+    "16": {
+      "c": "Que compare-t-on à l’or ? Un discernement qui s’acquiert et oriente l’usage des biens; le proverbe le préfère au métal précieux.",
+      "ch": "Proverbes 8:10–11 : l’instruction est préférable à l’argent.",
+      "auj": "Quel apprentissage vaut davantage cette semaine qu’un achat que tu envisageais ?"
+    },
+    "17": {
+      "c": "Comment garde-t-on sa vie ? En surveillant sa conduite et en quittant ce qui fait du tort, non en se croyant hors d’atteinte.",
+      "ch": "Proverbes 4:26–27 : examiner son chemin et détourner le pied du mal.",
+      "auj": "De quelle conduite nuisible pourrais-tu t’écarter avant qu’elle devienne habituelle ?"
+    },
+    "18": {
+      "c": "Pourquoi parler de ce qui précède ? Le proverbe relie une attitude à une chute possible, sans traiter toute chute comme preuve d’orgueil.",
+      "ch": "Proverbes 18:12 : l’orgueil précède également la ruine.",
+      "auj": "Quel signe montrerait que ton assurance t’empêche d’entendre une alerte utile ?"
+    },
+    "19": {
+      "c": "Quel choix oppose le proverbe au gain ? Mieux vaut la compagnie modeste que l’avantage partagé avec des arrogants.",
+      "ch": "Proverbes 15:16 : une possession moindre peut être préférable.",
+      "auj": "Quel bénéfice ne vaut pas de rejoindre un groupe qui humilie les autres ?"
+    },
+    "20": {
+      "c": "Faut-il choisir entre réfléchir et faire confiance ? Le proverbe salue à la fois l’attention à une parole ou une affaire et la confiance en Dieu.",
+      "ch": "Proverbes 3:5–6 : la confiance oriente le chemin.",
+      "auj": "Quelle question examinerais-tu honnêtement avant de confier ta décision à Dieu ?"
+    },
+    "21": {
+      "c": "Pourquoi la manière d’enseigner compte-t-elle ? Un propos doux favorise l’apprentissage; le sens ne doit pas être dilué pour autant.",
+      "ch": "Proverbes 15:2 : la langue sage facilite l’accueil du savoir.",
+      "auj": "Quel exemple simple permettrait de faire comprendre une vérité difficile sans rabaisser ?"
+    },
+    "22": {
+      "c": "D’où vient l’effet du discernement ? Il soutient la vie de qui l’exerce; à l’opposé, la folie devient sa propre correction douloureuse.",
+      "ch": "Proverbes 13:14 : l’enseignement sage aide à éviter les pièges.",
+      "auj": "Quelle expérience pénible peux-tu convertir en conseil concret pour l’avenir ?"
+    },
+    "23": {
+      "c": "D’où la bouche tient-elle sa sagesse ? Le jugement intérieur forme le propos et le rend capable d’instruire.",
+      "ch": "Luc 6:45 : la bouche parle de l’abondance du cœur.",
+      "auj": "Quelle idée dois-tu clarifier pour qu’une explication soit utile à l’autre ?"
+    },
+    "24": {
+      "c": "S’agit-il d’un remède médical ? Le miel figure l’effet nourrissant de paroles bienveillantes sur une personne entière.",
+      "ch": "Proverbes 12:18 : la langue sage est image de guérison.",
+      "auj": "Quelle parole encourageante peux-tu rendre plus vraie en y ajoutant un détail observé ?"
+    },
+    "25": {
+      "c": "Pourquoi retrouver presque la même maxime ? Sa répétition rappelle que l’impression initiale et l’issue réelle sont deux tests différents.",
+      "ch": "Proverbes 14:12 : même avertissement sur une voie trompeuse.",
+      "auj": "Quel scénario défavorable veux-tu examiner avant de suivre une option qui semble évidente ?"
+    },
+    "26": {
+      "c": "Pourquoi la bouche pousse-t-elle au travail ? Elle figure l’appétit qui motive le travailleur, sans définir sa valeur.",
+      "ch": "Ecclésiaste 6:7, travail et appétit.",
+      "auj": "Quelle nécessité concrète me motive dans mon travail ?"
+    },
+    "27": {
+      "c": "Que dénonce l’image des lèvres en feu ? Des paroles qui aggravent le tort préparé par celui qui les prononce.",
+      "ch": "Jacques 3:6, la langue comparée au feu.",
+      "auj": "Quel propos destructeur puis-je refuser de répéter ?"
+    },
+    "28": {
+      "c": "Que produit le rapporteur ? Ses récits mettent une distance entre des amis qui auraient pu se parler directement.",
+      "ch": "Proverbes 26:20, la dispute décroît sans rapporteur.",
+      "auj": "Puis-je orienter deux amis vers une discussion à laquelle ils consentent ?"
+    },
+    "29": {
+      "c": "Pourquoi la violence commence-t-elle ici par une invitation ? Le prochain est attiré vers un mauvais choix avant d’en mesurer les suites.",
+      "ch": "Proverbes 1:10, résister à une invitation nuisible.",
+      "auj": "Quelle invitation ai-je besoin de refuser malgré la pression du groupe ?"
+    },
+    "30": {
+      "c": "Les gestes suffisent-ils pour accuser quelqu’un ? Non, le portrait met en scène un projet délibéré ; il ne donne pas une méthode de lecture des visages.",
+      "ch": "Proverbes 6:12–14, gestes et projet mauvais associés.",
+      "auj": "Quels faits puis-je vérifier au lieu de tirer une conclusion d’un regard ?"
+    },
+    "31": {
+      "c": "Que distingue la couronne ? La métaphore honore une longue vie sur le chemin de la justice, sans certifier la conduite de toute personne âgée.",
+      "ch": "Lévitique 19:32, respect dû à la personne âgée.",
+      "auj": "Quelle personne âgée puis-je inviter à transmettre une expérience ?"
+    },
+    "32": {
+      "c": "Quelle force est supérieure ? Réguler sa propre colère vaut davantage que gagner contre d’autres.",
+      "ch": "Jacques 1:19–20, être lent à se mettre en colère.",
+      "auj": "Quel signe m’invitera à faire une pause avant de répondre ?"
+    },
+    "33": {
+      "c": "Que rappelle l’ancien tirage ? L’issue échappe à celui qui jette le sort ; le texte n’invite pas à deviner Dieu par le hasard.",
+      "ch": "Actes 1:24–26, tirage dans une circonstance précise.",
+      "auj": "Sur quels critères fiables puis-je fonder un choix dont l’issue reste incertaine ?"
+    }
+  },
+  "17": {
+    "1": {
+      "c": "Que préfère le proverbe ? Un repas modeste partagé paisiblement plutôt qu’une table riche où l’on se dispute.",
+      "ch": "Proverbes 15:17, un plat simple avec de l’amour.",
+      "auj": "Quel conflit puis-je éviter de porter à table aujourd’hui ?"
+    },
+    "2": {
+      "c": "Qu’est-ce qui renverse les rangs ? Un serviteur compétent reçoit la responsabilité et une part là où un fils déçoit ; le texte ne cautionne pas la servitude.",
+      "ch": "Genèse 24:2, un serviteur gère les biens d’Abraham.",
+      "auj": "Quelle compétence mérite reconnaissance chez quelqu’un sans titre ?"
+    },
+    "3": {
+      "c": "Que compare-t-on au creuset ? Dieu examine les dispositions que le regard humain ne voit pas.",
+      "ch": "1 Samuel 16:7, Dieu regarde au cœur.",
+      "auj": "Quelle intention réelle puis-je examiner avant de rendre un service ?"
+    },
+    "4": {
+      "c": "Pourquoi parler de celui qui écoute ? Le mensonge trouve un soutien chez les personnes disposées à l’accueillir.",
+      "ch": "Proverbes 29:12, l’écoute des mensonges déforme un entourage.",
+      "auj": "Quelle source puis-je vérifier avant de donner du crédit à une rumeur ?"
+    },
+    "5": {
+      "c": "Qui est offensé par la moquerie ? Le Créateur de cette personne, dont la dignité ne dépend pas de ses ressources.",
+      "ch": "Proverbes 14:31, opprimer le pauvre outrage son Créateur.",
+      "auj": "Que puis-je dire si quelqu’un ridiculise une personne faute d’argent ?"
+    },
+    "6": {
+      "c": "Que représente la couronne ? La joie et l’honneur entre générations, sans exiger d’avoir des descendants pour avoir de la valeur.",
+      "ch": "Psaume 78:4, raconter aux générations suivantes.",
+      "auj": "Quel souvenir utile puis-je partager avec un enfant ?"
+    },
+    "7": {
+      "c": "Pourquoi le mensonge choque-t-il davantage chez un noble ? L’autorité rend la parole trompeuse plus lourde de conséquences.",
+      "ch": "Éphésiens 4:25, dire la vérité à son prochain.",
+      "auj": "Quelle information dois-je rectifier parce que les autres se fient à moi ?"
+    },
+    "8": {
+      "c": "Le texte recommande-t-il la corruption ? Non, il décrit le pouvoir apparent du cadeau intéressé ; 17:23 condamne son effet sur la justice.",
+      "ch": "Proverbes 17:23, le cadeau secret fausse le jugement.",
+      "auj": "Quel avantage devrais-je déclarer avant une décision qui doit rester impartiale ?"
+    },
+    "9": {
+      "c": "Couvrir une faute signifie-t-il dissimuler un abus ? Non : le proverbe oppose la retenue à la répétition publique d’une offense, sans supprimer protection ni responsabilité.",
+      "ch": "Matthieu 18:15, parler directement dans un conflit ordinaire.",
+      "auj": "Quel petit tort déjà traité puis-je cesser de raconter ?"
+    },
+    "10": {
+      "c": "Que vaut un reproche pour qui écoute ? Il peut suffire à provoquer un changement ; la comparaison n’autorise pas les coups.",
+      "ch": "Proverbes 15:31, écouter une réprimande constructive.",
+      "auj": "Quel retour précis mérite que j’y réfléchisse avant de répondre ?"
+    },
+    "11": {
+      "c": "Quel enchaînement observe le texte ? Une opposition entretenue peut attirer une réponse dure ; ce n’est ni une règle universelle ni une invitation à punir.",
+      "ch": "Proverbes 29:1, résister à toute correction rend fragile.",
+      "auj": "Dans quel désaccord puis-je reconnaître ma part avant l’escalade ?"
+    },
+    "12": {
+      "c": "Pourquoi la comparaison paraît-elle excessive ? Elle fait sentir le danger d’une conduite irréfléchie au moment où elle se déchaîne.",
+      "ch": "Proverbes 14:7, prendre de la distance avec les paroles insensées.",
+      "auj": "Quelle discussion dois-je remettre à un moment plus sûr et plus calme ?"
+    },
+    "13": {
+      "c": "Que détruit l’ingratitude qui fait du tort ? Elle installe une logique nuisible jusque dans la maison, sans prédire toutes les épreuves familiales.",
+      "ch": "Romains 12:17, ne rendre à personne le mal pour le mal.",
+      "auj": "Quel bien reçu puis-je reconnaître plutôt que le tenir pour acquis ?"
+    },
+    "14": {
+      "c": "Pourquoi l’eau sert-elle d’image ? Une querelle lancée devient plus difficile à contenir ; se retirer tôt n’empêche pas d’aborder le fond plus tard.",
+      "ch": "Proverbes 20:3, cesser la dispute est honorable.",
+      "auj": "Quelle phrase de pause puis-je employer avant qu’une discussion dégénère ?"
+    },
+    "15": {
+      "c": "Quelles injustices se répondent ? Excuser la faute et punir l’innocent déforment également le jugement.",
+      "ch": "Ésaïe 5:23, acquitter le coupable pour un avantage.",
+      "auj": "Quel fait dois-je contrôler avant de prendre parti entre deux personnes ?"
+    },
+    "16": {
+      "c": "Pourquoi l’argent ne suffit-il pas ? Acquérir la sagesse suppose un désir et une disponibilité que le paiement ne remplace pas.",
+      "ch": "Proverbes 4:7, faire de la sagesse une priorité.",
+      "auj": "Quelle pratique concrète suivra le prochain apprentissage que je finance ?"
+    },
+    "17": {
+      "c": "Quand l’amitié se montre-t-elle familiale ? Quand le malheur arrive et que l’ami reste présent au lieu de disparaître.",
+      "ch": "Job 2:11–13, les amis viennent s’asseoir avec Job.",
+      "auj": "Quel rendez-vous puis-je proposer à un ami qui traverse une difficulté ?"
+    },
+    "18": {
+      "c": "Quel type d’engagement demande discernement ? Porter la dette d’autrui peut dépasser ses moyens ; le verset ne condamne pas toute forme d’aide.",
+      "ch": "Proverbes 22:26–27, vérifier ce qu’une garantie risque de coûter.",
+      "auj": "Quelle limite dois-je poser avant de promettre une aide financière ?"
+    },
+    "19": {
+      "c": "Quel lien unit querelle et porte haute ? La recherche du conflit et, selon une lecture de l’image, l’affichage orgueilleux exposent à la rupture.",
+      "ch": "Proverbes 16:18, l’orgueil précède la chute.",
+      "auj": "Quel désaccord puis-je traiter sans chercher à impressionner les témoins ?"
+    },
+    "20": {
+      "c": "Quels deux niveaux se rejoignent ? Une intention déloyale et une parole déformée rendent le bien difficile à trouver ; cela n’accuse pas ceux qui souffrent.",
+      "ch": "Proverbes 4:23–24, veiller sur cœur et bouche.",
+      "auj": "Quel arrangement gagnerait à être dit franchement plutôt que présenté à moitié ?"
+    },
+    "21": {
+      "c": "Que décrit ce portrait familial ? Le chagrin provoqué par la conduite d’un enfant, pas une culpabilité transmise aux parents.",
+      "ch": "Proverbes 10:1, conduites et joie ou tristesse parentale.",
+      "auj": "Quel soutien puis-je offrir à un parent inquiet sans lui attribuer la faute ?"
+    },
+    "22": {
+      "c": "La joie est-elle un traitement suffisant ? Non, le proverbe met en image l’effet du moral sur la vitalité sans blâmer celui qui souffre.",
+      "ch": "Proverbes 12:25, une bonne parole peut réjouir le cœur.",
+      "auj": "Quelle présence bienveillante ou quelle aide puis-je demander cette semaine ?"
+    },
+    "23": {
+      "c": "Comment le cadeau fausse-t-il la justice ? Un avantage clandestin influence la personne chargée de juger.",
+      "ch": "Exode 23:8, le présent aveugle le discernement.",
+      "auj": "Quel avantage dois-je refuser ou déclarer avant de trancher une décision ?"
+    },
+    "24": {
+      "c": "Pourquoi opposer ce qui est devant soi au bout du monde ? Le sage prête attention à ce qui demande réponse ici ; l’autre regard se disperse.",
+      "ch": "Luc 10:41–42, distinguer l’essentiel au milieu de plusieurs préoccupations.",
+      "auj": "Quelle priorité proche puis-je traiter avant de multiplier les projets ?"
+    },
+    "25": {
+      "c": "Pourquoi nommer aussi la mère ? Le proverbe ne réduit pas les conséquences d’une conduite au seul père ; il entend plusieurs proches.",
+      "ch": "Proverbes 23:25, père et mère nommés dans la joie.",
+      "auj": "Quel proche dont on parle peu puis-je écouter dans une difficulté familiale ?"
+    },
+    "26": {
+      "c": "Qu’interdit la maxime ? User de son pouvoir pour sanctionner une personne à cause de sa droiture.",
+      "ch": "Exode 23:7, ne pas faire périr l’innocent et le juste.",
+      "auj": "Qui risque une sanction pour avoir dit vrai et quel soutien légitime puis-je offrir ?"
+    },
+    "27": {
+      "c": "Pourquoi retenir certains mots ? La capacité de différer la réponse révèle ici un discernement plutôt qu’une ignorance.",
+      "ch": "Proverbes 10:19, limiter ses lèvres avec prudence.",
+      "auj": "Quel mot puis-je retirer d’un message avant de l’envoyer ?"
+    },
+    "28": {
+      "c": "Le silence rend-il automatiquement sage ? Non, il empêche parfois d’exposer trop vite son manque de discernement ; le verbe parle de perception.",
+      "ch": "Ecclésiaste 3:7, reconnaître le temps de se taire.",
+      "auj": "Dans quelle conversation puis-je d’abord écouter au lieu de chercher à paraître savant ?"
+    }
+  },
+  "18": {
+    "1": {
+      "c": "Le texte condamne-t-il la solitude ? Il dépeint plutôt le refus intéressé de tout conseil, à distinguer du repos ou de la protection nécessaire.",
+      "ch": "Proverbes 15:22, des conseils aident les projets.",
+      "auj": "À qui puis-je demander un avis que je n’aurais pas spontanément choisi ?"
+    },
+    "2": {
+      "c": "Quel plaisir freine l’apprentissage ? Vouloir seulement exposer sa pensée plutôt que comprendre.",
+      "ch": "Jacques 1:19, écouter avant de parler.",
+      "auj": "Quelle question puis-je poser avant de donner mon avis ?"
+    },
+    "3": {
+      "c": "Qu’est-ce qui accompagne la conduite mauvaise ? Le mépris et le déshonneur se propagent ; la honte ressentie n’est pas à elle seule une preuve de faute.",
+      "ch": "Proverbes 11:2, contraste entre orgueil, honte et humilité.",
+      "auj": "Quel commentaire méprisant puis-je remplacer par un fait vérifiable ?"
+    },
+    "4": {
+      "c": "Pourquoi deux images d’eau ? La parole humaine peut être difficile à sonder ; la sagesse, elle, est figurée comme une source jaillissante.",
+      "ch": "Proverbes 20:5, le conseil est comme une eau profonde.",
+      "auj": "Quelle question aiderait à faire ressortir une parole utile chez quelqu’un ?"
+    },
+    "5": {
+      "c": "Quel biais est dénoncé ? Favoriser une partie au point de priver l’autre d’une décision juste.",
+      "ch": "Lévitique 19:15, juger sans favoritisme.",
+      "auj": "Quel critère identique puis-je appliquer aux deux personnes avant de décider ?"
+    },
+    "6": {
+      "c": "Que décrit la maxime ? Une parole irréfléchie peut provoquer une escalade, mais elle ne rend jamais son auteur responsable des violences qu’il subit.",
+      "ch": "Proverbes 15:1, la réponse douce peut détourner la colère.",
+      "auj": "Comment puis-je sortir d’un échange dès qu’il devient menaçant ?"
+    },
+    "7": {
+      "c": "À qui les paroles nuisent-elles aussi ? À celui qui les prononce quand elles le rendent prisonnier de ses propres affirmations.",
+      "ch": "Proverbes 6:2, être pris par ses propres paroles.",
+      "auj": "Quel engagement verbal ai-je besoin de clarifier avant qu’il soit mal compris ?"
+    },
+    "8": {
+      "c": "Pourquoi une rumeur ressemble-t-elle à une friandise ? Son attrait immédiat fait oublier qu’elle s’installe profondément dans la mémoire.",
+      "ch": "Proverbes 26:22, même image reprise.",
+      "auj": "Quel détail séduisant mais non vérifié puis-je refuser de transmettre ?"
+    },
+    "9": {
+      "c": "Pourquoi rapprocher négligence et destruction ? Un travail laissé sans soin peut compromettre l’effort commun ; la fatigue ou l’incapacité ne sont pas un défaut moral.",
+      "ch": "Ecclésiaste 10:18, défaut d’entretien et maison qui se dégrade.",
+      "auj": "Quelle tâche importante dois-je terminer ou transmettre clairement ?"
+    },
+    "10": {
+      "c": "Que représente la tour ? La protection trouvée en se tournant vers Dieu, non une garantie de sécurité physique quelles que soient les circonstances.",
+      "ch": "Psaume 61:4, Dieu figuré par une tour protectrice.",
+      "auj": "Quelle prière et quelle démarche de protection puis-je associer ?"
+    },
+    "11": {
+      "c": "Que précise cette expression ? L’argent protège de certains risques, mais la muraille imprenable est dans le regard du riche.",
+      "ch": "1 Timothée 6:17, ne pas s’appuyer sur l’incertitude des richesses.",
+      "auj": "Quel risque mon argent ne peut-il pas résoudre seul ?"
+    },
+    "12": {
+      "c": "Quel ordre bouscule le proverbe ? L’honneur peut suivre une posture humble plutôt qu’un effort pour s’imposer.",
+      "ch": "Luc 14:10–11, chercher la première place est remis en question.",
+      "auj": "Où puis-je laisser une autre personne être reconnue en premier ?"
+    },
+    "13": {
+      "c": "Quelle erreur vient avant la réponse fausse ? Répondre avant de savoir ce que l’autre a réellement dit.",
+      "ch": "Proverbes 18:17, entendre aussi la partie adverse.",
+      "auj": "Quelle phrase de mon interlocuteur puis-je reformuler avant de répondre ?"
+    },
+    "14": {
+      "c": "Que fait la question finale ? Elle rend visible l’épuisement de celui dont les ressources intérieures faiblissent ; ce n’est pas un reproche.",
+      "ch": "1 Rois 19:5–8, Élie reçoit du repos et de la nourriture.",
+      "auj": "Quelle aide précise puis-je demander, ou proposer, sans exiger d’effort de plus ?"
+    },
+    "15": {
+      "c": "Que fait l’oreille sage ? Elle cherche du savoir au lieu de se satisfaire de ce qu’elle sait.",
+      "ch": "Proverbes 1:5, le sage écoute et augmente son savoir.",
+      "auj": "Quel sujet puis-je explorer en écoutant quelqu’un de mieux renseigné ?"
+    },
+    "16": {
+      "c": "Que remarque le proverbe sur les relations ? Un cadeau peut faciliter un accès ; le constat ne justifie pas l’achat d’un traitement préférentiel.",
+      "ch": "Proverbes 17:23, les cadeaux ne doivent pas fausser la justice.",
+      "auj": "Quel moyen transparent puis-je utiliser pour demander un rendez-vous ?"
+    },
+    "17": {
+      "c": "Pourquoi le premier paraît-il juste ? Son récit est le seul entendu ; l’examen commence quand une autre version peut être confrontée aux faits.",
+      "ch": "Deutéronome 19:18, les juges enquêtent avec soin.",
+      "auj": "Quelle question manque-t-il avant que je valide un récit à charge ?"
+    },
+    "18": {
+      "c": "À quoi le lot servait-il ? À départager certains différends quand aucun camp ne cède ; le proverbe ne remplace pas l’examen d’un tort par le hasard.",
+      "ch": "Josué 18:10, le lot sert à répartir un territoire.",
+      "auj": "Dans quel choix sans enjeu de justice un ordre tiré au sort serait-il acceptable ?"
+    },
+    "19": {
+      "c": "Qu’est-ce qui ferme l’accès ? Une offense peut rendre un proche difficile à approcher ; aucun rapprochement ne doit être imposé.",
+      "ch": "Proverbes 17:9, entretenir l’offense divise des proches.",
+      "auj": "Si j’ai blessé quelqu’un, quelle réparation puis-je proposer sans exiger de réponse ?"
+    },
+    "20": {
+      "c": "Pourquoi assimiler les paroles à une récolte ? Nous vivons aussi des effets de ce que nous disons, au lieu de laisser à autrui toutes les conséquences.",
+      "ch": "Proverbes 12:14, être rassasié par le fruit de sa bouche.",
+      "auj": "Quelle phrase constructive pourrais-je semer dans une discussion difficile ?"
+    },
+    "21": {
+      "c": "Le langage est-il magique ? Non, avertir, mentir ou encourager peut avoir des conséquences humaines profondes.",
+      "ch": "Éphésiens 4:29, parler pour aider selon le besoin.",
+      "auj": "Quelle parole peut protéger quelqu’un aujourd’hui plutôt que l’exposer ?"
+    },
+    "22": {
+      "c": "Que célèbre la maxime ? Le bien d’une alliance conjugale heureuse, non une obligation de se marier ou la promesse de tout mariage.",
+      "ch": "Proverbes 19:14, discernement d’une épouse présenté comme un don.",
+      "auj": "Quelle qualité relationnelle puis-je cultiver sans la prendre pour acquise ?"
+    },
+    "23": {
+      "c": "Quel déséquilibre le texte rend-il audible ? Celui qui dépend d’une aide doit supplier tandis que la richesse donne parfois liberté de répondre brutalement.",
+      "ch": "Jacques 2:5–6, ne pas humilier les pauvres.",
+      "auj": "Comment puis-je répondre avec dignité à quelqu’un dont la demande dépend de moi ?"
+    },
+    "24": {
+      "c": "Que distingue la seconde ligne ? Un lien fidèle vaut mieux qu’un entourage nombreux ; la première ligne hébraïque est difficile et Segond souligne le risque de ces relations.",
+      "ch": "Proverbes 17:17, l’ami demeure dans l’épreuve.",
+      "auj": "Quel ami fiable puis-je remercier pour une présence concrète ?"
+    }
+  },
+  "19": {
+    "1": {
+      "c": "Que préfère le texte ? Une personne intègre même pauvre plutôt qu’une bouche tortueuse, sans faire de la pauvreté une qualité automatique.",
+      "ch": "Proverbes 28:6, parallèle explicite avec la richesse.",
+      "auj": "Quelle petite vérité puis-je garder même si elle me coûte un avantage ?"
+    },
+    "2": {
+      "c": "Pourquoi hâte et ignorance vont-elles ensemble ? Décider avant de s’informer expose à manquer le but.",
+      "ch": "Proverbes 21:5, la hâte peut mener au manque.",
+      "auj": "Quelle information me manque avant de dire oui ?"
+    },
+    "3": {
+      "c": "Quelle contradiction est dénoncée ? Quelqu’un peut rejeter sur Dieu la responsabilité de sa propre imprudence ; cela n’explique pas toute souffrance.",
+      "ch": "Jacques 1:13–14, ne pas rendre Dieu auteur de sa tentation.",
+      "auj": "Quelle décision m’appartient dans la difficulté que je rencontre ?"
+    },
+    "4": {
+      "c": "Le proverbe admire-t-il les liens attirés par l’argent ? Il observe une injustice sociale : le pauvre peut perdre ses relations quand il a le plus besoin d’elles.",
+      "ch": "Proverbes 19:7, retrait de proches et d’amis.",
+      "auj": "Qui puis-je inviter sans attendre qu’il ait les moyens de rendre l’invitation ?"
+    },
+    "5": {
+      "c": "Pourquoi distinguer faux témoignage et simple erreur ? Le témoignage donne du poids à des paroles capables de nuire à quelqu’un ; la maxime rappelle la responsabilité du témoin.",
+      "ch": "Exode 20:16, ne pas déposer faussement contre son prochain.",
+      "auj": "Quelle différence puis-je écrire entre ce que j’ai vu et ce que j’ai entendu ?"
+    },
+    "6": {
+      "c": "Pourquoi vient-on flatter ? Le proverbe remarque que la générosité peut attirer des personnes intéressées, sans accuser tous ceux qui reçoivent.",
+      "ch": "Luc 14:12–14, donner sans attendre de retour.",
+      "auj": "Quel don puis-je faire sans attendre faveur ni reconnaissance ?"
+    },
+    "7": {
+      "c": "Que révèle l’exagération « tous » ? L’ampleur de l’abandon social du pauvre, pas une loi sur toutes les familles. La fin hébraïque est difficile.",
+      "ch": "Job 19:13–14, Job déplore l’éloignement des proches.",
+      "auj": "Quelle personne isolée puis-je rappeler même si je ne peux pas résoudre son problème ?"
+    },
+    "8": {
+      "c": "Pourquoi aimer sa propre vie passe-t-il par le discernement ? Le proverbe décrit la sagesse comme un soin qu’on se porte, pas comme de la supériorité.",
+      "ch": "Proverbes 4:23, veiller sur son cœur.",
+      "auj": "Quelle minute de réflexion puis-je m’accorder avant une décision qui m’affecte ?"
+    },
+    "9": {
+      "c": "Que renforce ce second avertissement ? Le mensonge peut conduire à la ruine ; le verset ne permet pas de déduire la culpabilité de quelqu’un à partir de son malheur.",
+      "ch": "Proverbes 19:5, autre formulation du même avertissement.",
+      "auj": "Quel mensonge devrais-je corriger avant qu’il n’ait de plus grandes conséquences ?"
+    },
+    "10": {
+      "c": "Que reflète la seconde comparaison ? Une hiérarchie ancienne ; elle n’autorise pas l’esclavage et n’annule pas 17:2, où un serviteur compétent reçoit la responsabilité.",
+      "ch": "Proverbes 17:2, le discernement du serviteur change les places.",
+      "auj": "Puis-je évaluer l’aptitude de quelqu’un sans m’appuyer sur son rang ?"
+    },
+    "11": {
+      "c": "Oublier signifie-t-il nier un tort ? La formule invite à ne pas nourrir les affronts mineurs ; elle n’interdit ni de signaler un abus ni d’assurer sa sécurité.",
+      "ch": "Proverbes 16:32, maîtriser sa colère vaut mieux qu’imposer sa force.",
+      "auj": "Quel affront mineur puis-je laisser passer sans renoncer à une limite nécessaire ?"
+    },
+    "12": {
+      "c": "Pourquoi comparer la faveur à la rosée ? L’accord d’un roi peut donner de l’air, tandis que son courroux intimide ; la position du puissant compte.",
+      "ch": "Proverbes 16:15, la faveur royale comparée à la pluie.",
+      "auj": "Comme responsable, quel signe d’encouragement puis-je donner sans créer de favoritisme ?"
+    },
+    "13": {
+      "c": "Que fait sentir cette image ? L’usure d’un conflit répété au foyer ; le proverbe ne généralise pas aux femmes ni ne tolère l’intimidation.",
+      "ch": "Proverbes 27:15, même comparaison de l’eau qui goutte.",
+      "auj": "Quel sujet récurrent puis-je aborder à froid avec une règle d’écoute réciproque ?"
+    },
+    "14": {
+      "c": "Que ne peut-on pas transmettre comme un bien ? Le discernement d’une épouse est présenté comme un don, non comme quelque chose qui s’achète ou se possède.",
+      "ch": "Proverbes 31:26, une épouse parle avec sagesse.",
+      "auj": "Quel conseil judicieux reçu d’un proche puis-je reconnaître ouvertement ?"
+    },
+    "15": {
+      "c": "Quel danger l’image exprime-t-elle ? L’inaction choisie peut s’installer ; on ne déduit pas la paresse d’une fatigue ni d’une faim réelle.",
+      "ch": "Proverbes 6:10–11, l’accumulation de délais porte des conséquences.",
+      "auj": "Quelle petite tâche puis-je commencer en cinq minutes si j’en ai l’énergie ?"
+    },
+    "16": {
+      "c": "Quel lien unit conduite et vie ? Prendre au sérieux une instruction protectrice sert la vie ; le verset n’explique pas toute mort par la conduite.",
+      "ch": "Deutéronome 30:16, suivre la parole est associé à la vie.",
+      "auj": "Quelle instruction sage ai-je besoin de traduire en un geste aujourd’hui ?"
+    },
+    "17": {
+      "c": "Pourquoi appeler l’aide un prêt à Dieu ? Le don compte devant Dieu même si le bénéficiaire ne peut rien rendre ; ce n’est pas un placement à rendement garanti.",
+      "ch": "Matthieu 25:40, Jésus prend personnellement le soin donné aux petits.",
+      "auj": "Quel besoin puis-je soulager de façon respectueuse et sans réclamer de retour ?"
+    },
+    "18": {
+      "c": "Pourquoi corriger pendant qu’il y a de l’espoir ? L’éducation vise la croissance et comporte une limite explicite ; elle ne permet pas de faire violence à l’enfant.",
+      "ch": "Éphésiens 6:4, éduquer sans exaspérer.",
+      "auj": "Quelle règle claire puis-je expliquer et faire respecter sans menace ni humiliation ?"
+    },
+    "19": {
+      "c": "Pourquoi avertir celui qui intervient ? Effacer toujours les conséquences ne résout pas la colère répétée ; cela ne signifie pas abandonner une personne en danger.",
+      "ch": "Proverbes 22:24–25, prendre garde à la colère habituelle.",
+      "auj": "Quelle limite puis-je poser sans couvrir les conséquences d’un comportement agressif ?"
+    },
+    "20": {
+      "c": "Quand la sagesse mûrit-elle ? L’écoute d’aujourd’hui porte du fruit dans la suite de la vie, non par un seul déclic.",
+      "ch": "Proverbes 1:5, le sage continue d’apprendre.",
+      "auj": "Quel bon conseil puis-je mettre en pratique avant la semaine prochaine ?"
+    },
+    "21": {
+      "c": "Le texte interdit-il les projets ? Non, il oppose nos plans multiples au dessein divin qui demeure, sans prétendre révéler la raison de chaque contretemps.",
+      "ch": "Jacques 4:13–15, planifier sans se croire maître du lendemain.",
+      "auj": "Dans quel projet puis-je prévoir une solution de repli sans renoncer à agir ?"
+    },
+    "22": {
+      "c": "Quel contraste le verset établit-il ? Malgré une première ligne difficile, la seconde oppose la dignité du pauvre à la tromperie, plutôt qu’à la richesse.",
+      "ch": "Proverbes 19:1, intégrité préférée aux lèvres perverses.",
+      "auj": "Quel engagement modeste puis-je tenir au lieu de promettre plus pour plaire ?"
+    },
+    "23": {
+      "c": "Le respect de Dieu empêche-t-il tout malheur ? L’image du repos exprime la confiance d’une vie orientée vers Dieu, non une garantie ni un jugement sur les personnes éprouvées.",
+      "ch": "Job 1:1, l’intégrité de Job est établie avant son épreuve.",
+      "auj": "Quelle habitude peut soutenir ma confiance même les jours agités ?"
+    },
+    "24": {
+      "c": "Pourquoi une scène si exagérée ? Elle caricature un geste commencé sans être mené à terme ; ce n’est pas un portrait de toute personne qui manque d’énergie.",
+      "ch": "Proverbes 26:15, même scène reprise.",
+      "auj": "Quelle action ai-je presque terminée et puis-je achever aujourd’hui ?"
+    },
+    "25": {
+      "c": "Quel contraste porte le conseil ? L’insensé apprend parfois en voyant des conséquences, tandis que le sage écoute une reprise ; le cadre ancien ne légitime pas la violence éducative.",
+      "ch": "Proverbes 17:10, une parole touche celui qui sait écouter.",
+      "auj": "Quel retour puis-je écouter sans attendre que le problème s’aggrave ?"
+    },
+    "26": {
+      "c": "De quelle honte s’agit-il ? Le proverbe reproche à l’enfant devenu oppresseur le tort fait aux parents, non aux parents d’être maltraités.",
+      "ch": "Proverbes 28:24, ne pas nier le tort causé à ses parents.",
+      "auj": "Comment protéger un proche âgé contre une pression matérielle sans lui ôter sa voix ?"
+    },
+    "27": {
+      "c": "Le père recommande-t-il de ne plus apprendre ? Segond lit une mise en garde ironique : écouter sans cesser de s’égarer n’est pas apprendre réellement.",
+      "ch": "Jacques 1:22, mettre en pratique plutôt qu’écouter seulement.",
+      "auj": "Après le dernier conseil reçu, qu’ai-je changé de vérifiable ?"
+    },
+    "28": {
+      "c": "Comment un faux témoin se moque-t-il de la justice ? Il détourne la procédure de sa fonction en donnant du crédit au tort.",
+      "ch": "Proverbes 18:5, ne pas fausser le jugement.",
+      "auj": "Comment distinguer clairement un témoignage direct et une interprétation dans mon récit ?"
+    },
+    "29": {
+      "c": "Que met en garde cette conclusion ? Le mépris obstiné expose à des sanctions ; l’image ancienne ne donne pas une méthode pour punir aujourd’hui.",
+      "ch": "Proverbes 9:7–8, le moqueur résiste à la reprise.",
+      "auj": "Quel cadre non violent puis-je proposer face à des moqueries persistantes ?"
+    }
+  },
+  "20": {
+    "1": {
+      "c": "Pourquoi le vin est-il décrit comme s’il parlait ? La personnification met en scène ses effets sur le jugement et le comportement, sans stigmatiser la dépendance.",
+      "ch": "Éphésiens 5:18, mise en garde contre l’ivresse.",
+      "auj": "Quelle personne ou quelle ressource puis-je solliciter si je veux changer ma consommation ?"
+    },
+    "2": {
+      "c": "Que révèle le rugissement ? La peur dans un rapport de pouvoir ancien ; reconnaître un danger ne rend pas la personne menacée coupable.",
+      "ch": "Proverbes 19:12, autre image du pouvoir royal.",
+      "auj": "Quelle protection puis-je demander avant de signaler un abus d’autorité ?"
+    },
+    "3": {
+      "c": "Qu’est-ce qui donne de l’honneur ? Délaisser l’escalade plutôt que tenir à la victoire verbale ; cela ne demande pas de taire l’injustice.",
+      "ch": "Proverbes 17:14, quitter la dispute avant qu’elle ne s’envenime.",
+      "auj": "Dans quel débat puis-je arrêter l’escalade tout en formulant mon désaccord ?"
+    },
+    "4": {
+      "c": "Pourquoi opposer saison froide et récolte ? Certaines préparations ne peuvent plus être rattrapées lorsque vient le temps du résultat ; l’image n’explique pas toute précarité.",
+      "ch": "Ecclésiaste 11:4, de mauvaises conditions peuvent faire remettre au lendemain.",
+      "auj": "Quelle préparation utile puis-je faire avant que l’échéance n’arrive ?"
+    },
+    "5": {
+      "c": "Comment accéder à un dessein profond ? Le discernement fait émerger une pensée comme on tire de l’eau, sans prétendre lire l’esprit d’autrui.",
+      "ch": "Proverbes 18:13, répondre après avoir écouté.",
+      "auj": "Quelle question ouverte puis-je poser pour comprendre un choix surprenant ?"
+    },
+    "6": {
+      "c": "Que vaut l’autoportrait élogieux ? Moins que la fidélité réelle, difficile à trouver et observable dans les actes répétés.",
+      "ch": "Proverbes 25:19, danger de se fier à une personne peu fiable.",
+      "auj": "Quelle parole donnée dois-je honorer avant de parler de ma fiabilité ?"
+    },
+    "7": {
+      "c": "Que reçoivent les enfants ? Un exemple dont ils peuvent bénéficier, non une garantie de bonheur ni une conduite imposée.",
+      "ch": "Psaume 112:1–2, conduite juste et bien des descendants associés.",
+      "auj": "Quelle habitude honnête puis-je faire devant un enfant pour lui montrer comment m’y prendre ?"
+    },
+    "8": {
+      "c": "Quel roi est décrit ? L’idéal d’un roi qui examine et distingue le tort ; le regard n’est ni omniscience ni preuve suffisante.",
+      "ch": "1 Rois 3:9, Salomon demande du discernement pour juger.",
+      "auj": "Quel élément de preuve manque-t-il avant que je tranche une difficulté ?"
+    },
+    "9": {
+      "c": "Pourquoi poser la question sans donner de réponse ? Elle dégonfle la prétention à se déclarer irréprochable.",
+      "ch": "1 Jean 1:8–9, reconnaître ses fautes et demander pardon.",
+      "auj": "Quelle faute précise puis-je reconnaître sans me défendre d’abord ?"
+    },
+    "10": {
+      "c": "Quel usage est condamné ? Employer deux mesures censées être identiques pour obtenir un avantage ; l’épha mesure des denrées sèches.",
+      "ch": "Deutéronome 25:13–15, mêmes poids et mesures exigés.",
+      "auj": "Quels chiffres puis-je contrôler pour ne pas appliquer un double standard ?"
+    },
+    "11": {
+      "c": "Les actes d’un enfant fixent-ils son avenir ? Ils donnent des indices sur sa conduite actuelle ; il reste capable d’apprendre et de changer.",
+      "ch": "Matthieu 7:16, les fruits permettent d’évaluer une conduite.",
+      "auj": "Quel comportement précis puis-je corriger sans coller une étiquette à l’enfant ?"
+    },
+    "12": {
+      "c": "Pourquoi nommer audition et vision ensemble ? Le proverbe rend grâce pour des facultés de perception ; il n’évalue pas la valeur des personnes selon leurs capacités.",
+      "ch": "Exode 4:11, Dieu évoque diverses capacités humaines.",
+      "auj": "Quelle adaptation peut permettre à chacun de participer à notre échange ?"
+    },
+    "13": {
+      "c": "Le proverbe déconseille-t-il le repos nécessaire ? Il oppose l’assoupissement choisi à l’attention qui permet de subvenir à ses besoins, sans diagnostiquer la pauvreté.",
+      "ch": "Proverbes 24:33–34, avertissement par l’accumulation des délais.",
+      "auj": "Quelle tâche puis-je programmer au moment où j’ai le plus d’énergie ?"
+    },
+    "14": {
+      "c": "Pourquoi l’acheteur change-t-il de ton ? Il déprécie devant le vendeur ce dont il se vante ensuite ; le proverbe expose la parole opportuniste.",
+      "ch": "Lévitique 25:14, ne pas léser dans une transaction.",
+      "auj": "Comment formuler une offre honnête sans inventer des défauts au produit ?"
+    },
+    "15": {
+      "c": "Que trouve-t-on de plus précieux que les bijoux ? Des paroles qui font profiter d’un vrai savoir plutôt que seulement montrer la richesse.",
+      "ch": "Proverbes 8:10–11, la sagesse vaut mieux que des trésors.",
+      "auj": "Quel savoir utile puis-je transmettre gratuitement aujourd’hui ?"
+    },
+    "16": {
+      "c": "Que met en scène le gage ? Le risque de garantir imprudemment une dette dans un usage ancien ; la scène ne permet pas de dépouiller une personne ni de suspecter les étrangers.",
+      "ch": "Exode 22:26–27, rendre le vêtement nécessaire pris en gage.",
+      "auj": "Quelle conséquence dois-je comprendre avant d’accepter d’être garant ?"
+    },
+    "17": {
+      "c": "Pourquoi passer du goût doux à une bouche inconfortable ? Le profit du mensonge peut plaire d’abord puis se retourner contre son auteur.",
+      "ch": "Proverbes 9:17–18, le plaisir du secret cache ses suites.",
+      "auj": "Quel bénéfice immédiat ne vaut pas le coût d’une tromperie ?"
+    },
+    "18": {
+      "c": "Quel principe soutient les deux lignes ? Pour un enjeu sérieux, chercher conseil avant d’agir ; l’exemple ancien n’autorise pas à faire la guerre aujourd’hui.",
+      "ch": "Proverbes 15:22, les projets aboutissent avec des conseillers.",
+      "auj": "Qui peut tester mon raisonnement avant une décision importante ?"
+    },
+    "19": {
+      "c": "En quoi consiste le danger du bavardage ? Il transforme ce qui était confié en information publique. La confidentialité ne doit pas servir à cacher un danger.",
+      "ch": "Proverbes 11:13, la personne fidèle garde la confidence.",
+      "auj": "Quel détail privé dois-je retirer avant de partager une histoire ?"
+    },
+    "20": {
+      "c": "Que figure la lampe éteinte ? Une issue sombre pour celui qui traite ses parents avec malédiction ; honorer n’impose pas de subir leurs abus.",
+      "ch": "Exode 20:12, appel à honorer père et mère.",
+      "auj": "Quelle limite puis-je poser sans insultes à un parent avec qui le lien est difficile ?"
+    },
+    "21": {
+      "c": "Que met en garde la durée ? La précipitation ou l’avidité pour obtenir le patrimoine familial peut gâter sa suite ; ce n’est pas une condamnation de tout héritage rapide.",
+      "ch": "Proverbes 28:20, mise en garde contre l’empressement à s’enrichir.",
+      "auj": "Quelle discussion sur le partage dois-je laisser mûrir avant de signer ?"
+    },
+    "22": {
+      "c": "Que refuse la maxime ? La vengeance personnelle ; espérer en Dieu reste compatible avec demander protection et justice.",
+      "ch": "Romains 12:19, ne pas rendre justice par sa propre vengeance.",
+      "auj": "Quel recours pacifique puis-je entreprendre au lieu de rendre le mal ?"
+    },
+    "23": {
+      "c": "Pourquoi parler de la balance plutôt que de l’intention seule ? L’injustice peut se cacher dans l’outil de mesure ; il faut aussi vérifier le dispositif.",
+      "ch": "Proverbes 11:1, le poids juste plaît à Dieu.",
+      "auj": "Quel barème ou appareil devrais-je vérifier pour ne léser personne ?"
+    },
+    "24": {
+      "c": "Pourquoi finir par une question ? Le proverbe limite notre capacité à comprendre la route entière sans supprimer notre responsabilité pour le pas suivant.",
+      "ch": "Proverbes 16:9, cœur qui prévoit et Dieu qui dirige.",
+      "auj": "Quel pas raisonnable puis-je faire sans attendre de comprendre tout le parcours ?"
+    },
+    "25": {
+      "c": "Où se trouve le piège ? Consacrer ou promettre quelque chose et n’en examiner la portée qu’après ; l’ouverture hébraïque est difficile, mais l’ordre des actes est clair.",
+      "ch": "Ecclésiaste 5:4–5, ne pas promettre à la légère.",
+      "auj": "Quel engagement puis-je relire à tête reposée avant de donner ma parole ?"
+    },
+    "26": {
+      "c": "Que signifie le tri opéré par le roi ? Le langage imagé évoque la séparation du tort dans l’exercice de la justice ancienne ; il ne rend pas ses sanctions imitables.",
+      "ch": "Proverbes 20:8, le roi est présenté dans sa fonction de jugement.",
+      "auj": "Quelle procédure équitable puis-je suivre pour traiter un abus sans humiliations ?"
+    },
+    "27": {
+      "c": "Qu’éclaire la lampe ? Le souffle humain est présenté comme éclairant l’intérieur de la personne devant Dieu ; ce n’est pas une capacité à juger les secrets d’autrui.",
+      "ch": "Psaume 139:23–24, demander à Dieu d’examiner l’intérieur.",
+      "auj": "Quelle intention cachée puis-je nommer avant de prendre une décision ?"
+    }
+  }
+}

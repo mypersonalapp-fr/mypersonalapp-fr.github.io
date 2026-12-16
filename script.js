@@ -1694,25 +1694,39 @@ function etudeCharger(livre){
   }
   return etudeCache.get(livre);
 }
-function etudeAfficher(id, livre, chapitre, verset){
+const fondusVerset = new WeakMap();
+function fondreVerset(element){
+  if(!element || typeof element.animate !== 'function') return;
+  const enCours = fondusVerset.get(element);
+  if(enCours) enCours.cancel();
+  if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  fondusVerset.set(element, element.animate([{opacity:0.62},{opacity:1}], {duration:185,easing:'ease-out'}));
+}
+function etudeAfficher(id, livre, chapitre, verset, avecFondu = false){
   const cible = document.getElementById(id);
   if(!cible) return;
   const cle = livre+':'+chapitre+':'+verset;
   cible.dataset.etude = cle;
+  delete cible.dataset.erreur;
   cible.textContent = 'Chargement de l’étude…';
   etudeCharger(livre).then(data=>{
     if(cible.dataset.etude !== cle) return;
     const fiche = data?.[chapitre]?.[verset];
     if(!fiche){
       cible.textContent = 'Cette étude n’est pas encore publiée.';
+      if(avecFondu) fondreVerset(cible);
       return;
     }
     const enc = x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
     cible.innerHTML = '<div class="etude-question"><span>Question de lecture</span><strong>'+enc(fiche[0])+'</strong></div>'
       + fiche[1].map(([titre,texte])=>'<div class="etude-partie"><h3>'+enc(titre)+'</h3><p>'+lierRefs(enc(texte))+'</p></div>').join('')
       + (fiche[2] ? '<div class="etude-partie"><h3>Pour ta lecture</h3><p>'+enc(fiche[2])+'</p></div>' : '');
+    if(avecFondu) fondreVerset(cible);
   }).catch(()=>{
-    if(cible.dataset.etude === cle) cible.textContent = 'Impossible de charger l’étude. Rouvre le verset pour réessayer.';
+    if(cible.dataset.etude === cle){
+      cible.dataset.erreur = '1';
+      cible.textContent = 'Impossible de charger l’étude. Rouvre le verset pour réessayer.';
+    }
   });
 }
 let versetDuJour = null;
@@ -3544,7 +3558,7 @@ function afficherRapportGroupe(){
 
 if('serviceWorker' in navigator){
   window.addEventListener('load', ()=>{
-    navigator.serviceWorker.register('service-worker.js?v=31').catch(()=>{});
+    navigator.serviceWorker.register('service-worker.js?v=32').catch(()=>{});
   });
 }
 
@@ -3870,12 +3884,13 @@ function biblePrecedent(){
   });
 }
 function homeOnglet(){}
+let dernierVersetAffiche = null;
 function bibleRendre(){
   const livre = bibleL, chap = bibleC, vers = bibleV;
   document.getElementById('bibleLivre').value = livre;
   bibleRemplirChap();
   const txt = document.getElementById('bibleTexte');
-  etudeAfficher('bibleEtude', livre, chap, vers);
+  const cleVerset = livre+':'+chap+':'+vers;
   const version = bibleVersion;
   document.querySelectorAll('#page-bible [data-v]').forEach(b=>b.classList.toggle('sel', b.dataset.v === version));
   document.querySelectorAll('#page-bible [data-en]').forEach(b=>b.classList.toggle('sel', b.dataset.en === bibleVersionEn));
@@ -3903,8 +3918,16 @@ function bibleRendre(){
     vs.value = vers;
     const mots = r[1]?.[chap-1]?.[vers-1];
     if(version === 'lsg' && mots) txt.innerHTML = versetEtoile(livre, chap-1, vers-1, mots, versets[vers-1] || '');
+    const avecFondu = dernierVersetAffiche !== null && dernierVersetAffiche !== cleVerset;
+    dernierVersetAffiche = cleVerset;
+    if(avecFondu) fondreVerset(document.getElementById('biblePar'));
+    const etude = document.getElementById('bibleEtude');
+    if(etude?.dataset.etude !== cleVerset || etude?.dataset.erreur === '1') etudeAfficher('bibleEtude', livre, chap, vers, avecFondu);
     bibleSauver();
-  }).catch(()=>{ txt.textContent = "Impossible de charger ce livre. Vérifie ta connexion et réessaie."; });
+  }).catch(()=>{
+    if(livre === bibleL && chap === bibleC && vers === bibleV && version === bibleVersion)
+      txt.textContent = "Impossible de charger ce livre. Vérifie ta connexion et réessaie.";
+  });
 }
 
 

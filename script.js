@@ -1729,6 +1729,70 @@ function etudeAfficher(id, livre, chapitre, verset, avecFondu = false){
     }
   });
 }
+
+/* ===== Cases d'aide sous le verset : Histoire, À savoir, Aujourd'hui, Étude biblique ===== */
+let bibleAideOnglet = null;
+const aideCache = {};
+function aideCharger(dossier, livre){
+  const cle = dossier+':'+livre;
+  if(!aideCache[cle]) aideCache[cle] = fetch('bible/'+dossier+'/'+livre+'.json?v=1').then(r=>{
+    if(!r.ok) throw new Error('indisponible');
+    return r.json();
+  }).catch(()=>{ delete aideCache[cle]; return null; });
+  return aideCache[cle];
+}
+function aideEnc(x){ return String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function bibleAideChoix(k){
+  bibleAideOnglet = (bibleAideOnglet === k) ? null : k;
+  bibleAideMaj();
+}
+function bibleAideMaj(){
+  const zone = document.getElementById('bibleAide'), etude = document.getElementById('bibleEtude');
+  if(!zone || !etude) return;
+  document.querySelectorAll('#page-bible .aide-tuile').forEach(b=>b.setAttribute('aria-expanded', String(b.dataset.aide === bibleAideOnglet)));
+  const k = bibleAideOnglet, livre = bibleL, chap = bibleC, vers = bibleV;
+  etude.hidden = (k !== 'etude');
+  zone.hidden = (k === 'etude');
+  if(k === 'etude'){
+    etudeAfficher('bibleEtude', livre, chap, vers);
+    return;
+  }
+  if(!k){ zone.innerHTML = '<p class="aide-vide">Touche une case pour l’ouvrir.</p>'; return; }
+  const encore = ()=> livre === bibleL && chap === bibleC && vers === bibleV && k === bibleAideOnglet;
+  zone.innerHTML = '<p class="aide-vide">Chargement…</p>';
+  const rien = ()=>{ if(encore()) zone.innerHTML = '<p class="aide-vide">Ce texte n’est pas encore publié.</p>'; };
+  if(k === 'hist'){
+    aideCharger('histoire', livre).then(d=>{
+      if(!encore()) return;
+      if(!d) return rien();
+      const b = (d.p||[]).find(x=>chap >= x.de && chap <= x.a);
+      let html = '';
+      if(b) html += '<div class="aide-epoque"><b>'+aideEnc(b.epoque)+'</b><p>'+aideEnc(b.texte)+'</p></div>';
+      if(d.intro) html += '<details class="aide-pli"><summary>Le livre en bref</summary><p>'+aideEnc(d.intro)+'</p></details>';
+      if(html) zone.innerHTML = html; else rien();
+    });
+  } else if(k === 'savoir'){
+    aideCharger('aujourdhui', livre).then(d=>{
+      if(!encore()) return;
+      const t = d && d[chap] && d[chap].savoir;
+      if(t) zone.innerHTML = '<h3>À savoir</h3><p>'+aideEnc(t)+'</p>'; else rien();
+    });
+  } else if(k === 'auj'){
+    Promise.all([aideCharger('auj-versets', livre), aideCharger('aujourdhui', livre)]).then(r=>{
+      if(!encore()) return;
+      const cv = r[0] && r[0][chap];
+      let texte = null, lieu = '';
+      if(cv){
+        for(const cle of Object.keys(cv)){
+          const m = cle.split('-'), a = +m[0], z = +(m[1] || m[0]);
+          if(vers >= a && vers <= z){ texte = cv[cle]; lieu = (a === z) ? 'verset '+a : 'versets '+a+' à '+z; break; }
+        }
+      }
+      if(!texte && r[1] && r[1][chap] && r[1][chap].auj){ texte = r[1][chap].auj; lieu = 'chapitre '+chap; }
+      if(texte) zone.innerHTML = '<h3>Aujourd’hui · '+lieu+'</h3><p>'+aideEnc(texte)+'</p>'; else rien();
+    });
+  }
+}
 let versetDuJour = null;
 function afficherVerset(){
   const vt = document.getElementById('verseText');
@@ -3923,6 +3987,7 @@ function bibleRendre(){
     if(avecFondu) fondreVerset(document.getElementById('biblePar'));
     const etude = document.getElementById('bibleEtude');
     if(etude?.dataset.etude !== cleVerset || etude?.dataset.erreur === '1') etudeAfficher('bibleEtude', livre, chap, vers, avecFondu);
+    bibleAideMaj();
     bibleSauver();
   }).catch(()=>{
     if(livre === bibleL && chap === bibleC && vers === bibleV && version === bibleVersion)

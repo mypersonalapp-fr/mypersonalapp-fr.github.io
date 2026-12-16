@@ -1431,10 +1431,10 @@ body[data-bg="nuit"] .bible-mode button.sel{ background:var(--accent); color:#00
 #dcbVerset .bible-vtext{ max-height:none; height:auto; overflow:visible; overflow-wrap:anywhere; white-space:normal; }
 #dcbVerset .bible-par.mode-fr .bible-vtext, #dcbVerset .bible-par.mode-en .bible-vtext{ font-size:clamp(1.2rem,5vw,1.52rem) !important; line-height:1.45; }
 .etude-carte{ padding:18px; }
-.etude-carte .etude-titre{ margin:0 0 16px; color:var(--text-dark); text-align:left; font-size:1.4rem; letter-spacing:0; text-transform:none; }
+.etude-carte .etude-titre{ margin:0 0 16px; color:var(--text-dark); text-align:left; font-size:1.125rem; letter-spacing:0; text-transform:none; }
 .etude-corps{ color:var(--text-dark); line-height:1.55; overflow-wrap:anywhere; }
 .etude-question{ background:var(--cream-alt); color:var(--text-dark); border-radius:14px; padding:12px 14px; margin-bottom:16px; }
-.etude-question small,.etude-question span{ display:block; font-size:.72rem; color:var(--muted); font-weight:700; letter-spacing:.05em; text-transform:uppercase; }
-.etude-question strong{ display:block; font-size:1.05rem; margin-top:4px; }
-.etude-partie h3{ margin:16px 0 4px; color:var(--text-dark); font-size:1rem; text-align:left; }
-.etude-partie p{ margin:0 0 12px; font-size:1rem; }
+.etude-question small,.etude-question span{ display:block; font-size:.6875rem; color:var(--muted); font-weight:700; letter-spacing:.05em; text-transform:uppercase; }
+.etude-question strong{ display:block; font-size:.9375rem; margin-top:4px; }
+.etude-partie h3{ margin:16px 0 4px; color:var(--text-dark); font-size:.875rem; text-align:left; }
+.etude-partie p{ margin:0 0 12px; font-size:.875rem; }

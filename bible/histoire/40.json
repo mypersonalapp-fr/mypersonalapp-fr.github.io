@@ -1,0 +1,29 @@
+{
+ "intro": "Marc est le plus court et probablement le plus ancien des évangiles, écrit pour des lecteurs romains vers 55-70 apr. J.-C. La tradition en fait l'écho de la prédication de Pierre à Rome. Le contexte : Rome sous l'empereur Néron s'en prend aux chrétiens. Le style est rapide : Jésus en action, serviteur qui souffre.",
+ "p": [
+  {
+   "de": 1,
+   "a": 8,
+   "epoque": "Ministère en Galilée (vers 28-29)",
+   "texte": "Jésus guérit, chasse des démons, enseigne en paraboles. Hérode Antipas gouverne la Galilée."
+  },
+  {
+   "de": 9,
+   "a": 10,
+   "epoque": "En route vers Jérusalem",
+   "texte": "Transfiguration, enseignement sur le service, annonce de la passion."
+  },
+  {
+   "de": 11,
+   "a": 13,
+   "epoque": "Dernière semaine à Jérusalem",
+   "texte": "Entrée à Jérusalem, purification du temple, controverses, discours sur la fin."
+  },
+  {
+   "de": 14,
+   "a": 16,
+   "epoque": "Passion et résurrection",
+   "texte": "Arrestation, procès devant le sanhédrin et Pilate, crucifixion vers l'an 30 ou 33, résurrection."
+  }
+ ]
+}

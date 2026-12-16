@@ -1,0 +1,47 @@
+{
+ "intro": "2 Chroniques raconte Salomon, puis la maison de David seule (Juda) jusqu'à l'exil et l'édit de Cyrus (538 av. J.-C.). Il met l'accent sur le temple, les réformes et les rois qui reviennent à Dieu. Il se termine sur une porte d'espoir : le roi de Perse permet le retour.",
+ "p": [
+  {
+   "de": 1,
+   "a": 9,
+   "epoque": "Salomon et le temple",
+   "texte": "Sagesse de Salomon, construction et dédicace du temple vers 960 av. J.-C., visite de la reine de Saba. Dieu promet : « Si mon peuple... s'humilie et prie... » (7:14)."
+  },
+  {
+   "de": 10,
+   "a": 12,
+   "epoque": "Division et Roboam",
+   "texte": "Le royaume se divise (931). Sichaq, pharaon d'Égypte (Sheshonq Ier), attaque Jérusalem."
+  },
+  {
+   "de": 13,
+   "a": 20,
+   "epoque": "Abija, Asa, Josaphat",
+   "texte": "Rois qui cherchent Dieu en Juda. Josaphat enseigne la Loi et organise la justice. Victoire contre une grande coalition en chantant."
+  },
+  {
+   "de": 21,
+   "a": 24,
+   "epoque": "Dynasties troublées",
+   "texte": "Joram, Achazia, Athalie. Joas répare le temple avec le prêtre Jehojada."
+  },
+  {
+   "de": 25,
+   "a": 28,
+   "epoque": "Rois de Juda et orgueil",
+   "texte": "Amatsia, Ozias (lépreux pour avoir voulu offrir l'encens), Jotham, Achaz. L'Assyrie monte en puissance."
+  },
+  {
+   "de": 29,
+   "a": 32,
+   "epoque": "Réformes d'Ézéchias",
+   "texte": "Le temple est purifié, la Pâque célébrée. Sanchérib d'Assyrie assiège Jérusalem en 701 et échoue."
+  },
+  {
+   "de": 33,
+   "a": 36,
+   "epoque": "Chute de Juda",
+   "texte": "Manassé se repent, Josias réforme, derniers rois soumis à l'Égypte puis à Babylone. Jérusalem est détruite en 586. Cyrus de Perse permet le retour (538)."
+  }
+ ]
+}

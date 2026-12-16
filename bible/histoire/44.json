@@ -1,0 +1,29 @@
+{
+ "intro": "Romains est écrite par Paul vers 57 apr. J.-C., depuis Corinthe, à l'Église de Rome, capitale de l'empire sous Néron. Rome est composée de Juifs et de non-Juifs convertis. Paul explique l'Évangile : tous ont péché, tous sont sauvés par grâce et foi, et la vie nouvelle dans l'Esprit.",
+ "p": [
+  {
+   "de": 1,
+   "a": 3,
+   "epoque": "Tous coupables",
+   "texte": "Païens et Juifs sont sous le péché. La justice de Dieu est donnée par la foi."
+  },
+  {
+   "de": 4,
+   "a": 8,
+   "epoque": "Justifiés par la foi, vie dans l'Esprit",
+   "texte": "Abraham, paix avec Dieu, Adam et Christ, combat contre le péché, plus de condamnation."
+  },
+  {
+   "de": 9,
+   "a": 11,
+   "epoque": "Israël et les nations",
+   "texte": "Le plan de Dieu pour Israël et les autres peuples."
+  },
+  {
+   "de": 12,
+   "a": 16,
+   "epoque": "Vie chrétienne",
+   "texte": "Culte raisonnable, dons, autorités, amour, forts et faibles, salutations."
+  }
+ ]
+}

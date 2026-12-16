@@ -1,0 +1,29 @@
+{
+ "intro": "Job se situe à l'époque des patriarches (vers 2000-1500 av. J.-C.), dans le pays d'Outs, probablement à l'est de Canaan. L'auteur et la date d'écriture sont inconnus. Le livre traite de la souffrance du juste : pourquoi les innocents souffrent-ils ? Dieu ne donne pas d'explication, mais se révèle.",
+ "p": [
+  {
+   "de": 1,
+   "a": 2,
+   "epoque": "Les épreuves de Job",
+   "texte": "Job est riche et juste. Satan obtient la permission de l'éprouver : il perd ses biens, ses enfants, sa santé."
+  },
+  {
+   "de": 3,
+   "a": 31,
+   "epoque": "Dialogues avec ses amis",
+   "texte": "Élifaz, Bildad et Tsophar affirment que Job souffre à cause de son péché. Job protège son innocence et se plaint à Dieu."
+  },
+  {
+   "de": 32,
+   "a": 37,
+   "epoque": "Élihou",
+   "texte": "Un jeune homme parle de la grandeur de Dieu et de la discipline par la souffrance."
+  },
+  {
+   "de": 38,
+   "a": 42,
+   "epoque": "Dieu répond",
+   "texte": "Dieu parle depuis la tempête : la création montre sa sagesse. Job se repent de ses paroles. Dieu le rétablit."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "intro": "2 Corinthiens est écrite vers 56 apr. J.-C., depuis la Macédoine, après une relation tendue avec l'Église. Des faux apôtres ont critiqué Paul. Il défend son ministère, consolé par Tite, et organise la collecte pour les chrétiens pauvres de Jérusalem.",
+ "p": [
+  {
+   "de": 1,
+   "a": 7,
+   "epoque": "Consolation et ministère",
+   "texte": "Paul souffre, mais Dieu console. Nouvelle alliance, trésor dans des vases de terre, ambassadeurs de la réconciliation."
+  },
+  {
+   "de": 8,
+   "a": 9,
+   "epoque": "La collecte",
+   "texte": "Générosité des Macédoniens, don avec joie."
+  },
+  {
+   "de": 10,
+   "a": 13,
+   "epoque": "Défense de Paul",
+   "texte": "Face aux faux apôtres, Paul parle de ses souffrances et de l'écharde dans la chair : « Ma grâce te suffit »."
+  }
+ ]
+}

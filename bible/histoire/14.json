@@ -1,0 +1,29 @@
+{
+ "intro": "Esdras se situe après la chute de Babylone (539 av. J.-C.). Le roi de Perse, Cyrus, laisse revenir les exilés. Esdras couvre la reconstruction du temple (516) puis le retour d'Esdras lui-même, en 458 av. J.-C. La politique des Perses est de respecter les religions des peuples soumis, ce qui explique cette tolérance.",
+ "p": [
+  {
+   "de": 1,
+   "a": 2,
+   "epoque": "Édit de Cyrus et premier retour (538)",
+   "texte": "Environ 50 000 personnes, avec Zorobabel et Josué le prêtre, rentrent à Jérusalem."
+  },
+  {
+   "de": 3,
+   "a": 6,
+   "epoque": "Reconstruction du temple (536-516)",
+   "texte": "Pose des fondations, opposition des voisins (Samaritains), arrêt puis reprise avec les prophètes Aggée et Zacharie sous Darius Ier. Temple achevé en 516."
+  },
+  {
+   "de": 7,
+   "a": 8,
+   "epoque": "Retour d'Esdras (458)",
+   "texte": "Sous Artaxerxès Ier, le scribe Esdras revient avec un groupe pour enseigner la Loi."
+  },
+  {
+   "de": 9,
+   "a": 10,
+   "epoque": "Mariages mixtes",
+   "texte": "Esdras pleure sur le péché du peuple et conduit une réforme."
+  }
+ ]
+}

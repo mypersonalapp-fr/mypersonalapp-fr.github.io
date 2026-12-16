@@ -1,0 +1,35 @@
+{
+ "intro": "1 Chroniques est écrit après l'exil, vers 450-400 av. J.-C., pour un peuple qui revient d'exil et reconstruit. Il reprend l'histoire depuis Adam et insiste sur David, le temple et les prêtres : « nous avons un passé et une identité ». La Perse est alors l'empire dominant, et Juda n'est qu'une petite province.",
+ "p": [
+  {
+   "de": 1,
+   "a": 9,
+   "epoque": "Généalogies d'Adam à l'exil",
+   "texte": "De longues listes montrent que le peuple a des racines, même après l'exil. Elles donnent aux rapatriés leur place dans les tribus."
+  },
+  {
+   "de": 10,
+   "a": 12,
+   "epoque": "Saül meurt, David règne",
+   "texte": "Saül meurt à Guilboa (vers 1010). David devient roi, prend Jérusalem avec ses vaillants."
+  },
+  {
+   "de": 13,
+   "a": 17,
+   "epoque": "L'arche et la promesse",
+   "texte": "David ramène l'arche à Jérusalem. Dieu lui promet une maison éternelle."
+  },
+  {
+   "de": 18,
+   "a": 21,
+   "epoque": "Guerres de David",
+   "texte": "Victoires sur les Philistins, Moab, Ammon, la Syrie. Dénombrement du peuple et peste."
+  },
+  {
+   "de": 22,
+   "a": 29,
+   "epoque": "Préparatifs du temple",
+   "texte": "David amasse matériaux et organise les prêtres, chantres et gardiens. Il confie à Salomon les plans. Mort de David vers 970."
+  }
+ ]
+}

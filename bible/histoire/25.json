@@ -1,0 +1,35 @@
+{
+ "intro": "Ézéchiel, prêtre déporté à Babylone en 597 av. J.-C., prophétise de 593 à 571 environ, au bord du fleuve Kebar. Il parle aux exilés. D'abord il annonce la chute de Jérusalem (586), puis, après la catastrophe, il apporte l'espérance d'un retour, d'un cœur nouveau et d'un temple restauré. Babylone est alors la capitale du monde, avec ses jardins suspendus et ses armées.",
+ "p": [
+  {
+   "de": 1,
+   "a": 3,
+   "epoque": "Vision et appel (593)",
+   "texte": "Ézéchiel voit la gloire de Dieu à Babylone : Dieu n'est pas lié à Jérusalem. Il est envoyé comme sentinelle."
+  },
+  {
+   "de": 4,
+   "a": 24,
+   "epoque": "Avertissements avant la chute",
+   "texte": "Gestes symboliques (siège, rasage) et visions. La gloire de Dieu quitte le temple. Chute annoncée."
+  },
+  {
+   "de": 25,
+   "a": 32,
+   "epoque": "Oracles contre les nations",
+   "texte": "Ammon, Moab, Édom, Philistie, Tyr, Sidon, Égypte. L'orgueil des puissants sera humilié."
+  },
+  {
+   "de": 33,
+   "a": 39,
+   "epoque": "Après la chute (586)",
+   "texte": "Ézéchiel reçoit la nouvelle de la prise de Jérusalem. Promesse du bon berger, d'un cœur nouveau et d'ossements revivifiés. Défaite de Gog."
+  },
+  {
+   "de": 40,
+   "a": 48,
+   "epoque": "Vision du nouveau temple (573)",
+   "texte": "Un temple idéal, la gloire de Dieu qui revient, un fleuve de vie. La ville s'appelle : « L'Éternel est là »."
+  }
+ ]
+}

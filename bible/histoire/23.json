@@ -1,0 +1,47 @@
+{
+ "intro": "Jérémie prophétise 40 ans, de 627 à 586 av. J.-C., sous les derniers rois de Juda : Josias, Joaquim, Jojakin, Sédécias. Le contexte : l'Assyrie s'effondre, l'Égypte et Babylone se disputent la région. Babylone gagne à la bataille de Karkemish (605). Jérémie avertit que Juda sera pris s'il ne revient pas à Dieu, puis conseille de se soumettre. Il annonce un retour après 70 ans et une nouvelle alliance.",
+ "p": [
+  {
+   "de": 1,
+   "a": 10,
+   "epoque": "Appel et premiers avertissements (sous Josias, 627-609)",
+   "texte": "Jérémie est appelé très jeune. Il dénonce l'idolâtrie et le culte sans justice."
+  },
+  {
+   "de": 11,
+   "a": 20,
+   "epoque": "Sous Joaquim (609-598)",
+   "texte": "Joaquim est mis sur le trône par l'Égypte, puis vassal de Babylone. Jérémie souffre : emprisonnement, plaintes."
+  },
+  {
+   "de": 21,
+   "a": 29,
+   "epoque": "Sous Sédécias (597-586)",
+   "texte": "Les faux prophètes annoncent la paix. Lettre aux exilés de 597 : « Cherchez la paix de la ville ». Prophétie de 70 ans."
+  },
+  {
+   "de": 30,
+   "a": 33,
+   "epoque": "Livre de la consolation",
+   "texte": "Promesse du retour et de la nouvelle alliance (31:31-34). Achat d'un champ pendant le siège."
+  },
+  {
+   "de": 34,
+   "a": 45,
+   "epoque": "Siège et chute de Jérusalem (588-586)",
+   "texte": "Jérémie est mis en prison, puis jeté dans une citerne. Jérusalem tombe. Jérémie reste avec le gouverneur Guedalia, puis est emmené en Égypte."
+  },
+  {
+   "de": 46,
+   "a": 51,
+   "epoque": "Oracles contre les nations",
+   "texte": "Égypte, Philistins, Moab, Ammon, Édom, Babylone. Dieu juge même l'empire qu'il avait utilisé."
+  },
+  {
+   "de": 52,
+   "a": 52,
+   "epoque": "Récit historique",
+   "texte": "Résumé de la chute de Jérusalem et de l'exil, qui rejoint 2 Rois 24-25."
+  }
+ ]
+}

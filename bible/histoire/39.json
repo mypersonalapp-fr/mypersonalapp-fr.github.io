@@ -1,0 +1,41 @@
+{
+ "intro": "Matthieu est écrit pour un public juif, probablement vers 60-80 apr. J.-C. Il raconte la vie de Jésus, qui naît vers 6-4 av. J.-C. à Bethléhem, sous Hérode le Grand, roi vassal de Rome. Le monde est sous la Pax Romana : Rome gouverne tout le bassin méditerranéen, avec des routes sûres, une langue commune (le grec) qui permettra à l'Évangile de se répandre. En Israël, plusieurs groupes : pharisiens (loi), sadducéens (prêtres), zélotes (révolte), publicains (collecteurs d'impôts, vus comme collaborateurs). Les Juifs attendent un Messie libérateur.",
+ "p": [
+  {
+   "de": 1,
+   "a": 2,
+   "epoque": "Naissance de Jésus (vers 6-4 av. J.-C.)",
+   "texte": "Hérode le Grand règne. Les mages viennent d'Orient. Fuite en Égypte, retour à Nazareth après la mort d'Hérode (4 av. J.-C.)."
+  },
+  {
+   "de": 3,
+   "a": 4,
+   "epoque": "Début du ministère (vers 27-28 apr. J.-C.)",
+   "texte": "Jean-Baptiste baptise sous le règne de l'empereur Tibère. Hérode Antipas est tétrarque de Galilée. Jésus est tenté au désert, puis appelle ses disciples."
+  },
+  {
+   "de": 5,
+   "a": 7,
+   "epoque": "Sermon sur la montagne",
+   "texte": "Jésus enseigne la vie du royaume en Galilée, région agricole et commerçante."
+  },
+  {
+   "de": 8,
+   "a": 18,
+   "epoque": "Miracles, paraboles et opposition",
+   "texte": "Jésus guérit, enseigne, envoie les douze. Les pharisiens s'opposent. Hérode Antipas fait tuer Jean-Baptiste."
+  },
+  {
+   "de": 19,
+   "a": 25,
+   "epoque": "Vers Jérusalem (an 30 ou 33)",
+   "texte": "Dernière montée à Jérusalem, entrée triomphale, enseignements dans le temple, annonce de la ruine du temple (qui arrivera en 70 apr. J.-C.)."
+  },
+  {
+   "de": 26,
+   "a": 28,
+   "epoque": "Passion et résurrection",
+   "texte": "Arrestation par les autorités juives, jugement par Pilate, gouverneur romain (26-36), crucifixion, tombe vide."
+  }
+ ]
+}

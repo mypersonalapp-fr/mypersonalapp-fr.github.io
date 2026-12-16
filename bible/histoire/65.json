@@ -1,0 +1,29 @@
+{
+ "intro": "L'Apocalypse est écrite par Jean vers 95 apr. J.-C., exilé à Patmos sous l'empereur Domitien, qui se fait appeler « seigneur et dieu » et persécute les chrétiens. Rome, la « Babylone », domine le monde. Le livre, plein d'images, dit aux chrétiens persécutés : Jésus est le vainqueur, Dieu aura le dernier mot, un monde nouveau vient.",
+ "p": [
+  {
+   "de": 1,
+   "a": 3,
+   "epoque": "Lettres aux sept Églises d'Asie",
+   "texte": "Éphèse, Smyrne, Pergame, Thyatire, Sardes, Philadelphie, Laodicée : sept villes réelles d'Asie Mineure."
+  },
+  {
+   "de": 4,
+   "a": 11,
+   "epoque": "Le trône, l'Agneau et les jugements",
+   "texte": "Adoration au ciel, sceaux, trompettes, témoins."
+  },
+  {
+   "de": 12,
+   "a": 19,
+   "epoque": "Le combat et la victoire",
+   "texte": "Dragon, bêtes, coupes, chute de Babylone, retour du Christ."
+  },
+  {
+   "de": 20,
+   "a": 22,
+   "epoque": "Jugement et nouvelle création",
+   "texte": "Satan vaincu, jugement dernier, nouveau ciel et nouvelle terre, invitation finale."
+  }
+ ]
+}

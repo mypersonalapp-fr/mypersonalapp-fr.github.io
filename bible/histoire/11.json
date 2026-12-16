@@ -1,0 +1,41 @@
+{
+ "intro": "2 Rois suit les deux royaumes de 850 jusqu'à l'exil à Babylone (586 av. J.-C.). En 722, l'Assyrie, la grande puissance du moment, détruit le royaume du nord. En 586, c'est la Babylone de Nebucadnetsar qui détruit Jérusalem. Le livre juge chaque roi selon sa fidélité à Dieu. Il explique l'exil comme le résultat de siècles de désobéissance.",
+ "p": [
+  {
+   "de": 1,
+   "a": 8,
+   "epoque": "Élisée et la dynastie d'Omri",
+   "texte": "Élie monte au ciel, Élisée reprend sa mission. Miracles pour les pauvres, Naaman le Syrien est guéri. La Syrie de Damas est une menace constante."
+  },
+  {
+   "de": 9,
+   "a": 10,
+   "epoque": "Jéhu",
+   "texte": "Jéhu est sacré roi d'Israël, détruit la maison d'Achab et le culte de Baal. Il paie tribut à l'Assyrie vers 841 av. J.-C."
+  },
+  {
+   "de": 11,
+   "a": 17,
+   "epoque": "Jusqu'à la chute du nord (722)",
+   "texte": "Athalie règne en Juda, Joas répare le temple. Azaria, Jotham, Achaz en Juda. En Israël, Jéroboam II, puis le chaos. L'Assyrie de Tiglath-Piléser, Salmanasar V et Sargon II envahit et déporte. Samarie tombe en 722."
+  },
+  {
+   "de": 18,
+   "a": 20,
+   "epoque": "Ézéchias",
+   "texte": "Roi de Juda (vers 715-686) : il retire les idoles. Sanchérib d'Assyrie attaque en 701 ; Dieu protège Jérusalem. Ézéchias guérit et reçoit les envoyés de Babylone, signe d'une puissance qui monte."
+  },
+  {
+   "de": 21,
+   "a": 23,
+   "epoque": "Manassé et Josias",
+   "texte": "Manassé (le plus long règne) est très idolâtre. Josias retrouve le livre de la Loi en 622 et fait une grande réforme. Il meurt à Meguiddo contre l'Égypte (609)."
+  },
+  {
+   "de": 24,
+   "a": 25,
+   "epoque": "Chute de Jérusalem (586)",
+   "texte": "En 605, Nebucadnetsar bat l'Égypte et domine la région. Trois vagues d'exil (605, 597, 586). Jérusalem et le temple sont détruits ; Joïakin libéré en 561."
+  }
+ ]
+}

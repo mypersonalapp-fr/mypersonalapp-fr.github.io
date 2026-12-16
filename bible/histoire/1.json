@@ -1,0 +1,47 @@
+{
+ "intro": "L'Exode raconte la sortie d'Égypte, vers 1450 ou 1250 av. J.-C. selon les historiens. Le peuple hébreu, devenu nombreux, est réduit en esclavage. Dieu le libère par Moïse, lui donne la Loi au Sinaï et lui demande de bâtir le tabernacle. L'Égypte est alors la grande puissance du monde, avec ses pharaons et ses dieux : les plaies sont un jugement sur ces dieux.",
+ "p": [
+  {
+   "de": 1,
+   "a": 4,
+   "epoque": "Esclavage et appel de Moïse",
+   "texte": "Un nouveau pharaon craint la croissance des Hébreux et les emploie à bâtir des villes de stockage. Moïse, élevé à la cour, fuit à Madian. Dieu l'appelle près du buisson ardent."
+  },
+  {
+   "de": 5,
+   "a": 12,
+   "epoque": "Les plaies et la Pâque",
+   "texte": "Moïse affronte Pharaon, roi-dieu pour les Égyptiens. Les dix plaies atteignent le Nil, le soleil, les troupeaux, les premiers-nés. La Pâque marque la libération."
+  },
+  {
+   "de": 13,
+   "a": 18,
+   "epoque": "Du Nil au désert",
+   "texte": "Passage de la mer Rouge, manne, eau du rocher. Le peuple traverse le désert du Sinaï, région sans État puissant, où Dieu pourvoit à tout."
+  },
+  {
+   "de": 19,
+   "a": 24,
+   "epoque": "L'alliance au Sinaï",
+   "texte": "Dieu donne les dix commandements et les lois. À l'époque, les peuples font des traités entre un roi et ses sujets : Dieu se présente comme le roi d'Israël."
+  },
+  {
+   "de": 25,
+   "a": 31,
+   "epoque": "Plans du tabernacle",
+   "texte": "Un sanctuaire mobile : les nomades n'ont pas de temple fixe. Sa forme rappelle les tentes royales de l'époque, avec Dieu comme roi au milieu de son camp."
+  },
+  {
+   "de": 32,
+   "a": 34,
+   "epoque": "Le veau d'or",
+   "texte": "Le peuple, imitant les cultes d'Égypte et de Canaan, fait un veau d'or. Dieu pardonne après l'intercession de Moïse et renouvelle l'alliance."
+  },
+  {
+   "de": 35,
+   "a": 40,
+   "epoque": "Construction du tabernacle",
+   "texte": "Le peuple réalise le tabernacle. La gloire de Dieu remplit la tente : Dieu habite au milieu de son peuple."
+  }
+ ]
+}

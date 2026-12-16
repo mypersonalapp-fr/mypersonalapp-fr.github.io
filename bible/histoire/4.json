@@ -1,0 +1,35 @@
+{
+ "intro": "Le Deutéronome (« seconde loi ») rapporte les derniers discours de Moïse dans les plaines de Moab, juste avant l'entrée en Canaan (vers 1400-1200 av. J.-C.). Moïse rappelle l'histoire, répète la Loi et renouvelle l'alliance avec la nouvelle génération. La forme ressemble aux traités de l'époque entre un grand roi et ses vassaux.",
+ "p": [
+  {
+   "de": 1,
+   "a": 4,
+   "epoque": "Premier discours : l'histoire",
+   "texte": "Moïse rappelle le chemin parcouru depuis l'Horeb. Il invite à écouter la Loi et à ne pas faire d'idoles."
+  },
+  {
+   "de": 5,
+   "a": 11,
+   "epoque": "Le cœur de la Loi",
+   "texte": "Les dix commandements répétés, et le Shema : « Écoute, Israël, l'Éternel notre Dieu est le seul Éternel » (6:4). Jésus le cite comme premier commandement."
+  },
+  {
+   "de": 12,
+   "a": 26,
+   "epoque": "Lois détaillées",
+   "texte": "Culte en un seul lieu, justice, rois, prophètes, guerre, famille, protection des faibles. Beaucoup de lois protègent la veuve, l'orphelin et l'étranger, ce qui est peu courant dans les États voisins."
+  },
+  {
+   "de": 27,
+   "a": 30,
+   "epoque": "Bénédictions et malédictions",
+   "texte": "Cérémonie prévue au mont Garizim et au mont Ébal. « Choisis la vie » (30:19). Annonce d'un possible exil et d'un retour."
+  },
+  {
+   "de": 31,
+   "a": 34,
+   "epoque": "Dernières paroles et mort de Moïse",
+   "texte": "Josué succède à Moïse. Cantique de Moïse, bénédiction des tribus. Moïse meurt sur le mont Nébo, face à la terre promise."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "intro": "Éphésiens est écrite vers 60-62 apr. J.-C., pendant la captivité de Paul à Rome. Éphèse est la grande ville d'Asie Mineure, avec le temple d'Artémis, l'un des sept merveilles. L'Église y est composée de Juifs et de païens. Paul parle de l'unité en Christ et de la vie nouvelle.",
+ "p": [
+  {
+   "de": 1,
+   "a": 3,
+   "epoque": "Bénédictions en Christ",
+   "texte": "Élus, sauvés par grâce, juifs et païens réunis en un seul corps."
+  },
+  {
+   "de": 4,
+   "a": 6,
+   "epoque": "Vie nouvelle et combat",
+   "texte": "Unité, vie pure, familles, armure de Dieu."
+  }
+ ]
+}

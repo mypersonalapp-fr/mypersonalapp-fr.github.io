@@ -1,0 +1,35 @@
+{
+ "intro": "1 Corinthiens est écrite vers 55 apr. J.-C., depuis Éphèse. Corinthe est un grand port grec, riche, immoral, peuplé de commerçants et de marins ; l'Église y est divisée et mal à l'aise avec la culture ambiante. Paul répond à leurs désordres et à leurs questions.",
+ "p": [
+  {
+   "de": 1,
+   "a": 4,
+   "epoque": "Divisions",
+   "texte": "Sagesse du monde contre croix du Christ."
+  },
+  {
+   "de": 5,
+   "a": 7,
+   "epoque": "Immoralité et mariage",
+   "texte": "Discipline dans l'Église, procès, vie du corps, mariage."
+  },
+  {
+   "de": 8,
+   "a": 11,
+   "epoque": "Liberté et idoles",
+   "texte": "Viande sacrifiée, droits de l'apôtre, cène, tenue dans le culte."
+  },
+  {
+   "de": 12,
+   "a": 14,
+   "epoque": "Dons spirituels et amour",
+   "texte": "Corps de Christ, hymne à l'amour, prophétie et langues."
+  },
+  {
+   "de": 15,
+   "a": 16,
+   "epoque": "Résurrection et collecte",
+   "texte": "Christ ressuscité, notre résurrection, collecte pour Jérusalem."
+  }
+ ]
+}

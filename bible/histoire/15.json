@@ -1,0 +1,29 @@
+{
+ "intro": "Néhémie, échanson du roi perse Artaxerxès Ier, reconstruit les murailles de Jérusalem en 445 av. J.-C. Sans mur, la ville est exposée. Néhémie dirige les travaux, malgré l'opposition de Sanballat et de Tobija. Le livre finit avec des réformes sociales et religieuses.",
+ "p": [
+  {
+   "de": 1,
+   "a": 2,
+   "epoque": "Mission de Néhémie (445)",
+   "texte": "À Suse, Néhémie apprend que Jérusalem est en ruine. Il prie, puis le roi l'envoie comme gouverneur."
+  },
+  {
+   "de": 3,
+   "a": 7,
+   "epoque": "Reconstruction du mur",
+   "texte": "Chaque famille reconstruit une portion. L'opposition menace ; les ouvriers travaillent avec une arme. Mur achevé en 52 jours."
+  },
+  {
+   "de": 8,
+   "a": 10,
+   "epoque": "Lecture de la Loi et alliance",
+   "texte": "Esdras lit la Loi. Le peuple pleure, puis se réjouit. Prière de confession et engagement."
+  },
+  {
+   "de": 11,
+   "a": 13,
+   "epoque": "Repeuplement et réformes",
+   "texte": "Le dixième du peuple s'installe à Jérusalem. Dédicace du mur. Néhémie corrige les abus (sabbat, dîmes, mariages)."
+  }
+ ]
+}

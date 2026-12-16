@@ -1,0 +1,35 @@
+{
+ "intro": "Les Psaumes sont 150 chants et prières écrits sur environ 1000 ans, de Moïse (Ps 90) à l'époque après l'exil. David (vers 1000 av. J.-C.) en écrit beaucoup. Ils servaient au temple et dans la vie des croyants. Chaque psaume répond à une situation : joie, peur, repentance, victoire, exil.",
+ "p": [
+  {
+   "de": 1,
+   "a": 41,
+   "epoque": "Livre 1 : surtout David",
+   "texte": "Prières nées de la fuite devant Saül, des guerres, du péché (Ps 51). Vers 1010-970 av. J.-C."
+  },
+  {
+   "de": 42,
+   "a": 72,
+   "epoque": "Livre 2 : David et les fils de Koré",
+   "texte": "Chants du temps de David et de Salomon, dont le Psaume 72 pour le roi."
+  },
+  {
+   "de": 73,
+   "a": 89,
+   "epoque": "Livre 3 : Asaph et les malheurs",
+   "texte": "Souvent écrits face à la menace assyrienne ou la destruction de Jérusalem (Ps 74, 79). Psaume 89 sur la promesse faite à David."
+  },
+  {
+   "de": 90,
+   "a": 106,
+   "epoque": "Livre 4 : de Moïse à l'exil",
+   "texte": "Psaumes de refuge et de confiance en Dieu roi. Beaucoup répondent à l'exil à Babylone (Ps 102, 106)."
+  },
+  {
+   "de": 107,
+   "a": 150,
+   "epoque": "Livre 5 : retour d'exil",
+   "texte": "Psaumes de louange et de reconnaissance après le retour. Cantiques des montées (120-134) chantés en montant à Jérusalem. Psaume 137 : « Au bord des fleuves de Babylone »."
+  }
+ ]
+}

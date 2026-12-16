@@ -1,0 +1,23 @@
+{
+ "intro": "Esther se passe en Perse sous le roi Assuérus (Xerxès Ier, 486-465 av. J.-C.), après le retour d'exil. Beaucoup de Juifs vivent encore dans l'empire. Esther, juive devenue reine, et son cousin Mardochée sauvent leur peuple d'un complot du vizir Haman. Dieu n'est pas nommé, mais sa protection est partout. La fête de Pourim en garde le souvenir.",
+ "p": [
+  {
+   "de": 1,
+   "a": 2,
+   "epoque": "Esther devient reine",
+   "texte": "Vasthi est renvoyée. Esther est choisie comme reine à Suse, capitale perse. Mardochée sauve le roi d'un complot."
+  },
+  {
+   "de": 3,
+   "a": 5,
+   "epoque": "Le plan de Haman",
+   "texte": "Haman veut exterminer les Juifs. Esther décide de se présenter au roi : « Si je dois périr, je périrai »."
+  },
+  {
+   "de": 6,
+   "a": 10,
+   "epoque": "Renversement",
+   "texte": "Mardochée est honoré, Haman est pendu. Le roi autorise les Juifs à se défendre. Fête de Pourim."
+  }
+ ]
+}

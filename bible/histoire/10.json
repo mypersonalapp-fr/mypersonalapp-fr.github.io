@@ -1,0 +1,41 @@
+{
+ "intro": "1 Rois s'étend de la fin de David (vers 970 av. J.-C.) au roi Achab et au prophète Élie (vers 850 av. J.-C.). Salomon bâtit le temple et amène Israël à son sommet, puis le royaume se divise en deux : Israël au nord, Juda au sud (931 av. J.-C.). Les rois du nord suivent Jéroboam dans l'idolâtrie. À l'extérieur, l'Égypte et l'Assyrie sont faibles, puis l'Assyrie se réveille.",
+ "p": [
+  {
+   "de": 1,
+   "a": 2,
+   "epoque": "Mort de David, Salomon roi",
+   "texte": "Salomon est couronné malgré Adonias. Il reçoit les dernières recommandations de David."
+  },
+  {
+   "de": 3,
+   "a": 11,
+   "epoque": "Règne de Salomon (970-931)",
+   "texte": "Sagesse de Salomon, construction du temple (vers 960), richesses, reine de Saba. Mais il épouse des étrangères et laisse l'idolâtrie entrer."
+  },
+  {
+   "de": 12,
+   "a": 14,
+   "epoque": "Division du royaume (931)",
+   "texte": "Roboam, fils de Salomon, refuse d'alléger les charges. Dix tribus suivent Jéroboam au nord, deux restent avec Roboam. Jéroboam met des veaux d'or à Béthel et Dan."
+  },
+  {
+   "de": 15,
+   "a": 16,
+   "epoque": "Rois de Juda et d'Israël",
+   "texte": "Asa en Juda, plusieurs dynasties courtes en Israël. Omri fonde Samarie, la capitale du nord."
+  },
+  {
+   "de": 17,
+   "a": 19,
+   "epoque": "Élie et Achab",
+   "texte": "Achab, marié à la Phénicienne Jézabel, introduit Baal. Élie annonce la sécheresse et défie les prophètes de Baal au Carmel."
+  },
+  {
+   "de": 20,
+   "a": 22,
+   "epoque": "Guerres contre la Syrie",
+   "texte": "Achab affronte Ben-Hadad de Damas. Naboth est tué pour sa vigne. Achab meurt à Ramoth de Galaad avec Josaphat de Juda à ses côtés."
+  }
+ ]
+}

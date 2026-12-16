@@ -1,0 +1,41 @@
+{
+ "intro": "Luc, médecin non juif et compagnon de Paul, écrit vers 60-80 apr. J.-C. Il dit avoir tout vérifié et donne des repères historiques précis : l'empereur Auguste, le recensement de Quirinius, Tibère, Ponce Pilate, Hérode Antipas. Il présente Jésus comme sauveur de tous : pauvres, femmes, étrangers.",
+ "p": [
+  {
+   "de": 1,
+   "a": 2,
+   "epoque": "Naissances de Jean et de Jésus (vers 6-4 av. J.-C.)",
+   "texte": "Naissance sous Auguste, recensement, bergers de Bethléhem, Siméon et Anne au temple. Jésus à douze ans au temple."
+  },
+  {
+   "de": 3,
+   "a": 4,
+   "epoque": "Baptême et début (vers 27-28)",
+   "texte": "Quinzième année de Tibère (Luc 3:1). Jésus est baptisé et tenté. Il enseigne à Nazareth."
+  },
+  {
+   "de": 5,
+   "a": 9,
+   "epoque": "Ministère en Galilée",
+   "texte": "Appel des disciples, guérisons, Sermon dans la plaine, paraboles."
+  },
+  {
+   "de": 10,
+   "a": 18,
+   "epoque": "Le long voyage vers Jérusalem",
+   "texte": "Bon Samaritain, Notre Père, brebis perdue, fils prodigue, riche et Lazare. Matériel propre à Luc."
+  },
+  {
+   "de": 19,
+   "a": 21,
+   "epoque": "Jérusalem",
+   "texte": "Entrée à Jérusalem, conflits avec les chefs, annonce de la ruine de la ville."
+  },
+  {
+   "de": 22,
+   "a": 24,
+   "epoque": "Passion et résurrection",
+   "texte": "Dernière cène, Gethsémané, procès devant Pilate et Hérode, crucifixion, tombe vide, chemin d'Emmaüs, ascension."
+  }
+ ]
+}

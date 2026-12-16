@@ -1,0 +1,29 @@
+{
+ "intro": "Jean est écrit vers 85-95 apr. J.-C., le plus tard des quatre évangiles, par un disciple qui a vécu avec Jésus. Il raconte surtout des événements en Judée et à Jérusalem, avec sept signes et sept « Je suis ». Il veut que le lecteur croie que Jésus est le Christ, le Fils de Dieu. À cette époque, la communauté chrétienne vit sous la pression de l'empire romain et de la synagogue.",
+ "p": [
+  {
+   "de": 1,
+   "a": 4,
+   "epoque": "Début du ministère (vers 27-28)",
+   "texte": "La Parole faite chair, premiers disciples, Cana, Nicodème, la Samaritaine."
+  },
+  {
+   "de": 5,
+   "a": 12,
+   "epoque": "Fêtes de Jérusalem et conflits",
+   "texte": "Guérisons, pain de vie, lumière du monde, bon berger, résurrection de Lazare. Complot contre Jésus."
+  },
+  {
+   "de": 13,
+   "a": 17,
+   "epoque": "Dernière cène et discours d'adieu",
+   "texte": "Lavement des pieds, promesse de l'Esprit, vraie vigne, prière sacerdotale."
+  },
+  {
+   "de": 18,
+   "a": 21,
+   "epoque": "Passion et résurrection",
+   "texte": "Arrestation, Pilate, croix, tombe vide, Thomas, pêche au bord du lac, restauration de Pierre."
+  }
+ ]
+}

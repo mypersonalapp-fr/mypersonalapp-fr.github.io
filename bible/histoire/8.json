@@ -1,0 +1,41 @@
+{
+ "intro": "1 Samuel couvre la fin de l'époque des juges et le début de la monarchie, vers 1100-1010 av. J.-C. Les Philistins, armés de fer, menacent les tribus. Samuel, dernier juge et prophète, sacre Saül, premier roi, puis David. L'Égypte et l'Assyrie sont alors affaiblies, ce qui laisse un espace libre à un petit royaume d'Israël.",
+ "p": [
+  {
+   "de": 1,
+   "a": 7,
+   "epoque": "Samuel et l'arche",
+   "texte": "Naissance de Samuel, fin d'Éli, arche prise par les Philistins puis rendue. Samuel appelle le peuple à revenir à Dieu."
+  },
+  {
+   "de": 8,
+   "a": 12,
+   "epoque": "Israël demande un roi",
+   "texte": "Le peuple veut un roi comme les autres nations. Saül, de Benjamin, est choisi. Il vainc les Ammonites."
+  },
+  {
+   "de": 13,
+   "a": 15,
+   "epoque": "Saül désobéit",
+   "texte": "Saül offre un sacrifice sans attendre Samuel et épargne les Amalécites. Dieu le rejette."
+  },
+  {
+   "de": 16,
+   "a": 17,
+   "epoque": "David choisi",
+   "texte": "Samuel sacre David à Bethléhem. David vainc Goliath, le géant philistin."
+  },
+  {
+   "de": 18,
+   "a": 27,
+   "epoque": "David fuit Saül",
+   "texte": "Saül, jaloux, poursuit David. David épargne la vie de Saül deux fois. Il vit chez les Philistins à Tsiklag."
+  },
+  {
+   "de": 28,
+   "a": 31,
+   "epoque": "Mort de Saül",
+   "texte": "Saül consulte la nécromancienne d'En-Dor. Il meurt avec ses fils à la bataille du mont Guilboa contre les Philistins."
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "intro": "Les Proverbes rassemblent la sagesse pratique d'Israël. Salomon (vers 970-931 av. J.-C.) est l'auteur principal, avec d'autres sages et des textes copiés sous le roi Ézéchias vers 700. Israël est alors en paix et en commerce avec ses voisins, ce qui favorise l'échange de proverbes avec l'Égypte et la Mésopotamie. Le point de départ : « La crainte de l'Éternel est le commencement de la science ».",
+ "p": [
+  {
+   "de": 1,
+   "a": 9,
+   "epoque": "Discours d'un père à son fils",
+   "texte": "Sagesse comparée à une femme qui appelle. Elle s'oppose à la folie."
+  },
+  {
+   "de": 10,
+   "a": 22,
+   "epoque": "Proverbes de Salomon",
+   "texte": "Courtes phrases sur le travail, la parole, l'argent, la justice."
+  },
+  {
+   "de": 23,
+   "a": 24,
+   "epoque": "Paroles des sages",
+   "texte": "Conseils sur la tempérance et l'éducation, qui rappellent la sagesse égyptienne."
+  },
+  {
+   "de": 25,
+   "a": 29,
+   "epoque": "Proverbes recopiés sous Ézéchias",
+   "texte": "Des hommes d'Ézéchias, roi de Juda vers 700, recopient d'autres proverbes de Salomon."
+  },
+  {
+   "de": 30,
+   "a": 31,
+   "epoque": "Agur et Lemuel",
+   "texte": "Paroles d'Agur, prière de ne pas être trop pauvre ni trop riche. Éloge de la femme vertueuse."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "intro": "Les Actes, écrits par Luc vers 62-80 apr. J.-C., racontent les débuts de l'Église, de 30 à 62 environ. Les Romains dominent. L'Évangile passe de Jérusalem à toute la Judée, à la Samarie, puis jusqu'à Rome. Les routes romaines, le grec commun et les synagogues dispersées facilitent la propagation. Paul, citoyen romain, voyage dans tout l'empire.",
+ "p": [
+  {
+   "de": 1,
+   "a": 7,
+   "epoque": "L'Église à Jérusalem (vers 30-35)",
+   "texte": "Ascension, Pentecôte, croissance de l'Église, opposition du sanhédrin, martyre d'Étienne."
+  },
+  {
+   "de": 8,
+   "a": 12,
+   "epoque": "Dispersion et ouverture aux nations (35-44)",
+   "texte": "Philippe en Samarie, conversion de Saul sur le chemin de Damas, Pierre chez Corneille, Antioche. Hérode Agrippa Ier persécute l'Église."
+  },
+  {
+   "de": 13,
+   "a": 14,
+   "epoque": "Premier voyage de Paul (vers 46-48)",
+   "texte": "Chypre, Asie Mineure."
+  },
+  {
+   "de": 15,
+   "a": 18,
+   "epoque": "Concile et deuxième voyage (49-52)",
+   "texte": "Concile de Jérusalem. Paul va en Macédoine, à Athènes, à Corinthe. Édit de Claude contre les Juifs de Rome (49)."
+  },
+  {
+   "de": 19,
+   "a": 21,
+   "epoque": "Troisième voyage (53-57)",
+   "texte": "Trois ans à Éphèse, puis retour vers Jérusalem."
+  },
+  {
+   "de": 22,
+   "a": 28,
+   "epoque": "Arrestation et voyage à Rome (57-62)",
+   "texte": "Paul arrêté à Jérusalem, retenu à Césarée sous Félix et Festus, fait appel à César sous Néron. Naufrage à Malte, séjour à Rome."
+  }
+ ]
+}

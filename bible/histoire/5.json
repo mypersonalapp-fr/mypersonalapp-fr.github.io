@@ -1,0 +1,35 @@
+{
+ "intro": "Josué raconte la conquête de Canaan, vers 1400 ou 1250 av. J.-C. Le pays est alors fait de petites cités-États cananéennes, souvent en guerre entre elles et affaiblies par la perte de contrôle de l'Égypte. Les Israélites entrent par Jéricho, puis se partagent le pays par tribus. Le livre insiste sur la fidélité de Dieu à sa promesse.",
+ "p": [
+  {
+   "de": 1,
+   "a": 5,
+   "epoque": "Traversée du Jourdain",
+   "texte": "Josué succède à Moïse. Rahab cache les espions. Les eaux du Jourdain s'ouvrent. À Guilgal, le peuple célèbre la Pâque."
+  },
+  {
+   "de": 6,
+   "a": 8,
+   "epoque": "Jéricho et Aï",
+   "texte": "Jéricho tombe, puis Aï, après le péché d'Acan. Cérémonie à Ébal et Garizim."
+  },
+  {
+   "de": 9,
+   "a": 12,
+   "epoque": "Alliances et campagnes",
+   "texte": "Les Gabaonites obtiennent une alliance par ruse. Campagnes du sud et du nord contre des coalitions de rois cananéens. Liste des rois vaincus."
+  },
+  {
+   "de": 13,
+   "a": 21,
+   "epoque": "Partage du pays",
+   "texte": "Chaque tribu reçoit un territoire. Calev reçoit Hébron. Villes de refuge et villes des lévites."
+  },
+  {
+   "de": 22,
+   "a": 24,
+   "epoque": "Derniers discours",
+   "texte": "Les tribus de l'est retournent chez elles. Josué meurt après avoir renouvelé l'alliance à Sichem : « Moi et ma maison, nous servirons l'Éternel »."
+  }
+ ]
+}

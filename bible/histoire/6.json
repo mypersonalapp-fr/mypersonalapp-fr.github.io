@@ -1,0 +1,41 @@
+{
+ "intro": "Les Juges couvrent environ 350 ans (vers 1370-1050 av. J.-C.), entre Josué et le premier roi. Israël n'a pas de chef central : des tribus indépendantes, souvent infidèles, sont attaquées par des peuples voisins (Moabites, Cananéens, Madianites, Ammonites, Philistins). Dieu suscite des juges, chefs libérateurs. Cycle répété : péché, oppression, cri, délivrance. Le livre finit par : « Chacun faisait ce qui lui semblait bon ».",
+ "p": [
+  {
+   "de": 1,
+   "a": 3,
+   "epoque": "Début des cycles",
+   "texte": "Les tribus ne chassent pas tous les Cananéens. Premières oppressions, Othniel, Éhud et Schamgar."
+  },
+  {
+   "de": 4,
+   "a": 5,
+   "epoque": "Déborah et Barak",
+   "texte": "Les Cananéens du roi Jabin et de Sisera sont vaincus. Chant de Déborah. Cet épisode se déroule vers 1200 av. J.-C."
+  },
+  {
+   "de": 6,
+   "a": 8,
+   "epoque": "Gédéon",
+   "texte": "Madian pille le pays. Gédéon vainc avec 300 hommes. Il refuse d'être roi, mais fabrique un éphod qui devient un piège."
+  },
+  {
+   "de": 9,
+   "a": 12,
+   "epoque": "Abimélec et autres juges",
+   "texte": "Abimélec tente de se faire roi par violence. Tola, Jaïr, Jephthé (guerre contre les Ammonites)."
+  },
+  {
+   "de": 13,
+   "a": 16,
+   "epoque": "Samson",
+   "texte": "Les Philistins, peuple venu de la mer Égée, dominent la côte. Samson, nazir, les combat jusqu'à sa mort à Gaza."
+  },
+  {
+   "de": 17,
+   "a": 21,
+   "epoque": "Désordre sans roi",
+   "texte": "Idolâtrie à Dan, crime de Guibea, guerre contre Benjamin. Le pays s'effondre moralement : on prépare l'idée d'un roi."
+  }
+ ]
+}

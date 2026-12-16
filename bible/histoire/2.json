@@ -1,0 +1,47 @@
+{
+ "intro": "Le Lévitique est la loi des prêtres et du culte, donnée au pied du Sinaï (vers 1450-1250 av. J.-C.). Il explique comment un peuple pécheur peut vivre près d'un Dieu saint : sacrifices, pureté, fêtes. Les peuples voisins ont aussi des sacrifices, mais ici ils servent la sainteté et la justice, pas la magie. Le Nouveau Testament y voit l'ombre du sacrifice de Jésus.",
+ "p": [
+  {
+   "de": 1,
+   "a": 7,
+   "epoque": "Les sacrifices",
+   "texte": "Offrandes d'animaux et de céréales. Dans le monde ancien, on offre pour gagner la faveur des dieux ; ici c'est Dieu qui donne le moyen du pardon."
+  },
+  {
+   "de": 8,
+   "a": 10,
+   "epoque": "Consécration des prêtres",
+   "texte": "Aaron et ses fils sont consacrés. Nadab et Abihu offrent un feu étranger et meurent : le culte ne se fait pas à sa façon."
+  },
+  {
+   "de": 11,
+   "a": 15,
+   "epoque": "Pur et impur",
+   "texte": "Règles sur les aliments, la maladie, la naissance. Elles distinguent Israël des peuples voisins et protègent aussi la santé du camp."
+  },
+  {
+   "de": 16,
+   "a": 17,
+   "epoque": "Le jour des expiations",
+   "texte": "Une fois par an, le grand prêtre entre dans le lieu très saint. Le bouc émissaire emporte les péchés. Hébreux 9-10 y voit Jésus."
+  },
+  {
+   "de": 18,
+   "a": 22,
+   "epoque": "Sainteté dans la vie",
+   "texte": "Lois morales, amour du prochain (19:18), justice envers le pauvre et l'étranger. Israël ne doit pas imiter les pratiques de l'Égypte et de Canaan."
+  },
+  {
+   "de": 23,
+   "a": 25,
+   "epoque": "Fêtes et année du jubilé",
+   "texte": "Pâque, Pentecôte, Tentes, sabbat, année sabbatique, jubilé : tous les 50 ans les terres retournent à leur famille et les esclaves sont libérés. Une loi sociale très rare à l'époque."
+  },
+  {
+   "de": 26,
+   "a": 27,
+   "epoque": "Bénédictions, malédictions, vœux",
+   "texte": "Dieu promet la paix si le peuple obéit, et l'exil s'il désobéit. Annonce de ce qui arrivera à l'époque des rois."
+  }
+ ]
+}

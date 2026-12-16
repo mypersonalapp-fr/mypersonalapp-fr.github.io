@@ -1,0 +1,35 @@
+{
+ "intro": "2 Samuel raconte le règne de David (vers 1010-970 av. J.-C.), qui fait d'Israël un royaume uni avec Jérusalem pour capitale. David bat les Philistins et élargit ses frontières. Dieu lui promet une dynastie éternelle (7:16), d'où viendra le Messie. Le livre montre aussi ses péchés (Bath-Schéba) et les conséquences dans sa famille.",
+ "p": [
+  {
+   "de": 1,
+   "a": 5,
+   "epoque": "David devient roi",
+   "texte": "Roi de Juda à Hébron, puis de tout Israël. Il prend Jérusalem, ville des Jébusiens, et en fait sa capitale."
+  },
+  {
+   "de": 6,
+   "a": 10,
+   "epoque": "L'arche et la promesse",
+   "texte": "L'arche entre à Jérusalem. Dieu promet à David une maison éternelle (7). Victoires sur les nations voisines."
+  },
+  {
+   "de": 11,
+   "a": 12,
+   "epoque": "Bath-Schéba",
+   "texte": "David commet l'adultère et fait tuer Urie. Le prophète Nathan le reprend. David se repent (Psaume 51)."
+  },
+  {
+   "de": 13,
+   "a": 20,
+   "epoque": "Troubles dans la famille",
+   "texte": "Viol de Tamar, meurtre d'Amnon, révolte d'Absalom. David fuit puis revient après la mort d'Absalom. Révolte de Schéba."
+  },
+  {
+   "de": 21,
+   "a": 24,
+   "epoque": "Derniers actes de David",
+   "texte": "Famine, exploits des vaillants, cantique de David. Dénombrement et peste : David achète l'aire d'Aravna, lieu du futur temple."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "intro": "Ésaïe prophétise à Jérusalem de 740 à 700 av. J.-C. environ, sous les rois Ozias, Jotham, Achaz et Ézéchias. L'Assyrie devient l'empire dominant : elle détruit le royaume du nord (722) et menace Juda (701). Ésaïe appelle à ne pas s'appuyer sur l'Égypte ni sur des alliances, mais sur Dieu. Les chapitres 40 à 66 s'adressent à un peuple en exil à Babylone (586-538) et annoncent un retour et un serviteur qui sauve.",
+ "p": [
+  {
+   "de": 1,
+   "a": 12,
+   "epoque": "Juda sous Achaz (vers 740-725)",
+   "texte": "Dieu juge la rébellion de Juda. Vocation d'Ésaïe en l'an de la mort d'Ozias (740). Signe d'Emmanuel face à la menace de la Syrie et d'Israël. Promesse d'un rejeton d'Isaï."
+  },
+  {
+   "de": 13,
+   "a": 23,
+   "epoque": "Oracles contre les nations",
+   "texte": "Babylone, Assyrie, Philistie, Moab, Damas, Égypte, Tyr : Dieu juge tous les peuples, même les plus puissants."
+  },
+  {
+   "de": 24,
+   "a": 35,
+   "epoque": "Jugement et espérance",
+   "texte": "Le « petit apocalypse » : Dieu juge la terre, puis prépare un festin pour tous. Mise en garde contre l'alliance avec l'Égypte."
+  },
+  {
+   "de": 36,
+   "a": 39,
+   "epoque": "Ézéchias et Sanchérib (701)",
+   "texte": "Sanchérib d'Assyrie assiège Jérusalem. Ézéchias prie et Dieu délivre la ville. Annonce que Babylone emportera les trésors."
+  },
+  {
+   "de": 40,
+   "a": 55,
+   "epoque": "Consolation pour les exilés",
+   "texte": "Message aux exilés à Babylone : Dieu va les ramener. Cyrus de Perse est nommé comme libérateur. Chants du serviteur, dont le chapitre 53."
+  },
+  {
+   "de": 56,
+   "a": 66,
+   "epoque": "Après le retour",
+   "texte": "Justice, vrai jeûne, gloire future de Sion, nouveaux cieux et nouvelle terre."
+  }
+ ]
+}

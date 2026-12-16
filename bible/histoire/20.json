@@ -1,0 +1,29 @@
+{
+ "intro": "L'Ecclésiaste est attribué à un « fils de David, roi à Jérusalem », que la tradition identifie à Salomon (vers 950 av. J.-C.). Certains chercheurs le datent après l'exil. Il examine la vie « sous le soleil » : travail, plaisir, richesse, sagesse, et conclut que sans Dieu tout est vanité. Il invite à craindre Dieu et à jouir des dons simples.",
+ "p": [
+  {
+   "de": 1,
+   "a": 2,
+   "epoque": "Tout est vanité",
+   "texte": "L'auteur a tout essayé : sagesse, plaisirs, œuvres. Rien ne satisfait durablement."
+  },
+  {
+   "de": 3,
+   "a": 6,
+   "epoque": "Un temps pour tout",
+   "texte": "Rythmes de la vie, injustices, travail, argent. Il recommande de craindre Dieu."
+  },
+  {
+   "de": 7,
+   "a": 10,
+   "epoque": "Sagesse et folie",
+   "texte": "Réflexions sur le deuil, la sagesse, la mort et l'imprévu."
+  },
+  {
+   "de": 11,
+   "a": 12,
+   "epoque": "Vivre et se souvenir",
+   "texte": "Jouir de la jeunesse. « Souviens-toi de ton Créateur. » Conclusion : crains Dieu et observe ses commandements."
+  }
+ ]
+}

@@ -1682,12 +1682,12 @@ function lecturePosition(idx){
     return { l:p.l, c, v:k, ref: BIBLE_LIVRES[p.l] + ' ' + (c+1) + ':' + (k+1), texte: chapitres[c][k] };
   });
 }
-const etudeLivresDisponibles = new Set([0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24]);
+const etudeLivresDisponibles = new Set([0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25]);
 const etudeCache = new Map();
 function etudeCharger(livre){
   if(!etudeLivresDisponibles.has(livre)) return Promise.resolve(null);
   if(!etudeCache.has(livre)){
-    etudeCache.set(livre, fetch('bible/etudes/'+livre+'.json?v=29').then(r=>{
+    etudeCache.set(livre, fetch('bible/etudes/'+livre+'.json?v=30').then(r=>{
       if(!r.ok) throw new Error('Étude indisponible');
       return r.json();
     }).catch(err=>{ etudeCache.delete(livre); throw err; }));
@@ -3622,7 +3622,7 @@ function afficherRapportGroupe(){
 
 if('serviceWorker' in navigator){
   window.addEventListener('load', ()=>{
-    navigator.serviceWorker.register('service-worker.js?v=60').catch(()=>{});
+    navigator.serviceWorker.register('service-worker.js?v=61').catch(()=>{});
   });
 }
 

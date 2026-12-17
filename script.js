@@ -1772,10 +1772,18 @@ function bibleAideMaj(){
       if(html) zone.innerHTML = html; else rien();
     });
   } else if(k === 'savoir'){
-    aideCharger('aujourdhui', livre).then(d=>{
+    Promise.all([aideCharger('savoir-versets', livre), aideCharger('aujourdhui', livre)]).then(r=>{
       if(!encore()) return;
-      const t = d && d[chap] && d[chap].savoir;
-      if(t) zone.innerHTML = '<h3>À savoir</h3><p>'+aideEnc(t)+'</p>'; else rien();
+      const cv = r[0] && r[0][chap];
+      let t = null, lieu = '';
+      if(cv){
+        for(const cle of Object.keys(cv)){
+          const m = cle.split('-'), a = +m[0], z = +(m[1] || m[0]);
+          if(vers >= a && vers <= z){ t = cv[cle]; lieu = (a === z) ? ' · verset '+a : ' · versets '+a+' à '+z; break; }
+        }
+      }
+      if(!t && r[1] && r[1][chap] && r[1][chap].savoir) t = r[1][chap].savoir;
+      if(t) zone.innerHTML = '<h3>À savoir'+lieu+'</h3><p>'+aideEnc(t)+'</p>'; else rien();
     });
   } else if(k === 'auj'){
     Promise.all([aideCharger('auj-versets', livre), aideCharger('aujourdhui', livre)]).then(r=>{

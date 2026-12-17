@@ -1751,13 +1751,15 @@ function bibleAideMaj(){
   if(!zone || !etude) return;
   document.querySelectorAll('#page-bible .aide-tuile').forEach(b=>b.setAttribute('aria-expanded', String(b.dataset.aide === bibleAideOnglet)));
   const k = bibleAideOnglet, livre = bibleL, chap = bibleC, vers = bibleV;
+  const panneau = document.getElementById('bibleAidePanneau');
+  if(panneau) panneau.hidden = !k;
   etude.hidden = (k !== 'etude');
   zone.hidden = (k === 'etude');
   if(k === 'etude'){
     etudeAfficher('bibleEtude', livre, chap, vers);
     return;
   }
-  if(!k){ zone.innerHTML = '<p class="aide-vide">Touche une case pour l’ouvrir.</p>'; return; }
+  if(!k){ zone.innerHTML = ''; return; }
   const encore = ()=> livre === bibleL && chap === bibleC && vers === bibleV && k === bibleAideOnglet;
   zone.innerHTML = '<p class="aide-vide">Chargement…</p>';
   const rien = ()=>{ if(encore()) zone.innerHTML = '<p class="aide-vide">Ce texte n’est pas encore publié.</p>'; };
@@ -3630,7 +3632,7 @@ function afficherRapportGroupe(){
 
 if('serviceWorker' in navigator){
   window.addEventListener('load', ()=>{
-    navigator.serviceWorker.register('service-worker.js?v=79').catch(()=>{});
+    navigator.serviceWorker.register('service-worker.js?v=80').catch(()=>{});
   });
 }
 

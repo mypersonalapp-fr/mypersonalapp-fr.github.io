@@ -1459,3 +1459,13 @@ body[data-bg="nuit"] .aide-tuile[aria-expanded="true"]{ background:var(--text-da
 .aide-grille{ gap:6px; margin:0 0 8px; }
 .aide-tuile{ padding:8px 6px; font-size:.875rem; }
 .aide-tuile small{ display:none; }
+
+/* Lecture mobile : les quatre aides restent accessibles sans prendre la place du verset. */
+#bibleAidePanneau[hidden]{ display:none; }
+@media (max-width:640px){
+  #page-bible .aide-grille{ gap:4px; margin-bottom:6px; }
+  #page-bible .aide-tuile{ min-width:0; min-height:44px; padding:4px 3px; border-width:1px; border-radius:12px; font-size:.8125rem; line-height:1.15; white-space:normal; overflow-wrap:anywhere; word-break:normal; }
+}
+@media (min-width:360px) and (max-width:640px){
+  #page-bible .aide-grille{ grid-template-columns:repeat(4,minmax(0,1fr)); }
+}

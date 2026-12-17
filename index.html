@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=83">
+<link rel="stylesheet" href="style.css?v=84">
 </head>
 <body>
 
@@ -303,13 +303,13 @@
     <button type="button" id="bibleSuivBtn" onclick="bibleSuivant()" aria-label="Verset suivant">Suivant ›</button>
   </div>
   <div class="aide-grille" role="group" aria-label="Aides pour ce verset">
-    <button type="button" class="aide-tuile" data-aide="hist" aria-expanded="false" onclick="bibleAideChoix('hist')">Histoire<small>Quelle époque ?</small></button>
-    <button type="button" class="aide-tuile" data-aide="savoir" aria-expanded="false" onclick="bibleAideChoix('savoir')">À savoir<small>Ce que je retiens</small></button>
-    <button type="button" class="aide-tuile" data-aide="auj" aria-expanded="false" onclick="bibleAideChoix('auj')">Aujourd'hui<small>Dans ma vie</small></button>
-    <button type="button" class="aide-tuile" data-aide="etude" aria-expanded="false" onclick="bibleAideChoix('etude')">Étude biblique<small>Verset par verset</small></button>
+    <button type="button" class="aide-tuile" aria-controls="bibleAidePanneau" data-aide="hist" aria-expanded="false" onclick="bibleAideChoix('hist')">Histoire<small>Quelle époque ?</small></button>
+    <button type="button" class="aide-tuile" aria-controls="bibleAidePanneau" data-aide="savoir" aria-expanded="false" onclick="bibleAideChoix('savoir')">À savoir<small>Ce que je retiens</small></button>
+    <button type="button" class="aide-tuile" aria-controls="bibleAidePanneau" data-aide="auj" aria-expanded="false" onclick="bibleAideChoix('auj')">Aujourd'hui<small>Dans ma vie</small></button>
+    <button type="button" class="aide-tuile" aria-controls="bibleAidePanneau" data-aide="etude" aria-expanded="false" onclick="bibleAideChoix('etude')">Étude biblique<small>Verset par verset</small></button>
   </div>
-  <section class="dcard etude-carte" id="bibleAidePanneau" aria-live="polite">
-    <div id="bibleAide" class="etude-corps"><p class="aide-vide">Touche une case pour l’ouvrir.</p></div>
+  <section class="dcard etude-carte" id="bibleAidePanneau" aria-live="polite" hidden>
+    <div id="bibleAide" class="etude-corps"></div>
     <div id="bibleEtude" class="etude-corps" hidden>Chargement de l’étude…</div>
   </section>
   <div hidden><select id="bibleVerset"></select></div>
@@ -729,7 +729,7 @@
 <script src="livres-config.js"></script>
 <script src="objectif-data.js?v=78"></script>
 <script src="themes-etude.js?v=78"></script>
-<script src="script.js?v=132"></script>
+<script src="script.js?v=133"></script>
 <script src="https://www.youtube.com/iframe_api"></script>
 </body>
 </html>

@@ -3632,7 +3632,7 @@ function afficherRapportGroupe(){
 
 if('serviceWorker' in navigator){
   window.addEventListener('load', ()=>{
-    navigator.serviceWorker.register('service-worker.js?v=81').catch(()=>{});
+    navigator.serviceWorker.register('service-worker.js?v=82').catch(()=>{});
   });
 }
 

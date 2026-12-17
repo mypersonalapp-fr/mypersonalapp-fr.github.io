@@ -1475,3 +1475,40 @@ body[data-bg="nuit"] .aide-tuile[aria-expanded="true"]{ background:var(--text-da
 @media (min-width:360px) and (max-width:640px){
   #page-bible .aide-grille{ grid-template-columns:repeat(4,minmax(0,1fr)); }
 }
+
+/* Échelle propre à l'écran Bible : verset, explication, commandes. */
+#page-bible{
+  --bible-type-verset:1.1rem;
+  --bible-type-aide:.875rem;
+  --bible-type-ui:.75rem;
+  --bible-type-meta:.65rem;
+  gap:8px;
+}
+#page-bible .bible-sel{ gap:6px; margin:0; }
+#page-bible .sel-wrap select{ height:44px; padding-inline:12px 28px; border-radius:12px; font-size:var(--bible-type-ui); }
+#page-bible .sel-wrap::after{ right:10px; font-size:var(--bible-type-meta); }
+#page-bible .bible-pills{ gap:4px; margin:0; padding-block:2px; }
+#page-bible .bible-pills button{ font-size:var(--bible-type-ui); }
+#page-bible .bible-mode{ margin:0; padding:2px; gap:2px; border-radius:14px; }
+#page-bible .bible-mode button{ height:44px; border-radius:12px; font-size:var(--bible-type-ui); }
+#page-bible #dcbVerset, #page-bible #bibleAidePanneau{ margin:0; padding:10px 12px; border-radius:16px; }
+#page-bible #dcbVerset .dcard-tete, #page-bible #dcbVerset .dcard-fl,
+#page-bible .bible-lg, #page-bible .bible-vnote{ font-size:var(--bible-type-meta); }
+#page-bible #dcbVerset .dcard-corps, #page-bible .bible-versions2.grp-col{ margin-top:7px; }
+#page-bible .bible-lg{ margin-bottom:5px; }
+#page-bible #dcbVerset .bible-par.mode-fr .bible-vtext,
+#page-bible #dcbVerset .bible-par.mode-en .bible-vtext{ font-size:var(--bible-type-verset) !important; }
+#page-bible .bible-versions2 button{ font-size:var(--bible-type-ui); height:auto; min-height:32px; padding:4px 10px; }
+#page-bible .bible-fleches{ margin:0; gap:5px; }
+#page-bible .bible-fleches button{ min-height:44px; padding:6px 8px; border-radius:14px; font-size:var(--bible-type-ui); }
+#page-bible .bible-fleches span, #page-bible .bible-retour{ font-size:var(--bible-type-ui); }
+#page-bible .aide-grille{ margin:0; }
+#page-bible .aide-tuile{ font-size:var(--bible-type-ui); min-height:44px; }
+#bibleAidePanneau .etude-corps, #bibleAidePanneau h3, #bibleAidePanneau p,
+#bibleAidePanneau .etude-question strong{ font-size:var(--bible-type-aide); line-height:1.5; }
+#bibleAidePanneau .etude-question{ margin-bottom:8px; padding:8px 10px; }
+#bibleAidePanneau .etude-question span, #bibleAidePanneau .etude-question small{ font-size:var(--bible-type-meta); }
+#bibleAidePanneau .etude-partie h3{ margin-top:10px; }
+#bibleAidePanneau .etude-partie p:last-child{ margin-bottom:0; }
+.sur-bible .bottom-nav button{ height:44px; font-size:.75rem !important; }
+@media (max-width:359px){ .sur-bible .bottom-nav button{ font-size:.66rem !important; } }

@@ -2,12 +2,12 @@
    toujours chercher la dernière version des fichiers (donc plus jamais
    coincée sur une ancienne version). Le cache ne sert que de secours si
    jamais tu es hors-ligne. */
-const CACHE_NAME = "bible-tracker-shell-v130";
+const CACHE_NAME = "bible-tracker-shell-v131";
 const SHELL_FILES = [
   "./",
   "./index.html",
   "./style.css?v=83",
-  "./script.js?v=130",
+  "./script.js?v=131",
   "./firebase-config.js",
   "./video-config.js",
   "./music-config.js",

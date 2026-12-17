@@ -2373,62 +2373,197 @@
   "176": "Il termine en avouant qu'il s'est égaré comme une brebis et demande à Dieu de venir le chercher. N'aie pas honte de demander de l'aide à Dieu quand tu t'égares."
  },
  "120": {
-  "1-7": "« Dans ma détresse, j'ai invoqué l'Éternel, et il m'a répondu. » Je suis pour la paix, mais ils veulent la guerre. Cherche la paix, même si les autres ne la veulent pas."
+  "1": "Dans la détresse, appelle l'Éternel : il a déjà répondu à ce cri. Prie-le dès que le problème apparaît.",
+  "2": "Le psalmiste demande d'être délivré des mensonges et des calomnies. Si tu es victime de ragots, remets-les à Dieu au lieu de te venger.",
+  "3": "Une question : que gagne celui qui ment ? Le verset invite à penser aux conséquences de tes paroles avant de parler.",
+  "4": "Dieu punira la langue trompeuse comme des flèches et des braises. Laisse Dieu rendre justice, ne la rends pas toi-même.",
+  "5": "Vivre au milieu de gens hostiles à la foi pèse. Cherche des frères et sœurs qui t'encouragent.",
+  "6": "On peut être épuisé de vivre au milieu de ceux qui haïssent la paix. Sache dire « assez » et chercher un lieu de paix.",
+  "7": "Quand tu cherches la paix, d'autres veulent le conflit. Reste artisan de paix même si on ne te suit pas."
  },
  "121": {
-  "1-8": "« Je lève mes yeux vers les montagnes : d'où viendra mon secours ? Mon secours vient de l'Éternel. » Il ne dort pas, il te garde. Lève les yeux vers lui au début de ta journée."
+  "1": "Quand tu as peur de l'avenir, lève les yeux vers Dieu plutôt que vers tes inquiétudes. Demande-toi d'où tu attends ton secours.",
+  "2": "Ton secours vient du Créateur du ciel et de la terre, non des montagnes. Remets-lui ce qui te dépasse.",
+  "3": "Dieu ne te laisse pas glisser. Avance avec confiance : celui qui veille sur toi ne baisse pas la garde.",
+  "4": "Dieu ne dort jamais et garde Israël. Dors en paix cette nuit en sachant qu'il veille.",
+  "5": "Dieu est comme une ombre qui te protège à ta droite. Remets-toi à sa protection pour ta journée.",
+  "6": "Soleil le jour, lune la nuit : Dieu te protège de ce qui peut te nuire à toute heure. Fais-lui confiance de jour comme de nuit.",
+  "7": "Dieu te garde de tout mal et protège ta vie. Rappelle-toi que ta vie est entre ses mains, y compris dans les épreuves.",
+  "8": "Dieu protège tes allées et venues, maintenant et toujours. Confie-lui tes déplacements de ce jour."
  },
  "122": {
-  "1-9": "« Je me suis réjoui quand on m'a dit : Allons à la maison de l'Éternel ! » Priez pour la paix de Jérusalem. Réjouis-toi d'aller à l'église."
+  "1": "Se réjouir d'aller à la maison de Dieu. Mets-toi en route avec joie vers ton rassemblement d'Église.",
+  "2": "Les pèlerins sont enfin arrivés aux portes de Jérusalem. Savoure l'arrivée après le chemin.",
+  "3": "Jérusalem est une ville serrée, unie. Cherche l'unité avec les autres croyants dans l'Église.",
+  "4": "Toutes les tribus montent à Jérusalem pour louer Dieu. Rejoins le culte avec les autres.",
+  "5": "Jérusalem était le siège du roi et de la justice. Demande à Dieu des dirigeants justes pour ton pays.",
+  "6": "Prie pour la paix de Jérusalem. Prie pour la paix dans les villes en conflit, et pour ta propre ville.",
+  "7": "Que la paix règne dans les murs et dans les palais. Prie pour que chacun, des plus simples aux plus puissants, vive en paix.",
+  "8": "Le psalmiste souhaite la paix à ses frères et amis. Souhaite le bien à ceux qui te sont proches.",
+  "9": "À cause de la maison de Dieu, le psalmiste cherche le bien de la ville. Cherche le bien de ta communauté parce que Dieu y habite."
  },
  "123": {
-  "1-4": "« Je lève mes yeux vers toi, qui sièges dans les cieux. » Comme un serviteur regarde la main de son maître. Garde tes yeux sur Dieu, qui a pitié."
+  "1": "Lève les yeux vers Dieu, qui règne dans le ciel, quand tu ne sais plus à qui t'adresser. Regarde-le plutôt que ton problème.",
+  "2": "Comme un serviteur attend un signe de son maître, nous attendons la pitié de Dieu. Reste attentif à sa direction.",
+  "3": "Une prière simple : « Aie pitié de nous ! ». Le peuple est las du mépris. Demande la pitié de Dieu sans te justifier.",
+  "4": "Quand on se moque de ta foi, apporte cette fatigue à Dieu. Il écoute ceux qui sont méprisés."
  },
  "124": {
-  "1-8": "« Sans l'Éternel qui nous protégeait, ils nous auraient engloutis. » Notre secours est dans le nom de l'Éternel. Remercie-le pour les dangers dont il t'a gardé."
+  "1": "Sans Dieu, nous n'aurions pas survécu. Note aujourd'hui quelques fois où Dieu t'a gardé et remercie-le.",
+  "2": "Quand les hommes se dressent contre nous, c'est Dieu qui nous protège. Reconnais que ta sécurité ne vient pas de toi.",
+  "3": "Leur colère aurait pu nous avaler tout vivants. Pense aux dangers dont Dieu t'a préservé, même quand tu ne le savais pas.",
+  "4": "L'image des eaux qui submergent : la menace est écrasante. Dieu a toujours été plus fort que ce qui menace de te noyer.",
+  "5": "Les flots impétueux auraient emporté notre vie. Remercie Dieu qui t'a gardé de ce qui aurait pu t'emporter.",
+  "6": "Bénis Dieu qui ne nous a pas livrés aux dents de nos ennemis. Remercie-le aujourd'hui pour la protection que tu as reçue.",
+  "7": "Échappés comme un oiseau du filet : le piège est brisé. Tu peux être libre parce que Dieu a brisé ce qui te retenait.",
+  "8": "Notre secours est dans le nom de l'Éternel, Créateur du ciel et de la terre. Quand tu dois affronter un problème, commence par ce nom."
  },
  "125": {
-  "1-5": "« Ceux qui se confient en l'Éternel sont comme la montagne de Sion : elle ne chancelle pas. » L'Éternel entoure son peuple. Sois inébranlable en le choisissant."
+  "1": "Ceux qui comptent sur Dieu sont fermes comme la montagne de Sion : rien ne les ébranle. Appuie-toi sur Dieu quand tout bouge.",
+  "2": "Jérusalem est entourée de montagnes ; Dieu entoure son peuple. Tu es protégé de partout par Dieu.",
+  "3": "La méchanceté ne gardera pas la domination sur les justes. Tiens bon : l'injustice a une fin.",
+  "4": "Demande à Dieu de faire du bien aux bons. Prie pour ceux qui suivent Dieu avec sincérité.",
+  "5": "Ceux qui prennent des chemins tordus seront mis avec les méchants. Reste sur le chemin droit. Le psaume finit par « paix sur Israël »."
  },
  "126": {
-  "1-6": "« Quand l'Éternel ramena les captifs de Sion, nous étions comme ceux qui rêvent. » Ceux qui sèment avec larmes moissonneront avec chants de joie. Sème maintenant, même en pleurant."
+  "1": "Quand Dieu a ramené les captifs, c'était si beau que cela semblait un rêve. Souviens-toi des moments où Dieu t'a surpris par sa bonté.",
+  "2": "La joie était si forte qu'on riait et chantait. Laisse ta joie s'exprimer quand Dieu te délivre.",
+  "3": "Dieu a fait de grandes choses pour nous : nous sommes dans la joie. Dis à quelqu'un ce que Dieu a fait pour toi.",
+  "4": "Après le retour, il restait des captifs à ramener. Demande à Dieu de terminer ce qu'il a commencé. Les ruisseaux du Néguev renaissent après la pluie.",
+  "5": "Ceux qui sèment en pleurant récolteront dans la joie. Continue à semer le bien même quand c'est difficile.",
+  "6": "Celui qui pleure en portant la semence reviendra avec des gerbes. Garde espoir : les larmes ne sont pas inutiles."
  },
  "127": {
-  "1-5": "« Si l'Éternel ne bâtit la maison, ceux qui la bâtissent travaillent en vain. » Les enfants sont un héritage de l'Éternel. Demande à Dieu de bâtir ta maison et ta famille."
+  "1": "Sans Dieu, tout travail est vain. Demande à Dieu de bénir ce que tu construis, que ce soit une famille ou un projet.",
+  "2": "Se tuer au travail ne sert à rien si Dieu n'est pas avec toi : il donne le repos à ceux qu'il aime. Repose-toi sans culpabilité.",
+  "3": "Les enfants sont un cadeau de Dieu. Reçois-les avec reconnaissance, pas comme un dû.",
+  "4": "Les enfants sont comme des flèches dans la main d'un guerrier : ils sont préparés et dirigés. Éduque-les pour qu'ils aient une direction.",
+  "5": "Un homme heureux avec ses enfants est protégé devant les accusateurs aux portes. Une famille unie est une force."
  },
  "128": {
-  "1-6": "« Heureux tout homme qui craint l'Éternel, qui marche dans ses voies ! » Tu mangeras du travail de tes mains. Ta famille sera autour de ta table. Respecte Dieu pour que ta famille soit bénie."
+  "1": "Craindre Dieu et marcher dans ses voies rend heureux. Place ton bonheur dans cette fidélité.",
+  "2": "Tu profites de ton travail : il rapporte. Reçois ton gagne-pain comme un don de Dieu.",
+  "3": "Une femme comme une vigne féconde, des enfants comme des plants d'olivier : la vie de famille est bénie. Prie pour ta famille.",
+  "4": "Le croyant qui respecte Dieu est béni. Aie confiance que Dieu bénit ceux qui lui obéissent à sa manière.",
+  "5": "La bénédiction vient de Dieu, depuis Sion. Souhaite que ta ville, ton Église, soit prospère.",
+  "6": "Voir les enfants de ses enfants : une longue vie. Remercie Dieu pour les générations qui se suivent. Paix sur Israël !"
  },
  "129": {
-  "1-8": "Ils m'ont souvent attaqué depuis ma jeunesse, mais ils n'ont pas prévalu. L'Éternel est juste, il a coupé les liens des méchants. Souviens-toi de ce qu'il a fait en tes années de lutte."
+  "1": "Israël a été attaqué depuis sa jeunesse. Rappelle-toi que ton peuple, ton Église ont connu des épreuves et que Dieu les a gardés.",
+  "2": "Ils m'ont attaqué, mais ils n'ont pas gagné. Dieu rend capable de supporter ce que d'autres voulaient pour te perdre.",
+  "3": "Des laboureurs ont tracé des sillons sur mon dos : image de coups de fouet. Souviens-toi de ceux qui souffrent pour leur foi.",
+  "4": "Dieu est juste et il a coupé les cordes qui attachaient le peuple. Dieu libère. Appuie-toi sur sa justice pour ta délivrance.",
+  "5": "Que ceux qui haïssent Sion reculent. Laisse Dieu s'occuper de ceux qui s'opposent à son peuple.",
+  "6": "Comme l'herbe des toits, ils sèchent avant de grandir. Le mal n'a pas d'avenir durable.",
+  "7": "Cette herbe ne remplit pas la main du moissonneur. Ce qui n'a pas de racines n'a aucun fruit. Cherche à porter du fruit durable.",
+  "8": "Personne ne bénit ceux qui passent près des méchants. Bénis plutôt les gens autour de toi."
  },
  "130": {
-  "1-4": "« Des profondeurs, je crie vers toi, ô Éternel ! » Si tu gardais le souvenir des iniquités, qui subsisterait ? Mais il pardonne. Crie des profondeurs, il pardonne.",
-  "5-8": "« J'attends l'Éternel... plus que les gardes n'attendent le matin. » Il rachètera Israël de toutes ses iniquités. Attends-le avec confiance."
+  "1": "Du plus profond de la détresse, crie à Dieu. Il t'entend quand tu es au fond.",
+  "2": "Demande à Dieu d'être attentif à ta prière. Il peut t'entendre même si ta prière est maladroite.",
+  "3": "Si Dieu tenait compte de toutes les fautes, personne n'échapperait. Remercie Dieu pour sa grâce.",
+  "4": "Auprès de Dieu, il y a le pardon : c'est pour cela qu'on le respecte. Va à lui pour être pardonné, pas pour te cacher.",
+  "5": "Il attend Dieu et sa parole avec espérance. Attends calmement : la promesse de Dieu est fiable.",
+  "6": "Plus que les gardes attendent le matin, il attend Dieu. Garde l'espoir en pensant que le matin viendra.",
+  "7": "Israël est invité à espérer en Dieu, car il est plein de bonté et de délivrance. Invite quelqu'un à placer son espoir en Dieu.",
+  "8": "Dieu rachète son peuple de toutes ses fautes. Le pardon de Dieu est complet. Rends grâce pour le salut en Jésus."
  },
  "131": {
-  "1-3": "« Éternel, je n'ai pas un cœur qui s'enfle... Mon âme est en moi comme un enfant sevré. » Calme ton âme comme un enfant contre sa mère. Espère en l'Éternel."
+  "1": "Le psalmiste ne cherche pas à se grandir ni à tout comprendre. Accepte de ne pas tout savoir et laisse certaines questions à Dieu.",
+  "2": "Un enfant sevré est calme dans les bras de sa mère. Apaise ton âme en te reposant sur Dieu.",
+  "3": "Israël est invité à mettre son espoir en Dieu pour toujours. Invite ton entourage à vivre cette confiance."
  },
  "132": {
-  "1-10": "David jure de ne pas dormir avant d'avoir trouvé une demeure pour l'Éternel. « Lève-toi, Éternel, viens à ton repos. » Fais de la place pour Dieu dans ta vie.",
-  "11-18": "L'Éternel a juré à David qu'un de ses descendants régnera. « Voici mon repos pour toujours. » Dieu tient ses promesses."
+  "1": "Le psalmiste rappelle à Dieu les efforts de David. Prie en te souvenant de la fidélité de ceux qui t'ont précédé.",
+  "2": "David a fait serment à Dieu. Un vœu fait à Dieu doit être tenu : prends au sérieux tes engagements.",
+  "3": "David a promis de ne pas rentrer chez lui avant d'avoir trouvé un lieu pour Dieu. Sers Dieu avant tes aises.",
+  "4": "Pas de sommeil tant que Dieu n'a pas de demeure : un zèle total. Demande à Dieu de te donner du feu pour son œuvre.",
+  "5": "David voulait un lieu pour Dieu. Réserve toi aussi une place pour Dieu dans ta vie.",
+  "6": "On a entendu parler de l'arche à Éphrata et on l'a trouvée dans les champs de Jaar. Cherche Dieu là où il se trouve.",
+  "7": "Allons à sa demeure : le peuple se réjouit de se prosterner devant Dieu. Va au culte avec joie.",
+  "8": "Dieu est invité à venir à son lieu de repos avec l'arche. Invite Dieu à demeurer dans ta vie.",
+  "9": "Les prêtres sont habillés de justice et les fidèles chantent de joie. Revêts-toi de justice dans ta vie quotidienne.",
+  "10": "À cause de David, Dieu est prié de ne pas rejeter son roi. Appuie-toi sur les promesses de Dieu pour demander son aide.",
+  "11": "Dieu a juré à David qu'un de ses descendants régnerait. Tu peux compter sur la parole de Dieu. Elle s'accomplit en Jésus.",
+  "12": "La promesse à la dynastie est liée à l'obéissance de ses fils. Dieu espère notre fidélité en retour.",
+  "13": "Dieu a choisi Sion pour y habiter. Tout lieu de culte est précieux, mais Dieu habite aujourd'hui dans les croyants.",
+  "14": "Dieu dit : « C'est mon repos, j'y habiterai. » Il aime y être. Cherche sa présence avec joie.",
+  "15": "Dieu bénit Sion en nourrissant ses pauvres. Pense à nourrir ceux qui ont faim, comme Dieu le fait.",
+  "16": "Dieu revêt ses prêtres de salut, et les fidèles chantent. Reçois le salut comme un vêtement qui te couvre.",
+  "17": "Dieu fera grandir la puissance de David et lui préparera une lampe. L'espoir messianique grandit. Jésus est la lumière du monde.",
+  "18": "Les ennemis du roi seront couverts de honte, et sa couronne brillera. Dieu fait triompher son roi."
  },
  "133": {
-  "1-3": "« Voici, qu'il est agréable, qu'il est doux pour des frères de demeurer ensemble ! » Là l'Éternel a ordonné la bénédiction. Cherche l'unité avec tes frères et sœurs en Christ."
+  "1": "Vivre unis entre frères est bon et agréable. Cherche aujourd'hui à réparer une relation ou à renforcer l'unité.",
+  "2": "L'unité est comme l'huile qui coule sur la tête et la barbe d'Aaron : un parfum de consécration. Que ta vie répande un parfum agréable.",
+  "3": "L'unité est fraîche comme la rosée de l'Hermon qui descend sur Sion. Là où il y a l'unité, Dieu donne la vie."
  },
  "134": {
-  "1-3": "« Bénissez l'Éternel, vous tous, serviteurs de l'Éternel, qui vous tenez dans la maison de l'Éternel pendant les nuits ! » Lève tes mains vers lui, termine ta journée par sa louange."
+  "1": "Appel à ceux qui servent la nuit au temple : bénissez l'Éternel. Même le service caché est une louange.",
+  "2": "Lève les mains vers le sanctuaire pour louer. Prends un temps de louange avec ton corps, pas seulement avec ton esprit.",
+  "3": "Dieu te bénit depuis Sion. Reçois la bénédiction de Dieu comme une réponse à ta louange."
  },
  "135": {
-  "1-14": "« Louez le nom de l'Éternel. » Il est grand, il a choisi Jacob. Il a frappé l'Égypte et donné la terre. Loue-le pour ses œuvres passées.",
-  "15-21": "Les idoles des nations sont de l'argent et de l'or, elles ont une bouche mais ne parlent pas. « Ceux qui les font leur ressemblent. » Maison d'Israël, bénis l'Éternel ! Ne ressemble pas à ce que tu adores."
+  "1": "Louez Dieu, vous qui le servez. Commence ta journée par un « merci » à Dieu.",
+  "2": "Ceux qui se tiennent dans la maison de Dieu sont invités à le louer. Participe aux rassemblements avec cœur.",
+  "3": "Dieu est bon, son nom est agréable : on peut le chanter. Chante pour Dieu aujourd'hui.",
+  "4": "Dieu a choisi Jacob pour lui appartenir : tu es aussi précieux à ses yeux. Rappelle-toi à qui tu appartiens.",
+  "5": "Le psalmiste affirme que notre Seigneur est au-dessus de tous les dieux. Mets Dieu au-dessus de tout ce qui te sollicite.",
+  "6": "Dieu fait tout ce qu'il veut, au ciel et sur la terre. Fais-lui confiance même quand tu ne vois pas ses plans.",
+  "7": "Dieu fait monter les nuages, les éclairs, le vent. La nature obéit à sa parole. Admire la création avec reconnaissance.",
+  "8": "Dieu a frappé les premiers-nés d'Égypte. Il défend son peuple contre l'oppression. Tu peux compter sur sa justice.",
+  "9": "Dieu a envoyé signes et miracles en Égypte contre Pharaon. Rappelle-toi la puissance de Dieu devant les obstacles.",
+  "10": "Dieu a frappé de grandes nations et tué des rois puissants. Il est plus fort que les puissants de ce monde.",
+  "11": "Sihon, Og et les rois de Canaan sont nommés. L'histoire d'Israël est faite de victoires données par Dieu.",
+  "12": "Dieu a donné ces pays en héritage à son peuple. Tout ce que tu reçois est un don de Dieu.",
+  "13": "Le nom de Dieu dure à jamais, et son souvenir de génération en génération. Ce que Dieu est ne change pas.",
+  "14": "Dieu jugera son peuple et aura pitié de ses serviteurs. Il est à la fois juge et compatissant. Compte sur ces deux faces de sa justice.",
+  "15": "Les idoles sont faites d'argent et d'or par des mains d'hommes. Ce que tu fabriques ne peut pas te sauver. Cherche Dieu vivant.",
+  "16": "Elles ont une bouche mais ne parlent pas, des yeux mais ne voient pas. Ne mets pas ta confiance dans ce qui est sans vie.",
+  "17": "Elles ont des oreilles qui n'entendent pas et pas de souffle. Dieu écoute ta prière, lui.",
+  "18": "Ceux qui fabriquent les idoles leur ressemblent : sans vie. Tu deviens ce que tu adores. Choisis ce qui mérite vraiment ton adoration.",
+  "19": "Toute la maison d'Israël et d'Aaron est invitée à bénir Dieu. Fais-le avec ton entourage.",
+  "20": "Les Lévites et ceux qui craignent Dieu sont invités à le bénir. Dieu accueille la louange de tout croyant.",
+  "21": "Que Dieu soit béni depuis Sion où il habite. Louez l'Éternel ! Termine ta journée par un temps de louange."
  },
  "136": {
-  "1-9": "« Louez l'Éternel, car il est bon, car sa bonté dure à toujours. » Il a fait les cieux, étendu la terre, placé le soleil et la lune. Remercie-le pour la création.",
-  "10-26": "Il a frappé l'Égypte, fait passer la mer, conduit son peuple et nous a délivrés dans notre humiliation. « Louez le Dieu des cieux, car sa bonté dure à toujours ! » Chaque verset répète cette phrase : répète-la dans ta journée."
+  "1": "Dieu est bon, et son amour dure toujours. Redis-le-toi chaque matin.",
+  "2": "Dieu est le Dieu des dieux : au-dessus de toute puissance. Ne crains aucune autre puissance.",
+  "3": "Seigneur des seigneurs : il règne sur tous les chefs. Place-le au-dessus de tous tes patrons.",
+  "4": "Lui seul fait de grands prodiges. Reconnais les merveilles que Dieu fait aujourd'hui.",
+  "5": "Dieu a fait les cieux avec intelligence : la création est sensée. Admire l'ordre du monde et remercie-le.",
+  "6": "Dieu a étendu la terre sur les eaux. Il maintient le monde. Fais-lui confiance pour te maintenir.",
+  "7": "Il a fait les grands luminaires, soleil et lune. Tout vient de Dieu. Ne divinise pas les astres.",
+  "8": "Le soleil préside au jour. Remercie Dieu pour la lumière de chaque jour.",
+  "9": "La lune et les étoiles président à la nuit. La nuit aussi est dans les mains de Dieu. Ne crains pas l'obscurité.",
+  "10": "Le psaume passe de la création à l'histoire : Dieu a frappé les premiers-nés d'Égypte. Dieu agit pour libérer.",
+  "11": "Dieu a fait sortir Israël d'Égypte. Dieu libère encore aujourd'hui des esclavages.",
+  "12": "À main forte et à bras étendu : image de la puissance de Dieu. Ne doute pas de sa capacité à agir.",
+  "13": "Dieu a fendu la mer Rouge en deux. Il ouvre des passages là où il n'y en a pas. Fais-lui confiance devant ton obstacle.",
+  "14": "Israël a traversé au milieu de la mer. Dieu a ouvert le chemin pour son peuple. Avance quand Dieu ouvre la voie.",
+  "15": "Dieu a précipité Pharaon et son armée dans la mer. Dieu défend les siens. Garde espoir face à ce qui te poursuit.",
+  "16": "Dieu a conduit son peuple dans le désert. Il t'accompagne aussi dans tes périodes arides.",
+  "17": "Dieu a frappé de grands rois. Il combat pour son peuple. Compte sur lui dans les combats que tu mènes.",
+  "18": "Il a tué des rois puissants. Dieu est plus fort que les plus puissants. N'aie pas peur de ceux qui te dominent.",
+  "19": "Sihon, roi des Amoréens, est nommé. L'histoire est concrète : Dieu agit dans des événements réels.",
+  "20": "Og, roi de Basan, est nommé aussi. Dieu a vaincu un roi réputé géant. Rien n'est trop grand pour lui.",
+  "21": "Dieu a donné leur pays en héritage. Ce que tu reçois est un don de Dieu.",
+  "22": "L'héritage est donné à Israël, son serviteur. Dieu donne selon sa promesse faite à Abraham.",
+  "23": "Dieu se souvient de nous dans nos humiliations. Il n'oublie pas les siens quand ils sont au plus bas.",
+  "24": "Il nous a délivrés de nos oppresseurs. Dieu libère. Remercie-le pour ses libérations passées et attends celles à venir.",
+  "25": "Dieu donne à manger à toute chair. Il pourvoit aux besoins de tous les êtres vivants. Remercie-le pour ton repas.",
+  "26": "Louez le Dieu des cieux, car son amour dure toujours. Termine par la louange. Quelle que soit ta journée, son amour est constant."
  },
  "137": {
-  "1-9": "Au bord des fleuves de Babylone, les exilés pleurent en se souvenant de Sion. « Comment chanterions-nous les cantiques de l'Éternel sur une terre étrangère ? » Garde la mémoire de ton pays spirituel dans l'épreuve."
+  "1": "Les exilés pleuraient au bord des fleuves de Babylone en pensant à Sion. Accepte de pleurer ce que tu as perdu.",
+  "2": "Ils ont suspendu leurs harpes aux saules : plus de chants. Quand la joie manque, ne te force pas.",
+  "3": "Les vainqueurs réclamaient des chants joyeux, mais ils ne le voulaient pas. Ne vends pas ta foi pour amuser les autres.",
+  "4": "Comment chanter pour Dieu dans une terre étrangère ? On peut être accablé et se sentir loin de Dieu. Confie-lui cette difficulté.",
+  "5": "Si je t'oublie, Jérusalem, que ma main droite m'oublie. Garde vivante la mémoire de ce que Dieu a fait.",
+  "6": "Que ma langue se colle au palais si je ne pense pas à Jérusalem. Place ce qui compte vraiment au sommet de ta joie.",
+  "7": "Le psalmiste rappelle à Dieu ce qu'Édom a fait lors de la chute de Jérusalem. Confie à Dieu l'injustice que tu as vue.",
+  "8": "Le psalmiste annonce le jugement sur Babylone. Le texte exprime une colère réelle. Laisse à Dieu la justice, car il rend à chacun selon ses actes.",
+  "9": "Un verset terrible : il souhaite que les enfants de Babylone subissent ce qu'ils ont fait. Ne le lis pas comme un modèle, mais comme le cri d'un peuple traumatisé. Confie ta colère à Dieu."
  },
  "138": {
   "1-8": "« Je te louerai de tout mon cœur. » Le jour où j'ai crié, tu m'as répondu. L'Éternel est élevé et regarde les humbles. « L'Éternel agira pour moi. » Il accomplira son œuvre dans ta vie."

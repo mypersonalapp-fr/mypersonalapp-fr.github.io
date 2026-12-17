@@ -3632,7 +3632,7 @@ function afficherRapportGroupe(){
 
 if('serviceWorker' in navigator){
   window.addEventListener('load', ()=>{
-    navigator.serviceWorker.register('service-worker.js?v=80').catch(()=>{});
+    navigator.serviceWorker.register('service-worker.js?v=81').catch(()=>{});
   });
 }
 
@@ -3958,6 +3958,12 @@ function biblePrecedent(){
   });
 }
 function homeOnglet(){}
+function bibleTypographieFr(texte){
+  // Mise en page seulement : le texte biblique enregistré reste intact.
+  return (texte || '')
+    .replace(/[\t \u00a0\u202f]+(?=[,.])/g, '')
+    .replace(/\bJean[\t \u00a0\u202f]+(?:le[\t \u00a0\u202f]+)?(?:Baptiste|baptiseur)\b/gi, groupe => groupe.replace(/[\t \u00a0\u202f]+/g, '\u00a0'));
+}
 let dernierVersetAffiche = null;
 function bibleRendre(){
   const livre = bibleL, chap = bibleC, vers = bibleV;
@@ -3977,7 +3983,8 @@ function bibleRendre(){
     const versets = r[0][chap-1] || [];
     const autreChap = r[2] && r[2][chap-1];
     const autre = autreChap && autreChap[vers-1];
-    txt.textContent = autre || versets[vers-1] || '';
+    const texteFr = bibleTypographieFr(autre || versets[vers-1] || '');
+    txt.textContent = texteFr;
     document.getElementById('bibleTexteEn').textContent = (r[3] && r[3][chap-1] && r[3][chap-1][vers-1]) || '';
     document.getElementById('bibleLgFr').textContent = 'FRANÇAIS · ' + (version === 'darby' ? 'DARBY' : 'SEGOND');
     document.getElementById('bibleVNote').hidden = !(autreChap && autreChap.length !== versets.length);
@@ -3991,7 +3998,7 @@ function bibleRendre(){
     vs.innerHTML = versets.map((_,i)=>'<option value="'+(i+1)+'">Verset '+(i+1)+'</option>').join('');
     vs.value = vers;
     const mots = r[1]?.[chap-1]?.[vers-1];
-    if(version === 'lsg' && mots) txt.innerHTML = versetEtoile(livre, chap-1, vers-1, mots, versets[vers-1] || '');
+    if(version === 'lsg' && mots) txt.innerHTML = versetEtoile(livre, chap-1, vers-1, mots, texteFr);
     const avecFondu = dernierVersetAffiche !== null && dernierVersetAffiche !== cleVerset;
     dernierVersetAffiche = cleVerset;
     if(avecFondu) fondreVerset(document.getElementById('biblePar'));

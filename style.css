@@ -1428,8 +1428,14 @@ body[data-bg="nuit"] .bible-mode button.sel{ background:var(--accent); color:#00
 .bible-par.mode-fr .bible-vtext, .bible-par.mode-en .bible-vtext{ font-size:1.2rem !important; }
 
 /* Étude biblique : aucune hauteur fixe, y compris pour un verset long. */
-#dcbVerset .bible-vtext{ max-height:none; height:auto; overflow:visible; overflow-wrap:anywhere; white-space:normal; }
+#dcbVerset .bible-vtext{ max-height:none; height:auto; overflow:visible; overflow-wrap:break-word; white-space:normal; word-break:normal; hyphens:none; text-align:justify !important; text-align-last:start; text-justify:inter-word; }
+@media (max-width:640px){
+  #dcbVerset{ padding-inline:12px; }
+}
 #dcbVerset .bible-par.mode-fr .bible-vtext, #dcbVerset .bible-par.mode-en .bible-vtext{ font-size:clamp(1.2rem,5vw,1.52rem) !important; line-height:1.45; }
+@media (max-width:480px){
+  #dcbVerset .bible-par.mode-fr .bible-vtext, #dcbVerset .bible-par.mode-en .bible-vtext{ font-size:clamp(1.1rem,4.7vw,1.2rem) !important; }
+}
 .etude-carte{ padding:18px; }
 .etude-carte .etude-titre{ margin:0 0 16px; color:var(--text-dark); text-align:left; font-size:1.125rem; letter-spacing:0; text-transform:none; }
 .etude-corps{ color:var(--text-dark); line-height:1.55; overflow-wrap:anywhere; }

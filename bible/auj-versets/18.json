@@ -340,36 +340,116 @@
   "31": "Ils viendront annoncer sa justice à un peuple qui naîtra : il a agi. Le psaume se termine sur une victoire : Dieu a fait."
  },
  "23": {
-  "1-3": "« L'Éternel est mon berger : je ne manquerai de rien. » Il me conduit près des eaux paisibles. Laisse-le te guider vers le repos aujourd'hui.",
-  "4-6": "Même dans la vallée de l'ombre de la mort, je ne crains aucun mal, car tu es avec moi. Récite ce psaume dans l'angoisse."
+  "1": "L'Éternel est mon berger : je ne manque de rien. Dire « mon » berger, c'est une relation personnelle.",
+  "2": "Il me fait reposer dans des pâturages verts et me conduit près d'eaux calmes. Dieu t'offre aussi du repos : accepte-le.",
+  "3": "Il restaure mon âme et me conduit sur des sentiers justes pour l'honneur de son nom. Il te remet debout et te guide.",
+  "4": "Même dans la vallée de l'ombre de la mort, je ne crains aucun mal, car tu es avec moi. Dans la nuit, sa présence compte plus que la lumière.",
+  "5": "Tu dresses une table devant moi, face à mes ennemis. Dieu te sert dans ta bataille, il ne te laisse pas à jeun.",
+  "6": "Le bonheur et la grâce me suivront tous les jours, et j'habiterai chez l'Éternel pour toujours. Ton avenir est entre de bonnes mains."
  },
  "24": {
-  "1-6": "La terre est à l'Éternel. Qui montera sur sa montagne ? Celui qui a les mains pures et le cœur pur. Demande à Dieu de purifier ton cœur.",
-  "7-10": "« Portes, élevez vos linteaux : le Roi de gloire va entrer ! » Ouvre la porte de ta vie au Roi de gloire."
+  "1": "À l'Éternel la terre et tout ce qu'elle contient. Tout ce que tu possèdes lui appartient aussi, tu en es l'intendant.",
+  "2": "Il l'a fondée sur les mers et affermie sur les fleuves. Celui qui a posé la terre tient ta vie.",
+  "3": "Qui montera à la montagne de l'Éternel ? Qui se tiendra dans son lieu saint ? La question est posée honnêtement.",
+  "4": "Celui qui a les mains innocentes et le cœur pur, qui ne mène pas une vie vaine et ne jure pas pour tromper. Dieu regarde l'extérieur et l'intérieur.",
+  "5": "Il recevra la bénédiction de l'Éternel et la justice du Dieu de son salut. Cette justice est un don, pas un salaire.",
+  "6": "Telle est la génération de ceux qui le cherchent, qui cherchent ta face. Chercher Dieu est un mode de vie.",
+  "7": "Portes, élevez vos linteaux : le roi de gloire va entrer. Ouvre-lui toutes les portes de ta vie.",
+  "8": "Qui est ce roi de gloire ? L'Éternel fort et puissant, puissant dans le combat. Il se bat pour toi.",
+  "9": "Portes, élevez-vous : le roi de gloire va entrer. La demande se répète pour que tu la prennes à cœur.",
+  "10": "Qui est ce roi de gloire ? L'Éternel des armées : c'est lui le roi de gloire. Rien n'est plus grand que lui."
  },
  "25": {
-  "1-7": "« Éternel, j'élève mon âme vers toi. » David demande à être enseigné et pardonné. Demande à Dieu de te montrer sa voie et oublie ses péchés passés.",
-  "8-15": "L'Éternel est bon et droit, il enseigne les humbles. « Mes yeux sont toujours tournés vers l'Éternel. » Tourne ton regard vers Dieu.",
-  "16-22": "David demande pitié, étant seul et malheureux : « Garde mon âme... car je cherche en toi mon refuge ». Quand tu es seul, confie-lui ta solitude."
+  "1": "Je lève mon âme vers toi, Éternel. Commence ta prière en tournant ton regard vers lui.",
+  "2": "Mon Dieu, je me confie en toi : que je ne sois pas déçu. Tu peux lui dire franchement que tu as peur de la honte.",
+  "3": "Aucun de ceux qui espèrent en toi n'est confus. L'espérance en Dieu ne se retourne jamais contre toi.",
+  "4": "Fais-moi connaître tes voies, enseigne-moi tes sentiers. Demande une direction concrète pour aujourd'hui.",
+  "5": "Conduis-moi dans ta vérité et instruis-moi, car tu es le Dieu de mon salut. Dieu est à la fois guide et enseignant.",
+  "6": "Souviens-toi, Éternel, de ta compassion et de ta bonté, qui existent depuis toujours. Rappelle à Dieu ce qu'il est.",
+  "7": "Ne te souviens pas des péchés de ma jeunesse ni de mes fautes, souviens-toi de moi avec bonté. Le passé confessé n'a plus de poids.",
+  "8": "L'Éternel est bon et droit, c'est pourquoi il montre le chemin aux pécheurs. Dieu enseigne même ceux qui ont échoué.",
+  "9": "Il conduit les humbles dans la justice et leur enseigne sa voie. L'humilité est la condition pour être guidé.",
+  "10": "Tous les sentiers de l'Éternel sont bonté et fidélité pour ceux qui gardent son alliance. Même les chemins difficiles sont fidèles.",
+  "11": "À cause de ton nom, Éternel, pardonne mon iniquité, car elle est grande. Un pardon accordé à cause de lui, pas de toi.",
+  "12": "Qui est l'homme qui craint l'Éternel ? Il lui montrera la voie à choisir. Respecter Dieu t'ouvre sa direction.",
+  "13": "Son âme reposera dans le bonheur et sa descendance héritera du pays. Le bonheur dépasse ta vie.",
+  "14": "L'amitié de l'Éternel est pour ceux qui le craignent, il leur fait connaître son alliance. Dieu te considère comme un ami.",
+  "15": "Mes yeux sont toujours tournés vers l'Éternel : il dégagera mes pieds du filet. Regarde vers lui, pas vers le piège.",
+  "16": "Tourne-toi vers moi et aie pitié, car je suis seul et malheureux. Dieu entend aussi les solitudes.",
+  "17": "Les angoisses de mon cœur s'élargissent : sors-moi de mes détresses. Dis-lui ce qui t'angoisse, il peut le gérer.",
+  "18": "Regarde ma misère et ma peine, et pardonne tous mes péchés. Il voit ce que tu endures et ce qui pèse sur ta conscience.",
+  "19": "Vois combien mes ennemis sont nombreux et la haine violente dont ils me haïssent. Dis-lui qui t'attaque.",
+  "20": "Garde mon âme et délivre-moi, que je ne sois pas confus, car je me réfugie en toi. Le refuge est un choix répété.",
+  "21": "Que l'intégrité et la droiture me protègent, car j'espère en toi. Une vie droite te protège de bien des chutes.",
+  "22": "Ô Dieu, délivre Israël de toutes ses détresses. David élargit sa prière à tout le peuple : prie aussi pour les autres."
  },
  "26": {
-  "1-8": "David demande à Dieu de l'éprouver : « Sonde-moi et éprouve-moi ». Il aime la maison de Dieu. Demande à Dieu de vérifier ton cœur.",
-  "9-12": "Il demande à ne pas être confondu avec les méchants et marche dans l'intégrité. Reste intègre au milieu de ceux qui ne le sont pas."
+  "1": "Rends-moi justice, Éternel, car je marche dans l'intégrité et je me confie en toi sans chanceler. Tu peux t'appuyer sur ta fidélité à Dieu quand on t'accuse.",
+  "2": "Éprouve-moi, Éternel, sonde mes reins et mon cœur. Invite Dieu à examiner ce que tu caches.",
+  "3": "Ta bonté est devant mes yeux et je marche dans ta vérité. Garde son amour sous tes yeux comme un repère.",
+  "4": "Je ne m'assois pas avec les hommes trompeurs et je ne fréquente pas les hypocrites. Choisis tes compagnies avec sagesse.",
+  "5": "Je déteste l'assemblée des méchants, je ne m'assois pas avec les impies. Prends tes distances sans te croire supérieur.",
+  "6": "Je lave mes mains dans l'innocence et je fais le tour de ton autel. Approche Dieu avec une conscience nette.",
+  "7": "Pour faire entendre ma louange et raconter tes merveilles. Ta louange est un témoignage.",
+  "8": "Éternel, j'aime la demeure de ta maison, le lieu où habite ta gloire. Aime les endroits où Dieu est honoré.",
+  "9": "Ne retire pas mon âme avec les pécheurs ni ma vie avec les hommes de sang. Demande à Dieu de te garder sur son chemin.",
+  "10": "Leurs mains sont pleines de crimes et leur droite de pots-de-vin. La corruption se reconnaît à ses mains.",
+  "11": "Moi, je marche dans l'intégrité : délivre-moi et aie pitié de moi. L'intégrité n'empêche pas d'avoir besoin de grâce.",
+  "12": "Mon pied est ferme sur un terrain plat : je bénirai l'Éternel dans les assemblées. Tu peux louer Dieu au milieu des autres."
  },
  "27": {
-  "1-6": "« L'Éternel est ma lumière et mon salut : de qui aurais-je crainte ? » Il demande une chose : habiter dans la maison de Dieu. Choisis une seule chose à chercher : sa présence.",
-  "7-14": "« Mon père et ma mère m'abandonnent, mais l'Éternel me recueillera. » Attends l'Éternel, fortifie-toi. Répète : « Attends l'Éternel » quand tu es pressé."
+  "1": "L'Éternel est ma lumière et mon salut : de qui aurais-je peur ? Aujourd'hui, nomme ce qui te fait peur et rappelle-toi qu'il est plus grand.",
+  "2": "Quand les méchants m'ont attaqué pour dévorer ma chair, ce sont eux qui ont chancelé et sont tombés. Ce qui menaçait David est tombé.",
+  "3": "Même si une armée campe contre moi, mon cœur n'a pas peur. La paix ne dépend pas du nombre d'adversaires.",
+  "4": "Je demande une chose à l'Éternel, je la recherche : habiter dans sa maison tous les jours de ma vie. Un seul désir ordonne tous les autres.",
+  "5": "Il me cachera dans sa tente au jour du malheur et me mettra en sécurité sur un rocher. Il t'accueille chez lui quand tu as peur.",
+  "6": "Maintenant ma tête s'élève au-dessus de mes ennemis, j'offrirai des sacrifices de joie. Une victoire donne envie de louer.",
+  "7": "Éternel, écoute ma voix quand je crie, aie pitié et réponds-moi. Tu peux le dire simplement : réponds-moi.",
+  "8": "Mon cœur dit de ta part : cherchez ma face. Je cherche ta face, Éternel. Dieu t'invite à venir, tu peux répondre oui.",
+  "9": "Ne me cache pas ta face, ne repousse pas ton serviteur avec colère, tu as été mon secours. Il ne t'a jamais quitté.",
+  "10": "Si mon père et ma mère m'abandonnent, l'Éternel me recueillera. Même quand ceux qui devaient t'aimer te quittent, Dieu reste.",
+  "11": "Enseigne-moi ton chemin, Éternel, conduis-moi sur un sentier droit à cause de ceux qui me guettent. Une prière de direction.",
+  "12": "Ne me livre pas à la volonté de mes adversaires, de faux témoins se sont levés contre moi. Dieu défend ceux qu'on accuse à tort.",
+  "13": "Je crois que je verrai la bonté de l'Éternel sur la terre des vivants. Garde l'espoir de la bonté de Dieu dès aujourd'hui.",
+  "14": "Attends l'Éternel, fortifie-toi et que ton cœur s'affermisse : oui, attends l'Éternel. Attendre est un acte de courage."
  },
  "28": {
-  "1-5": "David crie vers Dieu, son rocher, pour ne pas être comme ceux qui font le mal. Prie pour rester fidèle.",
-  "6-9": "Il bénit Dieu qui a entendu sa voix : « L'Éternel est ma force et mon bouclier ». Remercie Dieu pour une prière exaucée."
+  "1": "Éternel, je crie à toi, mon rocher : ne reste pas sourd. Le silence de Dieu te fait peur, dis-le-lui.",
+  "2": "Entends la voix de mes supplications quand je crie vers toi, quand je lève les mains vers ton sanctuaire. Lever les mains est une façon de prier.",
+  "3": "Ne m'entraîne pas avec les méchants, ceux qui parlent de paix avec leur prochain et ont le mal dans le cœur. Demande à Dieu de te garder de la double vie.",
+  "4": "Rends-leur selon leurs œuvres et selon la malice de leurs actes. La justice est confiée à Dieu.",
+  "5": "Ils ne font pas attention aux œuvres de l'Éternel : il les détruira et ne les relèvera pas. Ignorer Dieu a un prix.",
+  "6": "Béni soit l'Éternel, car il a entendu mes supplications. Il répond, et tu peux le remercier.",
+  "7": "L'Éternel est ma force et mon bouclier, mon cœur se confie en lui et j'ai été secouru. La confiance est suivie de secours.",
+  "8": "L'Éternel est la force de son peuple, la forteresse de salut pour son oint. Il protège toute la communauté.",
+  "9": "Sauve ton peuple, bénis ton héritage, sois leur berger et porte-les à jamais. Dieu porte ceux qui s'appuient sur lui."
  },
  "29": {
-  "1-11": "« Rendez à l'Éternel gloire et force. » La voix de Dieu gronde sur les eaux, brise les cèdres, secoue le désert. Il donne la force à son peuple et le bénit de paix. Écoute un orage comme la voix de Dieu et remercie-le de sa paix."
+  "1": "Rendez à l'Éternel, fils de Dieu, rendez-lui gloire et force. Donne à Dieu la place qui lui revient.",
+  "2": "Rendez-lui la gloire de son nom, prosternez-vous devant lui dans la splendeur de sa sainteté. La louange est d'abord une adoration.",
+  "3": "La voix de l'Éternel retentit sur les eaux, le Dieu de gloire fait tonner. Une tempête te rappelle sa puissance.",
+  "4": "La voix de l'Éternel est puissante, la voix de l'Éternel est majestueuse. Il parle avec autorité.",
+  "5": "La voix de l'Éternel brise les cèdres, il brise les cèdres du Liban. Aucun géant ne lui résiste.",
+  "6": "Il fait bondir le Liban comme un veau, le Sirion comme un jeune buffle. Les montagnes sautent à sa voix.",
+  "7": "La voix de l'Éternel jette des flammes de feu. Sa parole éclate comme la foudre.",
+  "8": "La voix de l'Éternel fait trembler le désert, il ébranle celui de Kadès. Même les lieux vides entendent sa voix.",
+  "9": "La voix de l'Éternel fait enfanter les biches et dépouille les forêts, et dans son temple tout dit : gloire ! Tout ce qu'il crée le proclame.",
+  "10": "L'Éternel siégeait lors du déluge, il siège comme roi pour toujours. Il règne même dans les catastrophes.",
+  "11": "L'Éternel donne la force à son peuple, l'Éternel bénit son peuple par la paix. Il t'offre force et paix."
  },
  "30": {
-  "1-5": "« Je t'exalte, Éternel, car tu m'as relevé. » Les pleurs durent le soir, mais la joie vient au matin. Garde espoir dans la nuit.",
-  "6-12": "David s'est senti fort, puis a été troublé, et a prié. Dieu a changé son deuil en danse. Remercie-le d'avoir changé tes larmes en joie."
+  "1": "Je t'exalte, Éternel, car tu m'as relevé et tu n'as pas laissé mes ennemis se réjouir de moi. Chante pour un relèvement que Dieu t'a donné.",
+  "2": "Éternel, mon Dieu, j'ai crié vers toi et tu m'as guéri. Crie vers lui quand tu es malade ou brisé.",
+  "3": "Éternel, tu as fait remonter mon âme du séjour des morts, tu m'as fait revivre. Il relève ceux qui étaient au fond.",
+  "4": "Chantez à l'Éternel, vous qui l'aimez, célébrez par vos louanges sa sainteté. Chante avec d'autres, la louange est plus forte à plusieurs.",
+  "5": "Sa colère dure un instant, sa grâce toute une vie : le soir viennent les pleurs, le matin la joie. Ta nuit n'est pas le dernier mot.",
+  "6": "Dans ma tranquillité, je disais : je ne chancellerai jamais. La facilité peut te faire croire que tu es invincible.",
+  "7": "Éternel, par ta grâce tu avais affermi ma montagne, mais tu as caché ta face et j'ai été troublé. Sans Dieu, la sécurité s'effondre.",
+  "8": "Éternel, j'ai crié à toi, j'ai supplié mon Seigneur. Reviens à la prière quand tu te sens troublé.",
+  "9": "Quel profit y a-t-il à mon sang, à ma descente dans la fosse ? La poussière te louera-t-elle ? Dis à Dieu que tu veux vivre pour le servir.",
+  "10": "Écoute, Éternel, aie pitié de moi, Éternel, sois mon secours. La prière la plus courte est aussi une vraie prière.",
+  "11": "Tu as changé mon deuil en danse, tu as délié mon sac et tu m'as ceint de joie. Dieu transforme réellement la tristesse.",
+  "12": "Afin que mon cœur te chante sans cesse et ne se taise pas : Éternel, mon Dieu, je te louerai toujours. Une vie qui finit en louange."
  },
  "31": {
   "1-8": "« En toi, Éternel, je cherche mon refuge. » Jésus cite : « Je remets mon esprit entre tes mains ». Remets-lui ton esprit chaque soir.",

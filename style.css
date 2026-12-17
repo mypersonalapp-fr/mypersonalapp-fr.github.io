@@ -1512,3 +1512,32 @@ body[data-bg="nuit"] .aide-tuile[aria-expanded="true"]{ background:var(--text-da
 #bibleAidePanneau .etude-partie p:last-child{ margin-bottom:0; }
 .sur-bible .bottom-nav button{ height:44px; font-size:.75rem !important; }
 @media (max-width:359px){ .sur-bible .bottom-nav button{ font-size:.66rem !important; } }
+
+/* Accueil : reprendre l'échelle de lecture de la page Bible. */
+body.sur-accueil{
+  --acc-type-verset:1.1rem;
+  --acc-type-aide:.875rem;
+  --acc-type-ui:.75rem;
+  --acc-type-meta:.65rem;
+}
+.sur-accueil .topbar{ gap:8px; margin:4px 0 0; align-items:center; }
+.sur-accueil .topbar > .top-texte{ flex:1 1 auto; min-width:0; }
+.sur-accueil .top-greeting{ font-size:var(--acc-type-verset) !important; white-space:normal; overflow-wrap:anywhere; line-height:1.2; }
+.sur-accueil .top-date{ font-size:var(--acc-type-ui); line-height:1.3; margin-top:3px; }
+.sur-accueil .topbar > .top-actions{ gap:4px; }
+.sur-accueil .theme-toggle{ padding-inline:9px; font-size:var(--acc-type-ui); }
+.sur-accueil #syncBadge{ margin:6px 0 8px; font-size:var(--acc-type-meta); }
+.sur-accueil #page-accueil #dcVerset, .sur-accueil #page-accueil .etude-carte{ padding:10px 12px; border-radius:16px; margin-bottom:8px; }
+#page-accueil #dcVerset .dcard-tete, #page-accueil #dcVerset .dcard-fl{ font-size:var(--acc-type-meta); }
+#page-accueil #dcVerset .dcard-corps{ margin-top:6px; }
+#page-accueil #verseText{ font-size:var(--acc-type-verset); line-height:1.45; text-align:justify; text-align-last:start; hyphens:none; }
+#page-accueil #verseRef{ font-size:var(--acc-type-ui); margin-top:4px; }
+#page-accueil #accEtudeTitre{ font-size:var(--acc-type-aide); margin-bottom:8px; }
+#page-accueil #accEtude, #page-accueil #accEtude h3, #page-accueil #accEtude p,
+#page-accueil #accEtude .etude-question strong{ font-size:var(--acc-type-aide); line-height:1.5; }
+#page-accueil #accEtude .etude-question{ margin-bottom:8px; padding:8px 10px; }
+#page-accueil #accEtude .etude-question span, #page-accueil #accEtude .etude-question small{ font-size:var(--acc-type-meta); }
+#page-accueil #accEtude .etude-partie h3{ margin-top:10px; }
+#page-accueil #accEtude .etude-partie p:last-child{ margin-bottom:0; }
+.sur-accueil .bottom-nav button{ height:44px; font-size:.75rem !important; }
+@media (max-width:359px){ .sur-accueil .bottom-nav button{ font-size:.66rem !important; } }

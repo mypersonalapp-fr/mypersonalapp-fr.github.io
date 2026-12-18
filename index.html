@@ -228,7 +228,7 @@
 <section id="page-accueil" class="page">
   <div class="dcard" id="dcVerset">
     <button type="button" class="dcard-tete" onclick="dcToggle('dcVerset')"><span>VERSET DU JOUR</span><span class="dcard-fl">▾</span></button>
-    <div class="dcard-corps"><div class="verse-text" id="verseText">...</div><div class="verse-ref" id="verseRef"></div></div>
+    <div class="dcard-corps"><div class="verse-text" id="verseText" aria-live="polite">…</div><div class="verse-ref" id="verseRef"></div><button id="reessayerVersetAccueil" type="button" class="pill" hidden onclick="afficherVerset()">Réessayer</button></div>
   </div>
   <section class="dcard etude-carte" aria-labelledby="accEtudeTitre">
     <h2 id="accEtudeTitre" class="etude-titre">Étude biblique</h2>
@@ -729,7 +729,7 @@
 <script src="livres-config.js"></script>
 <script src="objectif-data.js?v=78"></script>
 <script src="themes-etude.js?v=78"></script>
-<script src="script.js?v=136"></script>
+<script src="script.js?v=137"></script>
 <script src="https://www.youtube.com/iframe_api"></script>
 </body>
 </html>

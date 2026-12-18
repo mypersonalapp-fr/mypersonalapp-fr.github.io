@@ -2,12 +2,17 @@
    toujours chercher la dernière version des fichiers (donc plus jamais
    coincée sur une ancienne version). Le cache ne sert que de secours si
    jamais tu es hors-ligne. */
-const CACHE_NAME = "bible-tracker-shell-v136";
+const CACHE_NAME = "bible-tracker-shell-v137";
+const READING_CACHE = "bible-tracker-reading-v1";
+const readingData = url => /^bible\/(lsg|etudes)\/\d+\.json$/.test(
+  url.pathname.slice(new URL(self.registration.scope).pathname.length)
+);
+const jsonOk = response => response?.ok && /\bapplication\/json\b/i.test(response.headers.get("content-type") || "");
 const SHELL_FILES = [
   "./",
   "./index.html",
   "./style.css?v=87",
-  "./script.js?v=136",
+  "./script.js?v=137",
   "./firebase-config.js",
   "./video-config.js",
   "./music-config.js",
@@ -27,28 +32,41 @@ self.addEventListener("install", event=>{
 });
 
 self.addEventListener("activate", event=>{
-  event.waitUntil(
-    caches.keys().then(names=>Promise.all(
-      names.filter(n=>n!==CACHE_NAME).map(n=>caches.delete(n))
-    )).then(()=>self.clients.claim())
-  );
+  event.waitUntil((async ()=>{
+    const data = await caches.open(READING_CACHE);
+    for(const name of await caches.keys()){
+      if(!name.startsWith("bible-tracker-shell-") || name === CACHE_NAME) continue;
+      const previous = await caches.open(name);
+      for(const request of await previous.keys()){
+        if(!readingData(new URL(request.url))) continue;
+        const response = await previous.match(request);
+        if(jsonOk(response) && !await data.match(request)) await data.put(request, response).catch(()=>{});
+      }
+      await caches.delete(name);
+    }
+    await self.clients.claim();
+  })());
 });
 
 self.addEventListener("fetch", event=>{
   const url = new URL(event.request.url);
-  // On ne gère que les fichiers de l'appli elle-même (même origine).
-  // Tout ce qui va vers Google/Firebase part directement sur le réseau.
-  if(url.origin !== self.location.origin){ return; }
-
-  event.respondWith(
-    // "cache: no-store" force le navigateur à vraiment repasser par le réseau
-    // (et pas par sa propre mémoire cache HTTP) — sans ça, "réseau d'abord"
-    // pouvait quand même renvoyer une ancienne version mise en cache par le
-    // navigateur lui-même, malgré le service worker.
-    fetch(event.request.url, { cache: 'no-store' }).then(res=>{
-      const copy = res.clone();
-      caches.open(CACHE_NAME).then(cache=>cache.put(event.request, copy));
-      return res;
-    }).catch(()=> caches.match(event.request))
-  );
+  if(event.request.method !== "GET" || url.origin !== self.location.origin) return;
+  const isReading = readingData(url);
+  const target = isReading ? READING_CACHE : CACHE_NAME;
+  const network = fetch(event.request, { cache: 'no-store' }).then(response=>({
+    response, copy: (isReading ? jsonOk(response) : response.ok) ? response.clone() : null
+  }));
+  event.waitUntil(network.then(async ({copy})=>{
+    if(copy) await (await caches.open(target)).put(event.request, copy);
+  }).catch(()=>{}));
+  event.respondWith((async ()=>{
+    let received;
+    try {
+      received = (await network).response;
+      if(!isReading || jsonOk(received)) return received;
+    } catch {}
+    const cached = await (await caches.open(target)).match(event.request);
+    if(cached && (isReading ? jsonOk(cached) : cached.ok)) return cached;
+    return received || new Response("Ressource indisponible", {status:503});
+  })());
 });

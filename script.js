@@ -1709,7 +1709,7 @@ function etudeAfficher(id, livre, chapitre, verset, avecFondu = false){
   cible.dataset.etude = cle;
   delete cible.dataset.erreur;
   cible.textContent = 'Chargement de l’étude…';
-  etudeCharger(livre).then(data=>{
+  return etudeCharger(livre).then(data=>{
     if(cible.dataset.etude !== cle) return;
     const fiche = data?.[chapitre]?.[verset];
     if(!fiche){
@@ -1804,22 +1804,76 @@ function bibleAideMaj(){
   }
 }
 let versetDuJour = null;
+let accueilChargement = false;
+let accueilJourCharge = null;
 function afficherVerset(){
+  // L'initialisation démarre avant la déclaration des caches de la Bible.
+  setTimeout(chargerVersetAccueil, 0);
+}
+async function chargerVersetAccueil(){
   const vt = document.getElementById('verseText');
   const vr = document.getElementById('verseRef');
-  // différé : bibleLoadLivre / hebCharger sont déclarés plus bas dans le fichier
-  setTimeout(()=>lecturePosition(lectureJourIndex()).then(pos=>{
-    const idx = lectureJourIndex();
+  const etude = document.getElementById('accEtude');
+  const bouton = document.getElementById('reessayerVersetAccueil');
+  if(!vt || accueilChargement) return;
+  accueilChargement = true;
+  if(bouton) bouton.hidden = true;
+  if(etude) delete etude.dataset.erreur;
+  let idx;
+  try {
+    idx = lectureJourIndex();
+    if(accueilJourCharge !== idx){
+      versetDuJour = null;
+      vt.textContent = 'Chargement du verset…';
+      if(vr) vr.textContent = '';
+      if(etude) etude.textContent = 'Chargement de l’étude…';
+    }
+    let pos;
+    for(let essai = 0; essai < 2; essai++){
+      try {
+        pos = await lecturePosition(idx);
+        if(!pos || typeof pos.texte !== 'string' || !pos.texte.trim()) throw new Error('Verset indisponible');
+        break;
+      } catch(err) {
+        if(essai || navigator.onLine === false) throw err;
+        await new Promise(resolve=>setTimeout(resolve, 650));
+      }
+    }
+    accueilJourCharge = idx;
     versetDuJour = { ref: pos.ref, text: pos.texte };
-    if(vt) vt.textContent = '« ' + pos.texte + ' »';
+    vt.textContent = '« ' + pos.texte + ' »';
     if(vr) vr.textContent = pos.ref + ' · Jour ' + (idx+1);
-    etudeAfficher('accEtude', pos.l, pos.c+1, pos.v+1);
-    if(vt && HEB_DISPO.includes(pos.l)) hebCharger(pos.l).then(ch=>{
+    if(HEB_DISPO.includes(pos.l)) hebCharger(pos.l).then(ch=>{
       const mots = ch[pos.c]?.[pos.v];
       if(mots && versetDuJour?.ref === pos.ref) vt.innerHTML = '« ' + versetEtoile(pos.l, pos.c, pos.v, mots, pos.texte) + ' »';
     }).catch(()=>{});
-  }).catch(()=>{ if(vt) vt.textContent = 'Impossible de charger le verset du jour. Vérifie ta connexion.'; }), 0);
+    await etudeAfficher('accEtude', pos.l, pos.c+1, pos.v+1);
+    if(etude?.dataset.erreur){
+      etude.textContent = 'L’étude est temporairement indisponible.';
+      if(bouton) bouton.hidden = false;
+    }
+  } catch(err) {
+    accueilJourCharge = null;
+    versetDuJour = null;
+    vt.textContent = 'Le verset du jour est temporairement indisponible.';
+    if(vr) vr.textContent = '';
+    if(etude){
+      delete etude.dataset.etude;
+      etude.textContent = 'Réessaie pour afficher le verset et son étude.';
+    }
+    if(bouton) bouton.hidden = false;
+  } finally {
+    accueilChargement = false;
+  }
 }
+function reprendreVersetAccueil(){
+  if(document.visibilityState === 'visible' &&
+    (accueilJourCharge !== lectureJourIndex() || document.getElementById('accEtude')?.dataset.erreur)){
+    afficherVerset();
+  }
+}
+window.addEventListener('online', reprendreVersetAccueil);
+document.addEventListener('visibilitychange', reprendreVersetAccueil);
 
 function renderVerseAndDate(){
   { const pa = document.getElementById('page-accueil'); if(pa) document.body.classList.toggle('sur-accueil', !pa.hidden); }
@@ -3632,7 +3686,7 @@ function afficherRapportGroupe(){
 
 if('serviceWorker' in navigator){
   window.addEventListener('load', ()=>{
-    navigator.serviceWorker.register('service-worker.js?v=83').catch(()=>{});
+    navigator.serviceWorker.register('service-worker.js?v=84').catch(()=>{});
   });
 }
 
@@ -3890,7 +3944,10 @@ function bibleLoadLivre(i, v){
   const k = v + i;
   if(bibleCache[k]) return Promise.resolve(bibleCache[k]);
   return fetch('bible/' + v + '/' + i + '.json').then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); })
-    .then(d=>(bibleCache[k] = d.c));
+    .then(d=>{
+      if(!Array.isArray(d?.c) || !Array.isArray(d.c[0])) throw new Error('Texte biblique indisponible');
+      return (bibleCache[k] = d.c);
+    });
 }
 function bibleChoixVersion(v){
   bibleVersion = v;

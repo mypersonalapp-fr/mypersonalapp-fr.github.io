@@ -230,9 +230,16 @@
     <button type="button" class="dcard-tete" onclick="dcToggle('dcVerset')"><span>VERSET DU JOUR</span><span class="dcard-fl">▾</span></button>
     <div class="dcard-corps"><div class="verse-text" id="verseText" aria-live="polite">…</div><div class="verse-ref" id="verseRef"></div><button id="reessayerVersetAccueil" type="button" class="pill" hidden onclick="afficherVerset()">Réessayer</button></div>
   </div>
-  <section class="dcard etude-carte" aria-labelledby="accEtudeTitre">
-    <h2 id="accEtudeTitre" class="etude-titre">Étude biblique</h2>
-    <div id="accEtude" class="etude-corps" aria-live="polite">Chargement de l’étude…</div>
+  <div class="aide-grille" role="group" aria-label="Aides pour le verset du jour">
+    <button type="button" class="aide-tuile" aria-controls="accAidePanneau" data-aide="hist" aria-expanded="false" onclick="accueilAideChoix('hist')">Histoire</button>
+    <button type="button" class="aide-tuile" aria-controls="accAidePanneau" data-aide="savoir" aria-expanded="false" onclick="accueilAideChoix('savoir')">À savoir</button>
+    <button type="button" class="aide-tuile" aria-controls="accAidePanneau" data-aide="auj" aria-expanded="false" onclick="accueilAideChoix('auj')">Aujourd'hui</button>
+    <button type="button" class="aide-tuile" aria-controls="accAidePanneau" data-aide="etude" aria-expanded="false" onclick="accueilAideChoix('etude')">Étude biblique</button>
+  </div>
+  <p class="aide-vide" id="accAideIndice">Touche une case pour l'ouvrir.</p>
+  <section class="dcard etude-carte" id="accAidePanneau" aria-live="polite" hidden>
+    <div id="accAide" class="etude-corps"></div>
+    <div id="accEtude" class="etude-corps" hidden>Chargement de l’étude…</div>
   </section>
 </section>
 
@@ -729,7 +736,7 @@
 <script src="livres-config.js"></script>
 <script src="objectif-data.js?v=78"></script>
 <script src="themes-etude.js?v=78"></script>
-<script src="script.js?v=137"></script>
+<script src="script.js?v=138"></script>
 <script src="https://www.youtube.com/iframe_api"></script>
 </body>
 </html>

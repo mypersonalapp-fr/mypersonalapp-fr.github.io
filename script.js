@@ -1747,20 +1747,36 @@ function bibleAideChoix(k){
   bibleAideMaj();
 }
 function bibleAideMaj(){
-  const zone = document.getElementById('bibleAide'), etude = document.getElementById('bibleEtude');
+  aideMaj({ pre:'bible', page:'#page-bible', onglet:()=>bibleAideOnglet, pos:()=>({ l:bibleL, c:bibleC, v:bibleV }) });
+}
+let accueilAideOnglet = null;
+let accueilPos = null;
+function accueilAideChoix(k){
+  accueilAideOnglet = (accueilAideOnglet === k) ? null : k;
+  accueilAideMaj();
+}
+function accueilAideMaj(){
+  aideMaj({ pre:'acc', page:'#page-accueil', onglet:()=>accueilAideOnglet, pos:()=>accueilPos });
+}
+function aideMaj(cfg){
+  const zone = document.getElementById(cfg.pre+'Aide'), etude = document.getElementById(cfg.pre+'Etude');
   if(!zone || !etude) return;
-  document.querySelectorAll('#page-bible .aide-tuile').forEach(b=>b.setAttribute('aria-expanded', String(b.dataset.aide === bibleAideOnglet)));
-  const k = bibleAideOnglet, livre = bibleL, chap = bibleC, vers = bibleV;
-  const panneau = document.getElementById('bibleAidePanneau');
+  const k = cfg.onglet(), P = cfg.pos();
+  document.querySelectorAll(cfg.page+' .aide-tuile').forEach(b=>b.setAttribute('aria-expanded', String(b.dataset.aide === k)));
+  const indice = document.getElementById(cfg.pre+'AideIndice');
+  if(indice) indice.hidden = !!k;
+  const panneau = document.getElementById(cfg.pre+'AidePanneau');
   if(panneau) panneau.hidden = !k;
   etude.hidden = (k !== 'etude');
   zone.hidden = (k === 'etude');
+  if(!P){ if(k && k !== 'etude') zone.innerHTML = '<p class="aide-vide">Chargement…</p>'; return; }
+  const livre = P.l, chap = P.c, vers = P.v;
   if(k === 'etude'){
-    etudeAfficher('bibleEtude', livre, chap, vers);
+    etudeAfficher(cfg.pre+'Etude', livre, chap, vers);
     return;
   }
   if(!k){ zone.innerHTML = ''; return; }
-  const encore = ()=> livre === bibleL && chap === bibleC && vers === bibleV && k === bibleAideOnglet;
+  const encore = ()=>{ const Q = cfg.pos(); return Q && livre === Q.l && chap === Q.c && vers === Q.v && k === cfg.onglet(); };
   zone.innerHTML = '<p class="aide-vide">Chargement…</p>';
   const rien = ()=>{ if(encore()) zone.innerHTML = '<p class="aide-vide">Ce texte n’est pas encore publié.</p>'; };
   if(k === 'hist'){
@@ -1847,7 +1863,9 @@ async function chargerVersetAccueil(){
       const mots = ch[pos.c]?.[pos.v];
       if(mots && versetDuJour?.ref === pos.ref) vt.innerHTML = '« ' + versetEtoile(pos.l, pos.c, pos.v, mots, pos.texte) + ' »';
     }).catch(()=>{});
-    await etudeAfficher('accEtude', pos.l, pos.c+1, pos.v+1);
+    accueilPos = { l:pos.l, c:pos.c+1, v:pos.v+1 };
+    if(accueilAideOnglet === 'etude') await etudeAfficher('accEtude', pos.l, pos.c+1, pos.v+1);
+    else accueilAideMaj();
     if(etude?.dataset.erreur){
       etude.textContent = 'L’étude est temporairement indisponible.';
       if(bouton) bouton.hidden = false;

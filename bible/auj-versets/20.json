@@ -1,7 +1,7 @@
 {
  "1": {
   "1": "Ces paroles sont celles de l'Ecclésiaste, fils de David, roi à Jérusalem. Écoute les leçons d'un homme qui a tout essayé.",
-  "2": "Vanité des vanités : tout est vanité. Ne mets pas ton espoir ultime dans les choses qui passent.",
+  "2": "Vanité des vanités : tout est vanité. Ne mets pas ton espoir ultime dans les choses qui passent. Demande au Saint-Esprit de te montrer ce qui a vraiment de la valeur.",
   "3": "Quel avantage revient à l'homme de toute la peine qu'il se donne sous le soleil ? Demande-toi pourquoi tu travailles : pour quoi et pour qui ?",
   "4": "Une génération s'en va, une autre vient, la terre subsiste toujours. Accepte que tu ne sois pas éternel : vis pour ce qui dure.",
   "5": "Le soleil se lève, le soleil se couche, il se hâte vers son lieu de lever. Observe la régularité de la création et remercie Dieu.",
@@ -48,7 +48,7 @@
   "26": "Dieu donne à celui qui lui est agréable la sagesse, la science et la joie, mais au pécheur il donne la tâche de recueillir et d'amasser. Cherche la faveur de Dieu plutôt que l'amassement."
  },
  "3": {
-  "1": "Il y a un temps pour tout, un temps pour toute chose sous les cieux. Accepte que chaque saison de ta vie ait sa place.",
+  "1": "Il y a un temps pour tout, un temps pour toute chose sous les cieux. Accepte que chaque saison de ta vie ait sa place. Demande au Saint-Esprit de te donner le discernement du bon moment.",
   "2": "Un temps pour naître, un temps pour mourir ; un temps pour planter, un temps pour arracher. Discerne la saison dans laquelle tu es.",
   "3": "Un temps pour tuer, un temps pour guérir ; un temps pour démolir, un temps pour bâtir. Choisis ce qui guérit et construit.",
   "4": "Un temps pour pleurer, un temps pour rire ; un temps pour gémir, un temps pour danser. Laisse-toi pleurer et rire, selon le moment.",
@@ -80,7 +80,7 @@
   "6": "Mieux vaut une main pleine avec repos que les deux mains pleines avec peine. Choisis le repos plutôt que l'excès de travail.",
   "7": "J'ai encore vu une autre vanité sous le soleil. Reste attentif à ce qui t'épuise sans but.",
   "8": "Un homme est seul, sans compagnon, sans fils ni frère, et son travail n'a pas de fin. Pour qui je travaille ? Ne reste pas isolé.",
-  "9": "Deux valent mieux qu'un, car ils ont un bon salaire de leur travail. Travaille en équipe.",
+  "9": "Deux valent mieux qu'un, car ils ont un bon salaire de leur travail. Travaille en équipe. Demande au Saint-Esprit de t'aider à ne pas rester seul.",
   "10": "Si l'un tombe, l'autre le relève, mais malheur à celui qui est seul. Aie un ami pour te relever.",
   "11": "Si deux couchent ensemble, ils auront chaud : comment avoir chaud seul ? Entretiens des relations chaleureuses.",
   "12": "Si l'on attaque un seul, deux lui résisteront, et la corde à trois fils ne se rompt pas vite. Invite Dieu dans tes relations : la corde à trois fils.",
@@ -90,7 +90,7 @@
   "16": "Il n'y avait pas de fin à toute cette foule, mais ceux qui viendront après ne se réjouiront pas de lui. La gloire humaine est brève : cherche la gloire de Dieu."
  },
  "5": {
-  "1": "Prends garde à ton pied quand tu entres dans la maison de Dieu : approche pour écouter plutôt que pour offrir un sacrifice d'insensés. Écoute Dieu avant de parler en prière.",
+  "1": "Prends garde à ton pied quand tu entres dans la maison de Dieu : approche pour écouter plutôt que pour offrir un sacrifice d'insensés. Écoute Dieu avant de parler en prière. Demande au Saint-Esprit de te faire prier avec respect.",
   "2": "Ne te hâte pas d'ouvrir la bouche devant Dieu, il est au ciel et toi sur la terre : que tes paroles soient peu nombreuses. Prie avec des mots simples et sincères.",
   "3": "Les rêves viennent des nombreuses occupations, la voix de l'insensé des nombreuses paroles. Réduis les paroles inutiles.",
   "4": "Quand tu fais un vœu à Dieu, ne tarde pas à l'accomplir : il n'aime pas les insensés. Tiens tes promesses envers Dieu.",
@@ -134,7 +134,7 @@
   "6": "Comme le crépitement des épines sous la marmite, ainsi est le rire de l'insensé. Ne te laisse pas séduire par un rire creux.",
   "7": "L'oppression rend fou le sage et les cadeaux corrompent le cœur. Refuse les pots-de-vin.",
   "8": "Mieux vaut la fin d'une chose que son commencement ; mieux vaut un esprit patient qu'un esprit hautain. Sois patient, termine ce que tu commences.",
-  "9": "Ne te hâte pas de t'irriter, car la colère repose dans le sein des insensés. Respire avant de répondre dans la colère.",
+  "9": "Ne te hâte pas de t'irriter, car la colère repose dans le sein des insensés. Respire avant de répondre dans la colère. Demande au Saint-Esprit de te calmer avant de répondre sous le coup de la colère.",
   "10": "Ne dis pas : « Pourquoi les jours passés étaient-ils meilleurs ? » : ce n'est pas par sagesse que tu poses la question. Ne regrette pas le passé sans raison.",
   "11": "La sagesse est bonne autant qu'un héritage, et un avantage pour ceux qui voient le soleil. Cherche la sagesse plus que la richesse.",
   "12": "À l'ombre de la sagesse comme à l'ombre de l'argent : la sagesse fait vivre celui qui la possède. Choisis la sagesse comme protection.",
@@ -185,7 +185,7 @@
   "7": "Va, mange ton pain avec joie, bois ton vin d'un cœur joyeux, car Dieu a déjà agréé tes œuvres. Savoure tes repas avec joie et reconnaissance.",
   "8": "Que tes vêtements soient toujours blancs et que l'huile ne manque pas sur ta tête. Prends soin de toi.",
   "9": "Jouis de la vie avec la femme que tu aimes, tous les jours de ta vie de vanité. Si tu es marié, profite de ton conjoint chaque jour.",
-  "10": "Tout ce que ta main trouve à faire, fais-le avec ta force, car il n'y a ni œuvre ni sagesse dans le séjour des morts. Fais aujourd'hui ce que tu repousses.",
+  "10": "Tout ce que ta main trouve à faire, fais-le avec ta force, car il n'y a ni œuvre ni sagesse dans le séjour des morts. Fais aujourd'hui ce que tu repousses. Demande au Saint-Esprit la force de bien faire ce que tu as devant toi.",
   "11": "J'ai encore vu que la course n'est pas aux agiles, ni la guerre aux vaillants : le temps et le hasard les atteignent tous. Ne mets pas ta confiance dans tes capacités.",
   "12": "L'homme ne connaît pas son heure : comme les poissons pris au filet, il est saisi au temps du malheur. Vis chaque jour avec Dieu.",
   "13": "J'ai vu aussi sous le soleil cet exemple de sagesse qui m'a paru grand. Observe les exemples de sagesse autour de toi.",
@@ -218,7 +218,7 @@
   "20": "Ne maudis pas le roi même dans ta pensée, ni le riche dans ta chambre : un oiseau du ciel rapportera tes paroles. Ne dis pas du mal des autorités, même en privé."
  },
  "11": {
-  "1": "Jette ton pain sur la face des eaux, car avec le temps tu le retrouveras. Sois généreux : ce que tu donnes te revient.",
+  "1": "Jette ton pain sur la face des eaux, car avec le temps tu le retrouveras. Sois généreux : ce que tu donnes te revient. Demande au Saint-Esprit de te donner la générosité d'agir sans calculer.",
   "2": "Donnes-en une part à sept et même à huit, car tu ne sais pas quel malheur viendra. Diversifie ta générosité.",
   "3": "Quand les nuages sont pleins de pluie, ils la répandent sur la terre. Donne généreusement ce que tu as reçu.",
   "4": "Celui qui observe le vent ne sèmera pas, celui qui regarde les nuages ne moissonnera pas. N'attends pas les conditions parfaites pour agir.",
@@ -230,7 +230,7 @@
   "10": "Bannis le chagrin de ton cœur, éloigne le mal de ton corps : la jeunesse et l'aurore sont vanité. Prends soin de ton cœur et de ton corps dès maintenant."
  },
  "12": {
-  "1": "Souviens-toi de ton Créateur pendant les jours de ta jeunesse, avant que les jours mauvais arrivent. Donne tes meilleures années à Dieu.",
+  "1": "Souviens-toi de ton Créateur pendant les jours de ta jeunesse, avant que les jours mauvais arrivent. Donne tes meilleures années à Dieu. Pense à ton Créateur dès maintenant, avec l'aide du Saint-Esprit.",
   "2": "Avant que s'obscurcissent le soleil, la lumière, la lune et les étoiles, et que les nuages reviennent après la pluie. Ne reporte pas ta relation avec Dieu à plus tard.",
   "3": "Le temps où les gardiens de la maison tremblent, où les hommes forts se courbent, où celles qui moulent s'arrêtent. Prends soin de ton corps, il vieillit.",
   "4": "Où les deux battants de la porte se ferment sur la rue, où l'on se lève au chant de l'oiseau. Prépare-toi à la vieillesse avec sagesse.",
@@ -242,7 +242,7 @@
   "10": "Il s'est efforcé de trouver des paroles agréables et d'écrire des paroles vraies. Dis la vérité avec élégance.",
   "11": "Les paroles des sages sont comme des aiguillons, rassemblées comme des clous plantés : elles sont données par un seul berger. Reçois les paroles de la Bible comme venant du Berger.",
   "12": "Mon fils, garde-toi de tout ce qui est en plus : on ne finit pas de faire des livres, et beaucoup d'étude fatigue. Reste simple dans ta recherche.",
-  "13": "Écoutons la fin du discours : crains Dieu et observe ses commandements, car c'est là tout l'homme. Crains Dieu et obéis-lui : c'est l'essentiel.",
+  "13": "Écoutons la fin du discours : crains Dieu et observe ses commandements, car c'est là tout l'homme. Crains Dieu et obéis-lui : c'est l'essentiel. Demande au Saint-Esprit de te faire craindre Dieu et garder ses commandements.",
   "14": "Car Dieu amènera toute œuvre en jugement, avec tout ce qui est caché, bon ou mauvais. Vis comme si Dieu voyait tout, car c'est le cas."
  }
 }

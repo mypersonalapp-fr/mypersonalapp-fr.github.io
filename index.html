@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=87">
+<link rel="stylesheet" href="style.css?v=88">
 </head>
 <body>
 
@@ -322,10 +322,25 @@
   <div hidden><select id="bibleVerset"></select></div>
 </section>
 
-<!-- OBJECTIF : un verset par jour, dans la concordance du verset du jour -->
+<!-- OBJECTIF : un verset par semaine et deux rappels la semaine suivante -->
 <section id="page-objectif" class="page" hidden>
   <div class="notes-head"><h2 class="notes-titre">Objectif</h2></div>
-  <p class="obj-intro">Un verset à apprendre par semaine, en lien avec les versets du jour lus cette semaine (<span id="objSource"></span>).</p>
+  <p class="obj-intro">Un verset à apprendre du lundi au dimanche, choisi dans le parcours de lecture (<span id="objSource"></span>).</p>
+  <div class="dcard obj-revision" id="objRevision" hidden>
+    <div class="dcard-tete"><span>INTERROGATION SURPRISE</span></div>
+    <div class="dcard-corps">
+      <p class="obj-aide" id="objRevisionQuestion"></p>
+      <button type="button" class="obj-valider" id="objRevisionReveal">J’ai récité · Voir la correction</button>
+      <div id="objRevisionCorrection" hidden>
+        <div class="bible-vtext obj-texte" id="objRevisionTexte" aria-live="polite"></div>
+        <div class="bible-pills bible-versions obj-revision-choix" id="objRevisionChoix">
+          <button type="button" data-resultat="retenu">Je l’ai retenu</button>
+          <button type="button" data-resultat="revoir">À revoir</button>
+        </div>
+      </div>
+      <p class="obj-aide" id="objRevisionEtat" role="status" hidden></p>
+    </div>
+  </div>
   <div class="obj-stats"><div><b id="objNb">0</b><span>versets appris</span></div><div><b id="objSerie">0</b><span>semaines d'affilée</span></div></div>
   <div class="dcard">
     <div class="dcard-tete"><span id="objDate">VERSET DE LA SEMAINE</span></div>
@@ -736,7 +751,7 @@
 <script src="livres-config.js"></script>
 <script src="objectif-data.js?v=78"></script>
 <script src="themes-etude.js?v=78"></script>
-<script src="script.js?v=138"></script>
+<script src="script.js?v=139"></script>
 <script src="https://www.youtube.com/iframe_api"></script>
 </body>
 </html>

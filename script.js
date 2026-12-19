@@ -2523,6 +2523,7 @@ function showPage(id){
   if(id !== 'journal-comprehension' && typeof noteFlush === 'function') noteFlush();
   if(id === 'bible') bibleInit();
   if(id === 'objectif') objRendre();
+  else objRendreBadge();
   if(id !== 'lexique') lexContexte = null;
   if(id === 'lexique') lexInit();
   document.body.classList.toggle('sur-objectif', id === 'objectif' || id === 'plans' || id === 'lexique');
@@ -3704,7 +3705,7 @@ function afficherRapportGroupe(){
 
 if('serviceWorker' in navigator){
   window.addEventListener('load', ()=>{
-    navigator.serviceWorker.register('service-worker.js?v=84').catch(()=>{});
+    navigator.serviceWorker.register('service-worker.js?v=85').catch(()=>{});
   });
 }
 
@@ -4175,8 +4176,79 @@ function notesRendre(){
    (synchronisé comme le reste).
    ========================================================================= */
 let objNiv = 0;
-function objSemaine(){ return Math.floor(lectureJourIndex() / 7); }
-function objDeLaSemaine(){ return OBJECTIF_SEMAINES[objSemaine() % OBJECTIF_SEMAINES.length]; }
+let objDernierJour = '';
+let objRevisionOuverte = '';
+function objJourDeSemaine(d){ return (d.getDay() + 6) % 7; } // lundi = 0
+function objSemaine(d = new Date()){
+  // Le premier lundi de référence précède le début de la lecture.
+  // Les indices historiques restent les clés des mêmes versets appris.
+  const [a,m,j] = LECTURE_DEBUT.split('-').map(Number);
+  const decalage = objJourDeSemaine(new Date(a,m-1,j));
+  return Math.floor((lectureJourIndex(d) + decalage) / 7);
+}
+function objDeLaSemaine(w = objSemaine()){ return OBJECTIF_SEMAINES[w % OBJECTIF_SEMAINES.length]; }
+function objRevisionDuJour(d = new Date()){
+  const w = objSemaine(d), jour = objJourDeSemaine(d);
+  if(w < 1 || (jour !== 1 && jour !== 3)) return null;
+  return { cle: w + ':' + jour, verset: objDeLaSemaine(w-1) };
+}
+function objResultat(cle){ return state.objectif?.revisions?.[cle]; }
+function objRendreBadge(d = new Date()){
+  const bouton = document.querySelector('#bottomNav button[data-page="objectif"]');
+  if(!bouton) return;
+  const r = objRevisionDuJour(d);
+  const rappel = !!(r && !objResultat(r.cle));
+  bouton.classList.toggle('obj-rappel', rappel);
+  bouton.setAttribute('aria-label', rappel ? 'Objectif, interrogation disponible' : 'Objectif');
+}
+function objRendreRevision(d = new Date()){
+  const card = document.getElementById('objRevision');
+  if(!card) return;
+  const r = objRevisionDuJour(d);
+  objRendreBadge(d);
+  card.hidden = !r;
+  if(!r){ objRevisionOuverte = ''; document.getElementById('objRevisionTexte').textContent = ''; return; }
+  const resultat = objResultat(r.cle);
+  const ouverte = objRevisionOuverte === r.cle && !resultat;
+  const correction = document.getElementById('objRevisionCorrection');
+  const texte = document.getElementById('objRevisionTexte');
+  const etat = document.getElementById('objRevisionEtat');
+  const ouvrir = document.getElementById('objRevisionReveal');
+  document.getElementById('objRevisionQuestion').textContent = 'Récite de mémoire le verset de la semaine dernière : ' + r.verset.ref + '.';
+  ouvrir.hidden = !!resultat || ouverte;
+  correction.hidden = !ouverte;
+  texte.textContent = ouverte ? r.verset.texte : '';
+  etat.hidden = !resultat;
+  etat.textContent = resultat === 'retenu' ? 'Interrogation terminée : verset retenu.' :
+    resultat === 'revoir' ? 'Interrogation terminée : verset à revoir.' : '';
+  ouvrir.onclick = () => {
+    if(objRevisionDuJour()?.cle !== r.cle){ objRendre(); return; }
+    objRevisionOuverte = r.cle;
+    objRendreRevision();
+    document.querySelector('#objRevisionChoix button').focus();
+  };
+  document.querySelectorAll('#objRevisionChoix button').forEach(b=>b.onclick = () => {
+    if(objRevisionDuJour()?.cle !== r.cle){ objRendre(); return; }
+    if(objRevisionOuverte !== r.cle || objResultat(r.cle)) return;
+    if(!state.objectif) state.objectif = {};
+    if(!state.objectif.revisions) state.objectif.revisions = {};
+    state.objectif.revisions[r.cle] = b.dataset.resultat;
+    objRevisionOuverte = '';
+    persist();
+    objRendreRevision();
+    etat.setAttribute('tabindex','-1');
+    etat.focus();
+  });
+}
+function objActualiserJour(){
+  if(document.visibilityState === 'hidden') return;
+  const d = new Date(), page = document.getElementById('page-objectif');
+  if(page && !page.hidden && objDernierJour !== d.toDateString()) objRendre();
+  else objRendreBadge(d);
+}
+document.addEventListener('visibilitychange', objActualiserJour);
+window.addEventListener('pageshow', objActualiserJour);
+setInterval(objActualiserJour, 60000);
 function objAppris(){ if(!state.objectif) state.objectif = {}; if(!state.objectif.semaines) state.objectif.semaines = {}; return state.objectif.semaines; }
 function objSerie(){
   const a = objAppris(); let w = objSemaine(), n = 0;
@@ -4198,12 +4270,15 @@ function objRendreTexte(){
   document.getElementById('objAide').hidden = objNiv === 0;
 }
 function objRendre(){
-  const w = objSemaine(), v = objDeLaSemaine(), a = objAppris();
+  const d = new Date(), w = objSemaine(d), v = objDeLaSemaine(w), a = objAppris();
+  if(objDernierJour !== d.toDateString() && document.getElementById('objRef').textContent !== v.ref) objNiv = 0;
+  objDernierJour = d.toDateString();
+  objRendreRevision(d);
   document.getElementById('objRef').textContent = v.ref;
   document.getElementById('objSens').innerHTML = lierRefs(lexEsc(v.sens));
-  const resteJours = 6 - (lectureJourIndex() % 7);
-  document.getElementById('objDate').textContent = 'SEMAINE ' + (w+1) + ' · ' + (resteJours ? 'NOUVEAU VERSET DANS ' + resteJours + ' JOUR' + (resteJours > 1 ? 'S' : '') : 'DERNIER JOUR');
+  document.getElementById('objDate').textContent = 'SEMAINE ' + (w+1) + ' · ' + (objJourDeSemaine(d) === 6 ? 'DERNIER JOUR' : 'JUSQU’À DIMANCHE');
   Promise.all([lecturePosition(w*7), lecturePosition(w*7+6)]).then(r=>{
+    if(objSemaine() !== w) return;
     document.getElementById('objSource').textContent = r[0].ref + ' → ' + (r[0].l === r[1].l ? (r[1].c+1) + ':' + (r[1].v+1) : r[1].ref);
   }).catch(()=>{});
   objRendreTexte();

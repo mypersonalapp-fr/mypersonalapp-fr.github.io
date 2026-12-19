@@ -3705,7 +3705,7 @@ function afficherRapportGroupe(){
 
 if('serviceWorker' in navigator){
   window.addEventListener('load', ()=>{
-    navigator.serviceWorker.register('service-worker.js?v=85').catch(()=>{});
+    navigator.serviceWorker.register('service-worker.js?v=86').catch(()=>{});
   });
 }
 
@@ -4177,7 +4177,11 @@ function notesRendre(){
    ========================================================================= */
 let objNiv = 0;
 let objDernierJour = '';
-let objRevisionOuverte = '';
+let objRevisionSaisie = { cle:'', brouillon:'', corrige:'' };
+function objNormaliserReponse(texte){
+  return texte.normalize('NFD').toLowerCase().replace(/\p{M}/gu,'')
+    .replace(/œ/g,'oe').replace(/æ/g,'ae').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+}
 function objJourDeSemaine(d){ return (d.getDay() + 6) % 7; } // lundi = 0
 function objSemaine(d = new Date()){
   // Le premier lundi de référence précède le début de la lecture.
@@ -4207,38 +4211,54 @@ function objRendreRevision(d = new Date()){
   const r = objRevisionDuJour(d);
   objRendreBadge(d);
   card.hidden = !r;
-  if(!r){ objRevisionOuverte = ''; document.getElementById('objRevisionTexte').textContent = ''; return; }
-  const resultat = objResultat(r.cle);
-  const ouverte = objRevisionOuverte === r.cle && !resultat;
+  const form = document.getElementById('objRevisionForm');
+  const saisie = document.getElementById('objRevisionSaisie');
+  const bouton = document.getElementById('objRevisionVerifier');
   const correction = document.getElementById('objRevisionCorrection');
   const texte = document.getElementById('objRevisionTexte');
+  const reponse = document.getElementById('objRevisionReponse');
   const etat = document.getElementById('objRevisionEtat');
-  const ouvrir = document.getElementById('objRevisionReveal');
-  document.getElementById('objRevisionQuestion').textContent = 'Récite de mémoire le verset de la semaine dernière : ' + r.verset.ref + '.';
-  ouvrir.hidden = !!resultat || ouverte;
-  correction.hidden = !ouverte;
-  texte.textContent = ouverte ? r.verset.texte : '';
+  if(objRevisionSaisie.cle !== (r?.cle || '')){
+    objRevisionSaisie = { cle:r?.cle || '', brouillon:'', corrige:'' };
+  }
+  if(!r){
+    saisie.value = ''; texte.textContent = ''; reponse.textContent = '';
+    correction.hidden = true;
+    return;
+  }
+  const resultat = objResultat(r.cle);
+  const afficherCorrection = !!resultat;
+  document.getElementById('objRevisionQuestion').textContent = 'Écris de mémoire le verset de la semaine dernière : ' + r.verset.ref + '.';
+  form.hidden = !!resultat;
+  saisie.value = resultat ? '' : objRevisionSaisie.brouillon;
+  bouton.disabled = !objNormaliserReponse(saisie.value);
+  correction.hidden = !afficherCorrection;
+  document.getElementById('objRevisionCopie').hidden = !objRevisionSaisie.corrige;
+  reponse.textContent = afficherCorrection ? objRevisionSaisie.corrige : '';
+  texte.textContent = afficherCorrection ? r.verset.texte : '';
   etat.hidden = !resultat;
-  etat.textContent = resultat === 'retenu' ? 'Interrogation terminée : verset retenu.' :
-    resultat === 'revoir' ? 'Interrogation terminée : verset à revoir.' : '';
-  ouvrir.onclick = () => {
-    if(objRevisionDuJour()?.cle !== r.cle){ objRendre(); return; }
-    objRevisionOuverte = r.cle;
-    objRendreRevision();
-    document.querySelector('#objRevisionChoix button').focus();
+  etat.textContent = resultat === 'retenu' ? 'Bravo, tous les mots sont dans le bon ordre.' :
+    resultat === 'revoir' ? 'À revoir : il manque des mots ou certains diffèrent. Compare avec le verset.' : '';
+  saisie.oninput = () => {
+    objRevisionSaisie.brouillon = saisie.value;
+    bouton.disabled = !objNormaliserReponse(saisie.value);
   };
-  document.querySelectorAll('#objRevisionChoix button').forEach(b=>b.onclick = () => {
+  form.onsubmit = (e) => {
+    e.preventDefault();
     if(objRevisionDuJour()?.cle !== r.cle){ objRendre(); return; }
-    if(objRevisionOuverte !== r.cle || objResultat(r.cle)) return;
+    if(objResultat(r.cle)) return;
+    const copie = saisie.value.trim();
+    const normalisee = objNormaliserReponse(copie);
+    if(!normalisee) return;
     if(!state.objectif) state.objectif = {};
     if(!state.objectif.revisions) state.objectif.revisions = {};
-    state.objectif.revisions[r.cle] = b.dataset.resultat;
-    objRevisionOuverte = '';
+    state.objectif.revisions[r.cle] = normalisee === objNormaliserReponse(r.verset.texte) ? 'retenu' : 'revoir';
+    objRevisionSaisie.corrige = copie;
+    objRevisionSaisie.brouillon = '';
     persist();
     objRendreRevision();
-    etat.setAttribute('tabindex','-1');
     etat.focus();
-  });
+  };
 }
 function objActualiserJour(){
   if(document.visibilityState === 'hidden') return;

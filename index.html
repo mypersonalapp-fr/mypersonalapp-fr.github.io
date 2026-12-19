@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=88">
+<link rel="stylesheet" href="style.css?v=89">
 </head>
 <body>
 
@@ -329,16 +329,21 @@
   <div class="dcard obj-revision" id="objRevision" hidden>
     <div class="dcard-tete"><span>INTERROGATION SURPRISE</span></div>
     <div class="dcard-corps">
-      <p class="obj-aide" id="objRevisionQuestion"></p>
-      <button type="button" class="obj-valider" id="objRevisionReveal">J’ai récité · Voir la correction</button>
+      <form id="objRevisionForm">
+        <label class="obj-aide" id="objRevisionQuestion" for="objRevisionSaisie"></label>
+        <textarea id="objRevisionSaisie" rows="4" placeholder="Écris le verset ici…" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-describedby="objRevisionAide" required></textarea>
+        <p class="obj-aide" id="objRevisionAide">Les majuscules, les accents et la ponctuation ne comptent pas.</p>
+        <button type="submit" class="obj-valider" id="objRevisionVerifier" disabled>Vérifier ma réponse</button>
+      </form>
+      <p class="obj-aide" id="objRevisionEtat" role="status" tabindex="-1" hidden></p>
       <div id="objRevisionCorrection" hidden>
-        <div class="bible-vtext obj-texte" id="objRevisionTexte" aria-live="polite"></div>
-        <div class="bible-pills bible-versions obj-revision-choix" id="objRevisionChoix">
-          <button type="button" data-resultat="retenu">Je l’ai retenu</button>
-          <button type="button" data-resultat="revoir">À revoir</button>
+        <div id="objRevisionCopie" hidden>
+          <p class="obj-ref">Ta réponse</p>
+          <div class="bible-vtext obj-texte" id="objRevisionReponse"></div>
         </div>
+        <p class="obj-ref">Le verset</p>
+        <div class="bible-vtext obj-texte" id="objRevisionTexte"></div>
       </div>
-      <p class="obj-aide" id="objRevisionEtat" role="status" hidden></p>
     </div>
   </div>
   <div class="obj-stats"><div><b id="objNb">0</b><span>versets appris</span></div><div><b id="objSerie">0</b><span>semaines d'affilée</span></div></div>
@@ -751,7 +756,7 @@
 <script src="livres-config.js"></script>
 <script src="objectif-data.js?v=78"></script>
 <script src="themes-etude.js?v=78"></script>
-<script src="script.js?v=139"></script>
+<script src="script.js?v=140"></script>
 <script src="https://www.youtube.com/iframe_api"></script>
 </body>
 </html>

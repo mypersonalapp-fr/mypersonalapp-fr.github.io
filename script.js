@@ -3705,7 +3705,7 @@ function afficherRapportGroupe(){
 
 if('serviceWorker' in navigator){
   window.addEventListener('load', ()=>{
-    navigator.serviceWorker.register('service-worker.js?v=86').catch(()=>{});
+    navigator.serviceWorker.register('service-worker.js?v=87').catch(()=>{});
   });
 }
 
@@ -4170,10 +4170,8 @@ function notesRendre(){
 
 
 /* =========================================================================
-   OBJECTIF — un verset à apprendre par semaine (objectif-data.js), choisi
-   dans la concordance des 7 versets du jour de la semaine. On s'entraîne
-   en cachant des mots, puis on valide. Suivi dans state.objectif.semaines
-   (synchronisé comme le reste).
+   OBJECTIF — parcours autonome, un verset par semaine. L'historique de
+   l'ancien parcours reste intact ; le nouveau suivi est indépendant.
    ========================================================================= */
 let objNiv = 0;
 let objDernierJour = '';
@@ -4184,19 +4182,23 @@ function objNormaliserReponse(texte){
 }
 function objJourDeSemaine(d){ return (d.getDay() + 6) % 7; } // lundi = 0
 function objSemaine(d = new Date()){
-  // Le premier lundi de référence précède le début de la lecture.
-  // Les indices historiques restent les clés des mêmes versets appris.
-  const [a,m,j] = LECTURE_DEBUT.split('-').map(Number);
-  const decalage = objJourDeSemaine(new Date(a,m-1,j));
-  return Math.floor((lectureJourIndex(d) + decalage) / 7);
+  // Dates civiles locales : pas de décalage lors des changements d'heure.
+  const [a,m,j] = OBJECTIF_MEMOIRE_DEBUT.split('-').map(Number);
+  const jours = (Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(a,m-1,j)) / 86400000;
+  return Math.max(0, Math.floor(jours / 7));
 }
-function objDeLaSemaine(w = objSemaine()){ return OBJECTIF_SEMAINES[w % OBJECTIF_SEMAINES.length]; }
+function objDeLaSemaine(w = objSemaine()){ return OBJECTIF_MEMOIRE_SEMAINES[w % OBJECTIF_MEMOIRE_SEMAINES.length]; }
 function objRevisionDuJour(d = new Date()){
   const w = objSemaine(d), jour = objJourDeSemaine(d);
   if(w < 1 || (jour !== 1 && jour !== 3)) return null;
   return { cle: w + ':' + jour, verset: objDeLaSemaine(w-1) };
 }
-function objResultat(cle){ return state.objectif?.revisions?.[cle]; }
+function objMemoire(){
+  if(!state.objectif) state.objectif = {};
+  if(!state.objectif.memoire2026) state.objectif.memoire2026 = {};
+  return state.objectif.memoire2026;
+}
+function objResultat(cle){ return state.objectif?.memoire2026?.revisions?.[cle]; }
 function objRendreBadge(d = new Date()){
   const bouton = document.querySelector('#bottomNav button[data-page="objectif"]');
   if(!bouton) return;
@@ -4250,9 +4252,9 @@ function objRendreRevision(d = new Date()){
     const copie = saisie.value.trim();
     const normalisee = objNormaliserReponse(copie);
     if(!normalisee) return;
-    if(!state.objectif) state.objectif = {};
-    if(!state.objectif.revisions) state.objectif.revisions = {};
-    state.objectif.revisions[r.cle] = normalisee === objNormaliserReponse(r.verset.texte) ? 'retenu' : 'revoir';
+    const memoire = objMemoire();
+    if(!memoire.revisions) memoire.revisions = {};
+    memoire.revisions[r.cle] = normalisee === objNormaliserReponse(r.verset.texte) ? 'retenu' : 'revoir';
     objRevisionSaisie.corrige = copie;
     objRevisionSaisie.brouillon = '';
     persist();
@@ -4269,7 +4271,7 @@ function objActualiserJour(){
 document.addEventListener('visibilitychange', objActualiserJour);
 window.addEventListener('pageshow', objActualiserJour);
 setInterval(objActualiserJour, 60000);
-function objAppris(){ if(!state.objectif) state.objectif = {}; if(!state.objectif.semaines) state.objectif.semaines = {}; return state.objectif.semaines; }
+function objAppris(){ const memoire = objMemoire(); if(!memoire.semaines) memoire.semaines = {}; return memoire.semaines; }
 function objSerie(){
   const a = objAppris(); let w = objSemaine(), n = 0;
   if(!a[w]) w--;
@@ -4297,10 +4299,11 @@ function objRendre(){
   document.getElementById('objRef').textContent = v.ref;
   document.getElementById('objSens').innerHTML = lierRefs(lexEsc(v.sens));
   document.getElementById('objDate').textContent = 'SEMAINE ' + (w+1) + ' · ' + (objJourDeSemaine(d) === 6 ? 'DERNIER JOUR' : 'JUSQU’À DIMANCHE');
-  Promise.all([lecturePosition(w*7), lecturePosition(w*7+6)]).then(r=>{
-    if(objSemaine() !== w) return;
-    document.getElementById('objSource').textContent = r[0].ref + ' → ' + (r[0].l === r[1].l ? (r[1].c+1) + ':' + (r[1].v+1) : r[1].ref);
-  }).catch(()=>{});
+  const mois = d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0');
+  const themeMois = OBJECTIF_MEMOIRE_MOIS[mois];
+  const nomMois = d.toLocaleDateString('fr-FR',{month:'long'});
+  document.getElementById('objThemeMois').textContent = (themeMois ? nomMois.charAt(0).toUpperCase()+nomMois.slice(1)+' · '+themeMois : 'Parcours de mémorisation') +
+    (v.theme !== themeMois ? ' | Verset de la semaine : '+v.theme : '');
   objRendreTexte();
   const fait = !!a[w];
   const btn = document.getElementById('objValider');

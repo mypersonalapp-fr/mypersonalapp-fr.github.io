@@ -3705,7 +3705,7 @@ function afficherRapportGroupe(){
 
 if('serviceWorker' in navigator){
   window.addEventListener('load', ()=>{
-    navigator.serviceWorker.register('service-worker.js?v=88').catch(()=>{});
+    navigator.serviceWorker.register('service-worker.js?v=89').catch(()=>{});
   });
 }
 
@@ -4181,13 +4181,18 @@ function objNormaliserReponse(texte){
     .replace(/œ/g,'oe').replace(/æ/g,'ae').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 }
 function objJourDeSemaine(d){ return (d.getDay() + 6) % 7; } // lundi = 0
+function objOuvert(d = new Date()){
+  const [a,m,j] = OBJECTIF_MEMOIRE_OUVERTURE.split('-').map(Number);
+  return Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) >= Date.UTC(a,m-1,j);
+}
 function objSemaine(d = new Date()){
+  if(!objOuvert(d)) return -1;
   // Dates civiles locales : pas de décalage lors des changements d'heure.
   const [a,m,j] = OBJECTIF_MEMOIRE_DEBUT.split('-').map(Number);
   const jours = (Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(a,m-1,j)) / 86400000;
   return Math.max(0, Math.floor(jours / 7));
 }
-function objDeLaSemaine(w = objSemaine()){ return OBJECTIF_MEMOIRE_SEMAINES[w % OBJECTIF_MEMOIRE_SEMAINES.length]; }
+function objDeLaSemaine(w = objSemaine()){ return w < 0 ? null : OBJECTIF_MEMOIRE_SEMAINES[w % OBJECTIF_MEMOIRE_SEMAINES.length]; }
 function objRevisionDuJour(d = new Date()){
   const w = objSemaine(d), jour = objJourDeSemaine(d);
   if(w < 1 || (jour !== 1 && jour !== 3)) return null;
@@ -4195,10 +4200,10 @@ function objRevisionDuJour(d = new Date()){
 }
 function objMemoire(){
   if(!state.objectif) state.objectif = {};
-  if(!state.objectif.memoire2026) state.objectif.memoire2026 = {};
-  return state.objectif.memoire2026;
+  if(!state.objectif.memoire2027) state.objectif.memoire2027 = {};
+  return state.objectif.memoire2027;
 }
-function objResultat(cle){ return state.objectif?.memoire2026?.revisions?.[cle]; }
+function objResultat(cle){ return state.objectif?.memoire2027?.revisions?.[cle]; }
 function objRendreBadge(d = new Date()){
   const bouton = document.querySelector('#bottomNav button[data-page="objectif"]');
   if(!bouton) return;
@@ -4281,6 +4286,7 @@ function objSerie(){
 function objNiveau(n){ objNiv = n; objRendreTexte(); }
 function objRendreTexte(){
   const v = objDeLaSemaine(), box = document.getElementById('objTexte');
+  if(!v){ box.textContent = ''; return; }
   const esc = x => String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;');
   box.innerHTML = v.texte.split(' ').map((m,i)=>{
     const cache = objNiv === 3 || (objNiv === 2 && i % 3 !== 0) || (objNiv === 1 && i % 3 === 2);
@@ -4292,13 +4298,23 @@ function objRendreTexte(){
   document.getElementById('objAide').hidden = objNiv === 0;
 }
 function objRendre(){
-  const d = new Date(), w = objSemaine(d), v = objDeLaSemaine(w), a = objAppris();
+  const d = new Date(), w = objSemaine(d);
+  const ouvert = w >= 0;
+  document.getElementById('objAttente').hidden = ouvert;
+  document.getElementById('objProgramme').hidden = !ouvert;
+  if(!ouvert){
+    objDernierJour = d.toDateString();
+    objRendreRevision(d);
+    for(const id of ['objRef','objTexte','objSens','objThemeMois','objHist']) document.getElementById(id).textContent = '';
+    return;
+  }
+  const v = objDeLaSemaine(w), a = objAppris();
   if(objDernierJour !== d.toDateString() && document.getElementById('objRef').textContent !== v.ref) objNiv = 0;
   objDernierJour = d.toDateString();
   objRendreRevision(d);
   document.getElementById('objRef').textContent = v.ref;
   document.getElementById('objSens').innerHTML = lierRefs(lexEsc(v.sens));
-  document.getElementById('objDate').textContent = 'SEMAINE ' + (w+1) + ' · ' + (objJourDeSemaine(d) === 6 ? 'DERNIER JOUR' : 'JUSQU’À DIMANCHE');
+  document.getElementById('objDate').textContent = 'SEMAINE ' + (w+1) + ' · ' + (w === 0 && d.getDate() < 4 ? 'JUSQU’AU 10 JANVIER' : objJourDeSemaine(d) === 6 ? 'DERNIER JOUR' : 'JUSQU’À DIMANCHE');
   const mois = d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0');
   const themeMois = OBJECTIF_MEMOIRE_MOIS[mois];
   const nomMois = d.toLocaleDateString('fr-FR',{month:'long'});
@@ -4317,7 +4333,9 @@ function objRendre(){
     : '<div class="empty">Aucun verset appris pour l\'instant.</div>';
 }
 function objValider(){
-  const a = objAppris(), w = objSemaine();
+  const w = objSemaine();
+  if(w < 0) return;
+  const a = objAppris();
   if(a[w]) delete a[w]; else a[w] = objDeLaSemaine().ref;
   persist(); objRendre();
 }

@@ -101,8 +101,9 @@ const OBJECTIF_SEMAINES = [
     sens:"Cette semaine, Térach part vers Canaan mais s'arrête à Charan et y meurt (Genèse 11:31-32). Il n'est pas allé au bout du chemin. Paul nous encourage à ne pas nous arrêter en route, mais à courir vers le but." }
 ];
 
-/* Parcours autonome : 54 semaines, jusqu’à la fin de 2027 ; thèmes mensuels. */
-const OBJECTIF_MEMOIRE_DEBUT = "2026-12-21";
+/* Parcours autonome : 52 semaines, jusqu’à la fin de 2027 ; thèmes mensuels. */
+const OBJECTIF_MEMOIRE_OUVERTURE = "2027-01-01";
+const OBJECTIF_MEMOIRE_DEBUT = "2027-01-04";
 const OBJECTIF_MEMOIRE_MOIS = {
   "2027-01": "Finances et prospérité",
   "2027-02": "L’amour de Christ et nos relations",
@@ -119,12 +120,6 @@ const OBJECTIF_MEMOIRE_MOIS = {
 };
 const OBJECTIF_MEMOIRE_SEMAINES = [
   {
-    "ref": "Jean 1:1",
-    "texte": "Au commencement était la Parole, et la Parole était avec Dieu, et la Parole était Dieu.",
-    "theme": "Reprise",
-    "sens": "Dieu se révèle par sa Parole ; ce verset introduit Jésus, la Parole éternelle."
-  },
-  {
     "ref": "Genèse 23:16",
     "texte": "Abraham comprit Ephron; et Abraham pesa à Ephron l'argent qu'il avait dit, en présence des fils de Heth, quatre cents sicles d'argent ayant cours chez le marchand.",
     "theme": "Finances et prospérité",
@@ -140,13 +135,7 @@ const OBJECTIF_MEMOIRE_SEMAINES = [
     "ref": "Proverbes 13:11",
     "texte": "La richesse mal acquise diminue, Mais celui qui amasse peu à peu l'augmente.",
     "theme": "Finances et prospérité",
-    "sens": "La sagesse invite à faire grandir ses biens progressivement, plutôt que par des gains précipités. Compare Proverbes 21:5 : planifier et travailler avec constance plutôt que rechercher l’enrichissement rapide."
-  },
-  {
-    "ref": "Deutéronome 8:18",
-    "texte": "Souviens-toi de l'Éternel, ton Dieu, car c'est lui qui te donnera de la force pour les acquérir, afin de confirmer, comme il le fait aujourd'hui, son alliance qu'il a jurée à tes pères.",
-    "theme": "Finances et prospérité",
-    "sens": "Moïse rappelle à Israël que ses ressources viennent de la capacité accordée par Dieu. Dans ce contexte d’alliance, il appelle à la reconnaissance, non à prendre une garantie personnelle de richesse."
+    "sens": "La sagesse invite à faire grandir ses biens progressivement, plutôt que par des gains précipités. Compare Proverbes 21:5 : planifier et travailler avec constance plutôt que rechercher l’enrichissement rapide. Deutéronome 8:18 rappelle à Israël que ses capacités viennent de Dieu, dans le cadre de son alliance : une invitation à la reconnaissance, pas une garantie personnelle de richesse."
   },
   {
     "ref": "Luc 12:15",

@@ -3705,7 +3705,7 @@ function afficherRapportGroupe(){
 
 if('serviceWorker' in navigator){
   window.addEventListener('load', ()=>{
-    navigator.serviceWorker.register('service-worker.js?v=87').catch(()=>{});
+    navigator.serviceWorker.register('service-worker.js?v=88').catch(()=>{});
   });
 }
 

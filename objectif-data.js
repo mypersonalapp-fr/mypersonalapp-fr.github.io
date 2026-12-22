@@ -101,16 +101,21 @@ const OBJECTIF_SEMAINES = [
     sens:"Cette semaine, Térach part vers Canaan mais s'arrête à Charan et y meurt (Genèse 11:31-32). Il n'est pas allé au bout du chemin. Paul nous encourage à ne pas nous arrêter en route, mais à courir vers le but." }
 ];
 
-/* Parcours autonome : 52 versets LSG, thèmes mensuels de janvier à juillet 2027. */
+/* Parcours autonome : 54 semaines, jusqu’à la fin de 2027 ; thèmes mensuels. */
 const OBJECTIF_MEMOIRE_DEBUT = "2026-12-21";
 const OBJECTIF_MEMOIRE_MOIS = {
   "2027-01": "Finances et prospérité",
   "2027-02": "L’amour de Christ et nos relations",
-  "2027-03": "La foi",
+  "2027-03": "Foi, fondements et enfants",
   "2027-04": "Christ ressuscité",
   "2027-05": "L’amour en actes",
   "2027-06": "Joie, paix et assurance en Christ",
-  "2027-07": "Fréquentations et discernement"
+  "2027-07": "Fréquentations et discernement",
+  "2027-08": "Le corps de Christ",
+  "2027-09": "Disciples et disciplines spirituelles",
+  "2027-10": "Le cœur, l’esprit et l’âme",
+  "2027-11": "Confesser, croire et renouveler ses pensées",
+  "2027-12": "L’identité en Christ"
 };
 const OBJECTIF_MEMOIRE_SEMAINES = [
   {
@@ -176,26 +181,26 @@ const OBJECTIF_MEMOIRE_SEMAINES = [
   {
     "ref": "Hébreux 11:1",
     "texte": "Or la foi est une ferme assurance des choses qu'on espère, une démonstration de celles qu'on ne voit pas.",
-    "theme": "La foi",
-    "sens": "La foi s’appuie sur ce que Dieu promet, même quand les choses espérées ne sont pas encore visibles."
+    "theme": "Foi, fondements et enfants",
+    "sens": "La foi s’appuie sur ce que Dieu promet, même quand les choses espérées ne sont pas encore visibles. Hébreux 11 présente notamment Abraham comme exemple de confiance."
   },
   {
-    "ref": "Romains 4:20",
-    "texte": "Il ne douta point, par incrédulité, au sujet de la promesse de Dieu; mais il fut fortifié par la foi, donnant gloire à Dieu,",
-    "theme": "La foi",
-    "sens": "Paul présente Abraham : sa foi ne consistait pas à nier sa situation, mais à continuer de s’appuyer sur la promesse de Dieu."
+    "ref": "Matthieu 7:24",
+    "texte": "C'est pourquoi, quiconque entend ces paroles que je dis et les met en pratique, sera semblable à un homme prudent qui a bâti sa maison sur le roc.",
+    "theme": "Foi, fondements et enfants",
+    "sens": "Jésus compare celui qui écoute et applique ses paroles à une maison construite sur le roc. La foi a un fondement solide quand elle se traduit par l’obéissance."
   },
   {
     "ref": "Marc 9:24",
     "texte": "Aussitôt le père de l'enfant s'écria: Je crois! viens au secours de mon incrédulité!",
-    "theme": "La foi",
-    "sens": "Ce père demande à Jésus de secourir aussi son manque de foi. La foi peut s’exprimer dans une prière honnête, même quand nous avons des doutes."
+    "theme": "Foi, fondements et enfants",
+    "sens": "Ce père demande à Jésus de secourir aussi son manque de foi, au moment où il cherche du secours pour son enfant. Il peut prier avec confiance même lorsqu’il éprouve des doutes."
   },
   {
-    "ref": "Jacques 2:17",
-    "texte": "Il en est ainsi de la foi: si elle n'a pas les oeuvres, elle est morte en elle-même.",
-    "theme": "La foi",
-    "sens": "Jacques montre qu’une foi vivante porte des actes. Ils ne sont pas un moyen d’acheter le salut, mais rendent visible ce que nous professons."
+    "ref": "Deutéronome 6:7",
+    "texte": "Tu les inculqueras à tes enfants, et tu en parleras quand tu seras dans ta maison, quand tu iras en voyage, quand tu te coucheras et quand tu te lèveras.",
+    "theme": "Foi, fondements et enfants",
+    "sens": "Moïse appelle les familles d’Israël à transmettre la parole de Dieu dans les gestes ordinaires de la journée. Cela invite les parents à partager leur foi avec leurs enfants par l’enseignement et l’exemple."
   },
   {
     "ref": "Jean 11:25",
@@ -306,123 +311,135 @@ const OBJECTIF_MEMOIRE_SEMAINES = [
     "sens": "Paul encourage Timothée à rechercher la justice, la foi, l’amour et la paix avec ceux qui invoquent le Seigneur d’un cœur pur."
   },
   {
-    "ref": "Jean 3:16",
-    "texte": "Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle.",
-    "theme": "Mémorisation libre",
-    "sens": "L’amour de Dieu se manifeste par le don de son Fils ; la vie éternelle est reçue par la foi."
+    "ref": "1 Corinthiens 12:27",
+    "texte": "Vous êtes le corps de Christ, et vous êtes ses membres, chacun pour sa part.",
+    "theme": "Le corps de Christ",
+    "sens": "Paul rappelle que chaque croyant a sa place dans une communauté qui appartient à Christ. Lis aussi 1 Corinthiens 12:12–26 : les membres différents ont besoin les uns des autres."
   },
   {
-    "ref": "Romains 8:1",
-    "texte": "Il n'y a donc maintenant aucune condamnation pour ceux qui sont en Jésus-Christ.",
-    "theme": "Mémorisation libre",
-    "sens": "En Christ, la condamnation ne définit plus celui qui croit."
+    "ref": "Romains 12:5",
+    "texte": "ainsi, nous qui sommes plusieurs, nous formons un seul corps en Christ, et nous sommes tous membres les uns des autres.",
+    "theme": "Le corps de Christ",
+    "sens": "Les croyants forment un seul corps en Christ sans perdre leur diversité. Chacun a besoin des autres, et aucun don ne suffit à lui seul."
   },
   {
-    "ref": "Éphésiens 2:8",
-    "texte": "Car c'est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c'est le don de Dieu.",
-    "theme": "Mémorisation libre",
-    "sens": "Le salut est reçu comme un don, non gagné par nos efforts."
+    "ref": "Éphésiens 4:16",
+    "texte": "C'est de lui, et grâce à tous les liens de son assistance, que tout le corps, bien coordonné et formant un solide assemblage, tire son accroissement selon la force qui convient à chacune de ses parties, et s'édifie lui-même dans la charité.",
+    "theme": "Le corps de Christ",
+    "sens": "Christ est la source de l’unité et de la croissance de l’Église. Chaque membre contribue à l’édification de l’ensemble dans l’amour."
   },
   {
-    "ref": "Jean 14:6",
-    "texte": "Jésus lui dit: Je suis le chemin, la vérité, et la vie. Nul ne vient au Père que par moi.",
-    "theme": "Mémorisation libre",
-    "sens": "Jésus présente sa personne comme le chemin vers le Père."
+    "ref": "1 Corinthiens 12:26",
+    "texte": "Et si un membre souffre, tous les membres souffrent avec lui; si un membre est honoré, tous les membres se réjouissent avec lui.",
+    "theme": "Le corps de Christ",
+    "sens": "La solidarité chrétienne signifie prendre au sérieux la souffrance comme la joie d’un autre membre. Lorsque quelqu’un souffre, nous ne le laissons pas seul."
   },
   {
-    "ref": "Philippiens 4:6",
-    "texte": "Ne vous inquiétez de rien; mais en toute chose faites connaître vos besoins à Dieu par des prières et des supplications, avec des actions de grâces.",
-    "theme": "Mémorisation libre",
-    "sens": "Au lieu de garder tes inquiétudes pour toi, présente-les à Dieu dans la prière avec reconnaissance."
+    "ref": "Luc 9:23",
+    "texte": "Puis il dit à tous: Si quelqu'un veut venir après moi, qu'il renonce à lui-même, qu'il se charge chaque jour de sa croix, et qu'il me suive.",
+    "theme": "Disciples et disciplines spirituelles",
+    "sens": "Jésus appelle ses disciples à le suivre chaque jour. Renoncer à soi-même signifie lui donner la priorité, pas accepter les mauvais traitements."
   },
   {
-    "ref": "Proverbes 3:5",
-    "texte": "Confie-toi en l'Éternel de tout ton coeur, Et ne t'appuie pas sur ta sagesse;",
-    "theme": "Mémorisation libre",
-    "sens": "Ne fais pas de ton propre jugement l’unique fondement de tes décisions."
+    "ref": "Jean 8:31",
+    "texte": "Et il dit aux Juifs qui avaient cru en lui: Si vous demeurez dans ma parole, vous êtes vraiment mes disciples;",
+    "theme": "Disciples et disciplines spirituelles",
+    "sens": "Demeurer dans la parole de Jésus marque un disciple. La lecture régulière et l’obéissance permettent à sa parole de façonner nos choix."
   },
   {
-    "ref": "Jean 15:5",
-    "texte": "Je suis le cep, vous êtes les sarments. Celui qui demeure en moi et en qui je demeure porte beaucoup de fruit, car sans moi vous ne pouvez rien faire.",
-    "theme": "Mémorisation libre",
-    "sens": "Jésus appelle ses disciples à demeurer en lui pour porter du fruit."
+    "ref": "1 Corinthiens 9:25",
+    "texte": "Tous ceux qui combattent s'imposent toute espèce d'abstinences, et ils le font pour obtenir une couronne corruptible; mais nous, faisons-le pour une couronne incorruptible.",
+    "theme": "Disciples et disciplines spirituelles",
+    "sens": "Paul emploie l’image du sportif pour illustrer la discipline. Il ne propose pas de gagner le salut par l’effort, mais d’orienter sa vie vers un but qui dure."
   },
   {
-    "ref": "Matthieu 6:33",
-    "texte": "Cherchez premièrement le royaume et la justice de Dieu; et toutes ces choses vous seront données par-dessus.",
-    "theme": "Mémorisation libre",
-    "sens": "Cherche en priorité le règne de Dieu et sa justice plutôt que de laisser tes besoins diriger toute ta vie."
+    "ref": "Jacques 1:22",
+    "texte": "Mettez en pratique la parole, et ne vous bornez pas à l'écouter, en vous trompant vous-mêmes par de faux raisonnements.",
+    "theme": "Disciples et disciplines spirituelles",
+    "sens": "Un disciple ne s’arrête pas à l’écoute de la Parole : il cherche à la mettre en pratique dans sa vie quotidienne."
   },
   {
-    "ref": "Psaumes 23:1",
-    "texte": "Cantique de David. L'Éternel est mon berger: je ne manquerai de rien.",
-    "theme": "Mémorisation libre",
-    "sens": "L’image du berger exprime la confiance dans la présence et les soins de Dieu."
+    "ref": "Hébreux 12:11",
+    "texte": "Il est vrai que tout châtiment semble d'abord un sujet de tristesse, et non de joie; mais il produit plus tard pour ceux qui ont été ainsi exercés un fruit paisible de justice.",
+    "theme": "Disciples et disciplines spirituelles",
+    "sens": "La correction dont parle Hébreux peut être difficile, mais elle vise à faire grandir une vie juste et paisible. Cela ne justifie jamais les humiliations ou la violence."
   },
   {
-    "ref": "Romains 12:2",
-    "texte": "Ne vous conformez pas au siècle présent, mais soyez transformés par le renouvellement de l'intelligence, afin que vous discerniez quelle est la volonté de Dieu, ce qui est bon, agréable et parfait.",
-    "theme": "Mémorisation libre",
-    "sens": "Laisse Dieu renouveler ta manière de penser pour discerner sa volonté."
+    "ref": "Proverbes 4:23",
+    "texte": "Garde ton coeur plus que toute autre chose, Car de lui viennent les sources de la vie.",
+    "theme": "Le cœur, l’esprit et l’âme",
+    "sens": "La vie intérieure influence nos paroles, nos choix et nos relations. Garder son cœur consiste à veiller notamment sur ce qui nourrit tes pensées et tes désirs."
   },
   {
-    "ref": "Colossiens 3:13",
-    "texte": "Supportez-vous les uns les autres, et, si l'un a sujet de se plaindre de l'autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi.",
-    "theme": "Mémorisation libre",
-    "sens": "Le pardon reçu du Seigneur fonde notre manière de pardonner ; il ne signifie pas accepter le mal."
+    "ref": "Psaumes 51:10",
+    "texte": "O Dieu! crée en moi un coeur pur, Renouvelle en moi un esprit bien disposé.",
+    "theme": "Le cœur, l’esprit et l’âme",
+    "sens": "David reconnaît qu’il a besoin d’un renouvellement intérieur. Il demande à Dieu un cœur pur et un esprit ferme plutôt qu’un simple changement d’apparence."
   },
   {
-    "ref": "Jacques 1:5",
-    "texte": "Si quelqu'un d'entre vous manque de sagesse, qu'il la demande à Dieu, qui donne à tous simplement et sans reproche, et elle lui sera donnée.",
-    "theme": "Mémorisation libre",
-    "sens": "Quand tu manques de sagesse, demande-la à Dieu."
+    "ref": "Hébreux 4:12",
+    "texte": "Car la parole de Dieu est vivante et efficace, plus tranchante qu'une épée quelconque à deux tranchants, pénétrante jusqu'à partager âme et esprit, jointures et moelles; elle juge les sentiments et les pensées du coeur.",
+    "theme": "Le cœur, l’esprit et l’âme",
+    "sens": "L’image souligne que la Parole de Dieu atteint la profondeur de notre être et met en lumière nos motivations. Elle invite à examiner sincèrement nos intentions."
   },
   {
-    "ref": "Philippiens 4:13",
-    "texte": "Je puis tout par celui qui me fortifie.",
-    "theme": "Mémorisation libre",
-    "sens": "Paul parle de la force reçue de Christ pour traverser aussi bien l’abondance que le manque."
+    "ref": "1 Thessaloniciens 5:23",
+    "texte": "Que le Dieu de paix vous sanctifie lui-même tout entiers, et que tout votre être, l'esprit, l'âme et le corps, soit conservé irrépréhensible, lors de l'avènement de notre Seigneur Jésus-Christ!",
+    "theme": "Le cœur, l’esprit et l’âme",
+    "sens": "Paul prie pour que Dieu sanctifie les croyants tout entiers. Il souligne que la relation à Dieu concerne l’intégralité de notre être."
   },
   {
-    "ref": "Romains 8:28",
-    "texte": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein.",
-    "theme": "Mémorisation libre",
-    "sens": "Dieu œuvre pour le bien de ceux qui l’aiment ; cela ne signifie pas que chaque événement est bon."
+    "ref": "1 Jean 1:9",
+    "texte": "Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner, et pour nous purifier de toute iniquité.",
+    "theme": "Confesser, croire et renouveler ses pensées",
+    "sens": "Confesser ses péchés, c’est les reconnaître sincèrement devant Dieu. Jean rappelle que Dieu demeure fidèle pour pardonner et purifier."
   },
   {
-    "ref": "Jérémie 29:11",
-    "texte": "Car je connais les projets que j'ai formés sur vous, dit l'Éternel, projets de paix et non de malheur, afin de vous donner un avenir et de l'espérance.",
-    "theme": "Mémorisation libre",
-    "sens": "Dieu donne aux exilés une espérance au-delà de leur longue épreuve ; la promesse s’inscrit dans cette histoire."
+    "ref": "Romains 10:9",
+    "texte": "Si tu confesses de ta bouche le Seigneur Jésus, et si tu crois dans ton coeur que Dieu l'a ressuscité des morts, tu seras sauvé.",
+    "theme": "Confesser, croire et renouveler ses pensées",
+    "sens": "Paul associe la confession de Jésus comme Seigneur à la foi du cœur en sa résurrection. Il ne s’agit pas seulement de prononcer des mots, mais de croire réellement."
   },
   {
-    "ref": "Ésaïe 41:10",
-    "texte": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante.",
-    "theme": "Mémorisation libre",
-    "sens": "Dieu encourage Israël à ne pas céder à la peur et lui promet son soutien."
+    "ref": "Marc 11:24",
+    "texte": "C'est pourquoi je vous dis: Tout ce que vous demanderez en priant, croyez que vous l'avez reçu, et vous le verrez s'accomplir.",
+    "theme": "Confesser, croire et renouveler ses pensées",
+    "sens": "Jésus appelle à prier avec foi. Ce verset s’accompagne d’un appel au pardon (Marc 11:25) ; il ne signifie pas que nos paroles contraignent Dieu à réaliser tous nos souhaits."
   },
   {
-    "ref": "Psaumes 119:105",
-    "texte": "Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.",
-    "theme": "Mémorisation libre",
-    "sens": "La Parole de Dieu aide à discerner le prochain pas, comme une lampe sur un chemin."
-  },
-  {
-    "ref": "Matthieu 5:16",
-    "texte": "Que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes oeuvres, et qu'ils glorifient votre Père qui est dans les cieux.",
-    "theme": "Mémorisation libre",
-    "sens": "Les bonnes œuvres des disciples dirigent le regard vers leur Père, non vers leur propre gloire."
+    "ref": "Philippiens 4:8",
+    "texte": "Au reste, frères, que tout ce qui est vrai, tout ce qui est honorable, tout ce qui est juste, tout ce qui est pur, tout ce qui est aimable, tout ce qui mérite l'approbation, ce qui est vertueux et digne de louange, soit l'objet de vos pensées.",
+    "theme": "Confesser, croire et renouveler ses pensées",
+    "sens": "Paul invite à orienter notre attention vers ce qui est vrai, juste et digne d’estime. Cela transforme notre manière de penser sans nier les problèmes réels."
   },
   {
     "ref": "2 Corinthiens 5:17",
     "texte": "Si quelqu'un est en Christ, il est une nouvelle créature. Les choses anciennes sont passées; voici, toutes choses sont devenues nouvelles.",
-    "theme": "Mémorisation libre",
-    "sens": "En Christ, une nouvelle vie commence ; notre passé ne résume plus notre identité."
+    "theme": "L’identité en Christ",
+    "sens": "La vie nouvelle en Christ ne se définit plus uniquement par le passé. Paul lie cette transformation à la réconciliation avec Dieu."
   },
   {
-    "ref": "1 Thessaloniciens 5:16",
-    "texte": "Soyez toujours joyeux.",
-    "theme": "Mémorisation libre",
-    "sens": "Paul invite les croyants à entretenir la joie, même au milieu des difficultés."
+    "ref": "Jean 1:12",
+    "texte": "Mais à tous ceux qui l'ont reçue, à ceux qui croient en son nom, elle a donné le pouvoir de devenir enfants de Dieu,",
+    "theme": "L’identité en Christ",
+    "sens": "Ceux qui reçoivent Jésus et croient en lui deviennent enfants de Dieu. Cette identité est reçue, non gagnée par les performances."
+  },
+  {
+    "ref": "1 Pierre 2:9",
+    "texte": "Vous, au contraire, vous êtes une race élue, un sacerdoce royal, une nation sainte, un peuple acquis, afin que vous annonciez les vertus de celui qui vous a appelés des ténèbres à son admirable lumière,",
+    "theme": "L’identité en Christ",
+    "sens": "Pierre parle aux croyants comme à un peuple appelé à appartenir à Dieu et à annoncer ses œuvres. Cette identité est collective et engage notre vocation."
+  },
+  {
+    "ref": "Galates 2:20",
+    "texte": "J'ai été crucifié avec Christ; et si je vis, ce n'est plus moi qui vis, c'est Christ qui vit en moi; si je vis maintenant dans la chair, je vis dans la foi au Fils de Dieu, qui m'a aimé et qui s'est livré lui-même pour moi.",
+    "theme": "L’identité en Christ",
+    "sens": "Paul exprime que sa vie est désormais enracinée dans la foi au Fils de Dieu. Christ façonne sa manière de vivre."
+  },
+  {
+    "ref": "Romains 8:16",
+    "texte": "L'Esprit lui-même rend témoignage à notre esprit que nous sommes enfants de Dieu.",
+    "theme": "L’identité en Christ",
+    "sens": "L’Esprit rend témoignage à notre appartenance à la famille de Dieu. Notre identité ne dépend pas seulement de ce que les autres pensent de nous."
   }
 ];

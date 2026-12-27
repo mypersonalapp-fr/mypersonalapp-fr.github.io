@@ -962,15 +962,14 @@ function firebaseIsConfigured(){
 function todayStr(){ return new Date().toISOString().slice(0,10); }
 
 /* =========================================================================
-   RECONNEXION OBLIGATOIRE TOUS LES 30 JOURS — pour la sécurité du compte :
-   si personne n'a rouvert l'appli sur cet appareil depuis 30 jours, on force
-   une déconnexion et il faut retaper son mot de passe (ou Google) pour
-   continuer. C'est géré ici dans le code de l'appli (Firebase / GitHub
-   n'ont pas de réglage tout fait pour ça) : la date de dernière connexion
-   réussie est mémorisée sur l'appareil, et vérifiée à chaque ouverture.
+   PLUS DE RECONNEXION FORCÉE : une fois connectée, on reste connectée sur
+   cet appareil. Il faut se reconnecter seulement en changeant de téléphone
+   (ou si on se déconnecte soi-même). Avant, une reconnexion était imposée
+   tous les 30 jours : c'est supprimé.
    ========================================================================= */
 const REAUTH_APRES_JOURS = 30;
 function reauthNecessaire(user){
+  return false; // reconnexion forcée supprimée
   try{
     const cle = 'bible-tracker-derniere-connexion-' + user.uid;
     const derniere = localStorage.getItem(cle);

@@ -120,112 +120,112 @@ const OBJECTIF_MEMOIRE_MOIS = {
 };
 const OBJECTIF_MEMOIRE_SEMAINES = [
   {
-    "ref": "Genèse 23:16",
-    "texte": "Abraham comprit Ephron; et Abraham pesa à Ephron l'argent qu'il avait dit, en présence des fils de Heth, quatre cents sicles d'argent ayant cours chez le marchand.",
+    "ref": "Proverbes 3:9",
+    "texte": "Honore l'Éternel avec tes biens, Et avec les prémices de tout ton revenu:",
     "theme": "Finances et prospérité",
-    "sens": "Au temps d’Abraham, le paiement se faisait notamment par de l’argent pesé. Ce récit ne raconte pas l’invention de la monnaie. Découvre aussi Genèse 47:14–17, où argent et échanges de biens se côtoient."
+    "sens": "Honorer Dieu avec ses revenus, c'est lui donner la première place avant même de dépenser. Lis aussi Proverbes 3:10 : la promesse qui suit."
   },
   {
-    "ref": "Matthieu 6:24",
-    "texte": "Nul ne peut servir deux maîtres. Car, ou il haïra l'un, et aimera l'autre; ou il s'attachera à l'un, et méprisera l'autre. Vous ne pouvez servir Dieu et Mamon.",
+    "ref": "Proverbes 10:4",
+    "texte": "Celui qui agit d'une main lâche s'appauvrit, Mais la main des diligents enrichit.",
     "theme": "Finances et prospérité",
-    "sens": "Jésus ne condamne pas la possession de biens ; il refuse que l’argent devienne notre maître. Lis Matthieu 6:19–24 pour réfléchir à ce que tu considères comme ton trésor."
+    "sens": "Le travail soigné fait avancer ; la paresse appauvrit. Compare avec Proverbes 14:23 : tout travail apporte quelque chose."
   },
   {
     "ref": "Proverbes 13:11",
     "texte": "La richesse mal acquise diminue, Mais celui qui amasse peu à peu l'augmente.",
     "theme": "Finances et prospérité",
-    "sens": "La sagesse invite à faire grandir ses biens progressivement, plutôt que par des gains précipités. Compare Proverbes 21:5 : planifier et travailler avec constance plutôt que rechercher l’enrichissement rapide. Deutéronome 8:18 rappelle à Israël que ses capacités viennent de Dieu, dans le cadre de son alliance : une invitation à la reconnaissance, pas une garantie personnelle de richesse."
+    "sens": "La sagesse invite à faire grandir ses biens peu à peu, plutôt que par des gains rapides et risqués. Lis aussi Proverbes 21:5."
   },
   {
-    "ref": "Luc 12:15",
-    "texte": "Puis il leur dit: Gardez-vous avec soin de toute avarice; car la vie d'un homme ne dépend pas de ses biens, fût-il dans l'abondance.",
+    "ref": "Proverbes 11:25",
+    "texte": "L'âme bienfaisante sera rassasiée, Et celui qui arrose sera lui-même arrosé.",
     "theme": "Finances et prospérité",
-    "sens": "Jésus distingue la valeur de la vie de l’abondance des biens. La vraie prospérité inclut d’être riche pour Dieu (Luc 12:21), de donner généreusement et de placer son espérance ailleurs que dans sa fortune (1 Timothée 6:17–19)."
+    "sens": "Celui qui donne avec un cœur généreux reçoit à son tour. Dieu rend à celui qui partage. Lis aussi 2 Corinthiens 9:6."
   },
   {
-    "ref": "Romains 5:8",
-    "texte": "Mais Dieu prouve son amour envers nous, en ce que, lorsque nous étions encore des pécheurs, Christ est mort pour nous.",
+    "ref": "Proverbes 15:1",
+    "texte": "Une réponse douce calme la fureur, Mais une parole dure excite la colère.",
     "theme": "L’amour de Christ et nos relations",
-    "sens": "Dieu nous aime avant que nous ayons mérité son amour : la mort de Christ le montre. Cet amour est le point de départ de notre manière d’aimer."
+    "sens": "Une réponse calme éteint la dispute, une parole dure l'allume. Avant de répondre à quelqu'un, respire et choisis un ton doux."
   },
   {
-    "ref": "Jean 13:34",
-    "texte": "Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres.",
+    "ref": "Proverbes 17:17",
+    "texte": "L'ami aime en tout temps, Et dans le malheur il se montre un frère.",
     "theme": "L’amour de Christ et nos relations",
-    "sens": "Jésus demande à ses disciples de s’aimer selon le modèle de son propre amour ; pas seulement par affinité, mais par le service et la fidélité."
+    "sens": "Un vrai ami reste présent dans la difficulté, pas seulement dans la joie. Demande-toi qui tu peux soutenir cette semaine."
   },
   {
-    "ref": "Éphésiens 4:32",
-    "texte": "Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ.",
+    "ref": "Proverbes 16:24",
+    "texte": "Les paroles agréables sont un rayon de miel, Douces pour l'âme et salutaires pour le corps.",
     "theme": "L’amour de Christ et nos relations",
-    "sens": "La bonté, la compassion et le pardon répondent à la grâce reçue en Christ. Pardonner n’oblige pas à accepter l’injustice ou à rétablir une relation dangereuse."
+    "sens": "Une parole bienveillante fait du bien au cœur et même au corps. Dis aujourd'hui un mot encourageant à quelqu'un."
   },
   {
-    "ref": "1 Corinthiens 13:4",
-    "texte": "La charité est patiente, elle est pleine de bonté; la charité n'est point envieuse; la charité ne se vante point, elle ne s'enfle point d'orgueil,",
+    "ref": "Proverbes 12:25",
+    "texte": "L'inquiétude dans le coeur de l'homme l'abat, Mais une bonne parole le réjouit.",
     "theme": "L’amour de Christ et nos relations",
-    "sens": "Paul décrit un amour qui se reconnaît à la patience et à la bonté, qui refuse l’envie et l’orgueil. Il invite à examiner nos intentions et nos actes."
+    "sens": "L'inquiétude pèse sur le cœur, un mot gentil le soulage. Pense à quelqu'un qui s'inquiète et écris-lui un mot positif."
   },
   {
-    "ref": "Hébreux 11:1",
-    "texte": "Or la foi est une ferme assurance des choses qu'on espère, une démonstration de celles qu'on ne voit pas.",
+    "ref": "Proverbes 22:6",
+    "texte": "Instruis l'enfant selon la voie qu'il doit suivre; Et quand il sera vieux, il ne s'en détournera pas.",
     "theme": "Foi, fondements et enfants",
-    "sens": "La foi s’appuie sur ce que Dieu promet, même quand les choses espérées ne sont pas encore visibles. Hébreux 11 présente notamment Abraham comme exemple de confiance."
+    "sens": "Enseigner à un enfant le bon chemin dès le début porte du fruit toute sa vie. Prie pour les enfants de ton entourage et montre l'exemple."
   },
   {
-    "ref": "Matthieu 7:24",
-    "texte": "C'est pourquoi, quiconque entend ces paroles que je dis et les met en pratique, sera semblable à un homme prudent qui a bâti sa maison sur le roc.",
+    "ref": "Psaumes 127:3",
+    "texte": "Voici, des fils sont un héritage de l'Éternel, Le fruit des entrailles est une récompense.",
     "theme": "Foi, fondements et enfants",
-    "sens": "Jésus compare celui qui écoute et applique ses paroles à une maison construite sur le roc. La foi a un fondement solide quand elle se traduit par l’obéissance."
+    "sens": "Les enfants sont un cadeau de Dieu, pas un dû. Remercie Dieu pour chaque enfant de ta vie."
   },
   {
-    "ref": "Marc 9:24",
-    "texte": "Aussitôt le père de l'enfant s'écria: Je crois! viens au secours de mon incrédulité!",
+    "ref": "Psaumes 119:11",
+    "texte": "Je serre ta parole dans mon coeur, Afin de ne pas pécher contre toi.",
     "theme": "Foi, fondements et enfants",
-    "sens": "Ce père demande à Jésus de secourir aussi son manque de foi, au moment où il cherche du secours pour son enfant. Il peut prier avec confiance même lorsqu’il éprouve des doutes."
+    "sens": "Garder la Parole de Dieu dans son cœur, c'est la meilleure protection contre le péché. Apprendre des versets par cœur sert à cela."
   },
   {
-    "ref": "Deutéronome 6:7",
-    "texte": "Tu les inculqueras à tes enfants, et tu en parleras quand tu seras dans ta maison, quand tu iras en voyage, quand tu te coucheras et quand tu te lèveras.",
+    "ref": "Psaumes 37:5",
+    "texte": "Recommande ton sort à l'Éternel, Mets en lui ta confiance, et il agira.",
     "theme": "Foi, fondements et enfants",
-    "sens": "Moïse appelle les familles d’Israël à transmettre la parole de Dieu dans les gestes ordinaires de la journée. Cela invite les parents à partager leur foi avec leurs enfants par l’enseignement et l’exemple."
+    "sens": "Confie à Dieu ce qui te préoccupe et fais-lui confiance : il agira. Écris une situation que tu lui remets cette semaine."
   },
   {
-    "ref": "Jean 11:25",
-    "texte": "Jésus lui dit: Je suis la résurrection et la vie. Celui qui croit en moi vivra, quand même il serait mort;",
+    "ref": "Psaumes 16:10",
+    "texte": "Car tu ne livreras pas mon âme au séjour des morts, Tu ne permettras pas que ton bien-aimé voie la corruption.",
     "theme": "Christ ressuscité",
-    "sens": "Jésus déclare à Marthe qu’il est la résurrection et la vie. Cette déclaration précède la résurrection de Lazare et invite à placer son espérance en lui."
+    "sens": "David annonce que Dieu ne laissera pas son bien-aimé dans la tombe. Cette promesse s'accomplit en Jésus ressuscité (Actes 2:27-31)."
   },
   {
-    "ref": "Luc 24:6",
-    "texte": "Il n'est point ici, mais il est ressuscité. Souvenez-vous de quelle manière il vous a parlé, lorsqu'il était encore en Galilée,",
+    "ref": "Psaumes 118:24",
+    "texte": "C'est ici la journée que l'Éternel a faite: Qu'elle soit pour nous un sujet d'allégresse et de joie!",
     "theme": "Christ ressuscité",
-    "sens": "Les femmes entendent que Jésus n’est plus au tombeau. Le rappel de ses paroles aide à comprendre que sa résurrection réalise ce qu’il avait annoncé."
+    "sens": "Chaque jour vient de Dieu. Réjouis-toi aujourd'hui, car Jésus est vivant."
   },
   {
-    "ref": "1 Corinthiens 15:20",
-    "texte": "Mais maintenant, Christ est ressuscité des morts, il est les prémices de ceux qui sont morts.",
+    "ref": "Psaumes 118:22",
+    "texte": "La pierre qu'ont rejetée ceux qui bâtissaient Est devenue la principale de l'angle.",
     "theme": "Christ ressuscité",
-    "sens": "Paul appelle le Christ ressuscité les prémices : sa résurrection ouvre l’espérance de la résurrection des croyants."
+    "sens": "La pierre rejetée devient la pierre principale : Jésus, rejeté puis ressuscité (Matthieu 21:42). Ce que les hommes rejettent, Dieu peut l'élever."
   },
   {
-    "ref": "Romains 6:4",
-    "texte": "Nous avons donc été ensevelis avec lui par le baptême en sa mort, afin que, comme Christ est ressuscité des morts par la gloire du Père, de même nous aussi nous marchions en nouveauté de vie.",
+    "ref": "Psaumes 30:5",
+    "texte": "Car sa colère dure un instant, Mais sa grâce toute la vie; Le soir arrivent les pleurs, Et le matin l'allégresse.",
     "theme": "Christ ressuscité",
-    "sens": "Paul relie la mort et la résurrection du Christ à notre vie nouvelle. Ce n’est pas seulement une espérance future : elle change aujourd’hui notre manière de vivre."
+    "sens": "La souffrance dure un temps, la grâce de Dieu dure toute la vie. Le matin de Pâques le prouve : après la nuit, la joie."
   },
   {
-    "ref": "Actes 1:8",
-    "texte": "Mais vous recevrez une puissance, le Saint-Esprit survenant sur vous, et vous serez mes témoins à Jérusalem, dans toute la Judée, dans la Samarie, et jusqu'aux extrémités de la terre.",
+    "ref": "Psaumes 118:17",
+    "texte": "Je ne mourrai pas, je vivrai, Et je raconterai les oeuvres de l'Éternel.",
     "theme": "Christ ressuscité",
-    "sens": "Le Christ ressuscité annonce le don de l’Esprit et appelle ses disciples à être ses témoins. Sa mission se poursuit après sa résurrection."
+    "sens": "Le psalmiste annonce qu'il vivra pour raconter les œuvres de Dieu. Le Christ ressuscité nous invite à vivre pour témoigner."
   },
   {
-    "ref": "Jean 15:13",
-    "texte": "Il n'y a pas de plus grand amour que de donner sa vie pour ses amis.",
+    "ref": "Psaumes 133:1",
+    "texte": "Voici, oh! qu'il est agréable, qu'il est doux Pour des frères de demeurer ensemble!",
     "theme": "L’amour en actes",
-    "sens": "Jésus présente le don de sa vie comme le signe suprême de l’amour. Ce modèle nous invite à servir librement les autres, sans nous laisser exploiter."
+    "sens": "L'unité entre frères et sœurs en Christ est douce et précieuse. Fais un geste concret pour garder la paix avec un proche."
   },
   {
     "ref": "1 Jean 4:19",

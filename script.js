@@ -4323,11 +4323,7 @@ function objRendre(){
   document.getElementById('objRef').textContent = v.ref;
   document.getElementById('objSens').innerHTML = lierRefs(lexEsc(v.sens));
   document.getElementById('objDate').textContent = 'SEMAINE ' + (w+1) + ' · ' + (d.getDate() === objPeriode(d).fin ? 'DERNIER JOUR' : 'JUSQU’AU ' + (objPeriode(d).fin === 1 ? '1ER' : objPeriode(d).fin) + ' ' + d.toLocaleDateString('fr-FR',{month:'long'}).toUpperCase());
-  const mois = d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0');
-  const themeMois = OBJECTIF_MEMOIRE_MOIS[mois];
-  const nomMois = d.toLocaleDateString('fr-FR',{month:'long'});
-  document.getElementById('objThemeMois').textContent = (themeMois ? nomMois.charAt(0).toUpperCase()+nomMois.slice(1)+' · '+themeMois : 'Parcours de mémorisation') +
-    (v.theme !== themeMois ? ' | Verset de la semaine : '+v.theme : '');
+  document.getElementById('objThemeMois').textContent = 'Thème de la semaine : ' + v.theme;
   objRendreTexte();
   const fait = !!a[w];
   const btn = document.getElementById('objValider');

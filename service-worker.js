@@ -2,7 +2,7 @@
    toujours chercher la dernière version des fichiers (donc plus jamais
    coincée sur une ancienne version). Le cache ne sert que de secours si
    jamais tu es hors-ligne. */
-const CACHE_NAME = "bible-tracker-shell-v148";
+const CACHE_NAME = "bible-tracker-shell-v149";
 const READING_CACHE = "bible-tracker-reading-v1";
 const readingData = url => /^bible\/(lsg|etudes)\/\d+\.json$/.test(
   url.pathname.slice(new URL(self.registration.scope).pathname.length)
@@ -12,12 +12,12 @@ const SHELL_FILES = [
   "./",
   "./index.html",
   "./style.css?v=89",
-  "./script.js?v=145",
+  "./script.js?v=146",
   "./firebase-config.js",
   "./video-config.js",
   "./music-config.js",
   "./livres-config.js",
-  "./objectif-data.js?v=85",
+  "./objectif-data.js?v=86",
   "./themes-etude.js?v=78",
   "./manifest.json",
   "./icon-192.png",

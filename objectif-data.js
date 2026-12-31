@@ -123,312 +123,313 @@ const OBJECTIF_MEMOIRE_SEMAINES = [
     "ref": "Proverbes 6:6",
     "texte": "Va vers la fourmi, paresseux; Considère ses voies, et deviens sage.",
     "theme": "Finances et prospérité",
-    "sens": "Semaine du 1er au 7 janvier : travailler et prévoir. La fourmi n'a pas de chef, mais elle prépare ses provisions à l'avance. Cette semaine, mets de l'argent de côté et note ton budget. Lis aussi Proverbes 6:7-8, Proverbes 10:4 et Proverbes 21:5."
+    "sens": "La fourmi n’a pas de chef et pourtant elle prépare ses provisions à l’avance. Dieu t’invite à travailler avec constance et à prévoir, sans paresse. Lis aussi Proverbes 6:7-8, Proverbes 10:4 et Proverbes 21:5."
+  },
+  {
+    "ref": "Hébreux 11:1",
+    "texte": "Or la foi est une ferme assurance des choses qu'on espère, une démonstration de celles qu'on ne voit pas.",
+    "theme": "Foi",
+    "sens": "La foi, c’est tenir pour réel ce qu’on ne voit pas encore, parce que Dieu l’a promis. C’est une certitude, pas un simple espoir. Lis aussi Hébreux 11:2-3 et Romains 4:20-21."
+  },
+  {
+    "ref": "Proverbes 22:6",
+    "texte": "Instruis l'enfant selon la voie qu'il doit suivre; Et quand il sera vieux, il ne s'en détournera pas.",
+    "theme": "Enfants",
+    "sens": "Éduque ton enfant selon le chemin que Dieu lui montre, avec patience et constance. Ce que tu sèmes tôt portera du fruit plus tard. Lis aussi Proverbes 29:17 et 2 Timothée 3:15."
+  },
+  {
+    "ref": "Matthieu 6:6",
+    "texte": "Mais quand tu pries, entre dans ta chambre, ferme ta porte, et prie ton Père qui est là dans le lieu secret; et ton Père, qui voit dans le secret, te le rendra.",
+    "theme": "Jeûne et prière",
+    "sens": "Prie dans le secret : ferme la porte, parle à ton Père sans te soucier du regard des autres. Il voit ce que personne ne voit. Lis aussi Matthieu 6:5-8 et Matthieu 6:16-18 (le jeûne)."
+  },
+  {
+    "ref": "Psaumes 68:6",
+    "texte": "Dieu donne une famille à ceux qui étaient abandonnés, Il délivre les captifs et les rend heureux; Les rebelles seuls habitent des lieux arides.",
+    "theme": "Mère célibataire",
+    "sens": "Dieu donne une famille à ceux qui se sentent seuls ou abandonnés. Tu n’es jamais seule : il devient ton foyer. Lis aussi Psaumes 68:5 et Psaumes 27:10."
+  },
+  {
+    "ref": "Romains 5:8",
+    "texte": "Mais Dieu prouve son amour envers nous, en ce que, lorsque nous étions encore des pécheurs, Christ est mort pour nous.",
+    "theme": "L’amour de Christ",
+    "sens": "Christ est mort pour toi avant même que tu l’aimes ou que tu sois parfaite. Son amour ne dépend pas de ce que tu fais. Lis aussi Romains 5:6-7 et 1 Jean 4:10."
   },
   {
     "ref": "Proverbes 14:1",
     "texte": "La femme sage bâtit sa maison, Et la femme insensée la renverse de ses propres mains.",
-    "theme": "Finances et prospérité",
-    "sens": "Semaine du 8 au 14 janvier : la femme sage. Elle construit sa maison par ses choix, ses paroles et sa façon de gérer. Choisis cette semaine une habitude à mettre en place chez toi. Lis aussi Proverbes 31:10-31 (la femme vertueuse), surtout Proverbes 31:16 et Proverbes 31:27."
+    "theme": "Sagesse, discernement et bâtir",
+    "sens": "La femme sage construit sa maison par ses paroles, ses choix et ses habitudes. L’insensée la détruit de ses mains. Lis aussi Proverbes 31:10-31 (la femme vertueuse), surtout Proverbes 31:16 et Proverbes 31:27."
+  },
+  {
+    "ref": "Philippiens 4:7",
+    "texte": "Et la paix de Dieu, qui surpasse toute intelligence, gardera vos coeurs et vos pensées en Jésus-Christ.",
+    "theme": "Amour, paix et joie",
+    "sens": "La paix de Dieu dépasse toute explication et garde ton cœur et tes pensées, même quand rien ne va. Lis aussi Philippiens 4:6 et Ésaïe 26:3."
+  },
+  {
+    "ref": "Jacques 1:22",
+    "texte": "Mettez en pratique la parole, et ne vous bornez pas à l'écouter, en vous trompant vous-mêmes par de faux raisonnements.",
+    "theme": "Appliquer au quotidien",
+    "sens": "Écouter ne suffit pas : mets la parole en pratique dans ton quotidien, sinon tu te trompes toi-même. Lis aussi Jacques 1:23-25 et Luc 6:46."
+  },
+  {
+    "ref": "Proverbes 4:23",
+    "texte": "Garde ton coeur plus que toute autre chose, Car de lui viennent les sources de la vie.",
+    "theme": "Le cœur",
+    "sens": "Ton cœur est la source de ta vie : protège-le de ce qui le salit. Ce que tu laisses entrer finit par sortir. Lis aussi Matthieu 15:19 et Proverbes 17:22."
   },
   {
     "ref": "Malachie 3:10",
     "texte": "Apportez à la maison du trésor toutes les dîmes, Afin qu'il y ait de la nourriture dans ma maison; Mettez-moi de la sorte à l'épreuve, Dit l'Éternel des armées. Et vous verrez si je n'ouvre pas pour vous les écluses des cieux, Si je ne répands pas sur vous la bénédiction en abondance.",
     "theme": "Finances et prospérité",
-    "sens": "Semaine du 15 au 21 janvier : la dîme et l'offrande. Dieu invite à lui rendre la première part, et il promet de bénir. Fixe cette semaine le montant de ta dîme et de ton offrande. Lis aussi Proverbes 3:9-10, Luc 6:38 et 2 Corinthiens 9:6-7."
+    "sens": "Dieu demande la dîme, la part qui lui revient, et promet en retour sa bénédiction. C’est le seul endroit où il dit : mets-moi à l’épreuve. Lis aussi Proverbes 3:9-10, Luc 6:38 et 2 Corinthiens 9:6-7."
+  },
+  {
+    "ref": "Marc 9:24",
+    "texte": "Aussitôt le père de l'enfant s'écria: Je crois! viens au secours de mon incrédulité!",
+    "theme": "Foi",
+    "sens": "Ce père avoue sa foi et son doute en même temps, et Jésus l’exauce. Tu peux dire à Dieu : je crois, aide-moi à croire davantage. Lis aussi Marc 9:23 et Luc 17:5."
+  },
+  {
+    "ref": "Deutéronome 6:7",
+    "texte": "Tu les inculqueras à tes enfants, et tu en parleras quand tu seras dans ta maison, quand tu iras en voyage, quand tu te coucheras et quand tu te lèveras.",
+    "theme": "Enfants",
+    "sens": "Parler de Dieu à tes enfants ne se fait pas qu’au culte : à la maison, en route, le soir et le matin, dans la vie de tous les jours. Lis aussi Deutéronome 6:5-6 et Psaumes 78:4."
+  },
+  {
+    "ref": "Ésaïe 58:6",
+    "texte": "Voici le jeûne auquel je prends plaisir: Détache les chaînes de la méchanceté, Dénoue les liens de la servitude, Renvoie libres les opprimés, Et que l'on rompe toute espèce de joug;",
+    "theme": "Jeûne et prière",
+    "sens": "Le jeûne que Dieu aime ne se limite pas à ne pas manger : il pousse à la justice et à libérer les autres. Lis aussi Ésaïe 58:7-12 et Joël 2:12."
+  },
+  {
+    "ref": "Ésaïe 54:5",
+    "texte": "Car ton créateur est ton époux: L'Éternel des armées est son nom; Et ton rédempteur est le Saint d'Israël: Il se nomme Dieu de toute la terre;",
+    "theme": "Mère célibataire",
+    "sens": "Dieu se présente comme l’époux de celle qui est seule. Il prend soin de toi, te protège et te soutient. Lis aussi Ésaïe 54:4 et Ésaïe 54:10."
+  },
+  {
+    "ref": "Jean 3:16",
+    "texte": "Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle.",
+    "theme": "L’amour de Christ",
+    "sens": "Le plus grand don : Dieu a donné son Fils pour que celui qui croit en lui ait la vie éternelle. Lis aussi Jean 3:17 et 1 Jean 4:9."
+  },
+  {
+    "ref": "Proverbes 24:3",
+    "texte": "C'est par la sagesse qu'une maison s'élève, Et par l'intelligence qu'elle s'affermit;",
+    "theme": "Sagesse, discernement et bâtir",
+    "sens": "On bâtit une maison, une famille, une situation financière, avec la sagesse et l’intelligence. Bâtis étape par étape. Lis aussi Proverbes 24:4, Proverbes 21:5 et Luc 14:28."
+  },
+  {
+    "ref": "Galates 5:22",
+    "texte": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité,",
+    "theme": "Amour, paix et joie",
+    "sens": "L’amour, la joie et la paix sont le fruit de l’Esprit : ils grandissent en toi quand tu restes proche de Dieu. Lis aussi Galates 5:23 et Jean 15:5."
+  },
+  {
+    "ref": "Colossiens 3:23",
+    "texte": "Tout ce que vous faites, faites-le de bon coeur, comme pour le Seigneur et non pour des hommes,",
+    "theme": "Appliquer au quotidien",
+    "sens": "Au travail, à la maison, partout : fais tout de bon cœur, comme pour le Seigneur. Lis aussi Colossiens 3:17 et 1 Corinthiens 10:31."
+  },
+  {
+    "ref": "Psaumes 51:10",
+    "texte": "O Dieu! crée en moi un coeur pur, Renouvelle en moi un esprit bien disposé.",
+    "theme": "Le cœur",
+    "sens": "Demande à Dieu un cœur pur et un esprit renouvelé : il le fait, et il pardonne. Lis aussi Psaumes 51:12 et 1 Jean 1:9."
+  },
+  {
+    "ref": "Deutéronome 8:18",
+    "texte": "Souviens-toi de l'Éternel, ton Dieu, car c'est lui qui te donnera de la force pour les acquérir, afin de confirmer, comme il le fait aujourd'hui, son alliance qu'il a jurée à tes pères.",
+    "theme": "Finances et prospérité",
+    "sens": "Ce n’est pas ton seul effort qui te donne la richesse : c’est Dieu qui te donne la force de la produire. Reste humble et reconnaissante. Lis aussi Proverbes 10:22 et Psaumes 37:25."
+  },
+  {
+    "ref": "Matthieu 17:20",
+    "texte": "C'est à cause de votre incrédulité, leur dit Jésus. Je vous le dis en vérité, si vous aviez de la foi comme un grain de sénevé, vous diriez à cette montagne: Transporte-toi d'ici là, et elle se transporterait; rien ne vous serait impossible.",
+    "theme": "Foi",
+    "sens": "Même une toute petite foi suffit, si elle est vraie, pour déplacer ce qui te paraît impossible. Ce qui compte, c’est en qui elle repose. Lis aussi Luc 17:6 et Marc 11:22-23."
+  },
+  {
+    "ref": "Psaumes 127:3",
+    "texte": "Voici, des fils sont un héritage de l'Éternel, Le fruit des entrailles est une récompense.",
+    "theme": "Enfants",
+    "sens": "Les enfants sont un cadeau de Dieu, une confiance qu’il te fait, pas un fardeau. Tu les reçois pour les élever et les offrir à Dieu. Lis aussi Psaumes 127:1-2 et Psaumes 128:3."
+  },
+  {
+    "ref": "Jérémie 33:3",
+    "texte": "Invoque-moi, et je te répondrai; Je t'annoncerai de grandes choses, des choses cachées, Que tu ne connais pas.",
+    "theme": "Jeûne et prière",
+    "sens": "Appelle Dieu : il promet de répondre et de te révéler des choses que tu ne connais pas encore. Lis aussi Psaumes 91:15 et Matthieu 7:7-8."
+  },
+  {
+    "ref": "Ésaïe 40:11",
+    "texte": "Comme un berger, il paîtra son troupeau, Il prendra les agneaux dans ses bras, Et les portera dans son sein; Il conduira les brebis qui allaitent.",
+    "theme": "Mère célibataire",
+    "sens": "Dieu mène avec tendresse les brebis qui allaitent, donc les mères. Il connaît ta fatigue et te porte. Lis aussi Ésaïe 40:29-31 et Psaumes 23:1-3."
+  },
+  {
+    "ref": "Romains 8:35",
+    "texte": "Qui nous séparera de l'amour de Christ? Sera-ce la tribulation, ou l'angoisse, ou la persécution, ou la faim, ou la nudité, ou le péril, ou l'épée?",
+    "theme": "L’amour de Christ",
+    "sens": "Rien, ni les épreuves ni les manques, ne peut te séparer de l’amour de Christ. Lis aussi Romains 8:37-39 et Psaumes 118:6."
+  },
+  {
+    "ref": "Jacques 1:5",
+    "texte": "Si quelqu'un d'entre vous manque de sagesse, qu'il la demande à Dieu, qui donne à tous simplement et sans reproche, et elle lui sera donnée.",
+    "theme": "Sagesse, discernement et bâtir",
+    "sens": "Il te manque de la sagesse pour décider ? Demande-la à Dieu : il donne volontiers et sans reproche. Lis aussi Proverbes 2:6 et Proverbes 3:5-6."
+  },
+  {
+    "ref": "Romains 15:13",
+    "texte": "Que le Dieu de l'espérance vous remplisse de toute joie et de toute paix dans la foi, pour que vous abondiez en espérance, par la puissance du Saint-Esprit!",
+    "theme": "Amour, paix et joie",
+    "sens": "Dieu est la source de l’espérance, de la joie et de la paix. Le Saint-Esprit te remplit de tout cela. Lis aussi Psaumes 16:11 et Romains 14:17."
+  },
+  {
+    "ref": "Matthieu 7:24",
+    "texte": "C'est pourquoi, quiconque entend ces paroles que je dis et les met en pratique, sera semblable à un homme prudent qui a bâti sa maison sur le roc.",
+    "theme": "Appliquer au quotidien",
+    "sens": "Écouter Jésus et le mettre en pratique, c’est bâtir sa vie sur le roc, une base solide dans les tempêtes. Lis aussi Matthieu 7:25-27 et Luc 6:47-48."
+  },
+  {
+    "ref": "Ézéchiel 36:26",
+    "texte": "Je vous donnerai un coeur nouveau, et je mettrai en vous un esprit nouveau; j'ôterai de votre corps le coeur de pierre, et je vous donnerai un coeur de chair.",
+    "theme": "Le cœur",
+    "sens": "Dieu promet de remplacer un cœur dur par un cœur tendre et neuf. Lis aussi Ézéchiel 36:27 et 2 Corinthiens 5:17."
+  },
+  {
+    "ref": "Proverbes 3:9",
+    "texte": "Honore l'Éternel avec tes biens, Et avec les prémices de tout ton revenu.",
+    "theme": "Finances et prospérité",
+    "sens": "Honorer Dieu avec tes biens, c’est lui donner la première part, avant de dépenser le reste. Les prémices, c’est le premier. Lis aussi Proverbes 3:10 et Proverbes 11:24-25."
+  },
+  {
+    "ref": "Romains 10:17",
+    "texte": "Ainsi la foi vient de ce qu'on entend, et ce qu'on entend vient de la parole de Christ.",
+    "theme": "Foi",
+    "sens": "La foi grandit quand tu écoutes la parole de Christ. Plus tu lis et entends la Bible, plus ta foi se renforce. Lis aussi Romains 10:14-16 et Psaumes 119:105."
+  },
+  {
+    "ref": "Éphésiens 6:4",
+    "texte": "Et vous, pères, n'irritez pas vos enfants, mais élevez-les en les corrigeant et en les instruisant selon le Seigneur.",
+    "theme": "Enfants",
+    "sens": "Ne pousse pas tes enfants à la colère par la dureté ou l’injustice. Corrige-les, mais en les instruisant selon le Seigneur. Lis aussi Colossiens 3:21 et Proverbes 13:24."
+  },
+  {
+    "ref": "Philippiens 4:6",
+    "texte": "Ne vous inquiétez de rien; mais en toute chose faites connaître vos besoins à Dieu par des prières et des supplications, avec des actions de grâces.",
+    "theme": "Jeûne et prière",
+    "sens": "Remplace l’inquiétude par la prière : dis tout à Dieu, demande, et remercie déjà. Lis aussi Philippiens 4:7 et 1 Pierre 5:7."
+  },
+  {
+    "ref": "Psaumes 146:9",
+    "texte": "L'Éternel protège les étrangers, Il soutient l'orphelin et la veuve, Mais il renverse la voie des méchants.",
+    "theme": "Mère célibataire",
+    "sens": "Dieu protège la veuve et l’orphelin. Il prend ta famille à cœur et agit pour toi et ton enfant. Lis aussi Exode 22:22 et Psaumes 68:5."
+  },
+  {
+    "ref": "Éphésiens 3:19",
+    "texte": "et connaître l'amour de Christ, qui surpasse toute connaissance, en sorte que vous soyez remplis jusqu'à toute la plénitude de Dieu.",
+    "theme": "L’amour de Christ",
+    "sens": "L’amour de Christ dépasse ce que l’on peut comprendre : plus tu le découvres, plus tu es remplie de Dieu. Lis aussi Éphésiens 3:17-18 et Jean 15:9."
+  },
+  {
+    "ref": "Proverbes 4:7",
+    "texte": "Voici le commencement de la sagesse: Acquiers la sagesse, Et avec tout ce que tu possèdes acquiers l'intelligence.",
+    "theme": "Sagesse, discernement et bâtir",
+    "sens": "La sagesse passe avant tout. Elle vaut plus que ce que tu possèdes et mérite que tu y investisses. Lis aussi Proverbes 4:5-6 et Proverbes 16:16."
+  },
+  {
+    "ref": "Jean 14:27",
+    "texte": "Je vous laisse la paix, je vous donne ma paix. Je ne vous donne pas comme le monde donne. Que votre coeur ne se trouble point, et ne s'alarme point.",
+    "theme": "Amour, paix et joie",
+    "sens": "Jésus te laisse sa paix, qui est différente de celle du monde. Ton cœur peut rester calme, sans trouble ni peur. Lis aussi Jean 16:33 et Colossiens 3:15."
+  },
+  {
+    "ref": "Luc 9:23",
+    "texte": "Puis il dit à tous: Si quelqu'un veut venir après moi, qu'il renonce à lui-même, qu'il se charge chaque jour de sa croix, et qu'il me suive.",
+    "theme": "Appliquer au quotidien",
+    "sens": "Suivre Jésus se vit chaque jour, en renonçant à soi-même. C’est un choix quotidien. Lis aussi Matthieu 16:24 et Galates 2:20."
+  },
+  {
+    "ref": "Matthieu 5:8",
+    "texte": "Heureux ceux qui ont le coeur pur, car ils verront Dieu!",
+    "theme": "Le cœur",
+    "sens": "Heureux ceux dont le cœur est pur : ils verront Dieu. La pureté du cœur compte plus que l’apparence. Lis aussi Psaumes 24:3-4 et Hébreux 12:14."
+  },
+  {
+    "ref": "Luc 6:38",
+    "texte": "Donnez, et il vous sera donné: on versera dans votre sein une bonne mesure, serrée, secouée et qui déborde; car on vous mesurera avec la mesure dont vous vous serez servis.",
+    "theme": "Finances et prospérité",
+    "sens": "Donner n’appauvrit pas : Jésus dit que la mesure avec laquelle tu donnes revient vers toi, bien remplie. Donne avec joie et sagesse. Lis aussi 2 Corinthiens 9:6-7 et Actes 20:35."
+  },
+  {
+    "ref": "2 Corinthiens 5:7",
+    "texte": "car nous marchons par la foi et non par la vue,",
+    "theme": "Foi",
+    "sens": "Tu avances en te fiant à Dieu et à sa parole, même quand la situation te dit le contraire. Lis aussi Proverbes 3:5-6 et Hébreux 11:6."
+  },
+  {
+    "ref": "Marc 10:14",
+    "texte": "Jésus, voyant cela, fut indigné, et leur dit: Laissez venir à moi les petits enfants, et ne les en empêchez pas; car le royaume de Dieu est pour ceux qui leur ressemblent.",
+    "theme": "Enfants",
+    "sens": "Jésus veut que les enfants viennent à lui, et il les prend comme modèle de confiance. Ne les éloigne jamais de lui. Lis aussi Marc 10:15-16 et Matthieu 18:10."
+  },
+  {
+    "ref": "Jacques 5:16",
+    "texte": "Confessez donc vos péchés les uns aux autres, et priez les uns pour les autres, afin que vous soyez guéris. La prière fervente du juste a une grande efficace.",
+    "theme": "Jeûne et prière",
+    "sens": "Prier les uns pour les autres a de la force. La prière sincère d’une personne juste agit beaucoup. Lis aussi Jacques 5:13-15 et 1 Thessaloniciens 5:17."
+  },
+  {
+    "ref": "Ésaïe 41:10",
+    "texte": "Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante.",
+    "theme": "Mère célibataire",
+    "sens": "N’aie pas peur : Dieu est avec toi, il te rend forte et il t’aide, même quand tu portes tout seule. Lis aussi Josué 1:9 et Ésaïe 43:1-2."
+  },
+  {
+    "ref": "Jean 15:13",
+    "texte": "Il n'y a pas de plus grand amour que de donner sa vie pour ses amis.",
+    "theme": "L’amour de Christ",
+    "sens": "Jésus a montré le plus grand amour en donnant sa vie. Il t’appelle son amie. Lis aussi Jean 15:12-15 et 1 Jean 3:16."
+  },
+  {
+    "ref": "Proverbes 13:20",
+    "texte": "Celui qui fréquente les sages devient sage, Mais celui qui se plaît avec les insensés s'en trouve mal.",
+    "theme": "Sagesse, discernement et bâtir",
+    "sens": "Tes fréquentations te forment : marche avec les sages, tu deviens sage. Choisis bien tes amis. Lis aussi 1 Corinthiens 15:33 et Psaumes 1:1."
+  },
+  {
+    "ref": "Néhémie 8:10",
+    "texte": "Ils leur dirent: Allez, mangez des viandes grasses et buvez des liqueurs douces, et envoyez des portions à ceux qui n'ont rien de préparé, car ce jour est consacré à notre Seigneur; ne vous affligez pas, car la joie de l'Éternel sera votre force.",
+    "theme": "Amour, paix et joie",
+    "sens": "La joie de l’Éternel est ta force. Ne te laisse pas abattre : sa joie te donne l’énergie pour avancer. Lis aussi Psaumes 30:6 et Psaumes 118:24."
+  },
+  {
+    "ref": "Galates 6:9",
+    "texte": "Ne nous lassons pas de faire le bien; car nous moissonnerons au temps convenable, si nous ne nous relâchons pas.",
+    "theme": "Appliquer au quotidien",
+    "sens": "Ne te fatigue pas de faire le bien : la récolte arrive au bon moment, si tu tiens bon. Lis aussi 1 Corinthiens 15:58 et Hébreux 6:10."
+  },
+  {
+    "ref": "Psaumes 139:23",
+    "texte": "Sonde-moi, ô Dieu, et connais mon coeur! Eprouve-moi, et connais mes pensées!",
+    "theme": "Le cœur",
+    "sens": "Invite Dieu à examiner ton cœur et tes pensées. Il le connaît déjà, et il te guide avec douceur. Lis aussi Psaumes 139:24 et Jérémie 17:9-10."
   },
   {
     "ref": "Philippiens 4:19",
     "texte": "Et mon Dieu pourvoira à tous vos besoins selon sa richesse, avec gloire, en Jésus-Christ.",
     "theme": "Finances et prospérité",
-    "sens": "Semaine du 22 au 31 janvier : prier et jeûner pour ses finances. Dieu pourvoit à tes besoins : présente-les-lui dans la prière, et cherche son royaume en premier. Lis aussi Matthieu 6:33, Matthieu 6:16-18 et Ésaïe 58:6-12."
+    "sens": "Dieu pourvoit à tous tes besoins, pas forcément à tous tes désirs, selon sa richesse et non selon ton compte en banque. Lis aussi Matthieu 6:33 et Psaumes 23:1."
   },
   {
-    "ref": "Romains 5:8",
-    "texte": "Mais Dieu prouve son amour envers nous, en ce que, lorsque nous étions encore des pécheurs, Christ est mort pour nous.",
-    "theme": "L’amour de Christ et nos relations",
-    "sens": "Dieu nous aime avant que nous ayons mérité son amour : la mort de Christ le montre. Cet amour est le point de départ de notre manière d’aimer."
-  },
-  {
-    "ref": "Jean 13:34",
-    "texte": "Je vous donne un commandement nouveau: Aimez-vous les uns les autres; comme je vous ai aimés, vous aussi, aimez-vous les uns les autres.",
-    "theme": "L’amour de Christ et nos relations",
-    "sens": "Jésus demande à ses disciples de s’aimer selon le modèle de son propre amour ; pas seulement par affinité, mais par le service et la fidélité."
-  },
-  {
-    "ref": "Éphésiens 4:32",
-    "texte": "Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ.",
-    "theme": "L’amour de Christ et nos relations",
-    "sens": "La bonté, la compassion et le pardon répondent à la grâce reçue en Christ. Pardonner n’oblige pas à accepter l’injustice ou à rétablir une relation dangereuse."
-  },
-  {
-    "ref": "1 Corinthiens 13:4",
-    "texte": "La charité est patiente, elle est pleine de bonté; la charité n'est point envieuse; la charité ne se vante point, elle ne s'enfle point d'orgueil,",
-    "theme": "L’amour de Christ et nos relations",
-    "sens": "Paul décrit un amour qui se reconnaît à la patience et à la bonté, qui refuse l’envie et l’orgueil. Il invite à examiner nos intentions et nos actes."
-  },
-  {
-    "ref": "Hébreux 11:1",
-    "texte": "Or la foi est une ferme assurance des choses qu'on espère, une démonstration de celles qu'on ne voit pas.",
-    "theme": "Foi, fondements et enfants",
-    "sens": "La foi s’appuie sur ce que Dieu promet, même quand les choses espérées ne sont pas encore visibles. Hébreux 11 présente notamment Abraham comme exemple de confiance."
-  },
-  {
-    "ref": "Matthieu 7:24",
-    "texte": "C'est pourquoi, quiconque entend ces paroles que je dis et les met en pratique, sera semblable à un homme prudent qui a bâti sa maison sur le roc.",
-    "theme": "Foi, fondements et enfants",
-    "sens": "Jésus compare celui qui écoute et applique ses paroles à une maison construite sur le roc. La foi a un fondement solide quand elle se traduit par l’obéissance."
-  },
-  {
-    "ref": "Marc 9:24",
-    "texte": "Aussitôt le père de l'enfant s'écria: Je crois! viens au secours de mon incrédulité!",
-    "theme": "Foi, fondements et enfants",
-    "sens": "Ce père demande à Jésus de secourir aussi son manque de foi, au moment où il cherche du secours pour son enfant. Il peut prier avec confiance même lorsqu’il éprouve des doutes."
-  },
-  {
-    "ref": "Deutéronome 6:7",
-    "texte": "Tu les inculqueras à tes enfants, et tu en parleras quand tu seras dans ta maison, quand tu iras en voyage, quand tu te coucheras et quand tu te lèveras.",
-    "theme": "Foi, fondements et enfants",
-    "sens": "Moïse appelle les familles d’Israël à transmettre la parole de Dieu dans les gestes ordinaires de la journée. Cela invite les parents à partager leur foi avec leurs enfants par l’enseignement et l’exemple."
-  },
-  {
-    "ref": "Jean 11:25",
-    "texte": "Jésus lui dit: Je suis la résurrection et la vie. Celui qui croit en moi vivra, quand même il serait mort;",
-    "theme": "Christ ressuscité",
-    "sens": "Jésus déclare à Marthe qu’il est la résurrection et la vie. Cette déclaration précède la résurrection de Lazare et invite à placer son espérance en lui."
-  },
-  {
-    "ref": "Luc 24:6",
-    "texte": "Il n'est point ici, mais il est ressuscité. Souvenez-vous de quelle manière il vous a parlé, lorsqu'il était encore en Galilée,",
-    "theme": "Christ ressuscité",
-    "sens": "Les femmes entendent que Jésus n’est plus au tombeau. Le rappel de ses paroles aide à comprendre que sa résurrection réalise ce qu’il avait annoncé."
-  },
-  {
-    "ref": "1 Corinthiens 15:20",
-    "texte": "Mais maintenant, Christ est ressuscité des morts, il est les prémices de ceux qui sont morts.",
-    "theme": "Christ ressuscité",
-    "sens": "Paul appelle le Christ ressuscité les prémices : sa résurrection ouvre l’espérance de la résurrection des croyants."
-  },
-  {
-    "ref": "Romains 6:4",
-    "texte": "Nous avons donc été ensevelis avec lui par le baptême en sa mort, afin que, comme Christ est ressuscité des morts par la gloire du Père, de même nous aussi nous marchions en nouveauté de vie.",
-    "theme": "Christ ressuscité",
-    "sens": "Paul relie la mort et la résurrection du Christ à notre vie nouvelle. Ce n’est pas seulement une espérance future : elle change aujourd’hui notre manière de vivre."
-  },
-  {
-    "ref": "Actes 1:8",
-    "texte": "Mais vous recevrez une puissance, le Saint-Esprit survenant sur vous, et vous serez mes témoins à Jérusalem, dans toute la Judée, dans la Samarie, et jusqu'aux extrémités de la terre.",
-    "theme": "Christ ressuscité",
-    "sens": "Le Christ ressuscité annonce le don de l’Esprit et appelle ses disciples à être ses témoins. Sa mission se poursuit après sa résurrection."
-  },
-  {
-    "ref": "Jean 15:13",
-    "texte": "Il n'y a pas de plus grand amour que de donner sa vie pour ses amis.",
-    "theme": "L’amour en actes",
-    "sens": "Jésus présente le don de sa vie comme le signe suprême de l’amour. Ce modèle nous invite à servir librement les autres, sans nous laisser exploiter."
-  },
-  {
-    "ref": "1 Jean 4:19",
-    "texte": "Pour nous, nous l'aimons, parce qu'il nous a aimés le premier.",
-    "theme": "L’amour en actes",
-    "sens": "Notre amour commence par celui que Dieu nous a manifesté. Nous aimons parce qu’il nous a aimés le premier."
-  },
-  {
-    "ref": "Colossiens 3:14",
-    "texte": "Mais par-dessus toutes ces choses revêtez-vous de la charité, qui est le lien de la perfection.",
-    "theme": "L’amour en actes",
-    "sens": "Paul place l’amour au-dessus des autres qualités : il les rassemble et donne de la cohérence à nos actes."
-  },
-  {
-    "ref": "1 Pierre 4:8",
-    "texte": "Avant tout, ayez les uns pour les autres une ardente charité, car La charité couvre une multitude de péchés.",
-    "theme": "L’amour en actes",
-    "sens": "Pierre encourage un amour persévérant au sein de la communauté. Il ne s’agit pas de cacher des abus, mais de renoncer à entretenir les offenses."
-  },
-  {
-    "ref": "Philippiens 4:7",
-    "texte": "Et la paix de Dieu, qui surpasse toute intelligence, gardera vos coeurs et vos pensées en Jésus-Christ.",
-    "theme": "Joie, paix et assurance en Christ",
-    "sens": "La paix de Dieu garde le cœur et les pensées en Christ. Elle ne dépend pas seulement de l’absence de difficultés."
-  },
-  {
-    "ref": "Galates 5:22",
-    "texte": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité,",
-    "theme": "Joie, paix et assurance en Christ",
-    "sens": "L’amour, la joie, la paix et les autres qualités sont le fruit de l’Esprit dans la vie du croyant, non une perfection obtenue par la seule volonté."
-  },
-  {
-    "ref": "Romains 14:17",
-    "texte": "Car le royaume de Dieu, ce n'est pas le manger et le boire, mais la justice, la paix et la joie, par le Saint-Esprit.",
-    "theme": "Joie, paix et assurance en Christ",
-    "sens": "Paul rappelle que le règne de Dieu se reconnaît à la justice, à la paix et à la joie par l’Esprit, au-delà des disputes sur les pratiques alimentaires."
-  },
-  {
-    "ref": "1 Corinthiens 15:58",
-    "texte": "Ainsi, mes frères bien-aimés, soyez fermes, inébranlables, travaillant de mieux en mieux à l'oeuvre du Seigneur, sachant que votre travail ne sera pas vain dans le Seigneur.",
-    "theme": "Joie, paix et assurance en Christ",
-    "sens": "La résurrection donne un fondement à la fermeté : notre travail dans le Seigneur n’est pas vain, même si les résultats ne sont pas immédiats."
-  },
-  {
-    "ref": "Proverbes 13:20",
-    "texte": "Celui qui fréquente les sages devient sage, Mais celui qui se plaît avec les insensés s'en trouve mal.",
-    "theme": "Fréquentations et discernement",
-    "sens": "Les personnes avec lesquelles nous avançons influencent nos choix. Cherche les relations qui font grandir la sagesse plutôt que celles qui encouragent le mal."
-  },
-  {
-    "ref": "1 Corinthiens 15:33",
-    "texte": "Ne vous y trompez pas: les mauvaises compagnies corrompent les bonnes moeurs.",
-    "theme": "Fréquentations et discernement",
-    "sens": "Paul avertit les Corinthiens que les influences peuvent déformer les comportements et la foi. Discernes-tu ce qui nourrit tes convictions ?"
-  },
-  {
-    "ref": "Psaumes 1:1",
-    "texte": "Heureux l'homme qui ne marche pas selon le conseil des méchants, Qui ne s'arrête pas sur la voie des pécheurs, Et qui ne s'assied pas en compagnie des moqueurs,",
-    "theme": "Fréquentations et discernement",
-    "sens": "Le premier psaume met en contraste les voies que l’on choisit. Refuse de prendre des conseils qui éloignent de Dieu tout en conservant le respect des personnes."
-  },
-  {
-    "ref": "Proverbes 17:17",
-    "texte": "L'ami aime en tout temps, Et dans le malheur il se montre un frère.",
-    "theme": "Fréquentations et discernement",
-    "sens": "L’amitié véritable ne se limite pas aux moments agréables : elle se révèle aussi lorsque quelqu’un traverse l’épreuve."
-  },
-  {
-    "ref": "2 Timothée 2:22",
-    "texte": "Fuis les passions de la jeunesse, et recherche la justice, la foi, la charité, la paix, avec ceux qui invoquent le Seigneur d'un coeur pur.",
-    "theme": "Fréquentations et discernement",
-    "sens": "Paul encourage Timothée à rechercher la justice, la foi, l’amour et la paix avec ceux qui invoquent le Seigneur d’un cœur pur."
-  },
-  {
-    "ref": "1 Corinthiens 12:27",
-    "texte": "Vous êtes le corps de Christ, et vous êtes ses membres, chacun pour sa part.",
-    "theme": "Le corps de Christ",
-    "sens": "Paul rappelle que chaque croyant a sa place dans une communauté qui appartient à Christ. Lis aussi 1 Corinthiens 12:12–26 : les membres différents ont besoin les uns des autres."
-  },
-  {
-    "ref": "Romains 12:5",
-    "texte": "ainsi, nous qui sommes plusieurs, nous formons un seul corps en Christ, et nous sommes tous membres les uns des autres.",
-    "theme": "Le corps de Christ",
-    "sens": "Les croyants forment un seul corps en Christ sans perdre leur diversité. Chacun a besoin des autres, et aucun don ne suffit à lui seul."
-  },
-  {
-    "ref": "Éphésiens 4:16",
-    "texte": "C'est de lui, et grâce à tous les liens de son assistance, que tout le corps, bien coordonné et formant un solide assemblage, tire son accroissement selon la force qui convient à chacune de ses parties, et s'édifie lui-même dans la charité.",
-    "theme": "Le corps de Christ",
-    "sens": "Christ est la source de l’unité et de la croissance de l’Église. Chaque membre contribue à l’édification de l’ensemble dans l’amour."
-  },
-  {
-    "ref": "1 Corinthiens 12:26",
-    "texte": "Et si un membre souffre, tous les membres souffrent avec lui; si un membre est honoré, tous les membres se réjouissent avec lui.",
-    "theme": "Le corps de Christ",
-    "sens": "La solidarité chrétienne signifie prendre au sérieux la souffrance comme la joie d’un autre membre. Lorsque quelqu’un souffre, nous ne le laissons pas seul."
-  },
-  {
-    "ref": "Luc 9:23",
-    "texte": "Puis il dit à tous: Si quelqu'un veut venir après moi, qu'il renonce à lui-même, qu'il se charge chaque jour de sa croix, et qu'il me suive.",
-    "theme": "Disciples et disciplines spirituelles",
-    "sens": "Jésus appelle ses disciples à le suivre chaque jour. Renoncer à soi-même signifie lui donner la priorité, pas accepter les mauvais traitements."
-  },
-  {
-    "ref": "Jean 8:31",
-    "texte": "Et il dit aux Juifs qui avaient cru en lui: Si vous demeurez dans ma parole, vous êtes vraiment mes disciples;",
-    "theme": "Disciples et disciplines spirituelles",
-    "sens": "Demeurer dans la parole de Jésus marque un disciple. La lecture régulière et l’obéissance permettent à sa parole de façonner nos choix."
-  },
-  {
-    "ref": "1 Corinthiens 9:25",
-    "texte": "Tous ceux qui combattent s'imposent toute espèce d'abstinences, et ils le font pour obtenir une couronne corruptible; mais nous, faisons-le pour une couronne incorruptible.",
-    "theme": "Disciples et disciplines spirituelles",
-    "sens": "Paul emploie l’image du sportif pour illustrer la discipline. Il ne propose pas de gagner le salut par l’effort, mais d’orienter sa vie vers un but qui dure."
-  },
-  {
-    "ref": "Jacques 1:22",
-    "texte": "Mettez en pratique la parole, et ne vous bornez pas à l'écouter, en vous trompant vous-mêmes par de faux raisonnements.",
-    "theme": "Disciples et disciplines spirituelles",
-    "sens": "Un disciple ne s’arrête pas à l’écoute de la Parole : il cherche à la mettre en pratique dans sa vie quotidienne."
-  },
-  {
-    "ref": "Hébreux 12:11",
-    "texte": "Il est vrai que tout châtiment semble d'abord un sujet de tristesse, et non de joie; mais il produit plus tard pour ceux qui ont été ainsi exercés un fruit paisible de justice.",
-    "theme": "Disciples et disciplines spirituelles",
-    "sens": "La correction dont parle Hébreux peut être difficile, mais elle vise à faire grandir une vie juste et paisible. Cela ne justifie jamais les humiliations ou la violence."
-  },
-  {
-    "ref": "Proverbes 4:23",
-    "texte": "Garde ton coeur plus que toute autre chose, Car de lui viennent les sources de la vie.",
-    "theme": "Le cœur, l’esprit et l’âme",
-    "sens": "La vie intérieure influence nos paroles, nos choix et nos relations. Garder son cœur consiste à veiller notamment sur ce qui nourrit tes pensées et tes désirs."
-  },
-  {
-    "ref": "Psaumes 51:10",
-    "texte": "O Dieu! crée en moi un coeur pur, Renouvelle en moi un esprit bien disposé.",
-    "theme": "Le cœur, l’esprit et l’âme",
-    "sens": "David reconnaît qu’il a besoin d’un renouvellement intérieur. Il demande à Dieu un cœur pur et un esprit ferme plutôt qu’un simple changement d’apparence."
-  },
-  {
-    "ref": "Hébreux 4:12",
-    "texte": "Car la parole de Dieu est vivante et efficace, plus tranchante qu'une épée quelconque à deux tranchants, pénétrante jusqu'à partager âme et esprit, jointures et moelles; elle juge les sentiments et les pensées du coeur.",
-    "theme": "Le cœur, l’esprit et l’âme",
-    "sens": "L’image souligne que la Parole de Dieu atteint la profondeur de notre être et met en lumière nos motivations. Elle invite à examiner sincèrement nos intentions."
-  },
-  {
-    "ref": "1 Thessaloniciens 5:23",
-    "texte": "Que le Dieu de paix vous sanctifie lui-même tout entiers, et que tout votre être, l'esprit, l'âme et le corps, soit conservé irrépréhensible, lors de l'avènement de notre Seigneur Jésus-Christ!",
-    "theme": "Le cœur, l’esprit et l’âme",
-    "sens": "Paul prie pour que Dieu sanctifie les croyants tout entiers. Il souligne que la relation à Dieu concerne l’intégralité de notre être."
-  },
-  {
-    "ref": "1 Jean 1:9",
-    "texte": "Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner, et pour nous purifier de toute iniquité.",
-    "theme": "Confesser, croire et renouveler ses pensées",
-    "sens": "Confesser ses péchés, c’est les reconnaître sincèrement devant Dieu. Jean rappelle que Dieu demeure fidèle pour pardonner et purifier."
-  },
-  {
-    "ref": "Romains 10:9",
-    "texte": "Si tu confesses de ta bouche le Seigneur Jésus, et si tu crois dans ton coeur que Dieu l'a ressuscité des morts, tu seras sauvé.",
-    "theme": "Confesser, croire et renouveler ses pensées",
-    "sens": "Paul associe la confession de Jésus comme Seigneur à la foi du cœur en sa résurrection. Il ne s’agit pas seulement de prononcer des mots, mais de croire réellement."
-  },
-  {
-    "ref": "Marc 11:24",
-    "texte": "C'est pourquoi je vous dis: Tout ce que vous demanderez en priant, croyez que vous l'avez reçu, et vous le verrez s'accomplir.",
-    "theme": "Confesser, croire et renouveler ses pensées",
-    "sens": "Jésus appelle à prier avec foi. Ce verset s’accompagne d’un appel au pardon (Marc 11:25) ; il ne signifie pas que nos paroles contraignent Dieu à réaliser tous nos souhaits."
-  },
-  {
-    "ref": "Philippiens 4:8",
-    "texte": "Au reste, frères, que tout ce qui est vrai, tout ce qui est honorable, tout ce qui est juste, tout ce qui est pur, tout ce qui est aimable, tout ce qui mérite l'approbation, ce qui est vertueux et digne de louange, soit l'objet de vos pensées.",
-    "theme": "Confesser, croire et renouveler ses pensées",
-    "sens": "Paul invite à orienter notre attention vers ce qui est vrai, juste et digne d’estime. Cela transforme notre manière de penser sans nier les problèmes réels."
-  },
-  {
-    "ref": "2 Corinthiens 5:17",
-    "texte": "Si quelqu'un est en Christ, il est une nouvelle créature. Les choses anciennes sont passées; voici, toutes choses sont devenues nouvelles.",
-    "theme": "L’identité en Christ",
-    "sens": "La vie nouvelle en Christ ne se définit plus uniquement par le passé. Paul lie cette transformation à la réconciliation avec Dieu."
-  },
-  {
-    "ref": "Jean 1:12",
-    "texte": "Mais à tous ceux qui l'ont reçue, à ceux qui croient en son nom, elle a donné le pouvoir de devenir enfants de Dieu,",
-    "theme": "L’identité en Christ",
-    "sens": "Ceux qui reçoivent Jésus et croient en lui deviennent enfants de Dieu. Cette identité est reçue, non gagnée par les performances."
-  },
-  {
-    "ref": "1 Pierre 2:9",
-    "texte": "Vous, au contraire, vous êtes une race élue, un sacerdoce royal, une nation sainte, un peuple acquis, afin que vous annonciez les vertus de celui qui vous a appelés des ténèbres à son admirable lumière,",
-    "theme": "L’identité en Christ",
-    "sens": "Pierre parle aux croyants comme à un peuple appelé à appartenir à Dieu et à annoncer ses œuvres. Cette identité est collective et engage notre vocation."
-  },
-  {
-    "ref": "Galates 2:20",
-    "texte": "J'ai été crucifié avec Christ; et si je vis, ce n'est plus moi qui vis, c'est Christ qui vit en moi; si je vis maintenant dans la chair, je vis dans la foi au Fils de Dieu, qui m'a aimé et qui s'est livré lui-même pour moi.",
-    "theme": "L’identité en Christ",
-    "sens": "Paul exprime que sa vie est désormais enracinée dans la foi au Fils de Dieu. Christ façonne sa manière de vivre."
-  },
-  {
-    "ref": "Romains 8:16",
-    "texte": "L'Esprit lui-même rend témoignage à notre esprit que nous sommes enfants de Dieu.",
-    "theme": "L’identité en Christ",
-    "sens": "L’Esprit rend témoignage à notre appartenance à la famille de Dieu. Notre identité ne dépend pas seulement de ce que les autres pensent de nous."
+    "ref": "Hébreux 11:6",
+    "texte": "Or sans la foi il est impossible de lui être agréable; car il faut que celui qui s'approche de Dieu croie que Dieu existe, et qu'il est le rémunérateur de ceux qui le cherchent.",
+    "theme": "Foi",
+    "sens": "Sans la foi, on ne peut pas plaire à Dieu. Il faut croire qu’il existe et qu’il récompense ceux qui le cherchent. Lis aussi Hébreux 11:7 et Jérémie 29:13."
   }
-];
+]
+;

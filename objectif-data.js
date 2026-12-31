@@ -120,28 +120,28 @@ const OBJECTIF_MEMOIRE_MOIS = {
 };
 const OBJECTIF_MEMOIRE_SEMAINES = [
   {
-    "ref": "Proverbes 3:9",
-    "texte": "Honore l'Éternel avec tes biens, Et avec les prémices de tout ton revenu:",
+    "ref": "Proverbes 6:6",
+    "texte": "Va vers la fourmi, paresseux; Considère ses voies, et deviens sage.",
     "theme": "Finances et prospérité",
-    "sens": "Honorer Dieu avec ses revenus, c'est lui donner la première place avant même de dépenser. Lis aussi Proverbes 3:10 : la promesse qui suit."
+    "sens": "Semaine du 1er au 10 janvier : travailler et prévoir. La fourmi n'a pas de chef, mais elle prépare ses provisions à l'avance. Cette semaine, mets de l'argent de côté et note ton budget. Lis aussi Proverbes 6:7-8, Proverbes 10:4 et Proverbes 21:5."
   },
   {
-    "ref": "Matthieu 6:24",
-    "texte": "Nul ne peut servir deux maîtres. Car, ou il haïra l'un, et aimera l'autre; ou il s'attachera à l'un, et méprisera l'autre. Vous ne pouvez servir Dieu et Mamon.",
+    "ref": "Proverbes 14:1",
+    "texte": "La femme sage bâtit sa maison, Et la femme insensée la renverse de ses propres mains.",
     "theme": "Finances et prospérité",
-    "sens": "Jésus ne condamne pas la possession de biens ; il refuse que l’argent devienne notre maître. Lis Matthieu 6:19–24 pour réfléchir à ce que tu considères comme ton trésor."
+    "sens": "Semaine du 11 au 17 janvier : la femme sage. Elle construit sa maison par ses choix, ses paroles et sa façon de gérer. Choisis cette semaine une habitude à mettre en place chez toi. Lis aussi Proverbes 31:10-31 (la femme vertueuse), surtout Proverbes 31:16 et Proverbes 31:27."
   },
   {
-    "ref": "Proverbes 13:11",
-    "texte": "La richesse mal acquise diminue, Mais celui qui amasse peu à peu l'augmente.",
+    "ref": "Malachie 3:10",
+    "texte": "Apportez à la maison du trésor toutes les dîmes, Afin qu'il y ait de la nourriture dans ma maison; Mettez-moi de la sorte à l'épreuve, Dit l'Éternel des armées. Et vous verrez si je n'ouvre pas pour vous les écluses des cieux, Si je ne répands pas sur vous la bénédiction en abondance.",
     "theme": "Finances et prospérité",
-    "sens": "La sagesse invite à faire grandir ses biens progressivement, plutôt que par des gains précipités. Compare Proverbes 21:5 : planifier et travailler avec constance plutôt que rechercher l’enrichissement rapide. Deutéronome 8:18 rappelle à Israël que ses capacités viennent de Dieu, dans le cadre de son alliance : une invitation à la reconnaissance, pas une garantie personnelle de richesse."
+    "sens": "Semaine du 18 au 24 janvier : la dîme et l'offrande. Dieu invite à lui rendre la première part, et il promet de bénir. Fixe cette semaine le montant de ta dîme et de ton offrande. Lis aussi Proverbes 3:9-10, Luc 6:38 et 2 Corinthiens 9:6-7."
   },
   {
-    "ref": "Luc 12:15",
-    "texte": "Puis il leur dit: Gardez-vous avec soin de toute avarice; car la vie d'un homme ne dépend pas de ses biens, fût-il dans l'abondance.",
+    "ref": "Philippiens 4:19",
+    "texte": "Et mon Dieu pourvoira à tous vos besoins selon sa richesse, avec gloire, en Jésus-Christ.",
     "theme": "Finances et prospérité",
-    "sens": "Jésus distingue la valeur de la vie de l’abondance des biens. La vraie prospérité inclut d’être riche pour Dieu (Luc 12:21), de donner généreusement et de placer son espérance ailleurs que dans sa fortune (1 Timothée 6:17–19)."
+    "sens": "Semaine du 25 au 31 janvier : prier et jeûner pour ses finances. Dieu pourvoit à tes besoins : présente-les-lui dans la prière, et cherche son royaume en premier. Lis aussi Matthieu 6:33, Matthieu 6:16-18 et Ésaïe 58:6-12."
   },
   {
     "ref": "Romains 5:8",

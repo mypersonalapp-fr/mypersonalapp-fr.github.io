@@ -4184,12 +4184,21 @@ function objOuvert(d = new Date()){
   const [a,m,j] = OBJECTIF_MEMOIRE_OUVERTURE.split('-').map(Number);
   return Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) >= Date.UTC(a,m-1,j);
 }
+/* Semaines calées sur le mois : du 1 au 7, du 8 au 14, du 15 au 21, puis du 22 à la fin
+   du mois (les mois à 5 versets ont une 5e période du 29 à la fin du mois). */
+const OBJ_VERSETS_PAR_MOIS = [4,4,4,5,4,4,5,4,5,4,4,5];
+function objPeriode(d = new Date()){
+  const [a] = OBJECTIF_MEMOIRE_OUVERTURE.split('-').map(Number);
+  const mi = (d.getFullYear() - a) * 12 + d.getMonth(), cycle = Math.floor(mi / 12), m = ((mi % 12) + 12) % 12;
+  const n = OBJ_VERSETS_PAR_MOIS[m], total = OBJ_VERSETS_PAR_MOIS.reduce((x,y)=>x+y, 0);
+  const debut = OBJ_VERSETS_PAR_MOIS.slice(0, m).reduce((x,y)=>x+y, 0);
+  const bloc = Math.min(Math.floor((d.getDate() - 1) / 7), n - 1);
+  const fin = bloc < n - 1 ? 7 * (bloc + 1) : new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate();
+  return { index: cycle * total + debut + bloc, fin };
+}
 function objSemaine(d = new Date()){
   if(!objOuvert(d)) return -1;
-  // Dates civiles locales : pas de décalage lors des changements d'heure.
-  const [a,m,j] = OBJECTIF_MEMOIRE_DEBUT.split('-').map(Number);
-  const jours = (Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(a,m-1,j)) / 86400000;
-  return Math.max(0, Math.floor(jours / 7));
+  return objPeriode(d).index;
 }
 function objDeLaSemaine(w = objSemaine()){ return w < 0 ? null : OBJECTIF_MEMOIRE_SEMAINES[w % OBJECTIF_MEMOIRE_SEMAINES.length]; }
 function objRevisionDuJour(d = new Date()){
@@ -4313,7 +4322,7 @@ function objRendre(){
   objRendreRevision(d);
   document.getElementById('objRef').textContent = v.ref;
   document.getElementById('objSens').innerHTML = lierRefs(lexEsc(v.sens));
-  document.getElementById('objDate').textContent = 'SEMAINE ' + (w+1) + ' · ' + (w === 0 && d.getDate() < 4 ? 'JUSQU’AU 10 JANVIER' : objJourDeSemaine(d) === 6 ? 'DERNIER JOUR' : 'JUSQU’À DIMANCHE');
+  document.getElementById('objDate').textContent = 'SEMAINE ' + (w+1) + ' · ' + (d.getDate() === objPeriode(d).fin ? 'DERNIER JOUR' : 'JUSQU’AU ' + (objPeriode(d).fin === 1 ? '1ER' : objPeriode(d).fin) + ' ' + d.toLocaleDateString('fr-FR',{month:'long'}).toUpperCase());
   const mois = d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0');
   const themeMois = OBJECTIF_MEMOIRE_MOIS[mois];
   const nomMois = d.toLocaleDateString('fr-FR',{month:'long'});

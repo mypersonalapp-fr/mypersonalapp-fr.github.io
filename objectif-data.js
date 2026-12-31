@@ -123,25 +123,25 @@ const OBJECTIF_MEMOIRE_SEMAINES = [
     "ref": "Proverbes 6:6",
     "texte": "Va vers la fourmi, paresseux; Considère ses voies, et deviens sage.",
     "theme": "Finances et prospérité",
-    "sens": "Semaine du 1er au 10 janvier : travailler et prévoir. La fourmi n'a pas de chef, mais elle prépare ses provisions à l'avance. Cette semaine, mets de l'argent de côté et note ton budget. Lis aussi Proverbes 6:7-8, Proverbes 10:4 et Proverbes 21:5."
+    "sens": "Semaine du 1er au 7 janvier : travailler et prévoir. La fourmi n'a pas de chef, mais elle prépare ses provisions à l'avance. Cette semaine, mets de l'argent de côté et note ton budget. Lis aussi Proverbes 6:7-8, Proverbes 10:4 et Proverbes 21:5."
   },
   {
     "ref": "Proverbes 14:1",
     "texte": "La femme sage bâtit sa maison, Et la femme insensée la renverse de ses propres mains.",
     "theme": "Finances et prospérité",
-    "sens": "Semaine du 11 au 17 janvier : la femme sage. Elle construit sa maison par ses choix, ses paroles et sa façon de gérer. Choisis cette semaine une habitude à mettre en place chez toi. Lis aussi Proverbes 31:10-31 (la femme vertueuse), surtout Proverbes 31:16 et Proverbes 31:27."
+    "sens": "Semaine du 8 au 14 janvier : la femme sage. Elle construit sa maison par ses choix, ses paroles et sa façon de gérer. Choisis cette semaine une habitude à mettre en place chez toi. Lis aussi Proverbes 31:10-31 (la femme vertueuse), surtout Proverbes 31:16 et Proverbes 31:27."
   },
   {
     "ref": "Malachie 3:10",
     "texte": "Apportez à la maison du trésor toutes les dîmes, Afin qu'il y ait de la nourriture dans ma maison; Mettez-moi de la sorte à l'épreuve, Dit l'Éternel des armées. Et vous verrez si je n'ouvre pas pour vous les écluses des cieux, Si je ne répands pas sur vous la bénédiction en abondance.",
     "theme": "Finances et prospérité",
-    "sens": "Semaine du 18 au 24 janvier : la dîme et l'offrande. Dieu invite à lui rendre la première part, et il promet de bénir. Fixe cette semaine le montant de ta dîme et de ton offrande. Lis aussi Proverbes 3:9-10, Luc 6:38 et 2 Corinthiens 9:6-7."
+    "sens": "Semaine du 15 au 21 janvier : la dîme et l'offrande. Dieu invite à lui rendre la première part, et il promet de bénir. Fixe cette semaine le montant de ta dîme et de ton offrande. Lis aussi Proverbes 3:9-10, Luc 6:38 et 2 Corinthiens 9:6-7."
   },
   {
     "ref": "Philippiens 4:19",
     "texte": "Et mon Dieu pourvoira à tous vos besoins selon sa richesse, avec gloire, en Jésus-Christ.",
     "theme": "Finances et prospérité",
-    "sens": "Semaine du 25 au 31 janvier : prier et jeûner pour ses finances. Dieu pourvoit à tes besoins : présente-les-lui dans la prière, et cherche son royaume en premier. Lis aussi Matthieu 6:33, Matthieu 6:16-18 et Ésaïe 58:6-12."
+    "sens": "Semaine du 22 au 31 janvier : prier et jeûner pour ses finances. Dieu pourvoit à tes besoins : présente-les-lui dans la prière, et cherche son royaume en premier. Lis aussi Matthieu 6:33, Matthieu 6:16-18 et Ésaïe 58:6-12."
   },
   {
     "ref": "Romains 5:8",

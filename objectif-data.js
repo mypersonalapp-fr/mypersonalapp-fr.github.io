@@ -120,10 +120,10 @@ const OBJECTIF_MEMOIRE_MOIS = {
 };
 const OBJECTIF_MEMOIRE_SEMAINES = [
   {
-    "ref": "Proverbes 6:6",
-    "texte": "Va vers la fourmi, paresseux; Considère ses voies, et deviens sage.",
+    "ref": "Proverbes 6:6-8",
+    "texte": "Va vers la fourmi, paresseux; Considère ses voies, et deviens sage. Elle n'a ni chef, Ni inspecteur, ni maître; Elle prépare en été sa nourriture, Elle amasse pendant la moisson de quoi manger.",
     "theme": "Finances et prospérité",
-    "sens": "La fourmi n’a pas de chef et pourtant elle prépare ses provisions à l’avance. Dieu t’invite à travailler avec constance et à prévoir, sans paresse. Lis aussi Proverbes 6:7-8, Proverbes 10:4 et Proverbes 21:5."
+    "sens": "Va voir la fourmi : personne ne la commande et pourtant elle prépare ses provisions en été et amasse pendant la moisson. Dieu t’invite à travailler avec constance et à prévoir, sans paresse. Lis aussi Proverbes 10:4 et Proverbes 21:5."
   },
   {
     "ref": "Hébreux 11:1",
@@ -144,10 +144,10 @@ const OBJECTIF_MEMOIRE_SEMAINES = [
     "sens": "Prie dans le secret : ferme la porte, parle à ton Père sans te soucier du regard des autres. Il voit ce que personne ne voit. Lis aussi Matthieu 6:5-8 et Matthieu 6:16-18 (le jeûne)."
   },
   {
-    "ref": "Psaumes 68:6",
-    "texte": "Dieu donne une famille à ceux qui étaient abandonnés, Il délivre les captifs et les rend heureux; Les rebelles seuls habitent des lieux arides.",
+    "ref": "Psaumes 68:5-6",
+    "texte": "Le père des orphelins, le défenseur des veuves, C'est Dieu dans sa demeure sainte. Dieu donne une famille à ceux qui étaient abandonnés, Il délivre les captifs et les rend heureux; Les rebelles seuls habitent des lieux arides.",
     "theme": "Mère célibataire",
-    "sens": "Dieu donne une famille à ceux qui se sentent seuls ou abandonnés. Tu n’es jamais seule : il devient ton foyer. Lis aussi Psaumes 68:5 et Psaumes 27:10."
+    "sens": "Dieu est le père des orphelins et le défenseur des veuves, et il donne une famille à ceux qui se sentent seuls. Tu n’es jamais seule : il devient ton foyer. Lis aussi Psaumes 27:10."
   },
   {
     "ref": "Romains 5:8",
@@ -186,22 +186,22 @@ const OBJECTIF_MEMOIRE_SEMAINES = [
     "sens": "Dieu demande la dîme, la part qui lui revient, et promet en retour sa bénédiction. C’est le seul endroit où il dit : mets-moi à l’épreuve. Lis aussi Proverbes 3:9-10, Luc 6:38 et 2 Corinthiens 9:6-7."
   },
   {
-    "ref": "Marc 9:24",
-    "texte": "Aussitôt le père de l'enfant s'écria: Je crois! viens au secours de mon incrédulité!",
+    "ref": "Marc 9:23-24",
+    "texte": "Jésus lui dit: Si tu peux!... Tout est possible à celui qui croit. Aussitôt le père de l'enfant s'écria: Je crois! viens au secours de mon incrédulité!",
     "theme": "Foi",
-    "sens": "Ce père avoue sa foi et son doute en même temps, et Jésus l’exauce. Tu peux dire à Dieu : je crois, aide-moi à croire davantage. Lis aussi Marc 9:23 et Luc 17:5."
+    "sens": "Jésus dit que tout est possible à celui qui croit, et le père répond en avouant sa foi et son doute. Tu peux dire à Dieu : je crois, aide-moi à croire davantage. Lis aussi Luc 17:5."
   },
   {
-    "ref": "Deutéronome 6:7",
-    "texte": "Tu les inculqueras à tes enfants, et tu en parleras quand tu seras dans ta maison, quand tu iras en voyage, quand tu te coucheras et quand tu te lèveras.",
+    "ref": "Deutéronome 6:6-7",
+    "texte": "Et ces commandements, que je te donne aujourd'hui, seront dans ton coeur. Tu les inculqueras à tes enfants, et tu en parleras quand tu seras dans ta maison, quand tu iras en voyage, quand tu te coucheras et quand tu te lèveras.",
     "theme": "Enfants",
-    "sens": "Parler de Dieu à tes enfants ne se fait pas qu’au culte : à la maison, en route, le soir et le matin, dans la vie de tous les jours. Lis aussi Deutéronome 6:5-6 et Psaumes 78:4."
+    "sens": "Ces paroles d’abord dans ton cœur, puis tu les inculques à tes enfants à la maison, en route, le soir et le matin. Lis aussi Deutéronome 6:5 et Psaumes 78:4."
   },
   {
-    "ref": "Ésaïe 58:6",
-    "texte": "Voici le jeûne auquel je prends plaisir: Détache les chaînes de la méchanceté, Dénoue les liens de la servitude, Renvoie libres les opprimés, Et que l'on rompe toute espèce de joug;",
+    "ref": "Ésaïe 58:6-7",
+    "texte": "Voici le jeûne auquel je prends plaisir: Détache les chaînes de la méchanceté, Dénoue les liens de la servitude, Renvoie libres les opprimés, Et que l'on rompe toute espèce de joug; Partage ton pain avec celui qui a faim, Et fais entrer dans ta maison les malheureux sans asile; Si tu vois un homme nu, couvre-le, Et ne te détourne pas de ton semblable.",
     "theme": "Jeûne et prière",
-    "sens": "Le jeûne que Dieu aime ne se limite pas à ne pas manger : il pousse à la justice et à libérer les autres. Lis aussi Ésaïe 58:7-12 et Joël 2:12."
+    "sens": "Le jeûne que Dieu aime ne se limite pas à ne pas manger : il libère les opprimés et partage le pain avec celui qui a faim. Lis aussi Ésaïe 58:8-12 et Joël 2:12."
   },
   {
     "ref": "Ésaïe 54:5",
@@ -216,16 +216,16 @@ const OBJECTIF_MEMOIRE_SEMAINES = [
     "sens": "Le plus grand don : Dieu a donné son Fils pour que celui qui croit en lui ait la vie éternelle. Lis aussi Jean 3:17 et 1 Jean 4:9."
   },
   {
-    "ref": "Proverbes 24:3",
-    "texte": "C'est par la sagesse qu'une maison s'élève, Et par l'intelligence qu'elle s'affermit;",
+    "ref": "Proverbes 24:3-4",
+    "texte": "C'est par la sagesse qu'une maison s'élève, Et par l'intelligence qu'elle s'affermit; C'est par la science que les chambres se remplissent De tous les biens précieux et agréables.",
     "theme": "Sagesse, discernement et bâtir",
-    "sens": "On bâtit une maison, une famille, une situation financière, avec la sagesse et l’intelligence. Bâtis étape par étape. Lis aussi Proverbes 24:4, Proverbes 21:5 et Luc 14:28."
+    "sens": "On bâtit une maison, une famille, une situation financière, avec la sagesse et l’intelligence. Par la connaissance, on la remplit de biens précieux. Lis aussi Proverbes 21:5 et Luc 14:28."
   },
   {
-    "ref": "Galates 5:22",
-    "texte": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité,",
+    "ref": "Galates 5:22-23",
+    "texte": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité, la douceur, la tempérance; la loi n'est pas contre ces choses.",
     "theme": "Amour, paix et joie",
-    "sens": "L’amour, la joie et la paix sont le fruit de l’Esprit : ils grandissent en toi quand tu restes proche de Dieu. Lis aussi Galates 5:23 et Jean 15:5."
+    "sens": "Le fruit de l’Esprit : amour, joie, paix, patience, bonté, bénignité, fidélité, douceur, tempérance. Il grandit en toi quand tu restes proche de Dieu. Lis aussi Jean 15:5."
   },
   {
     "ref": "Colossiens 3:23",
@@ -234,10 +234,10 @@ const OBJECTIF_MEMOIRE_SEMAINES = [
     "sens": "Au travail, à la maison, partout : fais tout de bon cœur, comme pour le Seigneur. Lis aussi Colossiens 3:17 et 1 Corinthiens 10:31."
   },
   {
-    "ref": "Psaumes 51:10",
-    "texte": "O Dieu! crée en moi un coeur pur, Renouvelle en moi un esprit bien disposé.",
+    "ref": "Psaumes 51:10-11",
+    "texte": "O Dieu! crée en moi un coeur pur, Renouvelle en moi un esprit bien disposé. Ne me rejette pas loin de ta face, Ne me retire pas ton esprit saint.",
     "theme": "Le cœur",
-    "sens": "Demande à Dieu un cœur pur et un esprit renouvelé : il le fait, et il pardonne. Lis aussi Psaumes 51:12 et 1 Jean 1:9."
+    "sens": "Demande un cœur pur et un esprit renouvelé, et ne te laisse pas éloigner de la présence de Dieu. Il pardonne. Lis aussi Psaumes 51:12 et 1 Jean 1:9."
   },
   {
     "ref": "Deutéronome 8:18",
@@ -252,10 +252,10 @@ const OBJECTIF_MEMOIRE_SEMAINES = [
     "sens": "Même une toute petite foi suffit, si elle est vraie, pour déplacer ce qui te paraît impossible. Ce qui compte, c’est en qui elle repose. Lis aussi Luc 17:6 et Marc 11:22-23."
   },
   {
-    "ref": "Psaumes 127:3",
-    "texte": "Voici, des fils sont un héritage de l'Éternel, Le fruit des entrailles est une récompense.",
+    "ref": "Psaumes 127:3-4",
+    "texte": "Voici, des fils sont un héritage de l'Éternel, Le fruit des entrailles est une récompense. Comme les flèches dans la main d'un guerrier, Ainsi sont les fils de la jeunesse.",
     "theme": "Enfants",
-    "sens": "Les enfants sont un cadeau de Dieu, une confiance qu’il te fait, pas un fardeau. Tu les reçois pour les élever et les offrir à Dieu. Lis aussi Psaumes 127:1-2 et Psaumes 128:3."
+    "sens": "Les enfants sont un héritage de l’Éternel, comme des flèches dans la main d’un guerrier. Tu les reçois pour les élever et les offrir à Dieu. Lis aussi Psaumes 127:1-2."
   },
   {
     "ref": "Jérémie 33:3",
@@ -270,10 +270,10 @@ const OBJECTIF_MEMOIRE_SEMAINES = [
     "sens": "Dieu mène avec tendresse les brebis qui allaitent, donc les mères. Il connaît ta fatigue et te porte. Lis aussi Ésaïe 40:29-31 et Psaumes 23:1-3."
   },
   {
-    "ref": "Romains 8:35",
-    "texte": "Qui nous séparera de l'amour de Christ? Sera-ce la tribulation, ou l'angoisse, ou la persécution, ou la faim, ou la nudité, ou le péril, ou l'épée?",
+    "ref": "Romains 8:38-39",
+    "texte": "Car j'ai l'assurance que ni la mort ni la vie, ni les anges ni les dominations, ni les choses présentes ni les choses à venir, ni les puissances, ni la hauteur, ni la profondeur, ni aucune autre créature ne pourra nous séparer de l'amour de Dieu manifesté en Jésus-Christ notre Seigneur.",
     "theme": "L’amour de Christ",
-    "sens": "Rien, ni les épreuves ni les manques, ne peut te séparer de l’amour de Christ. Lis aussi Romains 8:37-39 et Psaumes 118:6."
+    "sens": "Rien, ni la mort, ni la vie, ni les puissances, ne peut te séparer de l’amour de Dieu en Jésus-Christ. Lis aussi Romains 8:35-37 et Psaumes 118:6."
   },
   {
     "ref": "Jacques 1:5",
@@ -288,22 +288,22 @@ const OBJECTIF_MEMOIRE_SEMAINES = [
     "sens": "Dieu est la source de l’espérance, de la joie et de la paix. Le Saint-Esprit te remplit de tout cela. Lis aussi Psaumes 16:11 et Romains 14:17."
   },
   {
-    "ref": "Matthieu 7:24",
-    "texte": "C'est pourquoi, quiconque entend ces paroles que je dis et les met en pratique, sera semblable à un homme prudent qui a bâti sa maison sur le roc.",
+    "ref": "Matthieu 7:24-25",
+    "texte": "C'est pourquoi, quiconque entend ces paroles que je dis et les met en pratique, sera semblable à un homme prudent qui a bâti sa maison sur le roc. La pluie est tombée, les torrents sont venus, les vents ont soufflé et se sont jetés contre cette maison: elle n'est point tombée, parce qu'elle était fondée sur le roc.",
     "theme": "Appliquer au quotidien",
-    "sens": "Écouter Jésus et le mettre en pratique, c’est bâtir sa vie sur le roc, une base solide dans les tempêtes. Lis aussi Matthieu 7:25-27 et Luc 6:47-48."
+    "sens": "Écouter Jésus et le mettre en pratique, c’est bâtir sur le roc : quand la pluie et les vents viennent, la maison tient. Lis aussi Matthieu 7:26-27 et Luc 6:47-48."
   },
   {
-    "ref": "Ézéchiel 36:26",
-    "texte": "Je vous donnerai un coeur nouveau, et je mettrai en vous un esprit nouveau; j'ôterai de votre corps le coeur de pierre, et je vous donnerai un coeur de chair.",
+    "ref": "Ézéchiel 36:26-27",
+    "texte": "Je vous donnerai un coeur nouveau, et je mettrai en vous un esprit nouveau; j'ôterai de votre corps le coeur de pierre, et je vous donnerai un coeur de chair. Je mettrai mon esprit en vous, et je ferai en sorte que vous suiviez mes ordonnances, et que vous observiez et pratiquiez mes lois.",
     "theme": "Le cœur",
-    "sens": "Dieu promet de remplacer un cœur dur par un cœur tendre et neuf. Lis aussi Ézéchiel 36:27 et 2 Corinthiens 5:17."
+    "sens": "Dieu remplace un cœur dur par un cœur tendre et met son Esprit en toi pour que tu suives sa volonté. Lis aussi 2 Corinthiens 5:17."
   },
   {
-    "ref": "Proverbes 3:9",
-    "texte": "Honore l'Éternel avec tes biens, Et avec les prémices de tout ton revenu.",
+    "ref": "Proverbes 3:9-10",
+    "texte": "Honore l'Éternel avec tes biens, Et avec les prémices de tout ton revenu: Alors tes greniers seront remplis d'abondance, Et tes cuves regorgeront de moût.",
     "theme": "Finances et prospérité",
-    "sens": "Honorer Dieu avec tes biens, c’est lui donner la première part, avant de dépenser le reste. Les prémices, c’est le premier. Lis aussi Proverbes 3:10 et Proverbes 11:24-25."
+    "sens": "Honorer Dieu avec tes biens, c’est lui donner la première part avant de dépenser le reste. Le verset 10 donne la promesse : tes greniers seront remplis. Lis aussi Malachie 3:10 et Proverbes 11:24-25."
   },
   {
     "ref": "Romains 10:17",
@@ -330,10 +330,10 @@ const OBJECTIF_MEMOIRE_SEMAINES = [
     "sens": "Dieu protège la veuve et l’orphelin. Il prend ta famille à cœur et agit pour toi et ton enfant. Lis aussi Exode 22:22 et Psaumes 68:5."
   },
   {
-    "ref": "Éphésiens 3:19",
-    "texte": "et connaître l'amour de Christ, qui surpasse toute connaissance, en sorte que vous soyez remplis jusqu'à toute la plénitude de Dieu.",
+    "ref": "Éphésiens 3:18-19",
+    "texte": "vous puissiez comprendre avec tous les saints quelle est la largeur, la longueur, la profondeur et la hauteur, et connaître l'amour de Christ, qui surpasse toute connaissance, en sorte que vous soyez remplis jusqu'à toute la plénitude de Dieu.",
     "theme": "L’amour de Christ",
-    "sens": "L’amour de Christ dépasse ce que l’on peut comprendre : plus tu le découvres, plus tu es remplie de Dieu. Lis aussi Éphésiens 3:17-18 et Jean 15:9."
+    "sens": "Tu peux saisir la largeur, la longueur, la profondeur et la hauteur de l’amour de Christ, qui dépasse ce que l’on peut comprendre. Lis aussi Éphésiens 3:17 et Jean 15:9."
   },
   {
     "ref": "Proverbes 4:7",
@@ -372,10 +372,10 @@ const OBJECTIF_MEMOIRE_SEMAINES = [
     "sens": "Tu avances en te fiant à Dieu et à sa parole, même quand la situation te dit le contraire. Lis aussi Proverbes 3:5-6 et Hébreux 11:6."
   },
   {
-    "ref": "Marc 10:14",
-    "texte": "Jésus, voyant cela, fut indigné, et leur dit: Laissez venir à moi les petits enfants, et ne les en empêchez pas; car le royaume de Dieu est pour ceux qui leur ressemblent.",
+    "ref": "Marc 10:14-15",
+    "texte": "Jésus, voyant cela, fut indigné, et leur dit: Laissez venir à moi les petits enfants, et ne les en empêchez pas; car le royaume de Dieu est pour ceux qui leur ressemblent. Je vous le dis en vérité, quiconque ne recevra pas le royaume de Dieu comme un petit enfant n'y entrera point.",
     "theme": "Enfants",
-    "sens": "Jésus veut que les enfants viennent à lui, et il les prend comme modèle de confiance. Ne les éloigne jamais de lui. Lis aussi Marc 10:15-16 et Matthieu 18:10."
+    "sens": "Jésus veut que les enfants viennent à lui, et qu’on reçoive le royaume de Dieu comme eux, avec confiance. Lis aussi Marc 10:16 et Matthieu 18:10."
   },
   {
     "ref": "Jacques 5:16",
@@ -414,10 +414,10 @@ const OBJECTIF_MEMOIRE_SEMAINES = [
     "sens": "Ne te fatigue pas de faire le bien : la récolte arrive au bon moment, si tu tiens bon. Lis aussi 1 Corinthiens 15:58 et Hébreux 6:10."
   },
   {
-    "ref": "Psaumes 139:23",
-    "texte": "Sonde-moi, ô Dieu, et connais mon coeur! Eprouve-moi, et connais mes pensées!",
+    "ref": "Psaumes 139:23-24",
+    "texte": "Sonde-moi, ô Dieu, et connais mon coeur! Eprouve-moi, et connais mes pensées! Regarde si je suis sur une mauvaise voie, Et conduis-moi sur la voie de l'éternité!",
     "theme": "Le cœur",
-    "sens": "Invite Dieu à examiner ton cœur et tes pensées. Il le connaît déjà, et il te guide avec douceur. Lis aussi Psaumes 139:24 et Jérémie 17:9-10."
+    "sens": "Invite Dieu à examiner ton cœur et tes pensées, et à te conduire sur le chemin de l’éternité. Il te guide avec douceur. Lis aussi Jérémie 17:9-10."
   },
   {
     "ref": "Philippiens 4:19",
@@ -431,5 +431,4 @@ const OBJECTIF_MEMOIRE_SEMAINES = [
     "theme": "Foi",
     "sens": "Sans la foi, on ne peut pas plaire à Dieu. Il faut croire qu’il existe et qu’il récompense ceux qui le cherchent. Lis aussi Hébreux 11:7 et Jérémie 29:13."
   }
-]
-;
+];
